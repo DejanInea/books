@@ -1,0 +1,71 @@
+# Dnevnik wikija
+
+Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY-MM-DD] vrsta | naslov`.
+
+## [2026-12-03] ingest | llm-wiki.md
+
+- Vzorec LLM wiki uporabljen kot shema → `CLAUDE.md` (surovi viri / wiki / shema; operacije ingest, query, lint; index.md + log.md).
+
+## [2026-12-03] ingest | Seznam_knjig.xlsx
+
+- 47 knjig uvoženih v `data/books.json` (31 prebranih, 3 v branju, 13 na čakalni listi). Povzetek: [[sources/seznam-knjig]].
+- Čiščenje: 1984 (naslov shranjen kot število 1984.0, manjkal avtor), "Stev Jobs" → Steve Jobs, avtor Zanosa iz velikih črk, ISBN Emocij iz znanstvenega zapisa, odstranjeni nazivi "Dr."/"dr.", jezik dopolnjen pri 3 slovenskih naslovih.
+- Dodani izvirni naslovi za 26 prevodov (za iskanje podatkov o izvirniku).
+- **Protislovje:** ISBN 978-0-525-95261-9 pri *Daemon* v Open Library ustreza knjigi *Kill Decision* — odstranjen.
+- **Protislovje:** *Pričetek vsega* ima slovenski naslov, a angleški ISBN/založbo (FSG) — preveri, katero izdajo imaš.
+- **Vrzeli:** 5 zapisov "Za nadaljnje preverjanje" (Energijski vampirji, Ovire, Šest klobukov, Tkanina vesolja, Zajedavski um); brez podatkov tudi Kako deluje spomin, Živalska farma, Neuromancer, 1984, Steve Jobs (delno dopolnjeno iz Open Library).
+- Ustvarjenih 11 tematskih strani in 7 avtorskih povzetkov; 34 priporočil v `data/recommendations.json`.
+
+## [2026-12-03] enrich | 21 knjig dopolnjenih
+
+- Daemon: cover, description, subjects, olKey, pages
+- Governing the Commons: The Evolution of Institutions for Collective Action: cover, description, subjects, olKey
+- Hidden Potential: The Science of Achieving Greater Things: cover, description, subjects, olKey
+- How to Transform Your Ideas into Software Products: A Step-by-Step Guide for Validating Your Ideas and Bringing Them to Life!: olKey
+- Life 3.0: Being Human in the Age of Artificial Intelligence: cover, description, subjects, olKey
+- Life as No One Knows It: The Physics of Life's Emergence: cover, olKey, pages
+- Lifespan: Why We Age—and Why We Don't Have To: cover, description, subjects, olKey
+- Limitless Mind: Learn, Lead, and Live Without Barriers: cover, olKey, pages
+- Livewired: The Inside Story of the Ever-Changing Brain: cover, description, subjects, olKey, pages
+- Power, Sex, Suicide: Mitochondria and the Meaning of Life: cover, description, subjects, olKey, pages
+- Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed: cover, description, subjects, olKey
+- Pričetek vsega: Nova zgodovina človeštva: cover, description, subjects, olKey
+- The Great Transformation: The Political and Economic Origins of Our Time: cover, description, subjects, olKey
+- The Infinite Game: cover, subjects, olKey
+- The Laws of Human Nature: cover, description, subjects, olKey
+- The Vital Question: Energy, Evolution, and the Origins of Complex Life: cover, description, subjects, olKey, pages
+- Thinking in Systems: A Primer: cover, description, subjects, olKey
+- We are our brains: from the womb to Alzheimers: cover, subjects, olKey, pages
+- Neuromancer: cover, description, subjects, olKey, pages, year, publisher, isbn
+- 1984: cover, description, subjects, olKey, pages, year, publisher, isbn
+- Steve Jobs: cover, description, subjects, olKey, pages, year, publisher, isbn
+
+## [2026-12-03] enrich | 22 knjig dopolnjenih
+
+- Daš in dobiš: kako z dajanjem povečati možnosti za uspeh: cover, description, subjects, olKey
+- Dopaminska omama: Kako najti ravnovesje v dobi užitkov: cover, description, subjects, olKey
+- Država: cover, subjects, olKey
+- Izvirnost: kako nekonformisti spreminjajo svet: cover, description, subjects, olKey
+- Jezikovni nagon: kako um ustvarja jezik: cover, description, subjects, olKey
+- Kako nastajajo čustva: skrivno življenje možganov: cover, description, subjects, olKey
+- Kako razmišljati manj: za vse, ki premlevajo v nedogled: cover, olKey
+- Obkroženi z lažnivci: kako preprečiti, da bi vam izkrivljene resnice, prevare in ukane uničile življenje: cover, olKey
+- Obkroženi z narcisi: kako ravnati z ljudmi, ki so zaljubljeni sami vase: cover, olKey
+- Obkroženi z ovirami: cover, olKey
+- Premisli še enkrat: zakaj je dobro vedeti, česar ne vemo: cover, description, subjects, olKey
+- Prikrito: neznano življenje človeških možganov: cover, description, subjects, olKey
+- Propad civilizacij: kako družbe izberejo pot do uspeha ali propada: cover, description, subjects, olKey
+- Šest klobukov razmišljanja: olKey
+- Tesnobna generacija: kako velika preusmeritev otroštva povzroča epidemijo duševnih bolezni: cover, description, subjects, olKey
+- Tkanina vesolja: prostor, čas in tekstura resničnosti: cover, description, subjects, olKey
+- Več razumnosti: vodnik za boljšo uporabo uma: cover, description, subjects, olKey
+- Začni z zakaj: kako nas veliki voditelji navdihujejo k delovanju: cover, description, subjects, olKey
+- Zajedavski um: kako nalezljive ideje ubijajo zdrav razum: cover, subjects, olKey
+- Kako deluje spomin: cover, subjects, olKey
+- Živalska farma: cover, description, subjects, olKey
+- Zanos: psihologija optimalnega izkustva: cover, description, subjects, olKey
+
+## [2026-12-03] enrich | 2 knjig dopolnjenih
+
+- Daemon: cover, description, subjects, olKey, pages, isbn
+- Šest klobukov razmišljanja: olKey

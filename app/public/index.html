@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moja knjižnica</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1 data-t="appTitle">Moja knjižnica</h1>
+    <input id="q" type="search" autocomplete="off" data-tp="searchPh">
+    <div class="top-actions">
+      <button id="addBtn" class="primary" data-t="add">+ Dodaj knjigo</button>
+      <a class="btn ghost" href="/api/export.csv" data-t="export">Izvozi CSV</a>
+      <button id="langBtn" class="ghost" title="Language">EN</button>
+    </div>
+  </header>
+
+  <nav id="tabs" class="tabs"></nav>
+
+  <section id="libraryView">
+    <div class="toolbar">
+      <div id="stats" class="stats"></div>
+      <div class="filters">
+        <select id="topicSel"></select>
+        <select id="langSel"></select>
+        <select id="sortSel"></select>
+      </div>
+    </div>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="recsView" hidden>
+    <p class="muted" data-t="recsIntro"></p>
+    <div id="recs"></div>
+  </section>
+
+  <dialog id="detail" class="sheet"><div id="detailBody"></div></dialog>
+
+  <dialog id="addDlg" class="sheet">
+    <form id="addForm" method="dialog">
+      <div class="sheet-head">
+        <h2 data-t="addTitle">Dodaj knjigo</h2>
+        <button type="button" class="x" data-close>×</button>
+      </div>
+      <div class="lookup">
+        <input id="lookupQ" type="search" data-tp="lookupPh">
+        <button type="button" id="lookupBtn" data-t="find">Poišči</button>
+      </div>
+      <div id="lookupRes" class="lookup-res"></div>
+      <div id="formFields" class="form-grid"></div>
+      <div class="sheet-foot">
+        <span id="addErr" class="err"></span>
+        <button type="submit" class="primary" data-t="save">Shrani</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

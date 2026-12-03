@@ -1,0 +1,51 @@
+# Knjižni wiki — shema
+
+Osebna knjižnica po vzorcu [llm-wiki.md](llm-wiki.md): surovi viri → wiki, ki ga vzdržuje Claude → ta shema.
+Uporabnik bere in kuratira; Claude piše in vzdržuje. Wiki je v slovenščini; Obsidian-združljive povezave `[[mapa/stran]]`.
+
+## Plasti
+
+| Plast | Kje | Kdo piše |
+|---|---|---|
+| Surovi viri (nespremenljivi) | `Seznam_knjig.xlsx`, `llm-wiki.md`, prihodnji viri v `raw/` | uporabnik |
+| Podatki | `data/books.json` (vir resnice za knjige), `data/recommendations.json` | aplikacija + Claude |
+| Wiki | `wiki/` | sinhronizacija (bloki `auto`) + Claude (vse ostalo) |
+| Aplikacija | `app/` (Node, brez odvisnosti) | Claude |
+
+## Struktura wikija
+
+- `wiki/index.md` — kazalo (samodejno). Pri poizvedbah ga preberi najprej.
+- `wiki/log.md` — kronološki dnevnik, samo dodajanje. Vnos: `## [YYYY-MM-DD] vrsta | naslov`, vrste: `ingest`, `enrich`, `app`, `query`, `lint`.
+- `wiki/books/<id>.md` — ena stran na knjigo. Frontmatter + blok `auto:book` sta generirana; sekcija **Zapiski** in vse izven bloka je ročno/Claude.
+- `wiki/authors/<slug>.md` — seznam knjig (auto) + "O avtorju" (Claude).
+- `wiki/topics/<slug>.md` — sinteza teme (Claude) + seznam knjig (auto). Teme: glej `TOPICS` v `tools/ingest_xlsx.py` in `TOPIC_NAMES` v `app/public/app.js`.
+- `wiki/sources/` — povzetek vsakega zaužitega vira.
+- `wiki/_archive/` — strani izbrisanih knjig (nikoli ne briši zapiskov).
+
+**Pravilo blokov:** vsebino med `<!-- auto:X -->` in `<!-- /auto:X -->` prepiše sinhronizacija. Nikoli ne piši vanjo; piši nad/pod njo.
+
+## Operacije
+
+**Ingest novega vira** (nov seznam, zapiski poglavja, članek, ocena):
+1. Preberi vir, na kratko povzami ključne točke uporabniku.
+2. Če gre za knjige: posodobi `data/books.json` (ali `python tools/ingest_xlsx.py <xlsx>` za Excel), nato `node app/enrich.js`.
+3. Napiši/posodobi strani: `sources/`, prizadete `books/` (sekcija Zapiski), `authors/`, `topics/` — povezave, protislovja, vrzeli.
+4. Po potrebi posodobi `data/recommendations.json` (polja: title, author, topic, language, why — zakaj, s povezavo na knjige v knjižnici).
+5. Dodaj vnos v `wiki/log.md`.
+
+**Query:** preberi `index.md` → ustrezne strani → odgovori s povezavami. Dober odgovor (primerjava, bralni načrt) shrani kot novo stran (npr. `wiki/notes/`) in ga zabeleži v log.
+
+**Lint:** preveri knjige brez tem/opisa/ISBN, `verification: "Za nadaljnje preverjanje"`, protislovja (napačni ISBN, jezik vs. izdaja), osirotele strani, zastarela priporočila (že dodane knjige), manjkajoče dele serij. Zabeleži v log.
+
+## Aplikacija
+
+- Zagon: `node app/server.js` (ali `start.bat`) → http://localhost:5178
+- Vsaka sprememba v aplikaciji: shrani `data/books.json`, osveži stran knjige + kazala, zapiše `app` vnos v log.
+- `node app/enrich.js` — dopolni manjkajoče podatke (Open Library, nato Google Books); `--all` vse; `--wiki` samo regeneracija wikija.
+- Obogatitev nikoli ne prepiše obstoječih polj. Za prevode uporabi `originalTitle` (opis/naslovnica izvirnika).
+- Trgovine (vrstni red): založnikova trgovina → slovenske (Emka, Felix, Buča, UMco, Modrijan) → Libristo.si (tuje knjige, dostava v SI) → Amazon.de → COBISS+ (knjižnica). Definicija: `STORES` v `app/lib.js`.
+
+## Model knjige (`data/books.json`)
+
+`id, title, originalTitle, author ("A; B"), language, year, publisher, format, isbn[], pages, source, url, notes, verification,
+status (reading|want|read|abandoned), rating (1–5|null), dateAdded, dateStarted, dateFinished, topics[], cover, description, subjects[], olKey, myNotes, enrichedAt`
