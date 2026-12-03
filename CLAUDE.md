@@ -40,6 +40,8 @@ Uporabnik bere in kuratira; Claude piše in vzdržuje. Wiki je v slovenščini; 
 ## Aplikacija
 
 - Zagon: `node app/server.js` (ali `start.bat`) → http://localhost:5178
+- GitHub Pages (https://dejaninea.github.io/books/): isti `index.html` brez strežnika — statični način, spremembe v localStorage, izvoz JSON. Uporabnikov izvoz `books.json` združi v `data/books.json`, nato `node app/enrich.js --wiki` in zabeleži v log.
+- Logika brez Node API-jev je v `app/public/shared.js` (uporablja jo tudi `app/lib.js`).
 - Vsaka sprememba v aplikaciji: shrani `data/books.json`, osveži stran knjige + kazala, zapiše `app` vnos v log.
 - `node app/enrich.js` — dopolni manjkajoče podatke (Open Library, nato Google Books); `--all` vse; `--wiki` samo regeneracija wikija.
 - Obogatitev nikoli ne prepiše obstoječih polj. Za prevode uporabi `originalTitle` (opis/naslovnica izvirnika).

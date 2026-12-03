@@ -5,6 +5,9 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 // ---------- i18n ----------
 const I18N = {
   sl: {
+    exportJson: "Izvozi JSON", reset: "Ponastavi na podatke iz GitHuba",
+    staticNote: "Spletna različica: spremembe se shranijo v tem brskalniku. Za trajno shranjevanje uporabi <b>Izvozi JSON</b> in datoteko zamenjaj z data/books.json (ali mi jo pošlji).",
+    staticChanged: "Imaš lokalne spremembe, ki so shranjene samo v tem brskalniku. <b>Izvozi JSON</b> → zamenjaj data/books.json v repozitoriju, da jih ohraniš.",
     appTitle: "Moja knjižnica", searchPh: "Išči po naslovu, avtorju, temi …", add: "+ Dodaj knjigo", export: "Izvozi CSV",
     all: "Vse", reading: "V branju", want: "Čakalna lista", read: "Prebrano", abandoned: "Opuščeno", recs: "Priporočila",
     allTopics: "Vse teme", allLangs: "Vsi jeziki", sortTitle: "Naslov A–Ž", sortAuthor: "Avtor A–Ž", sortAdded: "Nazadnje dodane",
@@ -24,6 +27,9 @@ const I18N = {
     kind_si: "SI", "kind_si-int": "SI · tuje", kind_amazon: "tujina", kind_library: "knjižnica", kind_saved: "",
   },
   en: {
+    exportJson: "Export JSON", reset: "Reset to GitHub data",
+    staticNote: "Web version: changes are saved in this browser. To keep them permanently, use <b>Export JSON</b> and replace data/books.json (or send it to Claude).",
+    staticChanged: "You have changes stored only in this browser. <b>Export JSON</b> → replace data/books.json in the repo to keep them.",
     appTitle: "My Library", searchPh: "Search title, author, topic …", add: "+ Add book", export: "Export CSV",
     all: "All", reading: "Reading", want: "Want to read", read: "Read", abandoned: "Abandoned", recs: "Recommendations",
     allTopics: "All topics", allLangs: "All languages", sortTitle: "Title A–Z", sortAuthor: "Author A–Z", sortAdded: "Recently added",
@@ -59,12 +65,102 @@ const STATUSES = ["reading", "want", "read", "abandoned"];
 // ---------- state ----------
 let books = [];
 let state = { tab: "all", q: "", topic: "", lang: "", sort: "title" };
-const api = async (path, opts = {}) => {
-  const r = await fetch("/api/" + path, { headers: { "Content-Type": "application/json" }, ...opts, body: opts.body && JSON.stringify(opts.body) });
+// Two modes: SERVER (node app/server.js — saves to data/books.json + wiki) and STATIC (GitHub Pages —
+// data/books.json is the starting point, changes are kept in this browser's localStorage).
+let STATIC = false;
+const serverApi = async (path, opts = {}) => {
+  const r = await fetch("api/" + path, { headers: { "Content-Type": "application/json" }, ...opts, body: opts.body && JSON.stringify(opts.body) });
   const j = await r.json().catch(() => ({}));
   if (!r.ok) throw new Error(j.error || r.statusText);
   return j;
 };
+const api = (path, opts) => (STATIC ? staticApi(path, opts || {}) : serverApi(path, opts));
+
+// ---------- static mode (browser-only) ----------
+const LS = "knjige.v1";
+let store = null; // { books: [...], deleted: [ids], changed: bool }
+const saveStore = () => localStorage.setItem(LS, JSON.stringify(store));
+const withLinks = (b) => ({ ...b, buy: S.buyLinks(b) });
+let S = null; // shared.js module
+async function initStatic() {
+  S = await import("./shared.js");
+  const repo = await (await fetch("data/books.json", { cache: "no-cache" })).json();
+  store = JSON.parse(localStorage.getItem(LS) || "null") || { books: [], deleted: [], changed: false };
+  if (!store.changed) store.books = repo; // nothing edited here yet: always show the repo's latest data
+  else { // keep local edits, but pick up books added to the repo since
+    const have = new Set(store.books.map((b) => b.id));
+    repo.forEach((b) => { if (!have.has(b.id) && !store.deleted.includes(b.id)) store.books.push(b); });
+  }
+  saveStore();
+}
+const EDITABLE = ["title", "originalTitle", "author", "language", "year", "publisher", "format", "isbn", "pages", "source", "url", "notes",
+  "status", "rating", "dateStarted", "dateFinished", "cover", "description", "subjects", "topics", "myNotes"];
+function cleanBook(input, base = {}) {
+  const b = { ...base };
+  for (const k of EDITABLE) if (k in input) b[k] = input[k];
+  if (typeof b.isbn === "string") b.isbn = b.isbn.split(/[;,]/).map((s) => s.trim()).filter(Boolean);
+  for (const k of ["subjects", "topics"]) if (typeof b[k] === "string") b[k] = b[k].split(",").map((s) => s.trim()).filter(Boolean);
+  if (!STATUSES.includes(b.status)) b.status = "want";
+  b.rating = b.rating ? Math.max(1, Math.min(5, Number(b.rating))) : null;
+  b.title = String(b.title || "").trim();
+  return b;
+}
+function stamp(prev, b) {
+  if (prev === b.status) return;
+  if (b.status === "reading" && !b.dateStarted) b.dateStarted = S.today();
+  if (b.status === "read" && !b.dateFinished) b.dateFinished = S.today();
+}
+async function staticApi(path, { method = "GET", body } = {}) {
+  const [p, qs] = path.split("?");
+  const parts = p.split("/");
+  const list = store.books;
+  const find = (id) => list.find((b) => b.id === id);
+  const commit = () => { store.changed = true; saveStore(); renderStaticNote(); };
+  if (p === "books" && method === "GET") return list.map(withLinks);
+  if (p === "books" && method === "POST") {
+    const b = cleanBook(body);
+    if (!b.title) throw new Error(t("title") + "?");
+    if (list.some((x) => S.norm(x.title) === S.norm(b.title))) throw new Error("Knjiga je že na seznamu");
+    let id = S.slugify(b.title); while (find(id)) id += "-2";
+    const book = { id, author: "", language: "", year: "", publisher: "", format: "", isbn: [], pages: "", source: "", url: "", notes: "", verification: "",
+      topics: [], rating: null, dateAdded: S.today(), dateStarted: "", dateFinished: "", cover: "", description: "", subjects: [], olKey: "", myNotes: "", ...b };
+    stamp(null, book); list.push(book); store.deleted = store.deleted.filter((d) => d !== id); commit();
+    return withLinks(book);
+  }
+  if (parts[0] === "books" && parts[1]) {
+    const b = find(parts[1]);
+    if (!b) throw new Error("404");
+    if (parts[2] === "enrich") { const { changed } = await S.enrichBook(b); commit(); return { book: withLinks(b), changed }; }
+    if (parts[2] === "similar") return S.similarBooks(b, list);
+    if (method === "PUT") { const prev = b.status; const u = cleanBook(body, b); stamp(prev, u); Object.assign(b, u); commit(); return withLinks(b); }
+    if (method === "DELETE") { list.splice(list.indexOf(b), 1); store.deleted.push(b.id); commit(); return { ok: true }; }
+    return withLinks(b);
+  }
+  if (p === "search") return S.searchBooks(new URLSearchParams(qs).get("q") || "");
+  if (p === "recommendations") {
+    const have = new Set(list.map((b) => S.norm(b.title.split(":")[0])));
+    const recs = await (await fetch("data/recommendations.json", { cache: "no-cache" })).json();
+    return recs.filter((r) => !have.has(S.norm(r.title.split(":")[0]))).map((r) => ({ ...r, buy: S.buyLinks({ ...r, isbn: r.isbn || [] }) }));
+  }
+  throw new Error("Unknown " + path);
+}
+function renderStaticNote() {
+  const el = $("#staticNote");
+  el.hidden = !STATIC;
+  if (STATIC) el.innerHTML = t(store.changed ? "staticChanged" : "staticNote") + (store.changed ? ` <button id="resetBtn" class="ghost">${t("reset")}</button>` : "");
+  $("#exportJsonBtn").hidden = !STATIC;
+}
+function download(name, text, type) {
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([text], { type })), download: name });
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+function exportCsv() {
+  if (!STATIC) return (location.href = "api/export.csv");
+  const cols = ["status", "title", "author", "language", "year", "publisher", "format", "isbn", "pages", "rating", "dateAdded", "dateStarted", "dateFinished", "topics", "url", "notes", "myNotes"];
+  const cell = (v) => `"${String(Array.isArray(v) ? v.join("; ") : v ?? "").replace(/"/g, '""')}"`;
+  const rows = store.books.map((b) => cols.map((c) => cell(c === "status" ? S.STATUS_SL[b.status] : b[c])).join(","));
+  download(`knjige-${S.today()}.csv`, "﻿" + [cols.join(","), ...rows].join("\r\n"), "text/csv");
+}
 const toast = (msg) => { const el = $("#toast"); el.textContent = msg; el.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => (el.hidden = true), 2400); };
 
 // ---------- covers ----------
@@ -279,7 +375,12 @@ document.addEventListener("click", async (e) => {
     }
     switch (el.id) {
       case "addBtn": return openAdd();
-      case "langBtn": lang = lang === "sl" ? "en" : "sl"; localStorage.setItem("lang", lang); applyI18n(); refresh(); if (state.tab === "recs") renderRecs(); if ($("#detail").open) renderDetail(); return;
+      case "exportBtn": return exportCsv();
+      case "exportJsonBtn": return download("books.json", JSON.stringify(store.books, null, 2), "application/json");
+      case "resetBtn":
+        if (!confirm(t("reset") + "?")) return;
+        localStorage.removeItem(LS); await initStatic(); books = await api("books"); renderStaticNote(); return refresh();
+      case "langBtn": lang = lang === "sl" ? "en" : "sl"; localStorage.setItem("lang", lang); applyI18n(); renderStaticNote(); refresh(); if (state.tab === "recs") renderRecs(); if ($("#detail").open) renderDetail(); return;
       case "lookupBtn": return lookup();
       case "saveNotes": return update({ myNotes: $("#myNotes").value });
       case "editBtn": editing = true; return renderDetail();
@@ -313,6 +414,9 @@ $("#sortSel").addEventListener("change", (e) => { state.sort = e.target.value; r
 $("#detail").addEventListener("close", () => { current = null; });
 
 applyI18n();
+try { const r = await fetch("api/books"); STATIC = !(r.ok && (r.headers.get("content-type") || "").includes("json")); } catch { STATIC = true; }
+if (STATIC) await initStatic();
+renderStaticNote();
 books = await api("books");
 refresh();
 // deep links: #recs, #reading, #want, #read, #book=<id>

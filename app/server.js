@@ -8,8 +8,9 @@ import {
 } from "./lib.js";
 
 const PORT = Number(process.env.PORT) || 5178;
-const PUBLIC = path.join(ROOT, "app", "public");
-const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml" };
+const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json; charset=utf-8" };
+// Same files GitHub Pages serves: index.html at the root, the frontend, and the data JSON.
+const STATIC_OK = (rel) => rel === "index.html" || rel.startsWith("app/public/") || /^data\/[\w.-]+\.json$/.test(rel);
 const EDITABLE = ["title", "originalTitle", "author", "language", "year", "publisher", "format", "isbn", "pages", "source", "url", "notes",
   "status", "rating", "dateStarted", "dateFinished", "cover", "description", "subjects", "topics", "myNotes"];
 
@@ -120,8 +121,9 @@ http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host}`);
   try {
     if (url.pathname.startsWith("/api/")) return await api(req, res, url);
-    const file = path.join(PUBLIC, url.pathname === "/" ? "index.html" : path.normalize(url.pathname));
-    if (!file.startsWith(PUBLIC) || !fs.existsSync(file)) return send(res, 404, "Not found", "text/plain");
+    const rel = url.pathname === "/" ? "index.html" : decodeURIComponent(url.pathname).replace(/^\/+/, "");
+    const file = path.join(ROOT, rel);
+    if (!STATIC_OK(rel) || rel.includes("..") || !fs.existsSync(file)) return send(res, 404, "Not found", "text/plain");
     send(res, 200, fs.readFileSync(file), MIME[path.extname(file)] || "application/octet-stream");
   } catch (e) {
     console.error(e);
