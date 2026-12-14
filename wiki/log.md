@@ -113,3 +113,10 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Številke modelov so ponazoritvene; predpostavke (prag izumrtja rib, stalna cena nafte) so označene na straneh
 - Povezave s knjižnico: Lane (The Vital Question), Ostrom, Diamond, Lembke, Sinclair, Graeber & Wengrow
 - Preverjeno: build/lint 0 težav, vsi Mermaid diagrami, vse strani in simulacije v brskalniku (SL in EN)
+
+## [2026-12-14] ingest | Thinking in Systems — 3. poglavje, zakaj sistemi tako dobro delujejo (SL + EN)
+
+- Ustvarjeno (obe različici): [[study/thinking-in-systems-a-primer/chapters/03-why-systems-work-so-well]], [[study/thinking-in-systems-a-primer/concepts/resilience]], [[study/thinking-in-systems-a-primer/concepts/self-organization]], [[study/thinking-in-systems-a-primer/concepts/hierarchy]]
+- Poglobljeno: Holling (inženirska/ekološka odpornost), Ashby, kritična upočasnitev, Simonova urarja in skoraj-razstavljivost, subsidiarnost, Hayek
+- Povezave s knjižnico: Eagleman (Livewired), Walker, Grant (Izvirnost, Hidden Potential), Graeber & Wengrow, Scott, Platon (Država), Isaacson, Sinclair, Diamond
+- Preverjeno: lint 0 težav, diagrami, strani v brskalniku (SL in EN)

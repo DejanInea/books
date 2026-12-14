@@ -43,6 +43,20 @@
     "confidence": "medium"
    }
   },
+  "chapters/03-why-systems-work-so-well": {
+   "en": {
+    "title": "Ch. 3 Why Systems Work So Well",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "3. pogl. Zakaj sistemi tako dobro delujejo",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
   "concepts/balancing-loop": {
    "en": {
     "title": "Balancing loop",
@@ -127,6 +141,20 @@
     "confidence": "high"
    }
   },
+  "concepts/hierarchy": {
+   "en": {
+    "title": "Hierarchy",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Hierarhija",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
   "concepts/interconnections": {
    "en": {
     "title": "Interconnections",
@@ -166,6 +194,34 @@
     "title": "Krepilna zanka",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/resilience": {
+   "en": {
+    "title": "Resilience",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Odpornost (prožnost)",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "concepts/self-organization": {
+   "en": {
+    "title": "Self-organization",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Samoorganizacija",
+    "type": "concept",
+    "chapter": 3,
     "confidence": "high"
    }
   },
