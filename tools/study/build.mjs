@@ -99,12 +99,17 @@ function lint(files) {
     const fm = frontmatter(text);
     if (!fm.type) problems.push(`${rel}: no frontmatter type`);
     if (fm.type !== "my-note" && !["high", "medium", "low"].includes(fm.confidence)) problems.push(`${rel}: confidence missing or invalid`);
-    if (langOf(f) === "en" && fm.lang !== "en") problems.push(`${rel}: lang should be "en"`);
+    if (fm.lang !== langOf(f)) problems.push(`${rel}: lang should be "${langOf(f)}"`);
+    if (fm.type !== "my-note") {
+      const twin = langOf(f) === "en" ? f.replace(/\.en\.md$/, ".md") : f.replace(/\.md$/, ".en.md");
+      if (!fs.existsSync(twin)) problems.push(`${rel}: missing ${langOf(f) === "en" ? "Slovenian" : "English"} version`);
+    }
     for (const m of text.matchAll(/\[\[([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]/g)) {
       const target = m[1].trim();
       if (target.startsWith(`study/${BOOK}/`)) {
         const p = target.slice(`study/${BOOK}/`.length).replace(/\.en$/, "");
         if (langOf(f) === "en" && !target.endsWith(".en") && !p.startsWith("my-notes/")) problems.push(`${rel}: link to Slovenian page from English page → ${target}`);
+        if (langOf(f) === "sl" && target.endsWith(".en")) problems.push(`${rel}: link to English page from Slovenian page → ${target}`);
         if (!exists(p)) (planned.has(p) ? pending.add(p) : problems.push(`${rel}: link to unplanned page → ${target}`));
       } else if (!fs.existsSync(path.join(ROOT, "wiki", target + ".md"))) problems.push(`${rel}: broken link → ${target}`);
     }

@@ -70,7 +70,7 @@ xychart-beta
 <!-- /auto:bot:bathtub:fill -->
 
 > [!sim] bathtub
-> Interactive simulation: [Bathtub](https://dejaninea.github.io/books/study.html#/sim/bathtub). Move the inflow and outflow sliders and watch when the level rises, falls or holds.
+> Interactive simulation: [Bathtub](https://dejaninea.github.io/books/study.html#/b/thinking-in-systems-a-primer/sim/bathtub). Move the inflow and outflow sliders and watch when the level rises, falls or holds.
 
 ## Examples
 

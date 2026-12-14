@@ -7,11 +7,23 @@
     "type": "chapter",
     "chapter": 0,
     "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uvod: Sistemska leča",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
    }
   },
   "chapters/01-the-basics": {
    "en": {
     "title": "Ch. 1 The Basics",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "1. pogl. Osnove",
     "type": "chapter",
     "chapter": 1,
     "confidence": "high"
@@ -23,11 +35,23 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   },
+   "sl": {
+    "title": "Uravnoteževalna zanka",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
    }
   },
   "concepts/behavior-over-time-graph": {
    "en": {
     "title": "Behavior-over-time graph",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Graf vedenja skozi čas",
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
@@ -39,11 +63,23 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   },
+   "sl": {
+    "title": "Dinamično ravnovesje",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
    }
   },
   "concepts/elements": {
    "en": {
     "title": "Elements",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Elementi",
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
@@ -55,11 +91,23 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   },
+   "sl": {
+    "title": "Povratna zanka",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
    }
   },
   "concepts/flow": {
    "en": {
     "title": "Flow",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tok",
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
@@ -71,11 +119,23 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   },
+   "sl": {
+    "title": "Povezave",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
    }
   },
   "concepts/purpose": {
    "en": {
     "title": "Purpose (function)",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Namen (funkcija)",
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
@@ -87,11 +147,23 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   },
+   "sl": {
+    "title": "Krepilna zanka",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
    }
   },
   "concepts/stock": {
    "en": {
     "title": "Stock",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zaloga",
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
@@ -103,11 +175,23 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   },
+   "sl": {
+    "title": "Zaloge kot blažilniki",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
    }
   },
   "concepts/system": {
    "en": {
     "title": "System",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Sistem",
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
@@ -119,11 +203,23 @@
     "type": "overview",
     "chapter": null,
     "confidence": "high"
+   },
+   "sl": {
+    "title": "Thinking in Systems: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
    }
   },
   "traps/tragedy-of-the-commons": {
    "en": {
     "title": "Tragedy of the commons",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tragedija skupnega",
     "type": "trap",
     "chapter": 5,
     "confidence": "high"

@@ -37,7 +37,7 @@ Uporabnik bere in kuratira; Claude piše in vzdržuje. Wiki je v slovenščini; 
 ## Študijski razdelki (`wiki/study/<id-knjige>/`)
 
 Poglobljeni vodiči po posameznih knjigah (prvi: *Thinking in Systems*). Spletna stran: `study.html`.
-- **Jezik:** `slug.md` = slovenščina (glavna), `slug.en.md` = angleščina; isti slug, povezave v `.en` straneh kažejo na `.en`.
+- **Jezik:** vsaka stran obstaja v **obeh jezikih** — `slug.md` = slovenščina (glavna), `slug.en.md` = angleščina; obe pišeš v istem koraku, nikoli ne objaviš samo ene. Isti slug; povezave v `.en` straneh kažejo na `.en`, v slovenskih na slovenske. Izrazi: zaloga, tok, povratna zanka, uravnoteževalna (B) / krepilna (R) zanka, zamik, točke vzvoda; angleški izraz ob prvi rabi v oklepaju. Prevedi tudi oznake v diagramih. `build.mjs` javi manjkajočo jezikovno različico.
 - **Mape:** `chapters/`, `concepts/`, `zoo/`, `traps/`, `leverage/`, `wisdoms/`, `my-notes/` (uporabnikovi uvoženi zapiski — Claude jih ne spreminja). Načrt vseh strani: `data/study/<id>/book.json`.
 - **Frontmatter:** `type, title, book, chapter, lang, confidence (high|medium|low), tags, updated`. Negotovo označi z `> [!warning] ⚠️ Check against the book`.
 - **Globina:** uporabnik je knjigo že prebral — piši poglobljeno (matematika modela, kritike in razprave, povezave z drugimi knjigami v knjižnici, označene kot *(Claude's connection)*), ne uvodno.

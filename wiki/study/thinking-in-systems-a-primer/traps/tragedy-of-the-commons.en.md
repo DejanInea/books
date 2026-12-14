@@ -94,7 +94,7 @@ xychart-beta
 <!-- /auto:bot:commons:regulated -->
 
 > [!sim] commons
-> Interactive simulation: [Tragedy of the commons](https://dejaninea.github.io/books/study.html#/sim/commons). Try 1 herder (privatised), then 20 herders, then add a quota.
+> Interactive simulation: [Tragedy of the commons](https://dejaninea.github.io/books/study.html#/b/thinking-in-systems-a-primer/sim/commons). Try 1 herder (privatised), then 20 herders, then add a quota.
 
 *Model note: the critical grass level below which the pasture can't regrow is a modelling assumption that makes the collapse irreversible. It is not a number from the book.*
 

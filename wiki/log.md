@@ -94,3 +94,11 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Novi modeli/simulacije: termostat (dve uravnoteževalni zanki), prebivalstvo (R in B, krivulja S)
 - Orodja: `build.mjs` zdaj preverja povezave in polje confidence (0 težav)
 - Opomba: vse strani so napisane iz znanja o knjigi (vira v `raw/` ni); negotovosti so v ⚠️ blokih
+
+## [2026-12-14] ingest | Thinking in Systems — slovenske različice (pregled, uvod, 1. poglavje, tragedija skupnega)
+
+- Uporabnik: »vse mora biti dvojezično, angleško in slovensko«
+- Ustvarjeno (SL): [[study/thinking-in-systems-a-primer/index]], [[study/thinking-in-systems-a-primer/chapters/00-introduction]], [[study/thinking-in-systems-a-primer/chapters/01-the-basics]], 12 pojmov 1. poglavja (npr. [[study/thinking-in-systems-a-primer/concepts/stock]], [[study/thinking-in-systems-a-primer/concepts/feedback-loop]]), [[study/thinking-in-systems-a-primer/traps/tragedy-of-the-commons]] — 16 strani, prevedeni tudi diagrami
+- `build.mjs`: nova preverjanja — manjkajoča jezikovna različica, povezave SL → EN, polje `lang`; 0 težav
+- `CLAUDE.md`: pravilo, da se vsaka študijska stran piše v obeh jezikih hkrati
+- Popravljene povezave na simulacije (`#/b/<knjiga>/sim/<id>`)
