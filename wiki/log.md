@@ -102,3 +102,14 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - `build.mjs`: nova preverjanja — manjkajoča jezikovna različica, povezave SL → EN, polje `lang`; 0 težav
 - `CLAUDE.md`: pravilo, da se vsaka študijska stran piše v obeh jezikih hkrati
 - Popravljene povezave na simulacije (`#/b/<knjiga>/sim/<id>`)
+
+## [2026-12-14] ingest | Thinking in Systems — 2. poglavje, sistemski živalski vrt (SL + EN)
+
+- Ustvarjeno (obe jezikovni različici): [[study/thinking-in-systems-a-primer/chapters/02-systems-zoo]], [[study/thinking-in-systems-a-primer/zoo/shifting-dominance]], [[study/thinking-in-systems-a-primer/zoo/thermostat]], [[study/thinking-in-systems-a-primer/zoo/population-and-capital]], [[study/thinking-in-systems-a-primer/zoo/inventory-with-delays]], [[study/thinking-in-systems-a-primer/zoo/nonrenewable-resource]], [[study/thinking-in-systems-a-primer/zoo/renewable-resource]]
+- Novi modeli/simulacije v `app/public/study/models.js`:
+  - zaloga z zamiki (prodajalec avtomobilov; zamiki zaznave, odziva, dobave): hitrejši odziv nihanje poveča, počasnejši ga duši;
+  - neobnovljiv vir (kapital + nafta): vsaka podvojitev vira vrh zamakne le za ~7 let;
+  - obnovljiv vir (flota + ribe): ravnovesje / nihanje / zlom glede na tehnologijo.
+- Številke modelov so ponazoritvene; predpostavke (prag izumrtja rib, stalna cena nafte) so označene na straneh
+- Povezave s knjižnico: Lane (The Vital Question), Ostrom, Diamond, Lembke, Sinclair, Graeber & Wengrow
+- Preverjeno: build/lint 0 težav, vsi Mermaid diagrami, vse strani in simulacije v brskalniku (SL in EN)

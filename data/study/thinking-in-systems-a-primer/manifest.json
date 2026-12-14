@@ -29,6 +29,20 @@
     "confidence": "high"
    }
   },
+  "chapters/02-systems-zoo": {
+   "en": {
+    "title": "Ch. 2 A Brief Visit to the Systems Zoo",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "2. pogl. Kratek obisk v sistemskem živalskem vrtu",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
   "concepts/balancing-loop": {
    "en": {
     "title": "Balancing loop",
@@ -222,6 +236,90 @@
     "title": "Tragedija skupnega",
     "type": "trap",
     "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "zoo/inventory-with-delays": {
+   "en": {
+    "title": "Inventory with delays",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zaloga v trgovini z zamiki",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "zoo/nonrenewable-resource": {
+   "en": {
+    "title": "Non-renewable resource (capital + oil)",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Neobnovljiv vir (kapital + nafta)",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "zoo/population-and-capital": {
+   "en": {
+    "title": "Population and capital: competing R and B loops",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prebivalstvo in kapital: tekmujoči zanki R in B",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "zoo/renewable-resource": {
+   "en": {
+    "title": "Renewable resource (capital + fish)",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Obnovljiv vir (kapital + ribe)",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "zoo/shifting-dominance": {
+   "en": {
+    "title": "Shifting dominance",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Premikanje prevlade zank",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "zoo/thermostat": {
+   "en": {
+    "title": "Thermostat: two competing balancing loops",
+    "type": "zoo",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Termostat: dve tekmujoči uravnoteževalni zanki",
+    "type": "zoo",
+    "chapter": 2,
     "confidence": "high"
    }
   }
