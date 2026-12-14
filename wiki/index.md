@@ -1,6 +1,6 @@
 # Knjižni wiki — kazalo
 
-Viri: [[sources/seznam-knjig]] · Dnevnik: [[log]] · Shema: `CLAUDE.md` · Aplikacija: http://localhost:5178
+Viri: [[sources/seznam-knjig]] · [[sources/llm-wiki]] · Dnevnik: [[log]] · Shema: `CLAUDE.md` · Aplikacija: http://localhost:5178
 
 <!-- auto:index -->
 _Samodejno posodobljeno 2026-12-03 · 47 knjig · 38 avtorjev · 11 tem_

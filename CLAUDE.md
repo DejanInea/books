@@ -21,8 +21,18 @@ Uporabnik bere in kuratira; Claude piše in vzdržuje. Wiki je v slovenščini; 
 - `wiki/topics/<slug>.md` — sinteza teme (Claude) + seznam knjig (auto). Teme: glej `TOPICS` v `tools/ingest_xlsx.py` in `TOPIC_NAMES` v `app/public/app.js`.
 - `wiki/sources/` — povzetek vsakega zaužitega vira.
 - `wiki/_archive/` — strani izbrisanih knjig (nikoli ne briši zapiskov).
+- `wiki/characters/`, `wiki/places/` — like in kraji iz leposlovja; ustvari šele, ko jih prvi vir potrebuje.
+- `raw/` — novi surovi viri (zapiski poglavij, izvozi podčrtanega, članki); `raw/assets/` za slike. Nikoli jih ne spreminjaj.
 
 **Pravilo blokov:** vsebino med `<!-- auto:X -->` in `<!-- /auto:X -->` prepiše sinhronizacija. Nikoli ne piši vanjo; piši nad/pod njo.
+
+## Pravila pisanja
+
+- **Navajanje:** vsaka netrivialna trditev kaže na vir, npr. `([[sources/slug|pogl. 3]])`. Kar je iz Claudovega splošnega znanja in ne iz vira, označi z *(ozadje)*.
+- **Protislovja in negotovost:** nikoli ne prepiši tiho. Uporabi `> [!contradiction]` (viri se ne ujemajo) in `> [!question]` (odprto vprašanje).
+- **Uporabnikov glas vs. Claudov:** uporabnikova mnenja gredo v **Zapiski** (citirano ali tesno povzeto), Claudova razlaga pod `## Analiza`. Ne mešaj.
+- **Spoilerji:** pri knjigah s statusom `reading` ne piši čez najdlje zaužito poglavje; strani z vsebino zgodbe dobijo `> [!warning] Spoilerji do pogl. N`.
+- **Ingest:** en vir običajno spremeni 10–15 strani — posodobi obstoječe sinteze (teme, avtorje), ne samo dodajaj na konec. Na koncu poročaj: ustvarjene/posodobljene strani, protislovja, predlogi.
 
 ## Operacije
 

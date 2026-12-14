@@ -69,3 +69,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 
 - Daemon: cover, description, subjects, olKey, pages, isbn
 - Šest klobukov razmišljanja: olKey
+
+## [2026-12-14] ingest | llm-wiki.md
+
+- Ustvarjeno: [[sources/llm-wiki]] (povzetek vzorca, orodja, Memex, analiza)
+- Posodobljeno: [[index]] (povezava na vir), `CLAUDE.md` (sekcija *Pravila pisanja*: navajanje, protislovja, Zapiski vs. Analiza, spoilerji; mape `raw/`, `characters/`, `places/`)
+- Opomba: lokalni angleški osnutek wikija (2026-12-14) združen v ta repo; vsebina prevedena, ločen wiki ukinjen.
