@@ -57,6 +57,20 @@
     "confidence": "high"
    }
   },
+  "chapters/04-why-systems-surprise-us": {
+   "en": {
+    "title": "Ch. 4 Why Systems Surprise Us",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "4. pogl. Zakaj nas sistemi presenečajo",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
   "concepts/balancing-loop": {
    "en": {
     "title": "Balancing loop",
@@ -85,6 +99,48 @@
     "confidence": "high"
    }
   },
+  "concepts/boundaries": {
+   "en": {
+    "title": "Boundaries",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Meje sistema",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/bounded-rationality": {
+   "en": {
+    "title": "Bounded rationality",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Omejena racionalnost",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/delays": {
+   "en": {
+    "title": "Delays",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zamiki",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
   "concepts/dynamic-equilibrium": {
    "en": {
     "title": "Dynamic equilibrium",
@@ -110,6 +166,20 @@
     "title": "Elementi",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/events-behavior-structure": {
+   "en": {
+    "title": "Events, behavior, structure",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Dogodki, vedenje, struktura",
+    "type": "concept",
+    "chapter": 4,
     "confidence": "high"
    }
   },
@@ -166,6 +236,34 @@
     "title": "Povezave",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/layers-of-limits": {
+   "en": {
+    "title": "Layers of limits",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Plasti omejitev",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/nonlinearity": {
+   "en": {
+    "title": "Nonlinearity",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Nelinearnost",
+    "type": "concept",
+    "chapter": 4,
     "confidence": "high"
    }
   },

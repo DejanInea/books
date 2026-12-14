@@ -120,3 +120,10 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglobljeno: Holling (inženirska/ekološka odpornost), Ashby, kritična upočasnitev, Simonova urarja in skoraj-razstavljivost, subsidiarnost, Hayek
 - Povezave s knjižnico: Eagleman (Livewired), Walker, Grant (Izvirnost, Hidden Potential), Graeber & Wengrow, Scott, Platon (Država), Isaacson, Sinclair, Diamond
 - Preverjeno: lint 0 težav, diagrami, strani v brskalniku (SL in EN)
+
+## [2026-12-14] enrich | Thinking in Systems — 4. poglavje (SL + EN)
+- Nove strani (obe jezikovni različici): `chapters/04-why-systems-surprise-us`, `concepts/events-behavior-structure`, `nonlinearity`, `boundaries`, `layers-of-limits`, `delays`, `bounded-rationality`.
+- Grafi vedenja: inventory (baseline/faster/slower), fishery (oscillation/collapse), population:transition, nonrenewable:baseline, commons (baseline/private).
+- Preverjeno v modelu: hitrejši odziv prodajalca poveča nihanje zaloge (razpon 168–281 proti 193–230 v osnovi, 191–223 pri počasnejšem odzivu).
+- Popravljeni predznaki v diagramih (promet v nelinearnosti, zanka zalog v zamikih).
+- Odprto (⚠️): Meadowsini točni primeri in parametri prodajalca, besedilo o »samopostavljenih mejah«, izraz »nevidna noga«.
