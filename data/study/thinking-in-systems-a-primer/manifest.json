@@ -99,6 +99,20 @@
     "confidence": "high"
    }
   },
+  "chapters/07-living-in-a-world-of-systems": {
+   "en": {
+    "title": "Ch. 7 Living in a World of Systems",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "7. pogl. Življenje v svetu sistemov",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
   "concepts/balancing-loop": {
    "en": {
     "title": "Balancing loop",
@@ -684,6 +698,216 @@
     "title": "Tragedija skupnega",
     "type": "trap",
     "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/celebrate-complexity": {
+   "en": {
+    "title": "Celebrate complexity",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Slavi kompleksnost",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/defy-the-disciplines": {
+   "en": {
+    "title": "Defy the disciplines",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Preseži meje strok",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/dont-erode-the-goal-of-goodness": {
+   "en": {
+    "title": "Don't erode the goal of goodness",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Ne dopusti, da se cilj dobrega razkraja",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/expand-the-boundary-of-caring": {
+   "en": {
+    "title": "Expand the boundary of caring",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Razširi meje skrbi",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/expand-time-horizons": {
+   "en": {
+    "title": "Expand time horizons",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Razširi časovna obzorja",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/expose-mental-models": {
+   "en": {
+    "title": "Expose your mental models to the light of day",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Razkrij svoje miselne modele",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/feedback-policies": {
+   "en": {
+    "title": "Make feedback policies for feedback systems",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Za povratne sisteme oblikuj povratne politike",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/get-the-beat": {
+   "en": {
+    "title": "Get the beat of the system",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Ujemi ritem sistema",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/go-for-the-good-of-the-whole": {
+   "en": {
+    "title": "Go for the good of the whole",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prizadevaj si za dobro celote",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/honor-information": {
+   "en": {
+    "title": "Honor, respect, and distribute information",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Spoštuj in deli informacije",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/listen-to-the-system": {
+   "en": {
+    "title": "Listen to the wisdom of the system",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prisluhni modrosti sistema",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/locate-responsibility": {
+   "en": {
+    "title": "Locate responsibility in the system",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Odgovornost poišči v sistemu",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/pay-attention-to-what-is-important": {
+   "en": {
+    "title": "Pay attention to what is important, not just what is quantifiable",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Bodi pozoren na pomembno, ne le na merljivo",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/stay-humble": {
+   "en": {
+    "title": "Stay humble — stay a learner",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Ostani skromen — ostani učenec",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "wisdoms/use-language-with-care": {
+   "en": {
+    "title": "Use language with care and enrich it with systems concepts",
+    "type": "wisdom",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Jezik uporabljaj skrbno in ga obogati s sistemskimi pojmi",
+    "type": "wisdom",
+    "chapter": 7,
     "confidence": "high"
    }
   },

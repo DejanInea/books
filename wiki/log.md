@@ -139,3 +139,7 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Nova stran na spletu: raziskovalec točk vzvoda (`study.html#/b/thinking-in-systems-a-primer/leverage`) — lestvica 12 točk po skupinah (Abson in sod. 2017), primeri za štiri področja, vaja z 12 posegi; vsebina v `data/study/thinking-in-systems-a-primer/leverage.json`, povezava na pristajalni strani.
 - Preverjeno v modelu zalog (razpolovitev zamikov): zaznava skoraj brez učinka (194–234 proti 193–230), dobava zoži nihanje (195–220), odziv ga močno razširi (168–281).
 - Odprto (⚠️): nizozemski števci in »tretjina«, register izpustov strupenih snovi, madžarske ceste, zgodba o nastanku eseja, Meadowsino besedilo pri #1 in #2.
+
+## [2026-12-14] enrich | Thinking in Systems — 7. poglavje: življenje v svetu sistemov (SL + EN)
+- Nove strani (obe jezikovni različici): `chapters/07-living-in-a-world-of-systems` in 15 modrosti v `wisdoms/` (lažja predloga: smernica, pomen, praksa na štirih področjih, povezave, vprašanje za razmislek).
+- Odprto (⚠️): podoba »plesa« s sistemi in uvodni odlomek o mejah nadzora, Montrealski protokol kot primer povratne politike, primer z zajemom vode (notranja odgovornost), podoba poti pri časovnih obzorjih.
