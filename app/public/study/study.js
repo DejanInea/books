@@ -21,7 +21,7 @@ const I18N = {
     imported: "Uvoženo: {n} zapiskov", saved: "Shranjeno", confidence: "Zanesljivost", conf_high: "visoka", conf_medium: "srednja", conf_low: "nizka",
     fallback: "Ta stran še ni prevedena v slovenščino — prikazana je angleška različica.", notFound: "Stran ne obstaja (še).",
     openSim: "Odpri simulacijo", backTo: "Nazaj na", chapter: "Poglavje", pages: "strani", simFor: "Pojem",
-    type_concept: "pojem", type_trap: "past", type_zoo: "živalski vrt", "type_leverage-point": "točka vzvoda", type_wisdom: "modrost", type_chapter: "poglavje", "type_my-note": "moji zapiski",
+    type_concept: "pojem", type_trap: "past", type_zoo: "živalski vrt", "type_leverage-point": "točka vzvoda", type_wisdom: "modrost", type_chapter: "poglavje", "type_my-note": "moji zapiski", type_overview: "pregled",
   },
   en: {
     study: "Study", library: "← Library", overview: "Overview", glossary: "Glossary", cheatSheet: "Cheat sheet", conceptMap: "Concept map",
@@ -33,7 +33,7 @@ const I18N = {
     imported: "Imported: {n} notes", saved: "Saved", confidence: "Confidence", conf_high: "high", conf_medium: "medium", conf_low: "low",
     fallback: "This page isn't available in English yet — showing the Slovenian version.", notFound: "This page doesn't exist (yet).",
     openSim: "Open simulation", backTo: "Back to", chapter: "Chapter", pages: "pages", simFor: "Concept",
-    type_concept: "concept", type_trap: "trap", type_zoo: "systems zoo", "type_leverage-point": "leverage point", type_wisdom: "wisdom", type_chapter: "chapter", "type_my-note": "my notes",
+    type_concept: "concept", type_trap: "trap", type_zoo: "systems zoo", "type_leverage-point": "leverage point", type_wisdom: "wisdom", type_chapter: "chapter", "type_my-note": "my notes", type_overview: "overview",
   },
 };
 let lang = localStorage.getItem("lang") || "sl";
@@ -68,7 +68,7 @@ function preprocess(md, bookId, man) {
   md = md.replace(/<!--[\s\S]*?-->/g, "");
   // wiki links
   const pre = `study/${bookId}/`;
-  md = md.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, target, label) => {
+  md = md.replace(/\[\[([^\]|\\]+)(?:\\?\|([^\]]+))?\]\]/g, (_, target, label) => { // \| = escaped pipe inside tables
     target = target.trim(); label = label || target.split("/").pop().replace(/\.en$/, "");
     if (target.startsWith(pre)) {
       const p = target.slice(pre.length).replace(/\.en$/, "");

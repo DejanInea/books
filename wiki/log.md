@@ -87,3 +87,10 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Ustvarjeno: [[study/thinking-in-systems-a-primer/concepts/stock.en]], [[study/thinking-in-systems-a-primer/traps/tragedy-of-the-commons.en]] (poglobljeno: matematika, Littlov zakon, Hardin/Ostrom, povezave s Scottom, Polanyijem, Sinclairjem, Lembke, Ranganathom)
 - Orodja: `tools/study/build.mjs`, `tools/study/ingest-notes.mjs`; knjižnice v `app/public/vendor/` (marked, mermaid)
 - Povezave: [[books/thinking-in-systems-a-primer]], [[topics/sistemsko-razmisljanje]], `CLAUDE.md` (sekcija *Študijski razdelki*)
+
+## [2026-12-14] ingest | Thinking in Systems — pregled, uvod, 1. poglavje (EN)
+
+- Ustvarjeno: [[study/thinking-in-systems-a-primer/index.en]], [[study/thinking-in-systems-a-primer/chapters/00-introduction.en]], [[study/thinking-in-systems-a-primer/chapters/01-the-basics.en]] + 11 pojmov 1. poglavja (system, elements, interconnections, purpose, flow, dynamic-equilibrium, stocks-as-buffers, feedback-loop, balancing-loop, reinforcing-loop, behavior-over-time-graph)
+- Novi modeli/simulacije: termostat (dve uravnoteževalni zanki), prebivalstvo (R in B, krivulja S)
+- Orodja: `build.mjs` zdaj preverja povezave in polje confidence (0 težav)
+- Opomba: vse strani so napisane iz znanja o knjigi (vira v `raw/` ni); negotovosti so v ⚠️ blokih

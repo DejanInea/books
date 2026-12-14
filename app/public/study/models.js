@@ -51,6 +51,85 @@ export const MODELS = {
     },
   },
 
+  thermostat: {
+    title: L("Thermostat: two competing balancing loops", "Termostat: dve tekmujoči uravnoteževalni zanki"),
+    time: L("hours", "ure"), duration: 24, dt: 0.02,
+    params: [
+      { id: "setpoint", label: L("Thermostat setting (°C)", "Nastavitev termostata (°C)"), min: 10, max: 25, step: 1, value: 18 },
+      { id: "outside", label: L("Outside temperature (°C)", "Zunanja temperatura (°C)"), min: -15, max: 20, step: 1, value: 10 },
+      { id: "leak", label: L("Heat loss (insulation), share of gap per hour", "Toplotne izgube (izolacija), delež razlike na uro"), min: 0.01, max: 0.3, step: 0.01, value: 0.1 },
+      { id: "gain", label: L("Furnace response (°C/h per °C of gap)", "Odziv peči (°C/h na °C razlike)"), min: 0.1, max: 2, step: 0.1, value: 0.6 },
+      { id: "temp0", label: L("Room temperature at start (°C)", "Temperatura sobe na začetku (°C)"), min: -5, max: 25, step: 1, value: 10 },
+    ],
+    init: (p) => ({ temp: p.temp0 }),
+    step(s, p, t, dt) {
+      const maxHeat = 5; // furnace capacity, °C per hour
+      const heat = Math.min(maxHeat, Math.max(0, p.gain * (p.setpoint - s.temp)));   // B1: furnace closes the gap to the setting
+      const loss = p.leak * (s.temp - p.outside);                                      // B2: room drifts toward outside
+      s.temp += (heat - loss) * dt;
+      return { heat, loss };
+    },
+    series: [
+      { id: "temp", label: L("Room temperature (°C)", "Temperatura sobe (°C)"), get: (s) => s.temp, wiki: true },
+      { id: "set", label: L("Thermostat setting (°C)", "Nastavitev termostata (°C)"), get: (s, f, p) => p.setpoint, wiki: true },
+      { id: "heat", label: L("Furnace heat in (°C/h)", "Dovod toplote (°C/h)"), get: (s, f) => f.heat, axis: 2 },
+      { id: "loss", label: L("Heat loss (°C/h)", "Izgube toplote (°C/h)"), get: (s, f) => f.loss, axis: 2 },
+    ],
+    tryThis: [
+      L("Look closely: the room settles below the setting. While the furnace corrects, heat keeps leaking out — the two balancing loops meet in between.", "Poglej natančno: soba se ustali pod nastavitvijo. Medtem ko peč popravlja, toplota uhaja — zanki se srečata nekje vmes."),
+      L("Drop the outside temperature to −10 °C: the gap below the setting grows. The leak loop got stronger.", "Znižaj zunanjo temperaturo na −10 °C: zaostanek za nastavitvijo se poveča. Zanka izgub se je okrepila."),
+      L("Improve insulation (heat loss 0.02): the room gets almost exactly to the setting.", "Izboljšaj izolacijo (izgube 0,02): soba doseže skoraj natanko nastavitev."),
+      L("Set the outside to −15 °C and heat loss to 0.3: the furnace hits its maximum and can't win.", "Nastavi zunaj −15 °C in izgube 0,3: peč doseže svoj maksimum in ne zmore."),
+    ],
+    scenarios: { baseline: {}, cold: { outside: -5 }, insulated: { leak: 0.03 } },
+    dominance(s, f, p) {
+      if (f.heat >= 4.999) return L("B1 at its limit: the furnace runs flat out and still loses to the leak.", "B1 na meji: peč dela s polno močjo in še vedno izgublja proti izgubam.");
+      if (Math.abs(f.heat - f.loss) < 0.02) return L("B1 and B2 balanced: heat in = heat out, settled " + (p.setpoint - s.temp).toFixed(1) + " °C below the setting.",
+        "B1 in B2 v ravnovesju: dovod = izgube, ustaljeno " + (p.setpoint - s.temp).toFixed(1) + " °C pod nastavitvijo.");
+      return f.heat > f.loss ? L("B1 (furnace) dominates: the room warms toward the setting.", "Prevladuje B1 (peč): soba se segreva proti nastavitvi.")
+        : L("B2 (heat loss) dominates: the room cools toward the outside temperature.", "Prevladuje B2 (izgube): soba se ohlaja proti zunanji temperaturi.");
+    },
+  },
+
+  population: {
+    title: L("Population: a reinforcing and a balancing loop", "Prebivalstvo: krepilna in uravnoteževalna zanka"),
+    time: L("years", "leta"), duration: 100, dt: 0.1,
+    params: [
+      { id: "birth", label: L("Birth rate (per person per year, %)", "Rodnost (na osebo na leto, %)"), min: 0, max: 4, step: 0.1, value: 2.1 },
+      { id: "death", label: L("Death rate (per person per year, %)", "Smrtnost (na osebo na leto, %)"), min: 0, max: 4, step: 0.1, value: 0.9 },
+      { id: "transition", label: L("Birth rate falls as population grows (strength)", "Rodnost pada z rastjo prebivalstva (moč)"), min: 0, max: 3, step: 0.1, value: 0 },
+      { id: "pop0", label: L("Population at start (billions)", "Prebivalstvo na začetku (milijarde)"), min: 1, max: 10, step: 0.5, value: 7 },
+    ],
+    init: (p) => ({ pop: p.pop0 }),
+    step(s, p, t, dt) {
+      // Fertility falls in proportion to growth since the start (a stand-in for the demographic transition).
+      const b = Math.max(0, p.birth / 100 - (p.transition / 100) * (s.pop - p.pop0) / p.pop0);
+      const births = b * s.pop, deaths = (p.death / 100) * s.pop;
+      s.pop = Math.max(0, s.pop + (births - deaths) * dt);
+      return { births, deaths, b };
+    },
+    series: [
+      { id: "pop", label: L("Population (billions)", "Prebivalstvo (milijarde)"), get: (s) => s.pop, wiki: true },
+      { id: "births", label: L("Births (billions/yr)", "Rojstva (milijarde/leto)"), get: (s, f) => f.births, axis: 2 },
+      { id: "deaths", label: L("Deaths (billions/yr)", "Smrti (milijarde/leto)"), get: (s, f) => f.deaths, axis: 2 },
+    ],
+    tryThis: [
+      L("Births 2.1 %, deaths 0.9 %: growth of 1.2 % a year doubles the population in about 58 years (rule of 70: 70 ÷ 1.2).", "Rodnost 2,1 %, smrtnost 0,9 %: rast 1,2 % letno podvoji prebivalstvo v ~58 letih (pravilo 70: 70 ÷ 1,2)."),
+      L("Set births = deaths: dynamic equilibrium — people are born and die, the stock holds.", "Nastavi rodnost = smrtnost: dinamično ravnovesje — ljudje se rojevajo in umirajo, zaloga stoji."),
+      L("Set transition strength to 2: births fall as the population grows, dominance shifts from R to B and growth bends into an S-curve.", "Nastavi moč prehoda na 2: rodnost pada z rastjo, prevlada se premakne z R na B, rast se upogne v krivuljo S."),
+      L("Set deaths above births: the same reinforcing structure now drives exponential decline.", "Nastavi smrtnost nad rodnost: ista krepilna struktura zdaj poganja eksponentno upadanje."),
+    ],
+    scenarios: { growth: {}, equilibrium: { birth: 0.9 }, transition: { transition: 2 }, decline: { birth: 0.6 } },
+    dominance(s, f) {
+      const d = f.births - f.deaths;
+      if (Math.abs(d) < 0.0005 * s.pop) return L("Births ≈ deaths: the loops are balanced — dynamic equilibrium.", "Rojstva ≈ smrti: zanki sta uravnoteženi — dinamično ravnovesje.");
+      if (d > 0 && d < 0.004 * s.pop) return L("Dominance is shifting: births are falling toward deaths, so growth slows — the S-curve bends over.",
+        "Prevlada se premika: rojstva padajo proti smrtim, rast se upočasnjuje — krivulja S se upogne.");
+      return d > 0 ? L("R (births) dominates: the more people, the more births — growth feeds itself.", "Prevladuje R (rojstva): več ljudi, več rojstev — rast se hrani sama.")
+        : L("B (deaths) dominates: the population shrinks.", "Prevladuje B (smrti): prebivalstvo se krči.");
+    },
+  },
+
   commons: {
     title: L("Tragedy of the commons: a shared pasture", "Tragedija skupnega: skupni pašnik"),
     time: L("years", "leta"), duration: 60, dt: 0.05,

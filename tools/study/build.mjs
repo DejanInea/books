@@ -86,6 +86,32 @@ function writeManifest(files) {
   return Object.keys(pages).length;
 }
 
+// 4. Lint: broken links, links to pages that are not even planned, missing confidence / frontmatter.
+function lint(files) {
+  const book = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "study", BOOK, "book.json"), "utf8"));
+  const planned = new Set(["index", "glossary", "cheat-sheet", ...Object.keys(book.chapters).map((c) => "chapters/" + c),
+    ...Object.values(book.chapters).flatMap((c) => c.pages.map((p) => p[0]))]);
+  const exists = (p) => fs.existsSync(path.join(DIR, p + ".md")) || fs.existsSync(path.join(DIR, p + ".en.md"));
+  const problems = [], pending = new Set();
+  for (const f of files) {
+    const rel = path.relative(ROOT, f).split(path.sep).join("/");
+    const text = fs.readFileSync(f, "utf8");
+    const fm = frontmatter(text);
+    if (!fm.type) problems.push(`${rel}: no frontmatter type`);
+    if (fm.type !== "my-note" && !["high", "medium", "low"].includes(fm.confidence)) problems.push(`${rel}: confidence missing or invalid`);
+    if (langOf(f) === "en" && fm.lang !== "en") problems.push(`${rel}: lang should be "en"`);
+    for (const m of text.matchAll(/\[\[([^\]|\\]+)(?:\\?\|[^\]]*)?\]\]/g)) {
+      const target = m[1].trim();
+      if (target.startsWith(`study/${BOOK}/`)) {
+        const p = target.slice(`study/${BOOK}/`.length).replace(/\.en$/, "");
+        if (langOf(f) === "en" && !target.endsWith(".en") && !p.startsWith("my-notes/")) problems.push(`${rel}: link to Slovenian page from English page → ${target}`);
+        if (!exists(p)) (planned.has(p) ? pending.add(p) : problems.push(`${rel}: link to unplanned page → ${target}`));
+      } else if (!fs.existsSync(path.join(ROOT, "wiki", target + ".md"))) problems.push(`${rel}: broken link → ${target}`);
+    }
+  }
+  return { problems, pending: [...pending].sort() };
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const files = walk(DIR);
   let charts = 0;
@@ -96,4 +122,9 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     .map((e) => ({ id: e.name, title: JSON.parse(fs.readFileSync(path.join(ROOT, "data", "study", e.name, "book.json"), "utf8")).title }));
   fs.writeFileSync(path.join(ROOT, "data", "study", "index.json"), JSON.stringify(idx, null, 1) + "\n", "utf8");
   console.log(`${BOOK}: ${files.length} files, ${n} pages in manifest, ${charts} behavior-over-time charts generated.`);
+  const { problems, pending } = lint(files);
+  console.log(`lint: ${problems.length} problem(s); ${pending.length} linked page(s) planned but not written yet.`);
+  problems.forEach((x) => console.log("  ✗ " + x));
+  if (process.argv.includes("--pending")) pending.forEach((x) => console.log("  … " + x));
+  if (problems.length) process.exitCode = 1;
 }

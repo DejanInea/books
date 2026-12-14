@@ -1,11 +1,123 @@
 {
  "book": "thinking-in-systems-a-primer",
  "pages": {
+  "chapters/00-introduction": {
+   "en": {
+    "title": "Introduction: The Systems Lens",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
+   }
+  },
+  "chapters/01-the-basics": {
+   "en": {
+    "title": "Ch. 1 The Basics",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/balancing-loop": {
+   "en": {
+    "title": "Balancing loop",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/behavior-over-time-graph": {
+   "en": {
+    "title": "Behavior-over-time graph",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/dynamic-equilibrium": {
+   "en": {
+    "title": "Dynamic equilibrium",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/elements": {
+   "en": {
+    "title": "Elements",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/feedback-loop": {
+   "en": {
+    "title": "Feedback loop",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/flow": {
+   "en": {
+    "title": "Flow",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/interconnections": {
+   "en": {
+    "title": "Interconnections",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/purpose": {
+   "en": {
+    "title": "Purpose (function)",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/reinforcing-loop": {
+   "en": {
+    "title": "Reinforcing loop",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
   "concepts/stock": {
    "en": {
     "title": "Stock",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/stocks-as-buffers": {
+   "en": {
+    "title": "Stocks as buffers",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/system": {
+   "en": {
+    "title": "System",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "Thinking in Systems: overview",
+    "type": "overview",
+    "chapter": null,
     "confidence": "high"
    }
   },
