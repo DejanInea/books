@@ -306,6 +306,157 @@ export const MODELS = {
       return L("Loops roughly balanced: the catch matches the fish's regrowth.", "Zanki sta približno v ravnovesju: ulov ustreza obnovi rib.");
     },
   },
+  escalation: {
+    title: L("Escalation: two sides trying to stay ahead", "Stopnjevanje: dve strani, ki želita biti v prednosti"),
+    time: L("years", "leta"), duration: 40, dt: 0.05,
+    params: [
+      { id: "marginA", label: L("A wants to be ahead of B by (%)", "A želi prehiteti B za (%)"), min: -30, max: 30, step: 5, value: 10 },
+      { id: "marginB", label: L("B wants to be ahead of A by (%)", "B želi prehiteti A za (%)"), min: -30, max: 30, step: 5, value: 10 },
+      { id: "adjust", label: L("Years to close the gap to one's target", "Leta za zaprtje vrzeli do cilja"), min: 0.5, max: 5, step: 0.5, value: 2 },
+    ],
+    // Each side's stock (weapons, ad budget, price cut…) adjusts toward the other side's stock × (1 + margin).
+    init: () => ({ a: 100, b: 90 }),
+    step(s, p, t, dt) {
+      const targetA = s.b * (1 + p.marginA / 100), targetB = s.a * (1 + p.marginB / 100);
+      const dA = (targetA - s.a) / p.adjust, dB = (targetB - s.b) / p.adjust;
+      s.a = Math.max(0, s.a + dA * dt);
+      s.b = Math.max(0, s.b + dB * dt);
+      return { dA, dB };
+    },
+    series: [
+      { id: "a", label: L("Side A", "Stran A"), get: (s) => s.a, wiki: true },
+      { id: "b", label: L("Side B", "Stran B"), get: (s) => s.b, wiki: true },
+    ],
+    tryThis: [
+      L("With both margins at 10 %, each side's balancing loop becomes one big reinforcing loop: exponential growth on both sides.", "Pri obeh 10 %: uravnoteževalni zanki obeh strani se združita v eno veliko krepilno zanko — eksponentna rast na obeh straneh."),
+      L("Set B's margin to −20 % (unilateral restraint: B accepts being behind). The whole race winds down.", "Nastavi B na −20 % (enostranska zadržanost: B sprejme, da zaostaja). Celotna tekma se umiri."),
+      L("Set both margins to 0 (an agreement to parity): the race stops where it is.", "Nastavi oba na 0 (dogovor o enakosti): tekma se ustavi, kjer je."),
+      L("Shorten the adjustment time: the race goes faster, but its direction doesn't change. Speed isn't the problem, the goals are.", "Skrajšaj čas prilagajanja: tekma je hitrejša, smer pa ostane. Težava ni hitrost, ampak cilji."),
+    ],
+    scenarios: { baseline: {}, unilateral: { marginB: -20 }, parity: { marginA: 0, marginB: 0 } },
+    dominance(s, f) {
+      if (f.dA > 0.5 && f.dB > 0.5) return L("R: A builds because B built, B builds because A built: one reinforcing loop made of two balancing loops.", "R: A gradi, ker je B gradil, B gradi, ker je A gradil — ena krepilna zanka iz dveh uravnoteževalnih.");
+      if (f.dA < -0.5 && f.dB < -0.5) return L("The race runs in reverse: each side reduces because the other did.", "Tekma teče nazaj: vsaka stran zmanjšuje, ker je zmanjšala druga.");
+      return L("Roughly stable: neither side is trying to get further ahead.", "Približno stabilno: nobena stran se ne trudi priti še bolj naprej.");
+    },
+  },
+
+  success: {
+    title: L("Success to the successful: two competitors, one prize", "Uspeh uspešnim: dva tekmeca, ena nagrada"),
+    time: L("years", "leta"), duration: 50, dt: 0.05,
+    params: [
+      { id: "headStart", label: L("A's share of resources at start (%)", "Delež virov A na začetku (%)"), min: 50, max: 70, step: 1, value: 55 },
+      { id: "advantage", label: L("How strongly the bigger one wins (1 = proportional)", "Kako močno zmaguje večji (1 = sorazmerno)"), min: 0.5, max: 3, step: 0.25, value: 2 },
+      { id: "level", label: L("Share of rewards split equally (%)", "Delež nagrad, razdeljen enako (%)"), min: 0, max: 100, step: 5, value: 0 },
+    ],
+    // Each year a fixed reward (10) is split by "advantage" (share^c); resources depreciate 10 %/yr.
+    init: (p) => ({ a: p.headStart, b: 100 - p.headStart }),
+    step(s, p, t, dt) {
+      const R = 10, dep = 0.1, c = p.advantage, lv = p.level / 100;
+      const wa = Math.pow(s.a, c), wb = Math.pow(s.b, c);
+      const shareA = wa + wb > 0 ? wa / (wa + wb) : 0.5;
+      const toA = R * ((1 - lv) * shareA + lv / 2), toB = R - toA;
+      s.a = Math.max(0, s.a + (toA - dep * s.a) * dt);
+      s.b = Math.max(0, s.b + (toB - dep * s.b) * dt);
+      return { toA, toB, shareA };
+    },
+    series: [
+      { id: "a", label: L("A's resources", "Viri A"), get: (s) => s.a, wiki: true },
+      { id: "b", label: L("B's resources", "Viri B"), get: (s) => s.b, wiki: true },
+    ],
+    tryThis: [
+      L("Default: a 55/45 head start and a game where the bigger one wins more. A takes almost everything; B is squeezed out.", "Privzeto: začetna prednost 55/45 in igra, v kateri večji dobi več. A pobere skoraj vse, B izpade."),
+      L("Set the advantage to 1 (rewards proportional to size): the 55/45 split simply stays. Inequality persists, but doesn't grow.", "Nastavi prednost na 1 (nagrade sorazmerne velikosti): razmerje 55/45 ostane. Neenakost vztraja, a ne raste."),
+      L("Keep advantage 2, split 60 % of rewards equally (a levelling mechanism): the two converge.", "Ohrani prednost 2 in 60 % nagrad razdeli enako (izravnalni mehanizem): tekmeca se zbližata."),
+      L("Try a head start of only 51 %: the outcome is the same, it just takes longer. The structure, not the size of the advantage, decides.", "Poskusi le 51 % prednosti: izid je enak, le dlje traja. Odloči struktura, ne velikost prednosti."),
+    ],
+    scenarios: { baseline: {}, proportional: { advantage: 1 }, levelling: { level: 60 } },
+    dominance(s, f) {
+      const gap = Math.abs(s.a - s.b) / (s.a + s.b);
+      if (f.shareA > 0.5 && f.toA > 0.1 * s.a * 1.02 && gap > 0.02) return L("R: A wins more → has more → wins even more. B's loop runs in reverse.", "R: A več zmaga → ima več → zmaga še več. Zanka B teče v obratni smeri.");
+      if (f.shareA < 0.5 && f.toB > 0.1 * s.b * 1.02 && gap > 0.02) return L("R: B wins more → has more → wins even more.", "R: B več zmaga → ima več → zmaga še več.");
+      return L("Shares are stable: no reinforcing advantage at the moment.", "Deleži so stabilni: trenutno ni krepilne prednosti.");
+    },
+  },
+
+  burden: {
+    title: L("Shifting the burden: a quick fix vs. the system's own capability", "Prelaganje bremena: hitri popravek proti lastni zmožnosti sistema"),
+    time: L("years", "leta"), duration: 50, dt: 0.05,
+    params: [
+      { id: "fix", label: L("Strength of the quick fix (/yr)", "Moč hitrega popravka (/leto)"), min: 0, max: 2, step: 0.1, value: 1 },
+      { id: "side", label: L("Effect of the fix on own capability (+ erodes, − builds)", "Učinek popravka na lastno zmožnost (+ jo razkraja, − jo gradi)"), min: -0.05, max: 0.05, step: 0.01, value: 0.03 },
+      { id: "learn", label: L("How fast the system builds capability under pressure", "Kako hitro sistem pod pritiskom gradi zmožnost"), min: 0, max: 0.2, step: 0.01, value: 0.05 },
+      { id: "stopAt", label: L("Stop the fix at year (0 = never)", "Ustavi popravek v letu (0 = nikoli)"), min: 0, max: 45, step: 1, value: 0 },
+    ],
+    // Demand D = 100 must be met by the system's own capability C plus the intervention I.
+    // The symptom is the unmet part. Capability grows only under felt pressure (the symptom).
+    init: () => ({ cap: 50, fix: 0 }),
+    step(s, p, t, dt) {
+      const D = 100, on = !(p.stopAt > 0 && t >= p.stopAt);
+      const symptom = Math.max(0, D - s.cap - s.fix);
+      const dFix = on ? p.fix * (D - s.cap - s.fix) : -2 * s.fix;
+      const dCap = p.learn * symptom - p.side * s.fix;
+      s.fix = Math.max(0, s.fix + dFix * dt);
+      s.cap = Math.min(D, Math.max(0, s.cap + dCap * dt));
+      return { symptom, dCap };
+    },
+    series: [
+      { id: "symptom", label: L("Symptom (unmet demand)", "Simptom (nepokrito povpraševanje)"), get: (s, f) => Math.max(0, 100 - s.cap - s.fix), wiki: true },
+      { id: "cap", label: L("System's own capability", "Lastna zmožnost sistema"), get: (s) => s.cap, wiki: true },
+      { id: "fix", label: L("Intervention", "Poseg"), get: (s) => s.fix, wiki: true },
+    ],
+    tryThis: [
+      L("Default: the fix removes the symptom within about three years. Meanwhile the system's own capability withers and the fix has to grow to replace it: dependence.", "Privzeto: popravek simptom odpravi v približno treh letih. Medtem lastna zmožnost sistema zakrni, popravek pa mora rasti, da jo nadomesti — odvisnost."),
+      L("Set 'stop the fix' to year 25: the symptom returns at full strength, worse than it was at the start. That's withdrawal.", "Nastavi »ustavi popravek« na 25. leto: simptom se vrne v polni moči, hujši kot na začetku. To je odtegnitev."),
+      L("Set the fix strength to 0: the symptom lingers for years, but the pressure builds the system's own capability.", "Nastavi moč popravka na 0: simptom ostaja leta, a pritisk gradi lastno zmožnost sistema."),
+      L("Set the side effect to −0.03 (a fix that builds capability, like a coach rather than a crutch): the symptom vanishes, and the fix makes itself unnecessary.", "Nastavi stranski učinek na −0,03 (popravek, ki gradi zmožnost — trener namesto bergle): simptom izgine, popravek pa postane nepotreben."),
+    ],
+    scenarios: { baseline: {}, withdrawal: { stopAt: 25 }, nofix: { fix: 0 }, build: { side: -0.03 } },
+    dominance(s, f, p) {
+      if (f.symptom > 5) return L("The symptom is felt: pressure drives the system to build its own capability (fundamental solution).", "Simptom se čuti: pritisk sili sistem, da gradi lastno zmožnost (temeljna rešitev).");
+      if (f.dCap < -0.1) return L("The fix hides the symptom, so nothing drives the fundamental solution. Capability erodes: the burden has shifted.", "Popravek skrije simptom, zato temeljne rešitve nič ne poganja. Zmožnost se krči — breme se je preložilo.");
+      if (f.dCap > 0.1) return L("The intervention is building the system's own capability: the fix is weaning itself out.", "Poseg gradi lastno zmožnost sistema: popravek se sam odvaja.");
+      return L("Stable: demand is met.", "Stabilno: povpraševanje je pokrito.");
+    },
+  },
+
+  drift: {
+    title: L("Drift to low performance: an eroding goal", "Drsenje k slabšim dosežkom: cilj, ki se razkraja"),
+    time: L("years", "leta"), duration: 30, dt: 0.05,
+    params: [
+      { id: "bias", label: L("Pessimism: perceived performance below actual by", "Pesimizem: zaznani dosežek pod dejanskim za"), min: -10, max: 10, step: 1, value: 5 },
+      { id: "erosion", label: L("How fast the goal follows perceived performance (/yr, 0 = absolute standard)", "Kako hitro cilj sledi zaznanemu dosežku (/leto, 0 = absolutni standard)"), min: 0, max: 0.5, step: 0.05, value: 0.2 },
+      { id: "drag", label: L("Natural decline without effort (/yr)", "Naravni upad brez truda (/leto)"), min: 0, max: 3, step: 0.5, value: 1 },
+    ],
+    // Corrective action closes the gap between goal and actual performance within ~2 years.
+    init: () => ({ perf: 80, goal: 80 }),
+    step(s, p, t, dt) {
+      const perceived = s.perf - p.bias;
+      const dPerf = (s.goal - s.perf) / 2 - p.drag;
+      const dGoal = p.erosion * (perceived - s.goal);
+      s.perf = Math.min(100, Math.max(0, s.perf + dPerf * dt));
+      s.goal = Math.min(100, Math.max(0, s.goal + dGoal * dt));
+      return { perceived, dGoal };
+    },
+    series: [
+      { id: "perf", label: L("Actual performance", "Dejanski dosežek"), get: (s) => s.perf, wiki: true },
+      { id: "goal", label: L("Goal (standard)", "Cilj (standard)"), get: (s) => s.goal, wiki: true },
+      { id: "perceived", label: L("Perceived performance", "Zaznani dosežek"), get: (s, f) => f.perceived },
+    ],
+    tryThis: [
+      L("Default: the goal follows a pessimistic picture of performance, and performance follows the goal. Both slide down together, slowly enough that nobody notices.", "Privzeto: cilj sledi pesimistični sliki dosežkov, dosežki sledijo cilju. Oboje drsi navzdol skupaj, dovolj počasi, da nihče ne opazi."),
+      L("Set the goal erosion to 0 (an absolute standard): performance settles just below the goal and stays there.", "Nastavi razkrajanje cilja na 0 (absolutni standard): dosežek se ustali tik pod ciljem in tam ostane."),
+      L("Set pessimism to −5 (judge yourself by your best results): the same structure now drifts upward.", "Nastavi pesimizem na −5 (sodi se po najboljših rezultatih): ista struktura zdaj drsi navzgor."),
+      L("Set pessimism to 0 but keep the erosion: the drift slows (by about a third) but doesn't stop: performance always sits a little below the goal, and the goal follows it.", "Nastavi pesimizem na 0, razkrajanje pa ohrani: drsenje se upočasni (za približno tretjino), a ne ustavi: dosežek je vedno malo pod ciljem, cilj pa mu sledi."),
+    ],
+    scenarios: { baseline: {}, absolute: { erosion: 0 }, best: { bias: -5 } },
+    dominance(s, f) {
+      if (f.dGoal < -0.05) return L("R (eroding goals): low perceived performance → lower goal → less corrective action → lower performance.", "R (razkrajanje ciljev): nizek zaznani dosežek → nižji cilj → manj popravljanja → nižji dosežek.");
+      if (f.dGoal > 0.05) return L("R in the good direction: perceived performance above the goal → higher goal → more effort → better performance.", "R v dobro smer: zaznani dosežek nad ciljem → višji cilj → več truda → boljši dosežek.");
+      return L("B: the goal holds steady and corrective action keeps performance close to it.", "B: cilj je stabilen, popravljanje drži dosežek blizu njega.");
+    },
+  },
+
 };
 
 export function defaults(model) {

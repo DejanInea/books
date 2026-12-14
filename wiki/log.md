@@ -127,3 +127,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Preverjeno v modelu: hitrejši odziv prodajalca poveča nihanje zaloge (razpon 168–281 proti 193–230 v osnovi, 191–223 pri počasnejšem odzivu).
 - Popravljeni predznaki v diagramih (promet v nelinearnosti, zanka zalog v zamikih).
 - Odprto (⚠️): Meadowsini točni primeri in parametri prodajalca, besedilo o »samopostavljenih mejah«, izraz »nevidna noga«.
+
+## [2026-12-14] enrich | Thinking in Systems — 5. poglavje: sistemske pasti (SL + EN)
+- Nove strani (obe jezikovni različici): `chapters/05-system-traps-and-opportunities` in pasti `policy-resistance`, `drift-to-low-performance`, `escalation`, `success-to-the-successful`, `shifting-the-burden`, `rule-beating`, `seeking-the-wrong-goal` (tragedija skupnega je že obstajala).
+- Štirje novi modeli v `app/public/study/models.js` s simulacijami: `escalation`, `success`, `burden`, `drift` (skupaj 10 scenarijev za grafe vedenja).
+- Preverjeno v modelih: stopnjevanje 100 → ~700 v 40 letih; uspeh uspešnim 55/45 → 98/2; prelaganje bremena: lastna zmožnost pade na 0, po ustavitvi popravka simptom >90; drsenje 80 → 50 v 30 letih.
+- Odprto (⚠️): Meadowsini konkretni primeri v vsaki pasti, natančno besedilo okvirjev »izhod«, številke romunskega primera.

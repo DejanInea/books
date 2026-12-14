@@ -71,6 +71,20 @@
     "confidence": "high"
    }
   },
+  "chapters/05-system-traps-and-opportunities": {
+   "en": {
+    "title": "Ch. 5 System Traps… and Opportunities",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "5. pogl. Sistemske pasti … in priložnosti",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
   "concepts/balancing-loop": {
    "en": {
     "title": "Balancing loop",
@@ -376,6 +390,104 @@
     "title": "Thinking in Systems: pregled",
     "type": "overview",
     "chapter": null,
+    "confidence": "high"
+   }
+  },
+  "traps/drift-to-low-performance": {
+   "en": {
+    "title": "Drift to low performance",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Drsenje k slabšim dosežkom",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "traps/escalation": {
+   "en": {
+    "title": "Escalation",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Stopnjevanje (eskalacija)",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "traps/policy-resistance": {
+   "en": {
+    "title": "Policy resistance",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Odpor proti ukrepom",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "traps/rule-beating": {
+   "en": {
+    "title": "Rule beating",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Izigravanje pravil",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "traps/seeking-the-wrong-goal": {
+   "en": {
+    "title": "Seeking the wrong goal",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zasledovanje napačnega cilja",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "traps/shifting-the-burden": {
+   "en": {
+    "title": "Shifting the burden to the intervenor",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prelaganje bremena na posrednika",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "traps/success-to-the-successful": {
+   "en": {
+    "title": "Success to the successful",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Uspeh uspešnim",
+    "type": "trap",
+    "chapter": 5,
     "confidence": "high"
    }
   },
