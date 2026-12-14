@@ -8,9 +8,10 @@ import {
 } from "./lib.js";
 
 const PORT = Number(process.env.PORT) || 5178;
-const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json; charset=utf-8" };
-// Same files GitHub Pages serves: index.html at the root, the frontend, and the data JSON.
-const STATIC_OK = (rel) => rel === "index.html" || rel.startsWith("app/public/") || /^data\/[\w.-]+\.json$/.test(rel);
+const MIME = { ".md": "text/markdown; charset=utf-8", ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json; charset=utf-8" };
+// Same files GitHub Pages serves: the pages at the root, the frontend, the data JSON and the study wiki pages.
+const STATIC_OK = (rel) => rel === "index.html" || rel === "study.html" || rel.startsWith("app/public/") ||
+  /^data\/[\w.\/-]+\.json$/.test(rel) || /^wiki\/study\/[\w.\/-]+\.md$/.test(rel);
 const EDITABLE = ["title", "originalTitle", "author", "language", "year", "publisher", "format", "isbn", "pages", "source", "url", "notes",
   "status", "rating", "dateStarted", "dateFinished", "cover", "description", "subjects", "topics", "myNotes"];
 

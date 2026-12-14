@@ -1,0 +1,80 @@
+/* Study section — builds on the library's variables in ../styles.css */
+#view { max-width: 980px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+.top .home { text-decoration: none; }
+.small { font-size: .82rem; padding: .25rem .55rem; }
+code { background: var(--accent-2); padding: .05rem .3rem; border-radius: 4px; font-size: .9em; }
+
+/* landing */
+.hero { display: flex; gap: 1.5rem; align-items: flex-start; margin: 1rem 0 1.5rem; }
+.hero img { width: 110px; border-radius: 6px; box-shadow: var(--shadow); }
+.hero h2 { font-family: Georgia, serif; margin: 0 0 .25rem; font-size: 1.7rem; }
+.quick { margin: .8rem 0; }
+.prog { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; font-size: .9rem; color: var(--muted); }
+.prog .bar { width: 240px; height: 10px; background: var(--line); border-radius: 6px; overflow: hidden; }
+.prog .bar i { display: block; height: 100%; background: var(--read); }
+h3.part { font-family: Georgia, serif; font-size: 1.15rem; margin: 2rem 0 .6rem; padding-bottom: .3rem; border-bottom: 1px solid var(--line); }
+.chapter { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .7rem 1rem; margin: .5rem 0; }
+.chapter.done { border-left: 4px solid var(--read); }
+.ch-head { display: flex; align-items: center; gap: .6rem; font-weight: 600; }
+.ch-head button { margin-left: auto; font-weight: 400; }
+.ch-n { display: inline-grid; place-items: center; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent-2); color: var(--accent); font-size: .85rem; }
+ul.pages { columns: 2 260px; margin: .5rem 0 0; padding-left: 1.2rem; font-size: .93rem; }
+ul.pages li { margin: .15rem 0; break-inside: avoid; }
+ul.pages li.done::marker { content: "✓ "; color: var(--read); }
+.todo { color: var(--muted); }
+.todo small { font-size: .75em; }
+.badge { display: inline-block; font-size: .72rem; padding: .05rem .45rem; border-radius: 99px; background: var(--accent-2); color: var(--accent); margin-right: .3rem; vertical-align: middle; }
+.conf-high { background: #dcefe0; color: #2d6a3a; } .conf-medium { background: #f4ead0; color: #7a5d12; } .conf-low { background: #f6d9d6; color: #9b2c22; }
+@media (prefers-color-scheme: dark) { .conf-high { background:#22382a; color:#8fd4a0; } .conf-medium { background:#3a3220; color:#e2c26e; } .conf-low { background:#3e2422; color:#f0a39b; } }
+.sim-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .6rem; }
+.sim-card { display: flex; flex-direction: column; gap: .2rem; padding: .7rem .9rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); text-decoration: none; color: var(--ink); font-size: .92rem; }
+a.sim-card:hover { border-color: var(--accent); }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+
+/* page */
+.crumbs { margin: 1rem 0 .4rem; font-size: .9rem; color: var(--muted); }
+.page-meta { display: flex; gap: .3rem; align-items: center; margin-bottom: .5rem; }
+.page-meta .src { margin-left: auto; font-size: .85rem; }
+.md { line-height: 1.6; font-size: 1rem; }
+.md h1 { font-family: Georgia, serif; font-size: 2rem; margin: .3rem 0 1rem; }
+.md h2 { font-family: Georgia, serif; font-size: 1.35rem; margin: 2rem 0 .6rem; padding-bottom: .25rem; border-bottom: 1px solid var(--line); }
+.md table { border-collapse: collapse; width: 100%; font-size: .92rem; margin: .8rem 0; }
+.md th, .md td { border: 1px solid var(--line); padding: .4rem .55rem; text-align: left; vertical-align: top; }
+.md th { background: var(--accent-2); }
+.md a.ext::after { content: " ↗"; font-size: .8em; }
+.md .mermaid { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem; margin: .8rem 0; text-align: center; overflow-x: auto; }
+.callout { border: 1px solid var(--line); border-left: 4px solid var(--accent); background: var(--card); border-radius: 8px; padding: .6rem .9rem; margin: .9rem 0; }
+.callout > :last-child { margin-bottom: 0; } .callout p:first-of-type { margin-top: .3rem; }
+.callout-title, .callout summary { font-weight: 600; }
+.callout summary { cursor: pointer; }
+.c-abstract { border-left-color: var(--reading); } .c-warning { border-left-color: #c99a1e; } .c-question { border-left-color: var(--read); }
+.c-contradiction { border-left-color: #b3261e; } .c-note { border-left-color: var(--want); }
+
+/* charts + simulations */
+.bot, .simw { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; margin: .9rem 0; }
+.chart-title { font-weight: 600; font-size: .92rem; margin-bottom: .3rem; }
+.bot canvas { width: 100%; height: 260px; display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .85rem; color: var(--muted); margin-top: .3rem; }
+.lg i { display: inline-block; width: 18px; height: 3px; margin-right: .35rem; vertical-align: middle; border-radius: 2px; }
+.sim-head { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.sim-btns { margin-left: auto; display: flex; gap: .4rem; }
+.sim-body { display: grid; grid-template-columns: minmax(220px, 280px) 1fr; gap: 1rem; }
+@media (max-width: 720px) { .sim-body { grid-template-columns: 1fr; } .hero { flex-direction: column; } }
+.sim-controls label { display: block; font-size: .85rem; margin-bottom: .55rem; }
+.sim-controls output { float: right; font-weight: 600; color: var(--accent); }
+.sim-controls input[type=range] { width: 100%; padding: 0; border: 0; background: none; accent-color: var(--accent); }
+.sim-chart canvas { width: 100%; height: 300px; display: block; }
+.sim-dom { margin-top: .6rem; font-size: .92rem; padding: .5rem .7rem; background: var(--accent-2); border-radius: 8px; }
+.sim-try { margin-top: .6rem; font-size: .9rem; }
+.sim-try ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+
+/* my notes */
+.mine { margin-top: 2.5rem; padding: 1rem; border: 1px dashed var(--line); border-radius: var(--radius); }
+.mine-head { display: flex; align-items: center; justify-content: space-between; }
+.mine-head h3 { margin: 0; }
+.mine-head button.on { background: var(--read); color: #fff; border-color: var(--read); }
+.mine textarea { width: 100%; min-height: 120px; margin-top: .6rem; resize: vertical; }
+/* hide Mermaid source until the diagram is drawn (the library loads lazily, ~3.5 MB) */
+.md .mermaid:not([data-processed]) { color: transparent; min-height: 120px; white-space: pre; overflow: hidden;
+  background: linear-gradient(90deg, var(--card), var(--accent-2), var(--card)); background-size: 200% 100%; animation: shimmer 1.2s infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }

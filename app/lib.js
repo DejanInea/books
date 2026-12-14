@@ -23,12 +23,14 @@ export function loadRecs() { return fs.existsSync(RECS) ? JSON.parse(fs.readFile
 
 
 // ---------- wiki sync ----------
+// Read as LF: on Windows git may check files out with CRLF, which would break the frontmatter/auto-block regexes.
+const readText = (file) => fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n");
 // Generated content lives between <!-- auto:NAME --> ... <!-- /auto:NAME --> markers.
 // Everything outside the markers is written by Claude or by hand and is preserved.
 function writeAuto(file, name, content, template) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   const block = `<!-- auto:${name} -->\n${content.trim()}\n<!-- /auto:${name} -->`;
-  let text = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : template.replace(`{{${name}}}`, block);
+  let text = fs.existsSync(file) ? readText(file) : template.replace(`{{${name}}}`, block);
   const re = new RegExp(`<!-- auto:${name} -->[\\s\\S]*?<!-- /auto:${name} -->`);
   text = re.test(text) ? text.replace(re, () => block) : text.trimEnd() + "\n\n" + block + "\n";
   fs.writeFileSync(file, text, "utf8");
@@ -54,7 +56,7 @@ export function syncBookPage(b) {
     b.notes || b.verification ? `\n> Bibliografija: ${[b.verification, b.notes, b.url].filter(Boolean).join(" — ")}` : "",
     b.myNotes ? `\n## Kratek zapis (iz aplikacije)\n\n${b.myNotes}` : "",
   ].filter((x) => x !== "").join("\n");
-  const text = fs.existsSync(file) ? fs.readFileSync(file, "utf8").replace(/^---\n[\s\S]*?\n---\n/, "") : null;
+  const text = fs.existsSync(file) ? readText(file).replace(/^---\n[\s\S]*?\n---\n/, "") : null;
   if (text !== null) fs.writeFileSync(file, fm + text, "utf8");
   writeAuto(file, "book", auto, fm + "{{book}}\n\n## Zapiski\n\n_Prostor za povzetke, citate in misli. Ta del sinhronizacija ne prepiše._\n");
 }

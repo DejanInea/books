@@ -3,7 +3,7 @@
 Viri: [[sources/seznam-knjig]] · [[sources/llm-wiki]] · Dnevnik: [[log]] · Shema: `CLAUDE.md` · Aplikacija: http://localhost:5178
 
 <!-- auto:index -->
-_Samodejno posodobljeno 2026-12-03 · 47 knjig · 38 avtorjev · 11 tem_
+_Samodejno posodobljeno 2026-12-14 · 47 knjig · 38 avtorjev · 11 tem_
 
 ## Teme
 
@@ -31,11 +31,10 @@ _Samodejno posodobljeno 2026-12-03 · 47 knjig · 38 avtorjev · 11 tem_
 
 ## Knjige
 
-### V branju (3)
+### V branju (2)
 
 - [[books/emocije-razumevanje-custev-v-psihoterapiji|Emocije - Razumevanje čustev v psihoterapiji]] — Zoran Milivojević · V branju
 - [[books/neuromancer|Neuromancer]] — William Gibson · V branju
-- [[books/thinking-in-systems-a-primer|Thinking in Systems: A Primer]] — Donella H. Meadows · V branju
 ### Čakalna lista (13)
 
 - [[books/1984|1984]] — George Orwell · Čakalna lista
@@ -51,7 +50,7 @@ _Samodejno posodobljeno 2026-12-03 · 47 knjig · 38 avtorjev · 11 tem_
 - [[books/the-great-transformation-the-political-and|The Great Transformation: The Political and Economic Origins of Our Time]] — Karl Polanyi · Čakalna lista
 - [[books/the-vital-question-energy-evolution-and|The Vital Question: Energy, Evolution, and the Origins of Complex Life]] — Nick Lane · Čakalna lista
 - [[books/zanos-psihologija-optimalnega-izkustva|Zanos: psihologija optimalnega izkustva]] — Mihaly Csikszentmihalyi · Čakalna lista
-### Prebrano (31)
+### Prebrano (32)
 
 - [[books/das-in-dobis-kako-z-dajanjem|Daš in dobiš: kako z dajanjem povečati možnosti za uspeh]] — Adam M. Grant · Prebrano
 - [[books/dopaminska-omama-kako-najti-ravnovesje-v|Dopaminska omama: Kako najti ravnovesje v dobi užitkov]] — Anna Lembke · Prebrano
@@ -78,6 +77,7 @@ _Samodejno posodobljeno 2026-12-03 · 47 knjig · 38 avtorjev · 11 tem_
 - [[books/tesnobna-generacija-kako-velika-preusmeritev-otrostva|Tesnobna generacija: kako velika preusmeritev otroštva povzroča epidemijo duševnih bolezni]] — Jonathan Haidt · Prebrano
 - [[books/the-infinite-game|The Infinite Game]] — Simon Sinek · Prebrano
 - [[books/the-laws-of-human-nature|The Laws of Human Nature]] — Robert Greene · Prebrano
+- [[books/thinking-in-systems-a-primer|Thinking in Systems: A Primer]] — Donella H. Meadows · Prebrano
 - [[books/tkanina-vesolja-prostor-cas-in-tekstura|Tkanina vesolja: prostor, čas in tekstura resničnosti]] — Brian Greene · Prebrano
 - [[books/vec-razumnosti-vodnik-za-boljso-uporabo|Več razumnosti: vodnik za boljšo uporabo uma]] — Steven Pinker · Prebrano
 - [[books/we-are-our-brains-from-the|We are our brains: from the womb to Alzheimers]] — Dick Frans Swaab · Prebrano

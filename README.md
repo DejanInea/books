@@ -20,4 +20,5 @@ Nato odpri http://localhost:5178 (potreben samo Node 18+, brez odvisnosti).
 - `app/` — strežnik (`server.js`), obogatitev podatkov (`enrich.js`), frontend (`public/`; `shared.js` se uporablja v brskalniku in na strežniku)
 - `wiki/` — kazalo, dnevnik, strani knjig, avtorjev in tem (Obsidian)
 - `tools/ingest_xlsx.py` — uvoz Excel seznama
+- `study.html` + `app/public/study/` — študijski vodiči po knjigah (strani iz `wiki/study/`, simulacije, zapiski); `tools/study/build.mjs` (grafi, manifest), `tools/study/ingest-notes.mjs` (uvoz zapiskov)
 - `CLAUDE.md` — shema wikija in navodila za Claude

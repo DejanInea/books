@@ -75,3 +75,15 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Ustvarjeno: [[sources/llm-wiki]] (povzetek vzorca, orodja, Memex, analiza)
 - Posodobljeno: [[index]] (povezava na vir), `CLAUDE.md` (sekcija *Pravila pisanja*: navajanje, protislovja, Zapiski vs. Analiza, spoilerji; mape `raw/`, `characters/`, `places/`)
 - Opomba: lokalni angleški osnutek wikija (2026-12-14) združen v ta repo; vsebina prevedena, ločen wiki ukinjen.
+
+## [2026-12-14] app | Thinking in Systems: A Primer
+
+- Status: V branju → Prebrano (uporabnik je knjigo že prebral; datuma začetka/konca nista znana)
+- Popravek: `app/lib.js` bere wiki strani kot LF (na Windows so bile CRLF → sinhronizacija je podvajala frontmatter); `.gitattributes` z `eol=lf`
+
+## [2026-12-14] app | Študijski razdelek: Thinking in Systems (prva različica)
+
+- Nova spletna stran `study.html`: pregled knjige (vsa poglavja in načrtovane strani), napredek, strani iz `wiki/study/`, Mermaid diagrami, grafi in simulacije (kad, tragedija skupnega), zapiski in "prebrano" v brskalniku z izvozom/uvozom
+- Ustvarjeno: [[study/thinking-in-systems-a-primer/concepts/stock.en]], [[study/thinking-in-systems-a-primer/traps/tragedy-of-the-commons.en]] (poglobljeno: matematika, Littlov zakon, Hardin/Ostrom, povezave s Scottom, Polanyijem, Sinclairjem, Lembke, Ranganathom)
+- Orodja: `tools/study/build.mjs`, `tools/study/ingest-notes.mjs`; knjižnice v `app/public/vendor/` (marked, mermaid)
+- Povezave: [[books/thinking-in-systems-a-primer]], [[topics/sistemsko-razmisljanje]], `CLAUDE.md` (sekcija *Študijski razdelki*)

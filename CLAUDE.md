@@ -34,6 +34,17 @@ Uporabnik bere in kuratira; Claude piše in vzdržuje. Wiki je v slovenščini; 
 - **Spoilerji:** pri knjigah s statusom `reading` ne piši čez najdlje zaužito poglavje; strani z vsebino zgodbe dobijo `> [!warning] Spoilerji do pogl. N`.
 - **Ingest:** en vir običajno spremeni 10–15 strani — posodobi obstoječe sinteze (teme, avtorje), ne samo dodajaj na konec. Na koncu poročaj: ustvarjene/posodobljene strani, protislovja, predlogi.
 
+## Študijski razdelki (`wiki/study/<id-knjige>/`)
+
+Poglobljeni vodiči po posameznih knjigah (prvi: *Thinking in Systems*). Spletna stran: `study.html`.
+- **Jezik:** `slug.md` = slovenščina (glavna), `slug.en.md` = angleščina; isti slug, povezave v `.en` straneh kažejo na `.en`.
+- **Mape:** `chapters/`, `concepts/`, `zoo/`, `traps/`, `leverage/`, `wisdoms/`, `my-notes/` (uporabnikovi uvoženi zapiski — Claude jih ne spreminja). Načrt vseh strani: `data/study/<id>/book.json`.
+- **Frontmatter:** `type, title, book, chapter, lang, confidence (high|medium|low), tags, updated`. Negotovo označi z `> [!warning] ⚠️ Check against the book`.
+- **Globina:** uporabnik je knjigo že prebral — piši poglobljeno (matematika modela, kritike in razprave, povezave z drugimi knjigami v knjižnici, označene kot *(Claude's connection)*), ne uvodno.
+- **Grafi vedenja skozi čas:** bloka `<!-- auto:bot:MODEL:SCENARIJ -->` ne piši ročno — `node tools/study/build.mjs` ga napolni iz `app/public/study/models.js` (isti modeli kot simulacije) in osveži `data/study/<id>/manifest.json`. Simulacijo vstaviš s `> [!sim] model`.
+- **Zapiski s spletne strani:** izvoz JSON → `node tools/study/ingest-notes.mjs <datoteka>`.
+- Po vsaki spremembi strani: `node tools/study/build.mjs`.
+
 ## Operacije
 
 **Ingest novega vira** (nov seznam, zapiski poglavja, članek, ocena):

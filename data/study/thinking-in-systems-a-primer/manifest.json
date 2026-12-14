@@ -1,0 +1,21 @@
+{
+ "book": "thinking-in-systems-a-primer",
+ "pages": {
+  "concepts/stock": {
+   "en": {
+    "title": "Stock",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "traps/tragedy-of-the-commons": {
+   "en": {
+    "title": "Tragedy of the commons",
+    "type": "trap",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  }
+ }
+}

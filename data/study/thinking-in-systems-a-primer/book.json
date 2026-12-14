@@ -1,0 +1,111 @@
+{
+  "id": "thinking-in-systems-a-primer",
+  "title": { "en": "Thinking in Systems: A Primer", "sl": "Thinking in Systems: A Primer (Sistemsko razmišljanje)" },
+  "author": "Donella H. Meadows",
+  "editor": "Diana Wright",
+  "year": 2008,
+  "cover": "https://covers.openlibrary.org/b/isbn/9781603580557-M.jpg?default=false",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    { "title": { "en": "Front matter", "sl": "Uvodni del" }, "chapters": ["00-introduction"] },
+    { "title": { "en": "Part One: System Structure and Behavior", "sl": "Prvi del: Struktura in vedenje sistemov" }, "chapters": ["01-the-basics", "02-systems-zoo"] },
+    { "title": { "en": "Part Two: Systems and Us", "sl": "Drugi del: Sistemi in mi" }, "chapters": ["03-why-systems-work-so-well", "04-why-systems-surprise-us", "05-system-traps-and-opportunities"] },
+    { "title": { "en": "Part Three: Creating Change — in Systems and in Our Philosophy", "sl": "Tretji del: Ustvarjanje sprememb — v sistemih in v naši filozofiji" }, "chapters": ["06-leverage-points", "07-living-in-a-world-of-systems"] },
+    { "title": { "en": "Back matter", "sl": "Zaključni del" }, "chapters": ["08-appendix"] }
+  ],
+  "chapters": {
+    "00-introduction": { "n": 0, "title": { "en": "Introduction: The Systems Lens", "sl": "Uvod: Sistemska leča" }, "pages": [] },
+    "01-the-basics": { "n": 1, "title": { "en": "The Basics", "sl": "Osnove" }, "pages": [
+      ["concepts/system", "System", "Sistem"],
+      ["concepts/elements", "Elements", "Elementi"],
+      ["concepts/interconnections", "Interconnections", "Povezave"],
+      ["concepts/purpose", "Purpose (function)", "Namen (funkcija)"],
+      ["concepts/stock", "Stock", "Zaloga", "bathtub"],
+      ["concepts/flow", "Flow", "Tok", "bathtub"],
+      ["concepts/dynamic-equilibrium", "Dynamic equilibrium", "Dinamično ravnovesje", "bathtub"],
+      ["concepts/stocks-as-buffers", "Stocks as buffers", "Zaloge kot blažilniki"],
+      ["concepts/feedback-loop", "Feedback loop", "Povratna zanka"],
+      ["concepts/balancing-loop", "Balancing loop", "Uravnoteževalna zanka", "thermostat"],
+      ["concepts/reinforcing-loop", "Reinforcing loop", "Krepilna zanka", "population"],
+      ["concepts/behavior-over-time-graph", "Behavior-over-time graph", "Graf vedenja skozi čas"]
+    ]},
+    "02-systems-zoo": { "n": 2, "title": { "en": "A Brief Visit to the Systems Zoo", "sl": "Kratek obisk v sistemskem živalskem vrtu" }, "pages": [
+      ["zoo/shifting-dominance", "Shifting dominance", "Premikanje prevlade zank", "population"],
+      ["zoo/thermostat", "Thermostat: two competing balancing loops", "Termostat: dve tekmujoči uravnoteževalni zanki", "thermostat"],
+      ["zoo/population-and-capital", "Population and capital: competing R and B loops", "Prebivalstvo in kapital: tekmujoči zanki R in B", "population"],
+      ["zoo/inventory-with-delays", "Inventory with delays", "Zaloga v trgovini z zamiki", "inventory"],
+      ["zoo/nonrenewable-resource", "Non-renewable resource (capital + oil)", "Neobnovljiv vir (kapital + nafta)", "nonrenewable"],
+      ["zoo/renewable-resource", "Renewable resource (capital + fish)", "Obnovljiv vir (kapital + ribe)", "fishery"]
+    ]},
+    "03-why-systems-work-so-well": { "n": 3, "title": { "en": "Why Systems Work So Well", "sl": "Zakaj sistemi tako dobro delujejo" }, "pages": [
+      ["concepts/resilience", "Resilience", "Odpornost (prožnost)"],
+      ["concepts/self-organization", "Self-organization", "Samoorganizacija"],
+      ["concepts/hierarchy", "Hierarchy", "Hierarhija"]
+    ]},
+    "04-why-systems-surprise-us": { "n": 4, "title": { "en": "Why Systems Surprise Us", "sl": "Zakaj nas sistemi presenečajo" }, "pages": [
+      ["concepts/events-behavior-structure", "Events, behavior, structure", "Dogodki, vedenje, struktura"],
+      ["concepts/nonlinearity", "Nonlinearity", "Nelinearnost"],
+      ["concepts/boundaries", "Boundaries", "Meje sistema"],
+      ["concepts/layers-of-limits", "Layers of limits", "Plasti omejitev"],
+      ["concepts/delays", "Delays", "Zamiki", "inventory"],
+      ["concepts/bounded-rationality", "Bounded rationality", "Omejena racionalnost"]
+    ]},
+    "05-system-traps-and-opportunities": { "n": 5, "title": { "en": "System Traps… and Opportunities", "sl": "Sistemske pasti … in priložnosti" }, "pages": [
+      ["traps/policy-resistance", "Policy resistance", "Odpor proti ukrepom"],
+      ["traps/tragedy-of-the-commons", "Tragedy of the commons", "Tragedija skupnega", "commons"],
+      ["traps/drift-to-low-performance", "Drift to low performance", "Drsenje k slabšim dosežkom", "drift"],
+      ["traps/escalation", "Escalation", "Stopnjevanje (eskalacija)", "escalation"],
+      ["traps/success-to-the-successful", "Success to the successful", "Uspeh uspešnim", "success"],
+      ["traps/shifting-the-burden", "Shifting the burden to the intervenor", "Prelaganje bremena na posrednika", "burden"],
+      ["traps/rule-beating", "Rule beating", "Izigravanje pravil"],
+      ["traps/seeking-the-wrong-goal", "Seeking the wrong goal", "Zasledovanje napačnega cilja"]
+    ]},
+    "06-leverage-points": { "n": 6, "title": { "en": "Leverage Points — Places to Intervene in a System", "sl": "Točke vzvoda — kje poseči v sistem" }, "pages": [
+      ["leverage/lp-12-numbers", "12. Numbers", "12. Številke"],
+      ["leverage/lp-11-buffers", "11. Buffers", "11. Blažilniki"],
+      ["leverage/lp-10-stock-and-flow-structures", "10. Stock-and-flow structures", "10. Struktura zalog in tokov"],
+      ["leverage/lp-09-delays", "9. Delays", "9. Zamiki"],
+      ["leverage/lp-08-balancing-loops", "8. Balancing feedback loops", "8. Uravnoteževalne zanke"],
+      ["leverage/lp-07-reinforcing-loops", "7. Reinforcing feedback loops", "7. Krepilne zanke"],
+      ["leverage/lp-06-information-flows", "6. Information flows", "6. Informacijski tokovi"],
+      ["leverage/lp-05-rules", "5. Rules", "5. Pravila"],
+      ["leverage/lp-04-self-organization", "4. Self-organization", "4. Samoorganizacija"],
+      ["leverage/lp-03-goals", "3. Goals", "3. Cilji"],
+      ["leverage/lp-02-paradigms", "2. Paradigms", "2. Paradigme"],
+      ["leverage/lp-01-transcending-paradigms", "1. Transcending paradigms", "1. Preseganje paradigem"]
+    ]},
+    "07-living-in-a-world-of-systems": { "n": 7, "title": { "en": "Living in a World of Systems", "sl": "Življenje v svetu sistemov" }, "pages": [
+      ["wisdoms/get-the-beat", "Get the beat of the system", "Ujemi ritem sistema"],
+      ["wisdoms/expose-mental-models", "Expose your mental models to the light of day", "Razkrij svoje miselne modele"],
+      ["wisdoms/honor-information", "Honor, respect, and distribute information", "Spoštuj in deli informacije"],
+      ["wisdoms/use-language-with-care", "Use language with care and enrich it with systems concepts", "Jezik uporabljaj skrbno in ga obogati s sistemskimi pojmi"],
+      ["wisdoms/pay-attention-to-what-is-important", "Pay attention to what is important, not just what is quantifiable", "Bodi pozoren na pomembno, ne le na merljivo"],
+      ["wisdoms/feedback-policies", "Make feedback policies for feedback systems", "Za povratne sisteme oblikuj povratne politike"],
+      ["wisdoms/go-for-the-good-of-the-whole", "Go for the good of the whole", "Prizadevaj si za dobro celote"],
+      ["wisdoms/listen-to-the-system", "Listen to the wisdom of the system", "Prisluhni modrosti sistema"],
+      ["wisdoms/locate-responsibility", "Locate responsibility in the system", "Odgovornost poišči v sistemu"],
+      ["wisdoms/stay-humble", "Stay humble — stay a learner", "Ostani skromen — ostani učenec"],
+      ["wisdoms/celebrate-complexity", "Celebrate complexity", "Slavi kompleksnost"],
+      ["wisdoms/expand-time-horizons", "Expand time horizons", "Razširi časovna obzorja"],
+      ["wisdoms/defy-the-disciplines", "Defy the disciplines", "Preseži meje strok"],
+      ["wisdoms/expand-the-boundary-of-caring", "Expand the boundary of caring", "Razširi meje skrbi"],
+      ["wisdoms/dont-erode-the-goal-of-goodness", "Don't erode the goal of goodness", "Ne dopusti, da se cilj dobrega razkraja"]
+    ]},
+    "08-appendix": { "n": 8, "title": { "en": "Appendix", "sl": "Dodatek" }, "pages": [] }
+  },
+  "sims": [
+    ["bathtub", "concepts/stock"],
+    ["thermostat", "zoo/thermostat"],
+    ["population", "zoo/population-and-capital"],
+    ["inventory", "zoo/inventory-with-delays"],
+    ["nonrenewable", "zoo/nonrenewable-resource"],
+    ["fishery", "zoo/renewable-resource"],
+    ["commons", "traps/tragedy-of-the-commons"],
+    ["escalation", "traps/escalation"],
+    ["success", "traps/success-to-the-successful"],
+    ["burden", "traps/shifting-the-burden"],
+    ["drift", "traps/drift-to-low-performance"]
+  ]
+}
