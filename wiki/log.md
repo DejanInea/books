@@ -133,3 +133,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Štirje novi modeli v `app/public/study/models.js` s simulacijami: `escalation`, `success`, `burden`, `drift` (skupaj 10 scenarijev za grafe vedenja).
 - Preverjeno v modelih: stopnjevanje 100 → ~700 v 40 letih; uspeh uspešnim 55/45 → 98/2; prelaganje bremena: lastna zmožnost pade na 0, po ustavitvi popravka simptom >90; drsenje 80 → 50 v 30 letih.
 - Odprto (⚠️): Meadowsini konkretni primeri v vsaki pasti, natančno besedilo okvirjev »izhod«, številke romunskega primera.
+
+## [2026-12-14] enrich | Thinking in Systems — 6. poglavje: točke vzvoda (SL + EN)
+- Nove strani (obe jezikovni različici): `chapters/06-leverage-points` in vseh 12 točk vzvoda `leverage/lp-12-numbers` … `lp-01-transcending-paradigms`.
+- Nova stran na spletu: raziskovalec točk vzvoda (`study.html#/b/thinking-in-systems-a-primer/leverage`) — lestvica 12 točk po skupinah (Abson in sod. 2017), primeri za štiri področja, vaja z 12 posegi; vsebina v `data/study/thinking-in-systems-a-primer/leverage.json`, povezava na pristajalni strani.
+- Preverjeno v modelu zalog (razpolovitev zamikov): zaznava skoraj brez učinka (194–234 proti 193–230), dobava zoži nihanje (195–220), odziv ga močno razširi (168–281).
+- Odprto (⚠️): nizozemski števci in »tretjina«, register izpustov strupenih snovi, madžarske ceste, zgodba o nastanku eseja, Meadowsino besedilo pri #1 in #2.

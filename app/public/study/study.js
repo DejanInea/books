@@ -2,6 +2,7 @@
 // with diagrams (Mermaid), behavior-over-time charts and simulations (models.js), reading progress and
 // personal notes in localStorage (export/import JSON + Markdown).   Routes:
 //   #/b/<book>                landing      #/b/<book>/p/<path>   page      #/b/<book>/sim/<id>   simulation
+//   #/b/<book>/leverage       leverage points explorer (data/study/<book>/leverage.json)
 import { marked } from "../vendor/marked.esm.js";
 import { MODELS } from "./models.js";
 import { mountSim, mountBot } from "./sim.js";
@@ -22,6 +23,9 @@ const I18N = {
     fallback: "Ta stran še ni prevedena v slovenščino — prikazana je angleška različica.", notFound: "Stran ne obstaja (še).",
     openSim: "Odpri simulacijo", backTo: "Nazaj na", chapter: "Poglavje", pages: "strani", simFor: "Pojem",
     type_concept: "pojem", type_trap: "past", type_zoo: "živalski vrt", "type_leverage-point": "točka vzvoda", type_wisdom: "modrost", type_chapter: "poglavje", "type_my-note": "moji zapiski", type_overview: "pregled",
+    leverage: "Raziskovalec točk vzvoda", levIntro: "Dvanajst mest za poseg v sistem, od najšibkejšega (12) do najmočnejšega (1). Klikni točko za razlago in primere.",
+    levDomain: "Primeri iz področja", levWhat: "Kaj je", levWhy: "Zakaj je na tem mestu", levOpen: "Odpri stran", levQuiz: "Vaja: katera točka vzvoda je to?",
+    levQuizIntro: "Za vsak poseg izberi številko točke vzvoda. Nekateri imajo več dobrih odgovorov.", levRight: "Pravilno", levAlso: "Pravilno; dober odgovor je tudi", levWrong: "Ne čisto. Najboljši odgovor:", levOk: "Tudi pravilno. Najboljši odgovor:", levNext: "Naslednje", levScore: "Rezultat", levAgain: "Še enkrat", levWeak: "šibkejši vzvod", levStrong: "močnejši vzvod",
   },
   en: {
     study: "Study", library: "← Library", overview: "Overview", glossary: "Glossary", cheatSheet: "Cheat sheet", conceptMap: "Concept map",
@@ -34,6 +38,9 @@ const I18N = {
     fallback: "This page isn't available in English yet — showing the Slovenian version.", notFound: "This page doesn't exist (yet).",
     openSim: "Open simulation", backTo: "Back to", chapter: "Chapter", pages: "pages", simFor: "Concept",
     type_concept: "concept", type_trap: "trap", type_zoo: "systems zoo", "type_leverage-point": "leverage point", type_wisdom: "wisdom", type_chapter: "chapter", "type_my-note": "my notes", type_overview: "overview",
+    leverage: "Leverage points explorer", levIntro: "Twelve places to intervene in a system, from the weakest (12) to the strongest (1). Click a point for an explanation and examples.",
+    levDomain: "Examples from", levWhat: "What it is", levWhy: "Why it sits here", levOpen: "Open page", levQuiz: "Exercise: which leverage point is this?",
+    levQuizIntro: "For each intervention, pick the number of the leverage point. Some have more than one good answer.", levRight: "Right", levAlso: "Right; also a good answer:", levWrong: "Not quite. Best answer:", levOk: "Also right. Best answer:", levNext: "Next", levScore: "Score", levAgain: "Try again", levWeak: "weaker leverage", levStrong: "stronger leverage",
   },
 };
 let lang = localStorage.getItem("lang") || "sl";
@@ -137,6 +144,7 @@ async function renderLanding(id) {
           <div class="muted">${esc(book.author)}${book.editor ? ` · ed. ${esc(book.editor)}` : ""} · ${book.year}</div>
           <div class="quick">
             ${link(book.overview, t("overview"))} · ${link(book.glossary, t("glossary"))} · ${link(book.cheatSheet, t("cheatSheet"))} ·
+            <a href="#/b/${id}/leverage">${t("leverage")}</a> ·
             <span class="todo">${t("conceptMap")} <small>· ${t("soon")}</small></span>
           </div>
           <div class="prog"><div class="bar"><i style="width:${(100 * chRead) / chIds.length}%"></i></div>
@@ -217,6 +225,69 @@ async function renderSim(id, sid) {
   mountSim(view().querySelector(".sim-embed"), sid, lang);
 }
 
+// ---------- leverage points explorer ----------
+let levState = { open: null, domain: "personal", qi: 0, score: 0, answered: null };
+async function renderLeverage(id) {
+  const { book, manifest: man } = await bookData(id);
+  const lv = await getJSON(`data/study/${id}/leverage.json`);
+  if (!lv) return (view().innerHTML = `<p>${t("notFound")}</p>`);
+  const S = levState;
+  const groupOf = (n) => lv.groups.find((g) => n <= g.range[0] && n >= g.range[1]);
+  const pageLink = (p, label) => (has(man, p, "en") || has(man, p, "sl") ? `<a href="#/b/${id}/p/${p}">${label}</a>` : `<span class="todo">${label} <small>· ${t("soon")}</small></span>`);
+  const rows = lv.points.map((pt) => {
+    const g = groupOf(pt.n), open = S.open === pt.n;
+    return `<div class="lp-row ${open ? "open" : ""}" data-n="${pt.n}" style="--g:${g.color}">
+      <button class="lp-head" data-open="${pt.n}" aria-expanded="${open}">
+        <span class="lp-n">${pt.n}</span><span class="lp-name">${esc(L(pt.name))}</span>
+        <span class="lp-bar"><i style="width:${((13 - pt.n) / 12) * 100}%"></i></span>
+        <span class="lp-group">${esc(L(g.name))}</span>
+      </button>
+      ${open ? `<div class="lp-body">
+        <p><b>${t("levWhat")}:</b> ${esc(L(pt.what))}</p>
+        <p><b>${t("levWhy")}:</b> ${esc(L(pt.why))}</p>
+        <div class="lp-domains">${t("levDomain")}: ${lv.domains.map((d) => `<button class="small ${S.domain === d.id ? "on" : "ghost"}" data-dom="${d.id}">${esc(L(d.name))}</button>`).join(" ")}</div>
+        <p class="lp-ex">${esc(L(pt.ex[S.domain]))}</p>
+        <p>${pageLink(pt.page, t("levOpen") + " →")}${pt.sim && MODELS[pt.sim] ? ` · <a href="#/b/${id}/sim/${pt.sim}">${t("openSim")}: ${esc(MODELS[pt.sim].title[lang])}</a>` : ""}</p>
+      </div>` : ""}
+    </div>`;
+  }).join("");
+  const q = lv.quiz[S.qi];
+  const done = S.qi >= lv.quiz.length;
+  let quiz;
+  if (done) quiz = `<p><b>${t("levScore")}: ${S.score}/${lv.quiz.length}</b></p><button data-again>${t("levAgain")}</button>`;
+  else {
+    let fb = "";
+    if (S.answered != null) {
+      const ok = q.a.includes(S.answered), best = S.answered === q.a[0];
+      const others = q.a.filter((x) => x !== S.answered);
+      fb = `<div class="callout ${ok ? "c-note" : "c-warning"}"><b>${best ? t("levRight") + (others.length ? `. ${t("levAlso")} #${others.join(", #")}` : "") : ok ? `${t("levOk")} #${q.a[0]}` : `${t("levWrong")} #${q.a[0]}`}</b><br>${esc(L(q.why))}</div>
+        <button data-next>${t("levNext")} →</button>`;
+    }
+    quiz = `<p class="muted small">${S.qi + 1}/${lv.quiz.length} · ${t("levScore")}: ${S.score}</p>
+      <p class="lp-q">${esc(L(q.q))}</p>
+      <div class="lp-pick">${lv.points.map((pt) => `<button class="small ${S.answered === pt.n ? (q.a.includes(pt.n) ? "right" : "wrong") : S.answered != null && pt.n === q.a[0] ? "right" : "ghost"}" data-ans="${pt.n}" ${S.answered != null ? "disabled" : ""} title="${esc(L(pt.name))}">${pt.n}</button>`).join("")}</div>${fb}`;
+  }
+  view().innerHTML = `<nav class="crumbs"><a href="#/b/${id}">${esc(L(book.title))}</a> › ${t("leverage")}</nav>
+    <section class="lp">
+      <h2>${t("leverage")}</h2>
+      <p>${t("levIntro")}</p>
+      <div class="lp-legend">${lv.groups.map((g) => `<span><i style="background:${g.color}"></i>${esc(L(g.name))} (${g.range[0]}–${g.range[1]})</span>`).join("")}
+        <span class="muted small">${esc(L(lv.groupNote))}</span></div>
+      <div class="lp-scale muted small"><span>↑ ${t("levWeak")}</span></div>
+      ${rows}
+      <div class="lp-scale muted small"><span>↓ ${t("levStrong")}</span></div>
+      <h3 class="part">${t("levQuiz")}</h3>
+      <p class="muted">${t("levQuizIntro")}</p>
+      <div class="lp-quiz">${quiz}</div>
+    </section>`;
+  const again = () => renderLeverage(id);
+  view().querySelectorAll("[data-open]").forEach((b) => (b.onclick = () => { const n = +b.dataset.open; S.open = S.open === n ? null : n; again(); }));
+  view().querySelectorAll("[data-dom]").forEach((b) => (b.onclick = () => { S.domain = b.dataset.dom; again(); }));
+  view().querySelectorAll("[data-ans]").forEach((b) => (b.onclick = () => { S.answered = +b.dataset.ans; if (q.a.includes(S.answered)) S.score++; again(); }));
+  const nx = view().querySelector("[data-next]"); if (nx) nx.onclick = () => { S.qi++; S.answered = null; again(); };
+  const ag = view().querySelector("[data-again]"); if (ag) ag.onclick = () => { S.qi = 0; S.score = 0; S.answered = null; again(); };
+}
+
 // ---------- notes export / import ----------
 function download(name, text, type) {
   const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([text], { type })), download: name });
@@ -259,6 +330,7 @@ async function route() {
   $("#bookTitle").textContent = t("study");
   if (parts[2] === "p") return renderPage(id, parts.slice(3).join("/"));
   if (parts[2] === "sim") return renderSim(id, parts[3]);
+  if (parts[2] === "leverage") return renderLeverage(id);
   return renderLanding(id);
 }
 $("#langBtn").onclick = () => { lang = lang === "sl" ? "en" : "sl"; localStorage.setItem("lang", lang); route(); };

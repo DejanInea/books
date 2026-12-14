@@ -78,3 +78,29 @@ a.sim-card:hover { border-color: var(--accent); }
 .md .mermaid:not([data-processed]) { color: transparent; min-height: 120px; white-space: pre; overflow: hidden;
   background: linear-gradient(90deg, var(--card), var(--accent-2), var(--card)); background-size: 200% 100%; animation: shimmer 1.2s infinite; }
 @keyframes shimmer { to { background-position: -200% 0; } }
+
+/* leverage points explorer */
+.lp h2 { font-family: Georgia, serif; margin: .5rem 0; }
+.lp-legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; font-size: .88rem; margin: .6rem 0 1rem; }
+.lp-legend i { display: inline-block; width: .8rem; height: .8rem; border-radius: 3px; margin-right: .3rem; vertical-align: -1px; }
+.lp-scale { margin: .3rem 0; }
+.lp-row { border: 1px solid var(--line); border-left: 5px solid var(--g); border-radius: var(--radius); background: var(--card); margin: .35rem 0; }
+.lp-row.open { box-shadow: var(--shadow); }
+.lp-head { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 2rem minmax(9rem, 1.3fr) 2fr 6.5rem; gap: .7rem; align-items: center; width: 100%; padding: .55rem .8rem; }
+.lp-head:focus-visible { outline: 2px solid var(--accent); }
+.lp-n { font-weight: 700; color: var(--g); font-size: 1.05rem; text-align: right; }
+.lp-name { font-weight: 600; }
+.lp-bar { height: 8px; background: var(--line); border-radius: 6px; overflow: hidden; }
+.lp-bar i { display: block; height: 100%; background: var(--g); }
+.lp-group { font-size: .78rem; color: var(--muted); text-align: right; }
+.lp-body { padding: 0 1rem .8rem 3.5rem; font-size: .95rem; }
+.lp-body p { margin: .4rem 0; }
+.lp-domains { margin: .6rem 0 .3rem; font-size: .88rem; }
+.lp-domains button.on, .lp-pick button.right { background: var(--accent); color: #fff; border-color: var(--accent); }
+.lp-pick button.wrong { background: #c0392b; color: #fff; border-color: #c0392b; }
+.lp-ex { background: var(--accent-2); padding: .5rem .8rem; border-radius: 6px; }
+.lp-quiz { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; }
+.lp-q { font-size: 1.05rem; font-weight: 600; }
+.lp-pick { display: flex; flex-wrap: wrap; gap: .3rem; margin: .5rem 0; }
+.lp-pick button { min-width: 2.4rem; }
+@media (max-width: 640px) { .lp-head { grid-template-columns: 1.6rem 1fr 4rem; } .lp-group { display: none; } .lp-body { padding-left: 1rem; } }

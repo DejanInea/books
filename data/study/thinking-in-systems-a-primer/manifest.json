@@ -85,6 +85,20 @@
     "confidence": "high"
    }
   },
+  "chapters/06-leverage-points": {
+   "en": {
+    "title": "Ch. 6 Leverage Points",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "6. pogl. Točke vzvoda",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
   "concepts/balancing-loop": {
    "en": {
     "title": "Balancing loop",
@@ -390,6 +404,174 @@
     "title": "Thinking in Systems: pregled",
     "type": "overview",
     "chapter": null,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-01-transcending-paradigms": {
+   "en": {
+    "title": "1. Transcending paradigms",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "1. Preseganje paradigem",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-02-paradigms": {
+   "en": {
+    "title": "2. Paradigms",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "2. Paradigme",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-03-goals": {
+   "en": {
+    "title": "3. Goals",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "3. Cilji",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-04-self-organization": {
+   "en": {
+    "title": "4. Self-organization",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "4. Samoorganizacija",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-05-rules": {
+   "en": {
+    "title": "5. Rules",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "5. Pravila",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-06-information-flows": {
+   "en": {
+    "title": "6. Information flows",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "6. Informacijski tokovi",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-07-reinforcing-loops": {
+   "en": {
+    "title": "7. Reinforcing feedback loops",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "7. Krepilne zanke",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-08-balancing-loops": {
+   "en": {
+    "title": "8. Balancing feedback loops",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "8. Uravnoteževalne zanke",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-09-delays": {
+   "en": {
+    "title": "9. Delays",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "9. Zamiki",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-10-stock-and-flow-structures": {
+   "en": {
+    "title": "10. Stock-and-flow structures",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "10. Struktura zalog in tokov",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-11-buffers": {
+   "en": {
+    "title": "11. Buffers",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "11. Blažilniki",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "leverage/lp-12-numbers": {
+   "en": {
+    "title": "12. Numbers",
+    "type": "leverage-point",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "12. Številke",
+    "type": "leverage-point",
+    "chapter": 6,
     "confidence": "high"
    }
   },
