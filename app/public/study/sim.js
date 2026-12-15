@@ -1,6 +1,7 @@
 // Interactive simulation widget and static behavior-over-time chart, both driven by models.js.
 import { MODELS, run, defaults } from "./models.js";
 import { plot, legendHTML, COLORS } from "./plot.js";
+import { TOOLS } from "./tools.js";
 
 const T = {
   en: { play: "▶ Play", pause: "❚❚ Pause", reset: "↺ Reset", tryThis: "Try this", dominant: "What's driving it now", missing: "This simulation is not built yet." },
@@ -23,6 +24,7 @@ export function mountBot(el, modelId, scenario, lang) {
 
 export function mountSim(el, modelId, lang) {
   const m = MODELS[modelId], tx = T[lang];
+  if (!m && TOOLS[modelId]) return TOOLS[modelId].mount(el, lang); // calculators and games (tools.js)
   if (!m) { el.innerHTML = `<p class="muted">${tx.missing}</p>`; return; }
   let p = defaults(m), res = run(m, p), reveal = res.t.length, playing = false, raf = 0;
   el.classList.add("simw");

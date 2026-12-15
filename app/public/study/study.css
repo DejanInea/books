@@ -136,3 +136,14 @@ svg.cmap.focus line { stroke-opacity: .04; } svg.cmap.focus line.on { stroke: va
 ul.checks { list-style: none; padding: 0; }
 ul.checks li { margin: .35rem 0; line-height: 1.45; }
 ul.checks li.done label { color: var(--muted); text-decoration: line-through; }
+
+/* tools.js: Bayes icon array */
+.toolw .sim-head .sim-btns { display: flex; flex-wrap: wrap; gap: .3rem; align-items: center; font-size: .85rem; }
+.bayes-out { min-width: 0; }
+.bayes-answer { font-size: 1.15rem; margin-bottom: .5rem; }
+.bayes-answer b { font-size: 1.5rem; color: var(--accent); }
+.icon-grid { display: grid; grid-template-columns: repeat(50, 1fr); gap: 1px; max-width: 520px; }
+.icon-grid i { aspect-ratio: 1; border-radius: 1px; }
+.bayes-out .legend { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .82rem; margin: .5rem 0; }
+.bayes-out .legend i { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .25rem; vertical-align: -1px; }
+.bayes-story { line-height: 1.5; }

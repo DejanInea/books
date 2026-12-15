@@ -1,0 +1,198 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/00-preface",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Preface",
+    "sl": "Predgovor"
+   }
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 How Rational an Animal?",
+    "sl": "1. pogl. Kako razumna žival?"
+   }
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 Rationality and Irrationality",
+    "sl": "2. pogl. Razumnost in nerazumnost"
+   }
+  },
+  {
+   "id": "concepts/bayes-rule",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Bayes' rule",
+    "sl": "Bayesovo pravilo"
+   }
+  },
+  {
+   "id": "concepts/cognitive-reflection",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Cognitive reflection",
+    "sl": "Kognitivna refleksija"
+   }
+  },
+  {
+   "id": "concepts/dual-process",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Two systems of thinking",
+    "sl": "Dva sistema mišljenja"
+   }
+  },
+  {
+   "id": "concepts/ecological-rationality",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Ecological rationality",
+    "sl": "Ekološka racionalnost"
+   }
+  },
+  {
+   "id": "concepts/rational-ignorance",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Rational ignorance, incapacity and taboo",
+    "sl": "Razumna nevednost, nezmožnost in tabu"
+   }
+  },
+  {
+   "id": "concepts/rationality",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Rationality",
+    "sl": "Razumnost (racionalnost)"
+   }
+  },
+  {
+   "id": "concepts/reason-and-goals",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Reason and goals",
+    "sl": "Razum in cilji"
+   }
+  },
+  {
+   "id": "concepts/temporal-discounting",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Temporal discounting",
+    "sl": "Diskontiranje prihodnosti"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Rationality: overview",
+    "sl": "Več razumnosti: pregled"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/01-how-rational-an-animal",
+   "concepts/cognitive-reflection"
+  ],
+  [
+   "chapters/01-how-rational-an-animal",
+   "concepts/ecological-rationality"
+  ],
+  [
+   "chapters/01-how-rational-an-animal",
+   "concepts/dual-process"
+  ],
+  [
+   "chapters/02-rationality-and-irrationality",
+   "concepts/rationality"
+  ],
+  [
+   "chapters/02-rationality-and-irrationality",
+   "concepts/reason-and-goals"
+  ],
+  [
+   "chapters/02-rationality-and-irrationality",
+   "concepts/temporal-discounting"
+  ],
+  [
+   "chapters/02-rationality-and-irrationality",
+   "concepts/rational-ignorance"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/ecological-rationality"
+  ],
+  [
+   "concepts/cognitive-reflection",
+   "concepts/dual-process"
+  ],
+  [
+   "concepts/cognitive-reflection",
+   "concepts/ecological-rationality"
+  ],
+  [
+   "concepts/dual-process",
+   "concepts/ecological-rationality"
+  ],
+  [
+   "concepts/rational-ignorance",
+   "concepts/temporal-discounting"
+  ],
+  [
+   "concepts/rationality",
+   "concepts/reason-and-goals"
+  ],
+  [
+   "concepts/ecological-rationality",
+   "concepts/rationality"
+  ],
+  [
+   "concepts/reason-and-goals",
+   "concepts/temporal-discounting"
+  ],
+  [
+   "concepts/rational-ignorance",
+   "concepts/reason-and-goals"
+  ],
+  [
+   "chapters/00-preface",
+   "index"
+  ],
+  [
+   "chapters/01-how-rational-an-animal",
+   "index"
+  ],
+  [
+   "chapters/02-rationality-and-irrationality",
+   "index"
+  ],
+  [
+   "concepts/rationality",
+   "index"
+  ],
+  [
+   "concepts/ecological-rationality",
+   "index"
+  ]
+ ]
+}

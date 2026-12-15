@@ -152,3 +152,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Spletna stran: kartice z Leitnerjevim ponavljanjem (242 kartic: vprašanja za priklic + izrazi iz slovarčka), kviz (34 izbirnih vprašanj po poglavjih, `data/study/…/quiz.json`), pojmovni zemljevid (74 strani, 431 povezav), seznam za preverjanje ⚠️ (158 postavk po poglavjih, s kljukicami).
 - `build.mjs` zdaj ustvari še `cards.json`, `graph.json`, `checks.json`; CLAUDE.md dobil razdelek »Postopek za novo knjigo«.
 - Študijski vodič za *Thinking in Systems* je s tem dokončan; naslednja knjiga: *Več razumnosti* (Pinker).
+
+## [2026-12-15] enrich | Več razumnosti (Pinker): faza 0–1, ogrodje, pogl. 1–2, Bayesovo orodje
+- Nov študijski razdelek `study/vec-razumnosti-vodnik-za-boljso-uporabo/` (veja `book/vec-razumnosti`), načrt vseh ~60 strani v `data/study/…/book.json` (11 poglavij, pojmi, nova vrsta strani `biases/` za napake mišljenja, 8 interaktivnih orodij).
+- Nove strani (obe jezikovni različici): pregled, predgovor, pogl. 1–2; pojmi ekološka racionalnost, kognitivna refleksija, dva sistema mišljenja, razumnost, razum in cilji, diskontiranje prihodnosti, razumna nevednost/nezmožnost/tabu, Bayesovo pravilo.
+- Spletna stran: nova vrsta gradnika »orodje« (`app/public/study/tools.js`, vstavljanje z `> [!sim] id`); prvo orodje je Bayesov kalkulator z mrežo 1.000 ljudi in ponovnim testom. Začetni kviz (8 vprašanj).
+- Odprto (⚠️): slovenski naslovi poglavij (prevedeni po izvirniku), katere uganke so v 1. pogl., Pinkerjeve številke v primeru mamografije, obravnava testa s sladkorčki.

@@ -1,0 +1,98 @@
+{
+  "id": "vec-razumnosti-vodnik-za-boljso-uporabo",
+  "title": { "en": "Rationality: What It Is, Why It Seems Scarce, Why It Matters", "sl": "Več razumnosti: vodnik za boljšo uporabo uma" },
+  "author": "Steven Pinker",
+  "year": 2021,
+  "cover": "https://covers.openlibrary.org/b/id/10864130-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    { "title": { "en": "Front matter", "sl": "Uvodni del" }, "chapters": ["00-preface"] },
+    { "title": { "en": "What rationality is", "sl": "Kaj je razumnost" }, "chapters": ["01-how-rational-an-animal", "02-rationality-and-irrationality"] },
+    { "title": { "en": "The toolkit of reason", "sl": "Orodjarna razuma" }, "chapters": ["03-logic-and-critical-thinking", "04-probability-and-randomness", "05-beliefs-and-evidence", "06-risk-and-reward", "07-hits-and-false-alarms", "08-self-and-others", "09-correlation-and-causation"] },
+    { "title": { "en": "Why it seems scarce, why it matters", "sl": "Zakaj se zdi redka in zakaj je pomembna" }, "chapters": ["10-whats-wrong-with-people", "11-why-rationality-matters"] }
+  ],
+  "chapters": {
+    "00-preface": { "n": 0, "title": { "en": "Preface", "sl": "Predgovor" }, "pages": [] },
+    "01-how-rational-an-animal": { "n": 1, "title": { "en": "How Rational an Animal?", "sl": "Kako razumna žival?" }, "pages": [
+      ["concepts/ecological-rationality", "Ecological rationality", "Ekološka racionalnost"],
+      ["concepts/cognitive-reflection", "Cognitive reflection", "Kognitivna refleksija"],
+      ["concepts/dual-process", "Two systems of thinking", "Dva sistema mišljenja"]
+    ]},
+    "02-rationality-and-irrationality": { "n": 2, "title": { "en": "Rationality and Irrationality", "sl": "Razumnost in nerazumnost" }, "pages": [
+      ["concepts/rationality", "Rationality", "Razumnost (racionalnost)"],
+      ["concepts/reason-and-goals", "Reason and goals", "Razum in cilji"],
+      ["concepts/temporal-discounting", "Temporal discounting", "Diskontiranje prihodnosti"],
+      ["concepts/rational-ignorance", "Rational ignorance, incapacity and taboo", "Razumna nevednost, nezmožnost in tabu"]
+    ]},
+    "03-logic-and-critical-thinking": { "n": 3, "title": { "en": "Logic and Critical Thinking", "sl": "Logika in kritično mišljenje" }, "pages": [
+      ["concepts/formal-logic", "Formal logic: validity and soundness", "Formalna logika: veljavnost in resničnost"],
+      ["concepts/wason-selection-task", "The Wason selection task", "Wasonova naloga izbire", "wason"],
+      ["concepts/family-resemblance", "Categories and family resemblance", "Kategorije in družinska podobnost"],
+      ["biases/informal-fallacies", "Informal fallacies", "Neformalne zmote"],
+      ["biases/belief-bias", "Belief bias", "Pristranskost prepričanja"]
+    ]},
+    "04-probability-and-randomness": { "n": 4, "title": { "en": "Probability and Randomness", "sl": "Verjetnost in naključnost" }, "pages": [
+      ["concepts/probability-interpretations", "What probability means", "Kaj pomeni verjetnost"],
+      ["concepts/conditional-probability", "Conditional probability", "Pogojna verjetnost", "montyhall"],
+      ["concepts/randomness", "Randomness and clustering", "Naključnost in gručenje"],
+      ["biases/availability-heuristic", "Availability heuristic", "Hevristika razpoložljivosti"],
+      ["biases/conjunction-fallacy", "Conjunction fallacy (Linda)", "Zmota konjunkcije (Linda)"],
+      ["biases/gamblers-fallacy", "Gambler's fallacy", "Hazarderjeva zmota"],
+      ["biases/texas-sharpshooter", "Texas sharpshooter fallacy", "Zmota teksaškega ostrostrelca"]
+    ]},
+    "05-beliefs-and-evidence": { "n": 5, "title": { "en": "Beliefs and Evidence (Bayesian Reasoning)", "sl": "Prepričanja in dokazi (bayesovsko sklepanje)" }, "pages": [
+      ["concepts/bayes-rule", "Bayes' rule", "Bayesovo pravilo", "bayes"],
+      ["concepts/natural-frequencies", "Natural frequencies", "Naravne frekvence", "bayes"],
+      ["concepts/forbidden-base-rates", "Forbidden base rates", "Prepovedane osnovne verjetnosti"],
+      ["biases/base-rate-neglect", "Base-rate neglect", "Zanemarjanje osnovne verjetnosti", "bayes"]
+    ]},
+    "06-risk-and-reward": { "n": 6, "title": { "en": "Risk and Reward (Rational Choice and Expected Utility)", "sl": "Tveganje in nagrada (razumna izbira in pričakovana korist)" }, "pages": [
+      ["concepts/expected-utility", "Expected utility", "Pričakovana korist", "risk"],
+      ["concepts/diminishing-marginal-utility", "Diminishing marginal utility", "Padajoča mejna korist"],
+      ["concepts/prospect-theory", "Prospect theory", "Teorija obetov", "risk"],
+      ["biases/framing-effect", "Framing effect", "Učinek uokvirjanja", "risk"],
+      ["biases/sunk-cost-fallacy", "Sunk-cost fallacy", "Zmota utopljenih stroškov"]
+    ]},
+    "07-hits-and-false-alarms": { "n": 7, "title": { "en": "Hits and False Alarms (Signal Detection and Statistical Decision Theory)", "sl": "Zadetki in lažni alarmi (zaznavanje signala in statistično odločanje)" }, "pages": [
+      ["concepts/signal-detection", "Signal detection theory", "Teorija zaznavanja signala", "signal"],
+      ["concepts/statistical-significance", "Statistical significance", "Statistična značilnost"]
+    ]},
+    "08-self-and-others": { "n": 8, "title": { "en": "Self and Others (Game Theory)", "sl": "Jaz in drugi (teorija iger)" }, "pages": [
+      ["concepts/game-theory", "Game theory and the Nash equilibrium", "Teorija iger in Nashevo ravnovesje"],
+      ["concepts/prisoners-dilemma", "The prisoner's dilemma", "Zapornikova dilema", "dilemma"],
+      ["concepts/chicken-and-coordination", "Chicken, coordination and volunteer's dilemmas", "Kokoš, koordinacija in prostovoljčeva dilema"],
+      ["concepts/public-goods", "Public goods and the tragedy of the commons", "Javne dobrine in tragedija skupnega"]
+    ]},
+    "09-correlation-and-causation": { "n": 9, "title": { "en": "Correlation and Causation", "sl": "Korelacija in vzročnost" }, "pages": [
+      ["concepts/correlation", "Correlation", "Korelacija"],
+      ["concepts/regression-to-the-mean", "Regression to the mean", "Regresija k povprečju", "regression"],
+      ["concepts/causation", "Causation and counterfactuals", "Vzročnost in protidejstva"],
+      ["concepts/confounding", "Confounding and reverse causation", "Motilne spremenljivke in obratna vzročnost", "confounder"],
+      ["concepts/experiments", "Randomized and natural experiments", "Randomizirani in naravni poskusi", "confounder"],
+      ["biases/regression-fallacy", "Regression fallacy", "Zmota regresije", "regression"]
+    ]},
+    "10-whats-wrong-with-people": { "n": 10, "title": { "en": "What's Wrong with People?", "sl": "Kaj je narobe z ljudmi?" }, "pages": [
+      ["concepts/motivated-reasoning", "Motivated reasoning", "Motivirano sklepanje"],
+      ["biases/myside-bias", "Myside bias", "Pristranskost v prid svoji strani"],
+      ["concepts/reality-and-mythology", "Reality and mythology mindsets", "Miselnost resničnosti in miselnost mitologije"],
+      ["concepts/conspiracy-thinking", "Conspiracy thinking", "Zarotniško mišljenje"],
+      ["concepts/rationality-commons", "The tragedy of the rationality commons", "Tragedija skupnega pri razumnosti"]
+    ]},
+    "11-why-rationality-matters": { "n": 11, "title": { "en": "Why Rationality Matters", "sl": "Zakaj je razumnost pomembna" }, "pages": [
+      ["concepts/rationality-and-progress", "Rationality and progress", "Razumnost in napredek"],
+      ["concepts/moral-progress", "Rationality and moral progress", "Razumnost in moralni napredek"]
+    ]}
+  },
+  "sims": [
+    ["bayes", "concepts/bayes-rule"],
+    ["montyhall", "concepts/conditional-probability"],
+    ["wason", "concepts/wason-selection-task"],
+    ["risk", "concepts/expected-utility"],
+    ["signal", "concepts/signal-detection"],
+    ["dilemma", "concepts/prisoners-dilemma"],
+    ["regression", "concepts/regression-to-the-mean"],
+    ["confounder", "concepts/confounding"]
+  ]
+}

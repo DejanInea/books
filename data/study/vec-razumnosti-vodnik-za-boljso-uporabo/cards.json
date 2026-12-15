@@ -1,0 +1,594 @@
+{
+ "en": [
+  {
+   "id": "chapters/00-preface#1",
+   "page": "chapters/00-preface",
+   "kind": "recall",
+   "q": "What is the paradox the preface opens with?",
+   "a": "The same species that has achieved great feats of reasoning (science, medicine) also widely believes fake news, conspiracies and the paranormal."
+  },
+  {
+   "id": "chapters/00-preface#2",
+   "page": "chapters/00-preface",
+   "kind": "recall",
+   "q": "What three questions does the subtitle promise to answer?",
+   "a": "What rationality is, why it seems scarce, and why it matters."
+  },
+  {
+   "id": "chapters/00-preface#3",
+   "page": "chapters/00-preface",
+   "kind": "recall",
+   "q": "How is Pinker's position different from the popular \"we are all irrational\" message?",
+   "a": "He argues that people have the capacity for reason and use it well in familiar contexts; the failures come from abstract formats and from motivated, identity-driven reasoning, and the cure is learnable tools plus good institutions."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#1",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "Why does Pinker open with San hunters?",
+   "a": "To show that careful, scientific-style reasoning (hypotheses, evidence, updating) is part of the human repertoire in natural contexts, not a product of modern education."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#2",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "What is the correct answer to the bat-and-ball problem, and why do most people miss it?",
+   "a": "5 cents (bat $1.05 + ball $0.05 = $1.10). The intuitive answer, 10 cents, pops up fast and feels right; few people check it."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#3",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "What does \"ecological rationality\" explain?",
+   "a": "Why the same people reason well about concrete, familiar problems and badly about abstract ones: their intuitions are adapted to particular formats and environments."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#4",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "What is the point of the analogy with visual illusions?",
+   "a": "Cognitive illusions persist even when you know better, but knowing the rule lets you check and override the impression, as with a ruler on the Müller-Lyer lines."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#1",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "How does Pinker define rationality?",
+   "a": "The ability to use knowledge to attain goals."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#2",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "Why is it self-defeating to argue that reason is unreliable?",
+   "a": "Because the argument itself uses reasons and asks the listener to be persuaded by them; it presupposes what it denies."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#3",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "When is discounting the future irrational?",
+   "a": "When it is myopic (hyperbolic): steep for near delays and shallow for far ones, so that preferences reverse as the time of choice approaches."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#4",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "Give an example of rational incapacity.",
+   "a": "In a game of chicken, visibly throwing your steering wheel out of the window so the other driver knows you cannot swerve."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#5",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "What does Hume's \"reason is the slave of the passions\" mean in Pinker's framework?",
+   "a": "Goals come from desires; reason is the means of achieving them, and can't by itself supply the ultimate goals."
+  },
+  {
+   "id": "concepts/bayes-rule#1",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "Name the four terms of Bayes' rule.",
+   "a": "Prior P(H), likelihood P(D|H), marginal probability of the data P(D), and posterior P(H|D)."
+  },
+  {
+   "id": "concepts/bayes-rule#2",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "With 1 % prevalence, 90 % sensitivity and 9 % false positives, what is the chance of disease after a positive test?",
+   "a": "About 9 %: of 1,000 people, 9 true positives against about 89 false positives."
+  },
+  {
+   "id": "concepts/bayes-rule#3",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "State Bayes' rule in odds form.",
+   "a": "Posterior odds = prior odds × likelihood ratio, where the likelihood ratio is P(D|H) / P(D|not H)."
+  },
+  {
+   "id": "concepts/bayes-rule#4",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "Why do extraordinary claims require extraordinary evidence, in Bayesian terms?",
+   "a": "Their prior is tiny, so only evidence with a very large likelihood ratio (very unlikely if the claim is false) can raise the posterior meaningfully."
+  },
+  {
+   "id": "concepts/bayes-rule#5",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "What is the prosecutor's fallacy?",
+   "a": "Confusing the probability of the evidence given innocence with the probability of innocence given the evidence."
+  },
+  {
+   "id": "concepts/cognitive-reflection#1",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "Why is \"10 cents\" wrong in the bat-and-ball problem?",
+   "a": "If the ball is 10 cents, the bat ($1 more) is $1.10, and together they cost $1.20. The ball is 5 cents, the bat $1.05."
+  },
+  {
+   "id": "concepts/cognitive-reflection#2",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "What does the CRT measure besides arithmetic?",
+   "a": "The disposition to pause and check an intuitive answer rather than accept it."
+  },
+  {
+   "id": "concepts/cognitive-reflection#3",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "The lake is fully covered on day 48. When was it a quarter covered?",
+   "a": "Day 46: the patch doubles every day, so it halves going back each day."
+  },
+  {
+   "id": "concepts/cognitive-reflection#4",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "What does a high CRT score predict?",
+   "a": "Fewer errors on several bias tasks, less belief in paranormal and conspiracy claims, better discernment of true and false news."
+  },
+  {
+   "id": "concepts/dual-process#1",
+   "page": "concepts/dual-process",
+   "kind": "recall",
+   "q": "Name three properties of System 1 and three of System 2.",
+   "a": "System 1: fast, automatic, effortless (intuitive). System 2: slow, deliberate, effortful (rule-based, uses working memory)."
+  },
+  {
+   "id": "concepts/dual-process#2",
+   "page": "concepts/dual-process",
+   "kind": "recall",
+   "q": "Why is \"System 1 = irrational\" wrong?",
+   "a": "Expert intuition is System 1 and can be very accurate; System 2 can also be used to rationalise bad conclusions."
+  },
+  {
+   "id": "concepts/dual-process#3",
+   "page": "concepts/dual-process",
+   "kind": "recall",
+   "q": "When can intuition be trusted, according to Kahneman and Klein?",
+   "a": "In environments that are regular enough to be learnable and that give quick, clear feedback."
+  },
+  {
+   "id": "concepts/ecological-rationality#1",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "What makes a heuristic ecologically rational?",
+   "a": "It fits the structure of the environment it's used in, so it produces good decisions there with little time and information."
+  },
+  {
+   "id": "concepts/ecological-rationality#2",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "Give an example of a famous error that shrinks when the format changes.",
+   "a": "The Wason selection task becomes easy when framed as catching rule-breakers (e.g. under-age drinkers); Bayesian problems become easy with natural frequencies."
+  },
+  {
+   "id": "concepts/ecological-rationality#3",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "What is Simon's \"scissors\" image?",
+   "a": "Rational behavior is shaped by two blades: the limits of the mind and the structure of the environment. You can't understand one without the other."
+  },
+  {
+   "id": "concepts/ecological-rationality#4",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "Why doesn't Pinker conclude that intuition is enough?",
+   "a": "Because modern life is full of problems (statistics, rare risks, large institutions) outside the environments intuition was tuned for; there only formal tools work."
+  },
+  {
+   "id": "concepts/rational-ignorance#1",
+   "page": "concepts/rational-ignorance",
+   "kind": "recall",
+   "q": "Give an example of rational ignorance.",
+   "a": "Not taking a test for an incurable genetic disease; avoiding spoilers; a voter not studying politics because one vote is unlikely to decide anything."
+  },
+  {
+   "id": "concepts/rational-ignorance#2",
+   "page": "concepts/rational-ignorance",
+   "kind": "recall",
+   "q": "Why does visibly removing your steering wheel help in the game of chicken?",
+   "a": "It makes your commitment credible: the other driver knows you cannot swerve, so the only way to avoid a crash is for them to swerve."
+  },
+  {
+   "id": "concepts/rational-ignorance#3",
+   "page": "concepts/rational-ignorance",
+   "kind": "recall",
+   "q": "What is a taboo trade-off and why can refusing it be rational?",
+   "a": "A trade-off between a sacred value (life, loyalty) and a secular one (money). Refusing to consider it signals commitment and makes you trustworthy to others."
+  },
+  {
+   "id": "concepts/rationality#1",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "What is Pinker's definition of rationality?",
+   "a": "The ability to use knowledge to attain goals."
+  },
+  {
+   "id": "concepts/rationality#2",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "What is the difference between epistemic and instrumental rationality?",
+   "a": "Epistemic: forming true, justified beliefs. Instrumental: choosing actions that best achieve your goals given your beliefs."
+  },
+  {
+   "id": "concepts/rationality#3",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "Why can't one coherently argue against reason?",
+   "a": "Because the argument itself gives reasons and asks to be judged by them."
+  },
+  {
+   "id": "concepts/rationality#4",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "Why is \"rational = unemotional\" a misunderstanding?",
+   "a": "Emotions and desires supply the goals that reason serves; rationality is about means, not about suppressing feeling."
+  },
+  {
+   "id": "concepts/reason-and-goals#1",
+   "page": "concepts/reason-and-goals",
+   "kind": "recall",
+   "q": "What does Hume mean by \"reason is the slave of the passions\"?",
+   "a": "Reason cannot set ultimate goals; it serves goals that come from desires and values."
+  },
+  {
+   "id": "concepts/reason-and-goals#2",
+   "page": "concepts/reason-and-goals",
+   "kind": "recall",
+   "q": "Name two ways reason can still criticise goals.",
+   "a": "It can reveal conflicts between goals, and show that a goal is only a means to a deeper goal that could be served better another way."
+  },
+  {
+   "id": "concepts/reason-and-goals#3",
+   "page": "concepts/reason-and-goals",
+   "kind": "recall",
+   "q": "How does this relate to Meadows' trap \"seeking the wrong goal\"?",
+   "a": "Both are about a means (indicator, money) being treated as an end; asking \"what is this for?\" exposes the substitution."
+  },
+  {
+   "id": "concepts/temporal-discounting#1",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "When is discounting the future rational, and when not?",
+   "a": "Rational when it reflects real uncertainty, mortality or opportunity cost and is consistent over time; irrational when it is myopic (hyperbolic) and makes preferences reverse as the choice gets closer."
+  },
+  {
+   "id": "concepts/temporal-discounting#2",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "Why does hyperbolic discounting produce preference reversals but exponential does not?",
+   "a": "Under exponential discounting the ratio of values of two rewards a fixed delay apart is the same at any distance; under hyperbolic the near delay is weighted far more heavily than the same delay in the future."
+  },
+  {
+   "id": "concepts/temporal-discounting#3",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "What is precommitment? Give an example.",
+   "a": "Restricting your future options in advance so your short-sighted self can't choose badly: Ulysses tied to the mast, automatic transfer to savings, not buying sweets."
+  },
+  {
+   "id": "concepts/temporal-discounting#4",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "What did later research find about the marshmallow test?",
+   "a": "Much weaker links to later outcomes once family background and early ability were controlled for."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/00-preface#1",
+   "page": "chapters/00-preface",
+   "kind": "recall",
+   "q": "S katerim paradoksom se začne predgovor?",
+   "a": "Ista vrsta, ki je dosegla velike podvige sklepanja (znanost, medicina), množično verjame lažnim novicam, zarotam in paranormalnemu."
+  },
+  {
+   "id": "chapters/00-preface#2",
+   "page": "chapters/00-preface",
+   "kind": "recall",
+   "q": "Na katera tri vprašanja obljublja odgovoriti podnaslov?",
+   "a": "Kaj je razumnost, zakaj se zdi redka in zakaj je pomembna."
+  },
+  {
+   "id": "chapters/00-preface#3",
+   "page": "chapters/00-preface",
+   "kind": "recall",
+   "q": "V čem se Pinkerjevo stališče razlikuje od priljubljenega sporočila »vsi smo nerazumni«?",
+   "a": "Trdi, da ljudje zmoremo razum in ga v znanih okoliščinah dobro uporabljamo; napake izvirajo iz abstraktnih oblik problemov in iz motiviranega sklepanja, ki ga poganja identiteta. Zdravilo so orodja, ki se jih lahko naučimo, in dobre ustanove."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#1",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "Zakaj Pinker začne z lovci Sani?",
+   "a": "Da pokaže, da je skrbno, znanstveno sklepanje (domneve, dokazi, posodabljanje) del človeškega repertoarja v naravnih okoliščinah, ne izdelek sodobnega izobraževanja."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#2",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "Kakšen je pravilen odgovor na problem palice in žogice in zakaj ga večina zgreši?",
+   "a": "5 centov (palica 1,05 $ + žogica 0,05 $ = 1,10 $). Intuitivni odgovor, 10 centov, se pojavi hitro in se zdi pravilen; le redki ga preverijo."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#3",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "Kaj pojasni »ekološka racionalnost«?",
+   "a": "Zakaj isti ljudje dobro sklepajo o konkretnih, znanih problemih in slabo o abstraktnih: njihove intuicije so prilagojene določenim oblikam in okoljem."
+  },
+  {
+   "id": "chapters/01-how-rational-an-animal#4",
+   "page": "chapters/01-how-rational-an-animal",
+   "kind": "recall",
+   "q": "Kaj pove primerjava z vidnimi iluzijami?",
+   "a": "Kognitivne iluzije ostanejo, tudi ko veš bolje, a poznavanje pravila omogoči, da vtis preveriš in povoziš, kot z ravnilom pri Müller-Lyerjevih črtah."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#1",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "Kako Pinker opredeli razumnost?",
+   "a": "Kot sposobnost, da znanje uporabimo za doseganje ciljev."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#2",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "Zakaj je trditev, da razum ni zanesljiv, sama sebi v nasprotju?",
+   "a": "Ker argument sam uporablja razloge in od poslušalca pričakuje, da ga prepričajo; predpostavlja to, kar zanika."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#3",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "Kdaj je diskontiranje prihodnosti nerazumno?",
+   "a": "Kadar je kratkovidno (hiperbolično): strmo za bližnje zamike in položno za oddaljene, tako da se želje obrnejo, ko se čas izbire približa."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#4",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "Navedi primer razumne nezmožnosti.",
+   "a": "V igri kokoš vidno vržeš volan skozi okno, da drugi voznik ve, da se ne moreš umakniti."
+  },
+  {
+   "id": "chapters/02-rationality-and-irrationality#5",
+   "page": "chapters/02-rationality-and-irrationality",
+   "kind": "recall",
+   "q": "Kaj v Pinkerjevem okviru pomeni Humovo »razum je suženj strasti«?",
+   "a": "Cilji izvirajo iz želja; razum je sredstvo za njihovo doseganje in sam ne more dati končnih ciljev."
+  },
+  {
+   "id": "concepts/bayes-rule#1",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "Naštej štiri člene Bayesovega pravila.",
+   "a": "Apriorna verjetnost P(H), verjetje P(D|H), robna verjetnost podatkov P(D) in posteriorna verjetnost P(H|D)."
+  },
+  {
+   "id": "concepts/bayes-rule#2",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "Pri 1-odstotni razširjenosti, 90-odstotni občutljivosti in 9 % lažno pozitivnih: kolikšna je verjetnost bolezni po pozitivnem testu?",
+   "a": "Približno 9 %: od 1.000 ljudi je 9 pravilno pozitivnih in približno 89 lažno pozitivnih."
+  },
+  {
+   "id": "concepts/bayes-rule#3",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "Zapiši Bayesovo pravilo v obliki razmerij možnosti.",
+   "a": "Posteriorno razmerje = apriorno razmerje × razmerje verjetij, pri čemer je razmerje verjetij P(D|H) / P(D|ne H)."
+  },
+  {
+   "id": "concepts/bayes-rule#4",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "Zakaj izjemne trditve v bayesovskem smislu zahtevajo izjemne dokaze?",
+   "a": "Njihova apriorna verjetnost je zelo majhna, zato jo lahko opazno dvigne le dokaz z zelo velikim razmerjem verjetij (zelo malo verjeten, če je trditev napačna)."
+  },
+  {
+   "id": "concepts/bayes-rule#5",
+   "page": "concepts/bayes-rule",
+   "kind": "recall",
+   "q": "Kaj je tožilčeva zmota?",
+   "a": "Zamenjava verjetnosti dokaza ob nedolžnosti z verjetnostjo nedolžnosti ob dokazu."
+  },
+  {
+   "id": "concepts/cognitive-reflection#1",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "Zakaj je »10 centov« napačen odgovor pri palici in žogici?",
+   "a": "Če žogica stane 10 centov, palica (1 $ več) stane 1,10 $, skupaj pa 1,20 $. Žogica stane 5 centov, palica 1,05 $."
+  },
+  {
+   "id": "concepts/cognitive-reflection#2",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "Kaj test kognitivne refleksije meri poleg računanja?",
+   "a": "Nagnjenost, da se ustaviš in preveriš intuitivni odgovor, namesto da ga sprejmeš."
+  },
+  {
+   "id": "concepts/cognitive-reflection#3",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "Jezero je v celoti prekrito 48. dan. Kdaj je bila prekrita četrtina?",
+   "a": "46. dan: zaplata se vsak dan podvoji, zato se za vsak dan nazaj prepolovi."
+  },
+  {
+   "id": "concepts/cognitive-reflection#4",
+   "page": "concepts/cognitive-reflection",
+   "kind": "recall",
+   "q": "Kaj napoveduje visok rezultat na testu?",
+   "a": "Manj napak pri več nalogah s pristranskostmi, manj verjetja v paranormalno in zarote, boljše razločevanje resničnih in lažnih novic."
+  },
+  {
+   "id": "concepts/dual-process#1",
+   "page": "concepts/dual-process",
+   "kind": "recall",
+   "q": "Naštej tri lastnosti sistema 1 in tri sistema 2.",
+   "a": "Sistem 1: hiter, samodejen, brez napora (intuitiven). Sistem 2: počasen, premišljen, naporen (po pravilih, rabi delovni spomin)."
+  },
+  {
+   "id": "concepts/dual-process#2",
+   "page": "concepts/dual-process",
+   "kind": "recall",
+   "q": "Zakaj je »sistem 1 = nerazumen« napačno?",
+   "a": "Strokovna intuicija je sistem 1 in je lahko zelo natančna; sistem 2 pa lahko služi tudi racionalizaciji slabih sklepov."
+  },
+  {
+   "id": "concepts/dual-process#3",
+   "page": "concepts/dual-process",
+   "kind": "recall",
+   "q": "Kdaj je po Kahnemanu in Kleinu intuiciji mogoče zaupati?",
+   "a": "V okoljih, ki so dovolj pravilna, da se jih je mogoče naučiti, in dajejo hitro, jasno povratno informacijo."
+  },
+  {
+   "id": "concepts/ecological-rationality#1",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "Kdaj je hevristika ekološko racionalna?",
+   "a": "Ko ustreza strukturi okolja, v katerem jo uporabimo, zato tam z malo časa in informacij da dobre odločitve."
+  },
+  {
+   "id": "concepts/ecological-rationality#2",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "Navedi primer znane napake, ki se zmanjša, ko spremenimo obliko.",
+   "a": "Wasonova naloga postane lahka, ko gre za lovljenje kršiteljev pravila (npr. mladoletnih pivcev); bayesovski problemi postanejo lahki z naravnimi frekvencami."
+  },
+  {
+   "id": "concepts/ecological-rationality#3",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "Kaj je Simonova podoba »škarij«?",
+   "a": "Razumno vedenje oblikujeta dve rezili: omejitve uma in struktura okolja. Enega ne moreš razumeti brez drugega."
+  },
+  {
+   "id": "concepts/ecological-rationality#4",
+   "page": "concepts/ecological-rationality",
+   "kind": "recall",
+   "q": "Zakaj Pinker ne sklene, da je intuicija dovolj?",
+   "a": "Ker je sodobno življenje polno problemov (statistika, redka tveganja, velike ustanove) zunaj okolij, za katera je intuicija uglašena; tam delujejo le formalna orodja."
+  },
+  {
+   "id": "concepts/rational-ignorance#1",
+   "page": "concepts/rational-ignorance",
+   "kind": "recall",
+   "q": "Navedi primer razumne nevednosti.",
+   "a": "Ne opraviti testa za neozdravljivo genetsko bolezen; izogibati se razkritjem zgodbe; volivec ne preučuje politike, ker en glas skoraj gotovo ne odloči."
+  },
+  {
+   "id": "concepts/rational-ignorance#2",
+   "page": "concepts/rational-ignorance",
+   "kind": "recall",
+   "q": "Zakaj v igri kokoš pomaga, da vidno odstraniš volan?",
+   "a": "Zaveza postane verodostojna: drugi voznik ve, da se ne moreš umakniti, zato se trčenju lahko izogne le tako, da se umakne sam."
+  },
+  {
+   "id": "concepts/rational-ignorance#3",
+   "page": "concepts/rational-ignorance",
+   "kind": "recall",
+   "q": "Kaj je tabu kompromis in zakaj je zavrnitev lahko razumna?",
+   "a": "Kompromis med sveto vrednoto (življenje, zvestoba) in posvetno (denar). Zavrnitev tehtanja sporoča zavezo in te naredi vrednega zaupanja."
+  },
+  {
+   "id": "concepts/rationality#1",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "Kako Pinker opredeli razumnost?",
+   "a": "Kot sposobnost, da znanje uporabimo za doseganje ciljev."
+  },
+  {
+   "id": "concepts/rationality#2",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "Kakšna je razlika med epistemsko in instrumentalno razumnostjo?",
+   "a": "Epistemska: oblikovati resnična, upravičena prepričanja. Instrumentalna: izbrati dejanja, ki glede na prepričanja najbolje dosežejo cilje."
+  },
+  {
+   "id": "concepts/rationality#3",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "Zakaj proti razumu ni mogoče dosledno argumentirati?",
+   "a": "Ker argument sam navaja razloge in želi, da ga presojamo po njih."
+  },
+  {
+   "id": "concepts/rationality#4",
+   "page": "concepts/rationality",
+   "kind": "recall",
+   "q": "Zakaj je »razumen = brez čustev« nesporazum?",
+   "a": "Čustva in želje dajejo cilje, ki jim razum služi; razumnost zadeva sredstva, ne zatiranja čustev."
+  },
+  {
+   "id": "concepts/reason-and-goals#1",
+   "page": "concepts/reason-and-goals",
+   "kind": "recall",
+   "q": "Kaj Hume misli z »razum je suženj strasti«?",
+   "a": "Razum ne more postaviti končnih ciljev; služi ciljem, ki izvirajo iz želja in vrednot."
+  },
+  {
+   "id": "concepts/reason-and-goals#2",
+   "page": "concepts/reason-and-goals",
+   "kind": "recall",
+   "q": "Navedi dva načina, kako razum cilje vseeno lahko kritizira.",
+   "a": "Razkrije spore med cilji in pokaže, da je cilj le sredstvo za globlji cilj, ki bi mu lahko bolje služili drugače."
+  },
+  {
+   "id": "concepts/reason-and-goals#3",
+   "page": "concepts/reason-and-goals",
+   "kind": "recall",
+   "q": "Kako je to povezano s pastjo »zasledovanje napačnega cilja« pri Meadowsovi?",
+   "a": "Pri obeh gre za to, da sredstvo (kazalnik, denar) obravnavamo kot cilj; vprašanje »čemu služi?« razkrije zamenjavo."
+  },
+  {
+   "id": "concepts/temporal-discounting#1",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "Kdaj je diskontiranje prihodnosti razumno in kdaj ne?",
+   "a": "Razumno, ko odraža resnično negotovost, umrljivost ali oportunitetni strošek in je skozi čas dosledno; nerazumno, ko je kratkovidno (hiperbolično) in se želje obrnejo, ko se izbira približa."
+  },
+  {
+   "id": "concepts/temporal-discounting#2",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "Zakaj hiperbolično diskontiranje povzroči obrat želja, eksponentno pa ne?",
+   "a": "Pri eksponentnem je razmerje vrednosti dveh nagrad, oddaljenih za stalen zamik, enako pri vsaki oddaljenosti; pri hiperboličnem ima bližnji zamik veliko večjo težo kot isti zamik v prihodnosti."
+  },
+  {
+   "id": "concepts/temporal-discounting#3",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "Kaj je vnaprejšnja zaveza? Navedi primer.",
+   "a": "Vnaprejšnja omejitev prihodnjih možnosti, da kratkovidni jaz ne more izbrati slabo: Odisej, privezan na jambor, samodejni prenos na varčevalni račun, ne kupovati sladkarij."
+  },
+  {
+   "id": "concepts/temporal-discounting#4",
+   "page": "concepts/temporal-discounting",
+   "kind": "recall",
+   "q": "Kaj so poznejše raziskave ugotovile o testu s sladkorčki?",
+   "a": "Veliko šibkejšo povezavo s poznejšimi izidi, ko so upoštevali družinsko ozadje in zgodnje sposobnosti."
+  }
+ ]
+}
