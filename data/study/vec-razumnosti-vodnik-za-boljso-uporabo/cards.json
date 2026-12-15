@@ -99,6 +99,34 @@
    "a": "Asking in frequencies (out of 100 women like Linda…)."
   },
   {
+   "id": "biases/framing-effect#1",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "What is the framing effect?",
+   "a": "Different decisions for logically equivalent descriptions of the same choice (gain / loss)."
+  },
+  {
+   "id": "biases/framing-effect#2",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "What is the result of the Asian disease problem?",
+   "a": "In the gain frame most people (72 %) choose the sure programme; in the loss frame most (78 %) choose the risky one, although the programmes are identical."
+  },
+  {
+   "id": "biases/framing-effect#3",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "How does prospect theory explain framing?",
+   "a": "The frame shifts the reference point; we are risk-averse for gains and risk-seeking for losses."
+  },
+  {
+   "id": "biases/framing-effect#4",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "When can responding to a frame be rational?",
+   "a": "When the frame carries information about what the speaker knows or what the baseline was."
+  },
+  {
    "id": "biases/gamblers-fallacy#1",
    "page": "biases/gamblers-fallacy",
    "kind": "recall",
@@ -146,6 +174,41 @@
    "kind": "recall",
    "q": "What is the \"fallacy fallacy\"?",
    "a": "Concluding that a claim is false because an argument for it contained a fallacy."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#1",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "What is the sunk-cost fallacy?",
+   "a": "Continuing because of resources already irreversibly spent instead of future benefits and costs."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#2",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "Why shouldn't sunk costs affect a decision?",
+   "a": "Because they are the same under every option; no choice can recover them."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#3",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "What is escalation of commitment?",
+   "a": "The tendency to invest more in a decision you are personally responsible for when it is going badly."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#4",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "When can past investment be a rational reason to continue?",
+   "a": "When it carries information, builds a reputation for reliability, or continuing has value in itself, and you weigh these reasons explicitly."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#5",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "Which question helps against the fallacy?",
+   "a": "\"If I didn't have this project today, would I start it?\""
   },
   {
    "id": "biases/texas-sharpshooter#1",
@@ -365,6 +428,76 @@
    "a": "A statistically informative group base rate that people refuse to use, for reasons of fairness or morality."
   },
   {
+   "id": "chapters/06-risk-and-reward#1",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "What does the expected-utility theorem say?",
+   "a": "If choices obey the axioms (comparability, transitivity, independence …), they can be described as if the person maximises expected utility."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#2",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "What is a \"money pump\", and which principle does it violate?",
+   "a": "A person with intransitive preferences pays for circular swaps and loses money; it violates transitivity."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#3",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "Why can risk aversion be perfectly rational?",
+   "a": "Because the utility of money is concave: a loss hurts more than an equal gain pleases, so a sure amount is worth more than a gamble with the same expected value."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#4",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "What does the Allais paradox show?",
+   "a": "That we give certainty special weight, which violates the independence axiom."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#5",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "What is Pinker's overall verdict on violations of rational choice theory?",
+   "a": "Some are genuine errors (framing); others show the theory misses things people legitimately care about (regret, anxiety, the cost of deliberation)."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#1",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "Which two quantities does signal detection theory separate?",
+   "a": "Sensitivity (how well the evidence separates signal from noise) and criterion (how much evidence we require for \"yes\")."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#2",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "What happens when you lower the criterion at the same sensitivity?",
+   "a": "More hits and fewer misses, but also more false alarms."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#3",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "What does the optimal criterion depend on?",
+   "a": "The base rate of the signal and the ratio of the costs of a miss and a false alarm."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#4",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "What does Blackstone's principle say in signal-detection language?",
+   "a": "That a false alarm (convicting an innocent person) is 10 times costlier than a miss, so the criterion must be high."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#5",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "What is a p-value NOT?",
+   "a": "The probability that the null hypothesis is true (or that the result is due to chance)."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -463,6 +596,34 @@
    "a": "Two cot deaths in one family were treated as independent, producing a wildly small probability."
   },
   {
+   "id": "concepts/diminishing-marginal-utility#1",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "What is the St. Petersburg paradox, and how did Bernoulli resolve it?",
+   "a": "A game with infinite expected value that nobody would pay much for; Bernoulli proposed that the utility of money is logarithmic, so the expected utility is finite (about 4 ducats)."
+  },
+  {
+   "id": "concepts/diminishing-marginal-utility#2",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "Why does risk aversion follow from diminishing marginal utility?",
+   "a": "Because with concave utility, losing an amount lowers utility more than gaining it raises it."
+  },
+  {
+   "id": "concepts/diminishing-marginal-utility#3",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "What argument for redistribution follows from diminishing marginal utility?",
+   "a": "The same sum gives a poor person more utility than a rich person loses, so the transfer raises total utility."
+  },
+  {
+   "id": "concepts/diminishing-marginal-utility#4",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "What does Rabin's argument show?",
+   "a": "That rejecting small bets can't be explained by concave utility of wealth; loss aversion is needed."
+  },
+  {
    "id": "concepts/dual-process#1",
    "page": "concepts/dual-process",
    "kind": "recall",
@@ -510,6 +671,34 @@
    "kind": "recall",
    "q": "Why doesn't Pinker conclude that intuition is enough?",
    "a": "Because modern life is full of problems (statistics, rare risks, large institutions) outside the environments intuition was tuned for; there only formal tools work."
+  },
+  {
+   "id": "concepts/expected-utility#1",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "How does expected utility differ from expected value?",
+   "a": "Instead of amounts it averages the utilities of the amounts (how much each outcome means to you), weighted by probabilities."
+  },
+  {
+   "id": "concepts/expected-utility#2",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "Which axiom does the Allais paradox violate?",
+   "a": "Independence."
+  },
+  {
+   "id": "concepts/expected-utility#3",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "Why can insurance be rational even though its expected value is negative?",
+   "a": "Because utility is concave: a sure small loss (the premium) has higher expected utility than a small chance of a ruinous loss."
+  },
+  {
+   "id": "concepts/expected-utility#4",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "Does expected-utility theory tell you what to value?",
+   "a": "No; it only requires your choices to be consistent."
   },
   {
    "id": "concepts/family-resemblance#1",
@@ -631,6 +820,41 @@
    "a": "A frequency depends on which group you count the case in, and a single case belongs to many groups."
   },
   {
+   "id": "concepts/prospect-theory#1",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Name the four ingredients of prospect theory.",
+   "a": "Reference point (we value changes), loss aversion, diminishing sensitivity (concave for gains, convex for losses), probability weighting (overweighting small probabilities)."
+  },
+  {
+   "id": "concepts/prospect-theory#2",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "What is the fourfold pattern?",
+   "a": "At high probabilities we are risk-averse for gains and risk-seeking for losses; at low probabilities the reverse (lotteries and insurance)."
+  },
+  {
+   "id": "concepts/prospect-theory#3",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "What is a typical loss-aversion coefficient?",
+   "a": "About 2 (Tversky and Kahneman: 2.25)."
+  },
+  {
+   "id": "concepts/prospect-theory#4",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "What is the endowment effect?",
+   "a": "We ask more for something we own than we would pay for it, because giving it up is a loss."
+  },
+  {
+   "id": "concepts/prospect-theory#5",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Why do people reject a +150 / −100 coin flip despite its positive expected value?",
+   "a": "Loss aversion: losing 100 weighs more than gaining 150."
+  },
+  {
    "id": "concepts/randomness#1",
    "page": "concepts/randomness",
    "kind": "recall",
@@ -720,6 +944,76 @@
    "kind": "recall",
    "q": "How does this relate to Meadows' trap \"seeking the wrong goal\"?",
    "a": "Both are about a means (indicator, money) being treated as an end; asking \"what is this for?\" exposes the substitution."
+  },
+  {
+   "id": "concepts/signal-detection#1",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "What does d′ measure?",
+   "a": "How well the evidence separates signal from noise: the distance between the distributions in standard deviations."
+  },
+  {
+   "id": "concepts/signal-detection#2",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "How do you compute d′ from rates?",
+   "a": "d′ = z(hit rate) − z(false-alarm rate)."
+  },
+  {
+   "id": "concepts/signal-detection#3",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "Why does a rare signal push the optimal criterion up?",
+   "a": "Because there is far more noise, so a low criterion would produce a flood of false alarms."
+  },
+  {
+   "id": "concepts/signal-detection#4",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "What does the ROC curve show?",
+   "a": "The hit rate against the false-alarm rate for every criterion at a given sensitivity."
+  },
+  {
+   "id": "concepts/signal-detection#5",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "Why is percentage correct a poor measure of a detector?",
+   "a": "It depends on the base rate and the criterion; with rare signals \"always say no\" already scores high."
+  },
+  {
+   "id": "concepts/statistical-significance#1",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "What is a p-value?",
+   "a": "The probability of data as extreme as, or more extreme than, observed, assuming the null hypothesis is true."
+  },
+  {
+   "id": "concepts/statistical-significance#2",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "What are Type I and Type II errors in signal-detection language?",
+   "a": "Type I = false alarm (α); Type II = miss (β); power = hit rate."
+  },
+  {
+   "id": "concepts/statistical-significance#3",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "If only one in ten tested hypotheses is true and power is 80 %, what share of significant results is true?",
+   "a": "About 64 %."
+  },
+  {
+   "id": "concepts/statistical-significance#4",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "What is p-hacking?",
+   "a": "Trying many analyses and reporting only those that give p < 0.05."
+  },
+  {
+   "id": "concepts/statistical-significance#5",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "Why doesn't \"significant\" mean \"important\"?",
+   "a": "Because with a large sample even a tiny effect is significant; effect size is what matters."
   },
   {
    "id": "concepts/temporal-discounting#1",
@@ -878,6 +1172,34 @@
    "a": "Vprašanje v frekvencah (od 100 žensk, kot je Linda …)."
   },
   {
+   "id": "biases/framing-effect#1",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "Kaj je učinek uokvirjanja?",
+   "a": "Različne odločitve pri logično enakovrednih opisih iste izbire (dobiček / izguba)."
+  },
+  {
+   "id": "biases/framing-effect#2",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "Kakšen je rezultat azijske bolezni?",
+   "a": "V okviru dobička večina (72 %) izbere gotov program, v okviru izgube večina (78 %) izbere tveganega, čeprav sta programa enaka."
+  },
+  {
+   "id": "biases/framing-effect#3",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "Kako teorija obetov pojasni uokvirjanje?",
+   "a": "Okvir premakne referenčno točko; pri dobičkih smo nenaklonjeni tveganju, pri izgubah ga iščemo."
+  },
+  {
+   "id": "biases/framing-effect#4",
+   "page": "biases/framing-effect",
+   "kind": "recall",
+   "q": "Kdaj je odziv na okvir lahko razumen?",
+   "a": "Ko okvir nosi informacijo o tem, kaj govorec ve ali kaj je bilo izhodišče."
+  },
+  {
    "id": "biases/gamblers-fallacy#1",
    "page": "biases/gamblers-fallacy",
    "kind": "recall",
@@ -925,6 +1247,41 @@
    "kind": "recall",
    "q": "Kaj je »zmota zmote«?",
    "a": "Sklep, da je trditev napačna, ker je argument zanjo vseboval zmoto."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#1",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "Kaj je zmota utopljenih stroškov?",
+   "a": "Nadaljevanje zaradi že nepovratno vloženih sredstev namesto zaradi prihodnjih koristi in stroškov."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#2",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "Zakaj utopljeni stroški ne bi smeli vplivati na odločitev?",
+   "a": "Ker so enaki v vseh možnostih; nobena izbira jih ne more vrniti."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#3",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "Kaj je stopnjevanje zaveze?",
+   "a": "Težnja, da vložimo še več v odločitev, za katero smo osebno odgovorni, ko gre slabo."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#4",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "Kdaj je lahko pretekli vložek razumen razlog za nadaljevanje?",
+   "a": "Ko nosi informacijo, gradi ugled zanesljivosti ali ima nadaljevanje vrednost samo po sebi, in te razloge pretehtaš izrecno."
+  },
+  {
+   "id": "biases/sunk-cost-fallacy#5",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "recall",
+   "q": "Katero vprašanje pomaga proti zmoti?",
+   "a": "»Če danes ne bi imel tega projekta, ali bi vanj vstopil?«"
   },
   {
    "id": "biases/texas-sharpshooter#1",
@@ -1144,6 +1501,76 @@
    "a": "Statistično informativna osnovna verjetnost za skupino, ki je ljudje nočejo uporabiti zaradi pravičnosti ali morale."
   },
   {
+   "id": "chapters/06-risk-and-reward#1",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "Kaj pravi teorem o pričakovani koristi?",
+   "a": "Če izbire spoštujejo aksiome (primerljivost, tranzitivnost, neodvisnost …), jih lahko opišemo, kot da oseba maksimira pričakovano korist."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#2",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "Kaj je »denarna črpalka« in katero načelo krši?",
+   "a": "Oseba z netranzitivnimi preferencami plačuje za krožne menjave in izgublja denar; krši tranzitivnost."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#3",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "Zakaj je nenaklonjenost tveganju lahko popolnoma razumna?",
+   "a": "Ker je korist denarja konkavna: izguba boli bolj, kot razveseli enak dobiček, zato je gotov znesek vreden več od stave z enako pričakovano vrednostjo."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#4",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "Kaj pokaže Allaisov paradoks?",
+   "a": "Da gotovosti damo posebno težo, kar krši aksiom neodvisnosti."
+  },
+  {
+   "id": "chapters/06-risk-and-reward#5",
+   "page": "chapters/06-risk-and-reward",
+   "kind": "recall",
+   "q": "Kakšna je Pinkerjeva splošna sodba o kršitvah teorije razumne izbire?",
+   "a": "Nekatere so prave napake (uokvirjanje), druge kažejo, da teorija ne zajame vsega, kar je ljudem upravičeno pomembno (obžalovanje, tesnoba, cena razmišljanja)."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#1",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "Kateri dve količini loči teorija zaznavanja signala?",
+   "a": "Občutljivost (kako dobro dokazi ločijo signal od šuma) in kriterij (koliko dokazov zahtevamo za »da«)."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#2",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "Kaj se zgodi, ko pri isti občutljivosti znižaš kriterij?",
+   "a": "Več zadetkov in manj zgrešitev, a tudi več lažnih alarmov."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#3",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "Od česa je odvisen optimalni kriterij?",
+   "a": "Od osnovne verjetnosti signala in od razmerja cen zgrešitve in lažnega alarma."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#4",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "Kaj pove Blackstonovo načelo v jeziku zaznavanja signala?",
+   "a": "Da je lažni alarm (obsodba nedolžnega) 10-krat dražji od zgrešitve, zato mora biti kriterij visok."
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms#5",
+   "page": "chapters/07-hits-and-false-alarms",
+   "kind": "recall",
+   "q": "Kaj p-vrednost NI?",
+   "a": "Verjetnost, da je ničelna domneva resnična (ali da je rezultat naključje)."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -1242,6 +1669,34 @@
    "a": "Dve nenadni smrti dojenčkov v isti družini so obravnavali kot neodvisni, kar je dalo absurdno majhno verjetnost."
   },
   {
+   "id": "concepts/diminishing-marginal-utility#1",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "Kaj je peterburški paradoks in kako ga je razrešil Bernoulli?",
+   "a": "Igra z neskončno pričakovano vrednostjo, za katero nihče ne bi plačal veliko; Bernoulli je predlagal, da je korist denarja logaritemska, zato je pričakovana korist končna (približno 4 dukate)."
+  },
+  {
+   "id": "concepts/diminishing-marginal-utility#2",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "Zakaj iz padajoče mejne koristi sledi nenaklonjenost tveganju?",
+   "a": "Ker pri konkavni koristi izguba zneska zmanjša korist bolj, kot jo enak dobiček poveča."
+  },
+  {
+   "id": "concepts/diminishing-marginal-utility#3",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "Kakšen argument za prerazporejanje izhaja iz padajoče mejne koristi?",
+   "a": "Ista vsota prinese revnemu več koristi, kot je bogati izgubi, zato prenos poveča skupno korist."
+  },
+  {
+   "id": "concepts/diminishing-marginal-utility#4",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "recall",
+   "q": "Kaj pokaže Rabinov argument?",
+   "a": "Da zavračanja majhnih stav ne moremo razložiti s konkavno koristjo bogastva; potrebna je nenaklonjenost izgubi."
+  },
+  {
    "id": "concepts/dual-process#1",
    "page": "concepts/dual-process",
    "kind": "recall",
@@ -1289,6 +1744,34 @@
    "kind": "recall",
    "q": "Zakaj Pinker ne sklene, da je intuicija dovolj?",
    "a": "Ker je sodobno življenje polno problemov (statistika, redka tveganja, velike ustanove) zunaj okolij, za katera je intuicija uglašena; tam delujejo le formalna orodja."
+  },
+  {
+   "id": "concepts/expected-utility#1",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "Kako se pričakovana korist razlikuje od pričakovane vrednosti?",
+   "a": "Namesto zneskov povpreči koristi zneskov (koliko ti izid pomeni), utežene z verjetnostmi."
+  },
+  {
+   "id": "concepts/expected-utility#2",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "Kateri aksiom krši Allaisov paradoks?",
+   "a": "Neodvisnost."
+  },
+  {
+   "id": "concepts/expected-utility#3",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "Zakaj je zavarovanje lahko razumno, čeprav ima negativno pričakovano vrednost?",
+   "a": "Ker je korist konkavna: zagotovljena majhna izguba premije ima večjo pričakovano korist kot majhna možnost uničujoče izgube."
+  },
+  {
+   "id": "concepts/expected-utility#4",
+   "page": "concepts/expected-utility",
+   "kind": "recall",
+   "q": "Ali teorija pričakovane koristi pove, kaj naj ceniš?",
+   "a": "Ne; zahteva le skladnost izbir."
   },
   {
    "id": "concepts/family-resemblance#1",
@@ -1410,6 +1893,41 @@
    "a": "Frekvenca je odvisna od skupine, v kateri primer štejemo, posamezen primer pa spada v mnogo skupin."
   },
   {
+   "id": "concepts/prospect-theory#1",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Naštej štiri sestavine teorije obetov.",
+   "a": "Referenčna točka (vrednotimo spremembe), nenaklonjenost izgubi, padajoča občutljivost (konkavno za dobičke, konveksno za izgube), uteževanje verjetnosti (precenjevanje majhnih)."
+  },
+  {
+   "id": "concepts/prospect-theory#2",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Kaj je štirikratni vzorec?",
+   "a": "Pri veliki verjetnosti smo nenaklonjeni tveganju za dobičke in naklonjeni za izgube; pri majhni verjetnosti obratno (srečke in zavarovanje)."
+  },
+  {
+   "id": "concepts/prospect-theory#3",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Kolikšen je tipični koeficient nenaklonjenosti izgubi?",
+   "a": "Približno 2 (Tversky in Kahneman: 2,25)."
+  },
+  {
+   "id": "concepts/prospect-theory#4",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Kaj je učinek obdarovanja?",
+   "a": "Za stvar, ki jo imamo, zahtevamo več, kot bi zanjo plačali, ker je oddaja izguba."
+  },
+  {
+   "id": "concepts/prospect-theory#5",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Zakaj ljudje zavrnejo met kovanca +150 / −100, čeprav ima pozitivno pričakovano vrednost?",
+   "a": "Zaradi nenaklonjenosti izgubi: izguba 100 tehta več kot dobiček 150."
+  },
+  {
    "id": "concepts/randomness#1",
    "page": "concepts/randomness",
    "kind": "recall",
@@ -1499,6 +2017,76 @@
    "kind": "recall",
    "q": "Kako je to povezano s pastjo »zasledovanje napačnega cilja« pri Meadowsovi?",
    "a": "Pri obeh gre za to, da sredstvo (kazalnik, denar) obravnavamo kot cilj; vprašanje »čemu služi?« razkrije zamenjavo."
+  },
+  {
+   "id": "concepts/signal-detection#1",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "Kaj meri d′?",
+   "a": "Kako dobro dokazi ločijo signal od šuma: razdalja med porazdelitvama v standardnih odklonih."
+  },
+  {
+   "id": "concepts/signal-detection#2",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "Kako izračunaš d′ iz deležev?",
+   "a": "d′ = z(delež zadetkov) − z(delež lažnih alarmov)."
+  },
+  {
+   "id": "concepts/signal-detection#3",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "Zakaj redek signal potisne optimalni kriterij navzgor?",
+   "a": "Ker je šuma veliko več, bi nizek kriterij ustvaril ogromno lažnih alarmov."
+  },
+  {
+   "id": "concepts/signal-detection#4",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "Kaj prikazuje krivulja ROC?",
+   "a": "Delež zadetkov proti deležu lažnih alarmov za vse kriterije pri dani občutljivosti."
+  },
+  {
+   "id": "concepts/signal-detection#5",
+   "page": "concepts/signal-detection",
+   "kind": "recall",
+   "q": "Zakaj odstotek pravilnih odgovorov ni dobro merilo detektorja?",
+   "a": "Ker je odvisen od osnovne verjetnosti in kriterija; pri redkih signalih ga visoko dvigne že »vedno reci ne«."
+  },
+  {
+   "id": "concepts/statistical-significance#1",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "Kaj je p-vrednost?",
+   "a": "Verjetnost tako skrajnih ali še bolj skrajnih podatkov ob predpostavki, da je ničelna domneva resnična."
+  },
+  {
+   "id": "concepts/statistical-significance#2",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "Kaj sta napaki I. in II. vrste v jeziku zaznavanja signala?",
+   "a": "I. vrsta = lažni alarm (α); II. vrsta = zgrešitev (β); moč = delež zadetkov."
+  },
+  {
+   "id": "concepts/statistical-significance#3",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "Če je resnična le desetina preizkušenih domnev in je moč 80 %, kolikšen delež značilnih izidov je resničen?",
+   "a": "Približno 64 %."
+  },
+  {
+   "id": "concepts/statistical-significance#4",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "Kaj je p-hekanje?",
+   "a": "Preizkušanje mnogih analiz in poročanje le o tistih, ki dajo p < 0,05."
+  },
+  {
+   "id": "concepts/statistical-significance#5",
+   "page": "concepts/statistical-significance",
+   "kind": "recall",
+   "q": "Zakaj »značilno« ne pomeni »pomembno«?",
+   "a": "Ker je pri velikem vzorcu značilen tudi zanemarljivo majhen učinek; šteje velikost učinka."
   },
   {
    "id": "concepts/temporal-discounting#1",

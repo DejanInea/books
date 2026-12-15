@@ -166,3 +166,30 @@ ul.checks li.done label { color: var(--muted); text-decoration: line-through; }
 .w-card.sel { outline: 3px solid var(--accent); }
 .w-card.need { background: #dcefe0; } .w-card.skip { opacity: .55; }
 @media (prefers-color-scheme: dark) { .w-card.need { background: #22382a; } }
+
+/* tools.js: risk (expected utility vs prospect theory), signal detection */
+.risk-desc { margin: .2rem 0 .6rem; }
+.chk-l { display: flex !important; gap: .4rem; align-items: center; }
+.chk-l input { width: auto !important; }
+table.risk-tab { width: 100%; border-collapse: collapse; font-size: .88rem; }
+table.risk-tab th, table.risk-tab td { padding: .35rem .45rem; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; }
+table.risk-tab th:first-child { text-align: left; font-weight: 600; }
+table.risk-tab td.win { background: var(--accent-2); font-weight: 700; }
+.risk-plots, .sdt-row { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin-top: .5rem; }
+.risk-plots figure, .sdt-row figure { margin: 0; text-align: center; font-size: .78rem; color: var(--muted); }
+.risk-plots svg[data-vf] { width: 260px; } .risk-plots svg[data-wf] { width: 180px; }
+.sdt-row p { flex: 1 1 260px; margin: 0; line-height: 1.5; } .sdt-row svg { width: 140px; }
+svg.sdt[data-dist] { width: 100%; max-width: 560px; }
+.toolw svg .ax { stroke: var(--muted); stroke-width: .8; }
+.toolw svg .frame { fill: none; stroke: var(--line); }
+.toolw svg .curve { fill: none; stroke: #c0632d; stroke-width: 2; }
+.toolw svg .curve.c2 { stroke: #2f6f8f; }
+.toolw svg .mark { stroke: var(--muted); stroke-dasharray: 2 2; }
+.toolw svg text { fill: var(--ink); }
+.toolw svg .noise { fill: none; stroke: #2f6f8f; stroke-width: 2; }
+.toolw svg .sig { fill: none; stroke: #c0632d; stroke-width: 2; }
+.toolw svg path.fa { fill: #2f6f8f; opacity: .28; stroke: none; }
+.toolw svg path.hit { fill: #c0632d; opacity: .3; stroke: none; }
+.toolw svg .crit { stroke: var(--ink); stroke-width: 2; }
+.toolw svg .copt { stroke: #3c8a4f; stroke-width: 1.5; stroke-dasharray: 4 3; }
+.toolw svg .pt { fill: #c0632d; }

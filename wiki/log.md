@@ -164,3 +164,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Orodji: problem Montyja Halla (3 ali 10 vrat, igra na roko + simulacija 1.000 iger; zamenjava ≈ 67 % / ≈ 90 %) in Wasonova naloga (abstraktna in »starost za pitje«). Kviz razširjen na 20 vprašanj; 111 kartic.
 - Popravek med pisanjem: verjetnosti nizov pri metu kovanca preverjene s simulacijo (niz ≥ 5 v 50 metih ≈ 82 %, ne 97 %).
 - Odprto (⚠️): Pinkerjev seznam neformalnih zmot, vroča roka (Miller in Sanjurjo), ali je Monty Hall v 4. pogl., številke iz poskusov z naravnimi frekvencami, primeri in sklep pri prepovedanih osnovnih verjetnostih.
+
+## [2026-12-15] enrich | Več razumnosti: faza 3, pogl. 6–7, orodji za tveganje in zaznavanje signala
+- Nove strani (obe jezikovni različici): pogl. 6 (tveganje in nagrada), 7 (zadetki in lažni alarmi); pojmi pričakovana korist, padajoča mejna korist, teorija obetov, teorija zaznavanja signala, statistična značilnost; napaki mišljenja učinek uokvirjanja, zmota utopljenih stroškov.
+- Orodji: »Ena izbira, tri teorije tveganja« (pričakovana vrednost, pričakovana korist, teorija obetov; primeri azijska bolezen v obeh okvirih, srečka, zavarovanje, met kovanca; graf funkcije vrednosti in uteževanja verjetnosti) in »Zaznavanje signala« (porazdelitvi šuma in signala, kriterij, optimalni kriterij iz osnovne verjetnosti in cen napak, krivulja ROC; primeri presejanje, porota po Blackstonu, dimni alarm, letališče).
+- Vse številke v besedilu preverjene z računskimi funkcijami orodij (npr. teorija obetov: srečka 81 €, zavarovanje −44 €, met kovanca −15 €; letališče: 9 zadetkov in 6.680 lažnih alarmov na 100.000). Kviz: 31 vprašanj; 153 kartic.
+- Odprto (⚠️): Pinkerjeva imena aksiomov, kje obravnava svete vrednote in utopljene stroške, pravni primeri v 7. pogl. (univerzitetni postopki), ali je statistična značilnost v 7. ali 9. pogl.

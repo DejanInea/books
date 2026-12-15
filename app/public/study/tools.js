@@ -187,8 +187,239 @@ function mountWason(el, lang) {
   draw();
 }
 
+// ---------- Risk: one choice, three models (expected value, expected utility, prospect theory) ----------
+// Option A is a sure outcome; option B gives x with probability p, otherwise y. Outcomes are changes from the
+// reference point; expected utility works on final states (base + outcome), so it ignores how a choice is framed.
+export const PT = { beta: 0.88, lambda: 2.25, gPlus: 0.61, gMinus: 0.69 };
+const ptV = (x, k) => (x >= 0 ? Math.pow(x, k.beta) : -k.lambda * Math.pow(-x, k.beta));
+const ptInv = (v, k) => (v >= 0 ? Math.pow(v, 1 / k.beta) : -Math.pow(-v / k.lambda, 1 / k.beta));
+export const ptW = (p, g) => (p <= 0 ? 0 : p >= 1 ? 1 : Math.pow(p, g) / Math.pow(Math.pow(p, g) + Math.pow(1 - p, g), 1 / g));
+export function riskCalc(s, k = PT, alpha = 0.5, weighting = true) {
+  const u = (st) => Math.pow(Math.max(st, 0), alpha), uInv = (v) => Math.pow(v, 1 / alpha);
+  const w = (p, x) => (weighting ? ptW(p, x >= 0 ? k.gPlus : k.gMinus) : p);
+  const ev = { A: s.A, B: s.p * s.x + (1 - s.p) * s.y };
+  const eu = { A: s.A, B: uInv(s.p * u(s.base + s.x) + (1 - s.p) * u(s.base + s.y)) - s.base }; // certainty equivalents
+  // prospect theory: gains and losses are weighted separately (cumulative weighting; for one-sided gambles this is just w(p))
+  let V;
+  if (s.x >= 0 && s.y >= 0) V = s.x >= s.y ? w(s.p, 1) * ptV(s.x, k) + (1 - w(s.p, 1)) * ptV(s.y, k) : w(1 - s.p, 1) * ptV(s.y, k) + (1 - w(1 - s.p, 1)) * ptV(s.x, k);
+  else if (s.x <= 0 && s.y <= 0) V = s.x <= s.y ? w(s.p, -1) * ptV(s.x, k) + (1 - w(s.p, -1)) * ptV(s.y, k) : w(1 - s.p, -1) * ptV(s.y, k) + (1 - w(1 - s.p, -1)) * ptV(s.x, k);
+  else { const [pg, g, l] = s.x > 0 ? [s.p, s.x, s.y] : [1 - s.p, s.y, s.x]; V = w(pg, 1) * ptV(g, k) + w(1 - pg, -1) * ptV(l, k); }
+  const pt = { A: s.A, B: ptInv(V, k) };
+  const pick = (m) => (Math.abs(m.A - m.B) < 1e-6 * (1 + Math.abs(m.A)) ? "=" : m.A > m.B ? "A" : "B");
+  return { ev, eu, pt, choice: { ev: pick(ev), eu: pick(eu), pt: pick(pt) } };
+}
+export const RISK_PRESETS = {
+  asianGain: { base: 0, A: 200, p: 1 / 3, x: 600, y: 0, unit: "lives", people: "A" },
+  asianLoss: { base: 600, A: -400, p: 1 / 3, x: 0, y: -600, unit: "lives", people: "B" },
+  lottery: { base: 20000, A: 10, p: 0.001, x: 10000, y: 0, unit: "eur", people: "B" },
+  insurance: { base: 20000, A: -10, p: 0.001, x: -10000, y: 0, unit: "eur", people: "A" },
+  mixed: { base: 20000, A: 0, p: 0.5, x: 150, y: -100, unit: "eur", people: "A" },
+};
+const RISK_T = {
+  en: {
+    title: "One choice, three theories of risk", choice: "Choice",
+    presets: { asianGain: "Disease: lives saved", asianLoss: "Disease: lives lost", lottery: "Lottery ticket", insurance: "Insurance", mixed: "Coin flip: +150 / −100" },
+    desc: {
+      asianGain: "An outbreak is expected to kill 600 people. Programme A saves 200. Programme B saves all 600 with probability 1/3, and nobody with probability 2/3.",
+      asianLoss: "The same outbreak. Under programme A, 400 people die. Under programme B, nobody dies with probability 1/3, and all 600 die with probability 2/3.",
+      lottery: "A: get €10 for sure. B: a 0.1 % chance of €10,000, otherwise nothing (a lottery ticket with the same expected value).",
+      insurance: "A: pay €10 for sure (an insurance premium). B: a 0.1 % chance of losing €10,000, otherwise nothing.",
+      mixed: "A: do nothing. B: a fair coin flip: win €150 on heads, lose €100 on tails.",
+    },
+    unit: { lives: " lives", eur: " €" }, A: "A (sure)", B: "B (gamble)",
+    models: { ev: "Expected value", eu: "Expected utility", pt: "Prospect theory" },
+    modelNote: { ev: "average outcome", eu: "certainty equivalent, concave utility of the final state", pt: "certainty equivalent, value of gains and losses with weighted probabilities" },
+    people: "Most people choose", indiff: "indifferent",
+    alpha: "Risk aversion in expected utility (utility = state^α)", lambda: "Loss aversion λ", beta: "Curvature of the value function", weight: "Weight probabilities (overweight rare events)",
+    vfun: "Prospect theory value function", wfun: "Probability weighting w(p)", gains: "gains", losses: "losses",
+    tryThis: ["Compare the two disease presets: the outcomes are identical, only the wording differs. Expected utility gives the same answer to both; prospect theory flips.", "In the coin flip, set λ to 1: without loss aversion, prospect theory accepts the bet.", "Turn off probability weighting: the lottery ticket and insurance lose their appeal.", "Lower α: expected utility becomes more risk-averse, but it never depends on the frame."],
+  },
+  sl: {
+    title: "Ena izbira, tri teorije tveganja", choice: "Izbira",
+    presets: { asianGain: "Bolezen: rešena življenja", asianLoss: "Bolezen: izgubljena življenja", lottery: "Loterijska srečka", insurance: "Zavarovanje", mixed: "Met kovanca: +150 / −100" },
+    desc: {
+      asianGain: "Izbruh bolezni naj bi ubil 600 ljudi. Program A reši 200 ljudi. Program B reši vseh 600 z verjetnostjo 1/3 in nikogar z verjetnostjo 2/3.",
+      asianLoss: "Isti izbruh. Pri programu A umre 400 ljudi. Pri programu B z verjetnostjo 1/3 ne umre nihče, z verjetnostjo 2/3 umre vseh 600.",
+      lottery: "A: zagotovo dobiš 10 €. B: 0,1-odstotna možnost za 10.000 €, sicer nič (srečka z enako pričakovano vrednostjo).",
+      insurance: "A: zagotovo plačaš 10 € (zavarovalna premija). B: 0,1-odstotna možnost, da izgubiš 10.000 €, sicer nič.",
+      mixed: "A: ne narediš ničesar. B: pošten met kovanca: pri grbu dobiš 150 €, pri cifri izgubiš 100 €.",
+    },
+    unit: { lives: " življenj", eur: " €" }, A: "A (zagotovo)", B: "B (stava)",
+    models: { ev: "Pričakovana vrednost", eu: "Pričakovana korist", pt: "Teorija obetov" },
+    modelNote: { ev: "povprečni izid", eu: "gotovinski ekvivalent, konkavna korist končnega stanja", pt: "gotovinski ekvivalent, vrednost dobičkov in izgub z uteženimi verjetnostmi" },
+    people: "Večina ljudi izbere", indiff: "vseeno",
+    alpha: "Nenaklonjenost tveganju pri pričakovani koristi (korist = stanje^α)", lambda: "Nenaklonjenost izgubi λ", beta: "Ukrivljenost funkcije vrednosti", weight: "Uteži verjetnosti (precenjevanje redkih dogodkov)",
+    vfun: "Funkcija vrednosti teorije obetov", wfun: "Uteževanje verjetnosti w(p)", gains: "dobički", losses: "izgube",
+    tryThis: ["Primerjaj oba primera z boleznijo: izidi so enaki, razlikuje se le ubeseditev. Pričakovana korist da obakrat isti odgovor, teorija obetov se obrne.", "Pri metu kovanca nastavi λ na 1: brez nenaklonjenosti izgubi teorija obetov stavo sprejme.", "Izklopi uteževanje verjetnosti: srečka in zavarovanje izgubita privlačnost.", "Znižaj α: pričakovana korist postane bolj nenaklonjena tveganju, a nikoli ni odvisna od okvira."],
+  },
+};
+const num = (x, lang, d = 0) => { // thousands grouped, decimal comma in Slovenian, true minus sign
+  const [i, f] = Math.abs(x).toFixed(d).split(".");
+  const g = i.replace(/\B(?=(\d{3})+(?!\d))/g, lang === "sl" ? "." : ",");
+  return (x < 0 && Math.abs(x) >= 0.5 * Math.pow(10, -d) ? "−" : "") + g + (f ? (lang === "sl" ? "," : ".") + f : "");
+};
+function mountRisk(el, lang) {
+  const tx = RISK_T[lang] || RISK_T.en;
+  let pre = "asianGain", alpha = 0.5, weighting = true;
+  const k = { ...PT };
+  el.classList.add("simw", "toolw");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns">${Object.keys(RISK_PRESETS).map((p) => `<button class="small" data-pre="${p}">${esc(tx.presets[p])}</button>`).join("")}</span></div>
+    <p class="risk-desc" data-desc></p>
+    <div class="sim-body">
+      <div class="sim-controls">
+        ${slider("alpha", tx.alpha, 0.1, 1, 0.05, alpha)}
+        ${slider("lambda", tx.lambda, 1, 4, 0.05, k.lambda)}
+        ${slider("beta", tx.beta, 0.3, 1, 0.01, k.beta)}
+        <label class="chk-l"><input type="checkbox" data-w checked> ${esc(tx.weight)}</label>
+      </div>
+      <div><table class="risk-tab"><thead><tr><th></th><th>${esc(tx.A)}</th><th>${esc(tx.B)}</th><th>${esc(tx.choice)}</th></tr></thead><tbody data-rows></tbody></table>
+        <p class="small"><b>${esc(tx.people)}:</b> <span data-people></span></p>
+        <div class="risk-plots"><figure><svg data-vf viewBox="0 0 220 160"></svg><figcaption>${esc(tx.vfun)}</figcaption></figure><figure><svg data-wf viewBox="0 0 160 160"></svg><figcaption>${esc(tx.wfun)}</figcaption></figure></div>
+      </div>
+    </div>
+    <div class="sim-try"><b>${lang === "sl" ? "Poskusi" : "Try this"}</b><ul>${tx.tryThis.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  const draw = () => {
+    const s = RISK_PRESETS[pre], r = riskCalc(s, k, alpha, weighting), u = tx.unit[s.unit];
+    el.querySelectorAll("[data-pre]").forEach((b) => b.classList.toggle("on", b.dataset.pre === pre));
+    el.querySelector("[data-desc]").textContent = tx.desc[pre];
+    el.querySelector("[data-rows]").innerHTML = ["ev", "eu", "pt"].map((m) => `<tr><th>${esc(tx.models[m])}<br><small class="muted">${esc(tx.modelNote[m])}</small></th>
+      <td class="${r.choice[m] === "A" ? "win" : ""}">${num(r[m].A, lang)}${u}</td><td class="${r.choice[m] === "B" ? "win" : ""}">${num(r[m].B, lang)}${u}</td>
+      <td><b>${r.choice[m] === "=" ? tx.indiff : r.choice[m]}</b></td></tr>`).join("");
+    el.querySelector("[data-people]").textContent = s.people === "A" ? tx.A : tx.B;
+    // value function
+    const R = Math.max(Math.abs(s.A), Math.abs(s.x), Math.abs(s.y)) * 1.15, vmax = Math.abs(ptV(-R, k));
+    const X = (x) => 110 + (x / R) * 100, Y = (v) => 80 - (v / vmax) * 70;
+    const path = Array.from({ length: 81 }, (_, i) => { const x = -R + (2 * R * i) / 80; return `${i ? "L" : "M"}${X(x).toFixed(1)},${Y(ptV(x, k)).toFixed(1)}`; }).join("");
+    const dot = (x, c, l) => `<circle cx="${X(x)}" cy="${Y(ptV(x, k))}" r="3.5" fill="${c}"/><text x="${X(x) + 4}" y="${Y(ptV(x, k)) - 4}" font-size="9" fill="${c}">${l}</text>`;
+    el.querySelector("[data-vf]").innerHTML = `<line x1="10" y1="80" x2="210" y2="80" class="ax"/><line x1="110" y1="8" x2="110" y2="152" class="ax"/>
+      <text x="205" y="92" font-size="8" text-anchor="end" class="muted">${tx.gains}</text><text x="14" y="74" font-size="8" class="muted">${tx.losses}</text>
+      <path d="${path}" class="curve"/>${dot(s.A, "#c0632d", "A")}${dot(s.x, "#2f6f8f", "B")}${s.y !== s.x ? dot(s.y, "#2f6f8f", "B") : ""}`;
+    // weighting function
+    const P = (p) => 10 + p * 140, Q = (w) => 150 - w * 140;
+    const wp = (g) => Array.from({ length: 101 }, (_, i) => `${i ? "L" : "M"}${P(i / 100).toFixed(1)},${Q(weighting ? ptW(i / 100, g) : i / 100).toFixed(1)}`).join("");
+    el.querySelector("[data-wf]").innerHTML = `<rect x="10" y="10" width="140" height="140" class="frame"/><line x1="10" y1="150" x2="150" y2="10" class="ax" stroke-dasharray="3 3"/>
+      <path d="${wp(k.gPlus)}" class="curve"/><path d="${wp(k.gMinus)}" class="curve c2"/>
+      <line x1="${P(s.p)}" y1="10" x2="${P(s.p)}" y2="150" class="mark"/><text x="14" y="22" font-size="8" class="muted">p = ${num(s.p, lang, 3)}</text>
+      <text x="146" y="128" font-size="8" text-anchor="end" style="fill:#c0632d">${tx.gains}</text><text x="146" y="140" font-size="8" text-anchor="end" style="fill:#2f6f8f">${tx.losses}</text>`;
+  };
+  el.querySelectorAll("[data-pre]").forEach((b) => (b.onclick = () => { pre = b.dataset.pre; draw(); }));
+  el.querySelectorAll("input[data-p]").forEach((i) => (i.oninput = () => {
+    const v = Number(i.value); el.querySelector(`[data-o="${i.dataset.p}"]`).textContent = v;
+    if (i.dataset.p === "alpha") alpha = v; else k[i.dataset.p] = v; draw();
+  }));
+  el.querySelector("[data-w]").onchange = (e) => { weighting = e.target.checked; draw(); };
+  draw();
+}
+
+// ---------- Signal detection: two overlapping distributions, one criterion ----------
+const erf = (x) => { // Abramowitz & Stegun 7.1.26
+  const t = 1 / (1 + 0.3275911 * Math.abs(x)), y = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x);
+  return x >= 0 ? y : -y;
+};
+export const Phi = (z) => 0.5 * (1 + erf(z / Math.SQRT2));
+const phi = (z) => Math.exp(-z * z / 2) / Math.sqrt(2 * Math.PI);
+// noise ~ N(0,1), signal ~ N(d,1); say "yes" when evidence > c
+export function sdtCalc({ d, c, base, missCost, faCost }) {
+  const hit = 1 - Phi(c - d), fa = 1 - Phi(c);
+  const N = Math.max(1000, Math.pow(10, Math.ceil(Math.log10(10 / base)))), S = Math.round(N * base), Nn = N - S; // enough cases to see ~10 signals
+  const counts = { hit: Math.round(S * hit), miss: S - Math.round(S * hit), fa: Math.round(Nn * fa), cr: Nn - Math.round(Nn * fa) };
+  const ppv = base * hit + (1 - base) * fa ? (base * hit) / (base * hit + (1 - base) * fa) : 0;
+  // optimal criterion: say "yes" when the likelihood ratio exceeds beta = (P(noise)·cost of FA) / (P(signal)·cost of miss)
+  const beta = ((1 - base) * faCost) / (base * missCost), cOpt = d > 0 ? Math.log(beta) / d + d / 2 : c;
+  const cost = (cc) => 1000 * ((1 - base) * (1 - Phi(cc)) * faCost + base * Phi(cc - d) * missCost);
+  return { N, hit, fa, counts, ppv, beta, cOpt, cost: cost(c), costOpt: cost(cOpt) };
+}
+export const SDT_PRESETS = {
+  screening: { d: 2, c: 1, base: 0.01, missCost: 20, faCost: 1 },
+  jury: { d: 1.5, c: 0.75, base: 0.5, missCost: 1, faCost: 10 },
+  smoke: { d: 2.5, c: 1.5, base: 0.01, missCost: 1000, faCost: 1 },
+  security: { d: 3, c: 1.5, base: 0.0001, missCost: 1000, faCost: 1 },
+};
+const SDT_T = {
+  en: {
+    title: "Signal detection: hits and false alarms", presets: { screening: "Cancer screening", jury: "Jury (Blackstone)", smoke: "Smoke alarm", security: "Airport security" },
+    d: "Sensitivity d′ (how well evidence separates the two)", c: "Criterion (how much evidence before you say yes)", base: "Base rate of the signal", miss: "Cost of a miss", fa: "Cost of a false alarm",
+    noise: "noise", signal: "signal", hit: "hits", miss2: "misses", fa2: "false alarms", cr: "correct rejections",
+    rates: (r) => `Hit rate <b>${r.h}</b>, false-alarm rate <b>${r.f}</b>. Of every <b>${r.N}</b> cases: hits <b>${r.hit}</b>, misses <b>${r.miss}</b>, false alarms <b>${r.fa}</b>, correct rejections <b>${r.cr}</b>. When the answer is "yes", it is right <b>${r.ppv}</b> of the time.`,
+    opt: "Set the optimal criterion", optLbl: "optimum", cost: "Expected cost per 1,000 cases", now: "now", best: "at the optimum", roc: "ROC curve",
+    tryThis: ["Move the criterion: hits and false alarms always rise and fall together. Only a larger d′ (better evidence) improves both.", "Jury: Blackstone's ratio (a false conviction is 10 times worse than a false acquittal) pushes the optimal criterion far to the right.", "Airport security: even with d′ = 3, almost every alarm is false, because real threats are so rare.", "Watch the ROC point slide along the curve as you move the criterion; d′ changes the curve itself."],
+  },
+  sl: {
+    title: "Zaznavanje signala: zadetki in lažni alarmi", presets: { screening: "Presejanje za raka", jury: "Porota (Blackstone)", smoke: "Dimni alarm", security: "Varnost na letališču" },
+    d: "Občutljivost d′ (kako dobro dokaz loči oboje)", c: "Kriterij (koliko dokazov, preden rečeš da)", base: "Osnovna verjetnost signala", miss: "Cena zgrešitve", fa: "Cena lažnega alarma",
+    noise: "šum", signal: "signal", hit: "zadetki", miss2: "zgrešitve", fa2: "lažni alarmi", cr: "pravilne zavrnitve",
+    rates: (r) => `Delež zadetkov <b>${r.h}</b>, delež lažnih alarmov <b>${r.f}</b>. Na vsakih <b>${r.N}</b> primerov: zadetki <b>${r.hit}</b>, zgrešitve <b>${r.miss}</b>, lažni alarmi <b>${r.fa}</b>, pravilne zavrnitve <b>${r.cr}</b>. Ko je odgovor »da«, je pravilen v <b>${r.ppv}</b> primerov.`,
+    opt: "Nastavi optimalni kriterij", optLbl: "optimum", cost: "Pričakovana cena na 1.000 primerov", now: "zdaj", best: "pri optimumu", roc: "Krivulja ROC",
+    tryThis: ["Premikaj kriterij: zadetki in lažni alarmi vedno rastejo in padajo skupaj. Oboje izboljša le večji d′ (boljši dokazi).", "Porota: Blackstonovo razmerje (napačna obsodba je 10-krat hujša od napačne oprostitve) potisne optimalni kriterij daleč v desno.", "Varnost na letališču: tudi pri d′ = 3 je skoraj vsak alarm lažen, ker so prave grožnje tako redke.", "Opazuj, kako točka ROC drsi po krivulji, ko premikaš kriterij; d′ spremeni samo krivuljo."],
+  },
+};
+function mountSignal(el, lang) {
+  const tx = SDT_T[lang] || SDT_T.en, L = lang === "sl";
+  const p = { ...SDT_PRESETS.screening };
+  const fmtP = (x) => (L ? pct(x).replace(".", ",") : pct(x));
+  el.classList.add("simw", "toolw");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns">${Object.keys(SDT_PRESETS).map((k) => `<button class="small" data-pre="${k}">${esc(tx.presets[k])}</button>`).join("")}</span></div>
+    <div class="sim-body">
+      <div class="sim-controls">
+        ${slider("d", tx.d, 0, 4, 0.1, p.d)}
+        ${slider("c", tx.c, -2, 6, 0.05, p.c)}
+        ${slider("base", tx.base, -4, -0.05, 0.05, 0)}
+        ${slider("missCost", tx.miss, 0, 3, 0.05, 0)}
+        ${slider("faCost", tx.fa, 0, 3, 0.05, 0)}
+        <button data-opt>${esc(tx.opt)}</button>
+        <p class="small"><b>${esc(tx.cost)}</b><br><span data-cost></span></p>
+      </div>
+      <div><svg data-dist viewBox="0 0 420 170" class="sdt"></svg>
+        <div class="sdt-row"><p class="small" data-rates></p><figure><svg data-roc viewBox="0 0 130 130" class="sdt"></svg><figcaption>${esc(tx.roc)}</figcaption></figure></div>
+      </div>
+    </div>
+    <div class="sim-try"><b>${L ? "Poskusi" : "Try this"}</b><ul>${tx.tryThis.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  const LOG = { base: 1, missCost: 1, faCost: 1 }; // these sliders move on a log10 scale
+  const outFmt = (k, v) => (k === "base" ? fmtP(v) : LOG[k] ? num(v, lang) : L ? String(v).replace(".", ",") : String(v));
+  const set = (k, v) => { p[k] = v; el.querySelector(`[data-p="${k}"]`).value = LOG[k] ? Math.log10(v) : v; el.querySelector(`[data-o="${k}"]`).textContent = outFmt(k, v); };
+  const draw = () => {
+    const r = sdtCalc(p);
+    const lo = -3.5, hi = Math.max(4, p.d + 3.5), X = (z) => 10 + ((z - lo) / (hi - lo)) * 400, Y = (y) => 150 - y * 330;
+    const curve = (m, from = lo, to = hi, close = false) => {
+      const pts = Array.from({ length: 121 }, (_, i) => from + ((to - from) * i) / 120).map((z) => `${X(z).toFixed(1)},${Y(phi(z - m)).toFixed(1)}`);
+      return close ? `M${X(from).toFixed(1)},150L${pts.join("L")}L${X(to).toFixed(1)},150Z` : `M${pts.join("L")}`;
+    };
+    const cc = Math.min(hi, Math.max(lo, p.c));
+    el.querySelector("[data-dist]").innerHTML = `
+      <path d="${curve(0, cc, hi, true)}" class="fa"/><path d="${curve(p.d, cc, hi, true)}" class="hit"/>
+      <path d="${curve(0)}" class="noise"/><path d="${curve(p.d)}" class="sig"/>
+      <line x1="10" y1="150" x2="410" y2="150" class="ax"/>
+      <line x1="${X(cc)}" y1="8" x2="${X(cc)}" y2="155" class="crit"/>
+      <line x1="${X(Math.min(hi, Math.max(lo, r.cOpt)))}" y1="8" x2="${X(Math.min(hi, Math.max(lo, r.cOpt)))}" y2="155" class="copt"/>
+      <text x="${X(Math.min(hi, Math.max(lo, r.cOpt))) + 3}" y="44" font-size="8" style="fill:#3c8a4f">${tx.optLbl}</text>
+      <text x="${X(0)}" y="${Y(phi(0)) - 4}" font-size="10" text-anchor="middle">${tx.noise}</text>
+      <text x="${X(p.d)}" y="${Y(phi(0)) - 4 - (p.d < 0.6 ? 11 : 0)}" font-size="10" text-anchor="middle">${tx.signal}</text>
+      <text x="${X(cc) + 4}" y="164" font-size="9">${L ? "da →" : "yes →"}</text><text x="${X(cc) - 4}" y="164" font-size="9" text-anchor="end">${L ? "← ne" : "← no"}</text>`;
+    const RX = (f) => 10 + f * 110, RY = (h) => 120 - h * 110;
+    const roc = Array.from({ length: 81 }, (_, i) => -4 + (i * (p.d + 8)) / 80).reverse().map((c, i) => `${i ? "L" : "M"}${RX(1 - Phi(c)).toFixed(1)},${RY(1 - Phi(c - p.d)).toFixed(1)}`).join("");
+    el.querySelector("[data-roc]").innerHTML = `<rect x="10" y="10" width="110" height="110" class="frame"/><line x1="10" y1="120" x2="120" y2="10" class="ax" stroke-dasharray="3 3"/>
+      <path d="${roc}" class="sig" fill="none"/><circle cx="${RX(r.fa)}" cy="${RY(r.hit)}" r="4" class="pt"/>`;
+    el.querySelector("[data-rates]").innerHTML = tx.rates({ h: fmtP(r.hit), f: fmtP(r.fa), ...Object.fromEntries(Object.entries(r.counts).map(([k, v]) => [k, num(v, lang)])), N: num(r.N, lang), ppv: fmtP(r.ppv) });
+    el.querySelector("[data-cost]").textContent = `${tx.now}: ${num(r.cost, lang, 1)} · ${tx.best}: ${num(r.costOpt, lang, 1)}`;
+  };
+  el.querySelectorAll("input[data-p]").forEach((i) => (i.oninput = () => {
+    const k = i.dataset.p, v = Number(i.value);
+    set(k, LOG[k] ? (k === "base" ? Number(Math.pow(10, v).toPrecision(2)) : Math.round(Math.pow(10, v))) : v); draw();
+  }));
+  const mark = (k) => el.querySelectorAll("[data-pre]").forEach((b) => b.classList.toggle("on", b.dataset.pre === k));
+  el.querySelectorAll("[data-pre]").forEach((b) => (b.onclick = () => { Object.entries(SDT_PRESETS[b.dataset.pre]).forEach(([k, v]) => set(k, v)); mark(b.dataset.pre); draw(); }));
+  mark("screening");
+  el.querySelector("[data-opt]").onclick = () => { const r = sdtCalc(p); set("c", Math.round(Math.min(6, Math.max(-2, r.cOpt)) * 100) / 100); draw(); };
+  Object.keys(p).forEach((k) => set(k, p[k]));
+  draw();
+}
+
 export const TOOLS = {
   bayes: { title: { en: BAYES_T.en.title, sl: BAYES_T.sl.title }, mount: mountBayes },
   montyhall: { title: { en: MH_T.en.title, sl: MH_T.sl.title }, mount: mountMontyHall },
   wason: { title: { en: WT.en.title, sl: WT.sl.title }, mount: mountWason },
+  risk: { title: { en: RISK_T.en.title, sl: RISK_T.sl.title }, mount: mountRisk },
+  signal: { title: { en: SDT_T.en.title, sl: SDT_T.sl.title }, mount: mountSignal },
 };

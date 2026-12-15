@@ -37,6 +37,15 @@
    }
   },
   {
+   "id": "biases/framing-effect",
+   "type": "bias",
+   "chapter": 6,
+   "title": {
+    "en": "Framing effect",
+    "sl": "Učinek uokvirjanja"
+   }
+  },
+  {
    "id": "biases/gamblers-fallacy",
    "type": "bias",
    "chapter": 4,
@@ -52,6 +61,15 @@
    "title": {
     "en": "Informal fallacies",
     "sl": "Neformalne zmote"
+   }
+  },
+  {
+   "id": "biases/sunk-cost-fallacy",
+   "type": "bias",
+   "chapter": 6,
+   "title": {
+    "en": "Sunk-cost fallacy",
+    "sl": "Zmota utopljenih stroškov"
    }
   },
   {
@@ -118,6 +136,24 @@
    }
   },
   {
+   "id": "chapters/06-risk-and-reward",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Risk and Reward (Rational Choice and Expected Utility)",
+    "sl": "6. pogl. Tveganje in nagrada (razumna izbira in pričakovana korist)"
+   }
+  },
+  {
+   "id": "chapters/07-hits-and-false-alarms",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 Hits and False Alarms (Signal Detection and Statistical Decision Theory)",
+    "sl": "7. pogl. Zadetki in lažni alarmi (zaznavanje signala in statistično odločanje)"
+   }
+  },
+  {
    "id": "concepts/bayes-rule",
    "type": "concept",
    "chapter": 5,
@@ -145,6 +181,15 @@
    }
   },
   {
+   "id": "concepts/diminishing-marginal-utility",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Diminishing marginal utility",
+    "sl": "Padajoča mejna korist"
+   }
+  },
+  {
    "id": "concepts/dual-process",
    "type": "concept",
    "chapter": 1,
@@ -160,6 +205,15 @@
    "title": {
     "en": "Ecological rationality",
     "sl": "Ekološka racionalnost"
+   }
+  },
+  {
+   "id": "concepts/expected-utility",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Expected utility",
+    "sl": "Pričakovana korist"
    }
   },
   {
@@ -208,6 +262,15 @@
    }
   },
   {
+   "id": "concepts/prospect-theory",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Prospect theory",
+    "sl": "Teorija obetov"
+   }
+  },
+  {
    "id": "concepts/randomness",
    "type": "concept",
    "chapter": 4,
@@ -241,6 +304,24 @@
    "title": {
     "en": "Reason and goals",
     "sl": "Razum in cilji"
+   }
+  },
+  {
+   "id": "concepts/signal-detection",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Signal detection theory",
+    "sl": "Teorija zaznavanja signala"
+   }
+  },
+  {
+   "id": "concepts/statistical-significance",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Statistical significance",
+    "sl": "Statistična značilnost"
    }
   },
   {
@@ -302,6 +383,10 @@
   ],
   [
    "biases/base-rate-neglect",
+   "concepts/signal-detection"
+  ],
+  [
+   "biases/base-rate-neglect",
    "chapters/05-beliefs-and-evidence"
   ],
   [
@@ -329,6 +414,30 @@
    "chapters/04-probability-and-randomness"
   ],
   [
+   "biases/framing-effect",
+   "concepts/prospect-theory"
+  ],
+  [
+   "biases/framing-effect",
+   "concepts/natural-frequencies"
+  ],
+  [
+   "biases/framing-effect",
+   "concepts/expected-utility"
+  ],
+  [
+   "biases/framing-effect",
+   "biases/sunk-cost-fallacy"
+  ],
+  [
+   "biases/framing-effect",
+   "concepts/dual-process"
+  ],
+  [
+   "biases/framing-effect",
+   "chapters/06-risk-and-reward"
+  ],
+  [
    "biases/gamblers-fallacy",
    "concepts/randomness"
   ],
@@ -353,8 +462,24 @@
    "chapters/03-logic-and-critical-thinking"
   ],
   [
+   "biases/sunk-cost-fallacy",
+   "concepts/prospect-theory"
+  ],
+  [
+   "biases/sunk-cost-fallacy",
+   "concepts/expected-utility"
+  ],
+  [
+   "biases/sunk-cost-fallacy",
+   "chapters/06-risk-and-reward"
+  ],
+  [
    "biases/texas-sharpshooter",
    "concepts/randomness"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "concepts/statistical-significance"
   ],
   [
    "biases/texas-sharpshooter",
@@ -445,6 +570,58 @@
    "concepts/forbidden-base-rates"
   ],
   [
+   "chapters/06-risk-and-reward",
+   "concepts/expected-utility"
+  ],
+  [
+   "chapters/06-risk-and-reward",
+   "concepts/diminishing-marginal-utility"
+  ],
+  [
+   "chapters/06-risk-and-reward",
+   "concepts/prospect-theory"
+  ],
+  [
+   "chapters/06-risk-and-reward",
+   "concepts/rational-ignorance"
+  ],
+  [
+   "chapters/06-risk-and-reward",
+   "concepts/temporal-discounting"
+  ],
+  [
+   "biases/availability-heuristic",
+   "chapters/06-risk-and-reward"
+  ],
+  [
+   "chapters/06-risk-and-reward",
+   "chapters/07-hits-and-false-alarms"
+  ],
+  [
+   "chapters/07-hits-and-false-alarms",
+   "concepts/signal-detection"
+  ],
+  [
+   "chapters/07-hits-and-false-alarms",
+   "concepts/statistical-significance"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "chapters/07-hits-and-false-alarms"
+  ],
+  [
+   "chapters/07-hits-and-false-alarms",
+   "concepts/bayes-rule"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "chapters/07-hits-and-false-alarms"
+  ],
+  [
+   "chapters/07-hits-and-false-alarms",
+   "concepts/expected-utility"
+  ],
+  [
    "concepts/bayes-rule",
    "concepts/natural-frequencies"
   ],
@@ -461,6 +638,10 @@
    "concepts/conditional-probability"
   ],
   [
+   "concepts/bayes-rule",
+   "concepts/statistical-significance"
+  ],
+  [
    "concepts/cognitive-reflection",
    "concepts/dual-process"
   ],
@@ -473,6 +654,18 @@
    "concepts/conditional-probability"
   ],
   [
+   "concepts/diminishing-marginal-utility",
+   "concepts/prospect-theory"
+  ],
+  [
+   "concepts/diminishing-marginal-utility",
+   "concepts/expected-utility"
+  ],
+  [
+   "concepts/diminishing-marginal-utility",
+   "concepts/temporal-discounting"
+  ],
+  [
    "concepts/dual-process",
    "concepts/ecological-rationality"
   ],
@@ -483,6 +676,18 @@
   [
    "concepts/ecological-rationality",
    "concepts/natural-frequencies"
+  ],
+  [
+   "concepts/expected-utility",
+   "concepts/prospect-theory"
+  ],
+  [
+   "concepts/expected-utility",
+   "concepts/rationality"
+  ],
+  [
+   "concepts/expected-utility",
+   "concepts/signal-detection"
   ],
   [
    "concepts/family-resemblance",
@@ -517,6 +722,10 @@
    "concepts/randomness"
   ],
   [
+   "biases/availability-heuristic",
+   "concepts/prospect-theory"
+  ],
+  [
    "concepts/rational-ignorance",
    "concepts/temporal-discounting"
   ],
@@ -535,6 +744,22 @@
   [
    "concepts/rational-ignorance",
    "concepts/reason-and-goals"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/signal-detection"
+  ],
+  [
+   "concepts/signal-detection",
+   "concepts/statistical-significance"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "concepts/statistical-significance"
+  ],
+  [
+   "concepts/randomness",
+   "concepts/statistical-significance"
   ],
   [
    "biases/belief-bias",
@@ -562,6 +787,14 @@
   ],
   [
    "chapters/05-beliefs-and-evidence",
+   "index"
+  ],
+  [
+   "chapters/06-risk-and-reward",
+   "index"
+  ],
+  [
+   "chapters/07-hits-and-false-alarms",
    "index"
   ],
   [

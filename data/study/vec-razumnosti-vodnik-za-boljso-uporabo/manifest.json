@@ -57,6 +57,20 @@
     "confidence": "high"
    }
   },
+  "biases/framing-effect": {
+   "en": {
+    "title": "Framing effect",
+    "type": "bias",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Učinek uokvirjanja",
+    "type": "bias",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
   "biases/gamblers-fallacy": {
    "en": {
     "title": "Gambler's fallacy",
@@ -82,6 +96,20 @@
     "title": "Neformalne zmote",
     "type": "bias",
     "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "biases/sunk-cost-fallacy": {
+   "en": {
+    "title": "Sunk-cost fallacy",
+    "type": "bias",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zmota utopljenih stroškov",
+    "type": "bias",
+    "chapter": 6,
     "confidence": "medium"
    }
   },
@@ -183,6 +211,34 @@
     "confidence": "medium"
    }
   },
+  "chapters/06-risk-and-reward": {
+   "en": {
+    "title": "Ch. 6 Risk and Reward (Rational Choice and Expected Utility)",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "6. pogl. Tveganje in nagrada (razumna izbira in pričakovana korist)",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "chapters/07-hits-and-false-alarms": {
+   "en": {
+    "title": "Ch. 7 Hits and False Alarms (Signal Detection and Statistical Decision Theory)",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "7. pogl. Zadetki in lažni alarmi (zaznavanje signala in statistično odločanje)",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
   "concepts/bayes-rule": {
    "en": {
     "title": "Bayes' rule",
@@ -225,6 +281,20 @@
     "confidence": "high"
    }
   },
+  "concepts/diminishing-marginal-utility": {
+   "en": {
+    "title": "Diminishing marginal utility",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Padajoča mejna korist",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
   "concepts/dual-process": {
    "en": {
     "title": "Two systems of thinking",
@@ -250,6 +320,20 @@
     "title": "Ekološka racionalnost",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/expected-utility": {
+   "en": {
+    "title": "Expected utility",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pričakovana korist",
+    "type": "concept",
+    "chapter": 6,
     "confidence": "high"
    }
   },
@@ -323,6 +407,20 @@
     "confidence": "high"
    }
   },
+  "concepts/prospect-theory": {
+   "en": {
+    "title": "Prospect theory",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Teorija obetov",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
   "concepts/randomness": {
    "en": {
     "title": "Randomness and clustering",
@@ -377,6 +475,34 @@
     "type": "concept",
     "chapter": 2,
     "confidence": "high"
+   }
+  },
+  "concepts/signal-detection": {
+   "en": {
+    "title": "Signal detection theory",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Teorija zaznavanja signala",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "concepts/statistical-significance": {
+   "en": {
+    "title": "Statistical significance",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Statistična značilnost",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
    }
   },
   "concepts/temporal-discounting": {

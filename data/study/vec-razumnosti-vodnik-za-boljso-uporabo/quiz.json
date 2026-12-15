@@ -620,6 +620,347 @@
     "en": "Accuracy and fairness are both values; the trade-off should be explicit.",
     "sl": "Natančnost in pravičnost sta obe vrednoti; kompromis naj bo izrečen."
    }
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/expected-utility",
+   "q": {
+    "en": "Someone prefers A to B, B to C and C to A. Exploiting this to take their money is called…",
+    "sl": "Nekdo ima raje A kot B, B kot C in C kot A. Izkoriščanje tega za odvzem denarja se imenuje …"
+   },
+   "o": [
+    {
+     "en": "A money pump",
+     "sl": "Denarna črpalka"
+    },
+    {
+     "en": "The Allais paradox",
+     "sl": "Allaisov paradoks"
+    },
+    {
+     "en": "Loss aversion",
+     "sl": "Nenaklonjenost izgubi"
+    },
+    {
+     "en": "A sure thing",
+     "sl": "Gotova stvar"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Intransitive preferences let someone sell you circular swaps.",
+    "sl": "Netranzitivne preference omogočijo, da ti nekdo prodaja krožne menjave."
+   }
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/diminishing-marginal-utility",
+   "q": {
+    "en": "Why can buying insurance be rational despite its negative expected value?",
+    "sl": "Zakaj je zavarovanje lahko razumno kljub negativni pričakovani vrednosti?"
+   },
+   "o": [
+    {
+     "en": "Insurers are generous",
+     "sl": "Zavarovalnice so radodarne"
+    },
+    {
+     "en": "Utility of money is concave",
+     "sl": "Korist denarja je konkavna"
+    },
+    {
+     "en": "People overestimate risks",
+     "sl": "Ljudje precenjujemo tveganja"
+    },
+    {
+     "en": "It isn't rational",
+     "sl": "Ni razumno"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "A ruinous loss lowers utility far more than the small premium does.",
+    "sl": "Uničujoča izguba zmanjša korist veliko bolj kot majhna premija."
+   }
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/diminishing-marginal-utility",
+   "q": {
+    "en": "Bernoulli resolved the St. Petersburg paradox by proposing that…",
+    "sl": "Bernoulli je peterburški paradoks razrešil s predlogom, da …"
+   },
+   "o": [
+    {
+     "en": "The game is unfair",
+     "sl": "je igra nepoštena"
+    },
+    {
+     "en": "Utility grows roughly with the logarithm of money",
+     "sl": "korist raste približno z logaritmom denarja"
+    },
+    {
+     "en": "Probabilities are subjective",
+     "sl": "so verjetnosti subjektivne"
+    },
+    {
+     "en": "People can't count",
+     "sl": "ljudje ne znamo računati"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "With log utility the expected utility is finite (≈ 4 ducats).",
+    "sl": "Z logaritemsko koristjo je pričakovana korist končna (≈ 4 dukate)."
+   }
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/prospect-theory",
+   "q": {
+    "en": "In prospect theory, at LOW probabilities people tend to be…",
+    "sl": "Po teoriji obetov smo pri MAJHNIH verjetnostih …"
+   },
+   "o": [
+    {
+     "en": "Risk-averse for gains, risk-seeking for losses",
+     "sl": "nenaklonjeni tveganju za dobičke, naklonjeni za izgube"
+    },
+    {
+     "en": "Risk-seeking for gains, risk-averse for losses",
+     "sl": "naklonjeni tveganju za dobičke, nenaklonjeni za izgube"
+    },
+    {
+     "en": "Risk-neutral",
+     "sl": "nevtralni do tveganja"
+    },
+    {
+     "en": "Always risk-averse",
+     "sl": "vedno nenaklonjeni tveganju"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Lottery tickets and insurance: small probabilities are overweighted.",
+    "sl": "Srečke in zavarovanje: majhne verjetnosti precenjujemo."
+   }
+  },
+  {
+   "chapter": 6,
+   "page": "biases/framing-effect",
+   "q": {
+    "en": "In the Asian disease problem, what changes between the two versions?",
+    "sl": "Kaj se pri problemu azijske bolezni spremeni med različicama?"
+   },
+   "o": [
+    {
+     "en": "The outcomes",
+     "sl": "Izidi"
+    },
+    {
+     "en": "The probabilities",
+     "sl": "Verjetnosti"
+    },
+    {
+     "en": "Only the description (saved vs. die)",
+     "sl": "Le opis (rešeni ali umrli)"
+    },
+    {
+     "en": "The number of people",
+     "sl": "Število ljudi"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "The programmes are identical; the frame shifts the reference point.",
+    "sl": "Programa sta enaka; okvir premakne referenčno točko."
+   }
+  },
+  {
+   "chapter": 6,
+   "page": "biases/sunk-cost-fallacy",
+   "q": {
+    "en": "Which question best counters the sunk-cost fallacy?",
+    "sl": "Katero vprašanje najbolje pomaga proti zmoti utopljenih stroškov?"
+   },
+   "o": [
+    {
+     "en": "How much have we already spent?",
+     "sl": "Koliko smo že porabili?"
+    },
+    {
+     "en": "Would I start this today, on these terms?",
+     "sl": "Ali bi to danes začel pod temi pogoji?"
+    },
+    {
+     "en": "Who is to blame?",
+     "sl": "Kdo je kriv?"
+    },
+    {
+     "en": "What will others think?",
+     "sl": "Kaj bodo rekli drugi?"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Only future costs and benefits matter.",
+    "sl": "Štejejo le prihodnji stroški in koristi."
+   }
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/signal-detection",
+   "q": {
+    "en": "At fixed sensitivity, lowering the criterion…",
+    "sl": "Pri nespremenjeni občutljivosti znižanje kriterija …"
+   },
+   "o": [
+    {
+     "en": "Reduces both misses and false alarms",
+     "sl": "zmanjša zgrešitve in lažne alarme"
+    },
+    {
+     "en": "Raises hits and false alarms",
+     "sl": "poveča zadetke in lažne alarme"
+    },
+    {
+     "en": "Raises d′",
+     "sl": "poveča d′"
+    },
+    {
+     "en": "Changes nothing",
+     "sl": "ne spremeni ničesar"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "The criterion trades one error for the other; only d′ improves both.",
+    "sl": "Kriterij zamenja eno napako za drugo; oboje izboljša le d′."
+   }
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/signal-detection",
+   "q": {
+    "en": "Why are most airport-security alarms false even with an excellent detector?",
+    "sl": "Zakaj je večina alarmov na letališču lažnih, tudi pri odličnem detektorju?"
+   },
+   "o": [
+    {
+     "en": "Detectors are badly calibrated",
+     "sl": "Detektorji so slabo umerjeni"
+    },
+    {
+     "en": "Real threats are extremely rare",
+     "sl": "Prave grožnje so izjemno redke"
+    },
+    {
+     "en": "Staff are careless",
+     "sl": "Osebje je malomarno"
+    },
+    {
+     "en": "d′ is zero",
+     "sl": "d′ je nič"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Base rate: a tiny false-alarm rate times millions of innocents outnumbers the few real threats.",
+    "sl": "Osnovna verjetnost: majhen delež lažnih alarmov krat milijoni nedolžnih preseže peščico pravih groženj."
+   }
+  },
+  {
+   "chapter": 7,
+   "page": "chapters/07-hits-and-false-alarms",
+   "q": {
+    "en": "\"Better that ten guilty persons escape than that one innocent suffer\" is a statement about…",
+    "sl": "»Bolje, da deset krivih uide, kot da en nedolžen trpi« je izjava o …"
+   },
+   "o": [
+    {
+     "en": "Sensitivity",
+     "sl": "občutljivosti"
+    },
+    {
+     "en": "The relative costs of errors, hence the criterion",
+     "sl": "razmerju cen napak, torej o kriteriju"
+    },
+    {
+     "en": "The base rate of guilt",
+     "sl": "osnovni verjetnosti krivde"
+    },
+    {
+     "en": "Statistical power",
+     "sl": "statistični moči"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Blackstone sets a 10 : 1 cost ratio, which puts the criterion high.",
+    "sl": "Blackstone postavi razmerje cen 10 : 1, kar dvigne kriterij."
+   }
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/statistical-significance",
+   "q": {
+    "en": "p = 0.03 means…",
+    "sl": "p = 0,03 pomeni …"
+   },
+   "o": [
+    {
+     "en": "A 3 % chance the null hypothesis is true",
+     "sl": "3 % verjetnost, da je ničelna domneva resnična"
+    },
+    {
+     "en": "A 97 % chance the effect is real",
+     "sl": "97 % verjetnost, da je učinek resničen"
+    },
+    {
+     "en": "Data this extreme would occur 3 % of the time if the null were true",
+     "sl": "bi se tako skrajni podatki pojavili v 3 % primerov, če bi bila ničelna domneva resnična"
+    },
+    {
+     "en": "The effect is large",
+     "sl": "je učinek velik"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "P(data | H₀), not P(H₀ | data).",
+    "sl": "P(podatki | H₀), ne P(H₀ | podatki)."
+   }
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/statistical-significance",
+   "q": {
+    "en": "Running 20 independent tests with no real effects, the chance of at least one p < 0.05 is about…",
+    "sl": "Pri 20 neodvisnih testih brez pravih učinkov je verjetnost vsaj enega p < 0,05 približno …"
+   },
+   "o": [
+    {
+     "en": "5 %",
+     "sl": "5 %"
+    },
+    {
+     "en": "20 %",
+     "sl": "20 %"
+    },
+    {
+     "en": "64 %",
+     "sl": "64 %"
+    },
+    {
+     "en": "100 %",
+     "sl": "100 %"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "1 − 0.95²⁰ ≈ 0.64.",
+    "sl": "1 − 0,95²⁰ ≈ 0,64."
+   }
   }
  ]
 }
