@@ -187,3 +187,6 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Novo (SL + EN): poglavji 10 in 11; pojmi motivirano sklepanje, miselnost resničnosti in mitologije, zarotniško mišljenje, tragedija skupnega pri razumnosti, razumnost in napredek, razumnost in moralni napredek; pristranskost v prid svoji strani.
 - Slovarček (tematski vnosi + tabela izrazov EN↔SL) in plonk listek (7 orodij, napaka → popravek, 8 interaktivnih orodij, 10 vprašanj za vsako trditev).
 - Kviz: 53 vprašanj (pogl. 0–11). Build: 295 kartic, 135 točk za preverjanje, 0 težav, 0 manjkajočih strani. Vodič je dokončan.
+
+## [2026-12-15] app | Študij: stran z izbiro vodiča
+- Gumb »📘 Študij« (`study.html` brez knjige) zdaj odpre seznam vseh študijskih vodičev iz `data/study/index.json` (naslovnica, avtor, število strani in orodij, napredek) namesto preusmeritve na prvi vodič. Naslov »Študij« v glavi vodi nazaj na seznam.

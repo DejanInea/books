@@ -15,7 +15,7 @@ const REPO = "https://github.com/DejanInea/books/blob/main/";
 
 const I18N = {
   sl: {
-    study: "Študij", library: "← Knjižnica", overview: "Pregled", glossary: "Slovarček", cheatSheet: "Plonk listek", conceptMap: "Pojmovni zemljevid",
+    study: "Študij", library: "← Knjižnica", guides: "Študijski vodiči", guidesIntro: "Izberi knjigo. Vsak vodič ima poglavja, pojme, interaktivna orodja, kartice in kviz v slovenščini in angleščini.", openGuide: "Odpri vodič", nPages: "strani", nTools: "orodij", allGuides: "Vsi vodiči", overview: "Pregled", glossary: "Slovarček", cheatSheet: "Plonk listek", conceptMap: "Pojmovni zemljevid",
     sims: "Simulacije", progress: "Napredek", chaptersRead: "poglavij označenih kot prebrano", pagesRead: "strani označenih",
     soon: "v pripravi", markRead: "Označi kot prebrano", isRead: "✓ Prebrano", myNotes: "Moji zapiski",
     notesPh: "Tvoje misli, primeri iz tvojega življenja, vprašanja … (shrani se samodejno v tem brskalniku)",
@@ -37,7 +37,7 @@ const I18N = {
     checks: "Za preverjanje v knjigi", checksIntro: "Vse, kar je v vodiču označeno z ⚠️: podrobnosti, ki jih nisem mogel preveriti in jih je vredno preveriti v svojem izvodu. Odkljukaj, kar si preveril (shrani se v tem brskalniku).", checked: "preverjeno", inline: "v besedilu", noChapter: "Splošno",
   },
   en: {
-    study: "Study", library: "← Library", overview: "Overview", glossary: "Glossary", cheatSheet: "Cheat sheet", conceptMap: "Concept map",
+    study: "Study", library: "← Library", guides: "Study guides", guidesIntro: "Pick a book. Each guide has chapters, concepts, interactive tools, flashcards and a quiz in Slovenian and English.", openGuide: "Open guide", nPages: "pages", nTools: "tools", allGuides: "All guides", overview: "Overview", glossary: "Glossary", cheatSheet: "Cheat sheet", conceptMap: "Concept map",
     sims: "Simulations", progress: "Progress", chaptersRead: "chapters marked read", pagesRead: "pages marked",
     soon: "in preparation", markRead: "Mark as read", isRead: "✓ Read", myNotes: "My notes",
     notesPh: "Your thoughts, examples from your own life, questions … (saved automatically in this browser)",
@@ -503,6 +503,33 @@ async function importNotes(id, file) {
   } catch (e) { alert(e.message); }
 }
 
+// ---------- home: all study guides ----------
+async function renderHome() {
+  const idx = (await getJSON("data/study/index.json")) || [];
+  const cards = await Promise.all(idx.map(async ({ id, title }) => {
+    const { book, manifest: man } = await bookData(id);
+    if (!book) return "";
+    const st = load(id);
+    const chIds = Object.keys(book.chapters);
+    const chRead = chIds.filter((c) => st.read["chapters/" + c]).length;
+    const nPages = Object.keys(man.pages).filter((p) => !p.startsWith("my-notes/")).length;
+    const nSims = (book.sims || []).length;
+    return `<a class="guide-card" href="#/b/${id}">
+        <span class="cov">${book.cover ? `<img src="${esc(book.cover)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</span>
+        <div>
+          <b>${esc(L(book.title) || L(title))}</b>
+          <div class="muted gmeta">${esc(book.author)}${book.year ? " · " + book.year : ""}</div>
+          <div class="muted gmeta">${nPages} ${t("nPages")}${nSims ? ` · ${nSims} ${t("nTools")}` : ""}</div>
+          <div class="prog"><div class="bar"><i style="width:${chIds.length ? (100 * chRead) / chIds.length : 0}%"></i></div>
+            <span>${chRead}/${chIds.length} ${t("chaptersRead")}</span></div>
+          <span class="go">${t("openGuide")} →</span>
+        </div>
+      </a>`;
+  }));
+  view().innerHTML = `<section class="home"><h2>${t("guides")}</h2><p class="muted">${t("guidesIntro")}</p>
+    <div class="guide-grid">${cards.join("")}</div></section>`;
+}
+
 // ---------- router ----------
 async function route() {
   document.documentElement.lang = lang;
@@ -510,13 +537,14 @@ async function route() {
   $("#homeLink").textContent = t("library");
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   if (parts[0] !== "b" || !parts[1]) {
-    const idx = await getJSON("data/study/index.json");
-    return (location.hash = `#/b/${idx?.[0]?.id || "thinking-in-systems-a-primer"}`);
+    document.title = t("guides");
+    $("#bookTitle").textContent = t("study");
+    return renderHome();
   }
   const id = parts[1];
   const { book } = await bookData(id);
   document.title = `${t("study")} · ${book ? L(book.title) : id}`;
-  $("#bookTitle").textContent = t("study");
+  $("#bookTitle").innerHTML = `<a href="#/" title="${esc(t("allGuides"))}">${esc(t("study"))}</a>`;
   if (parts[2] === "p") return renderPage(id, parts.slice(3).join("/"));
   if (parts[2] === "sim") return renderSim(id, parts[3]);
   if (parts[2] === "leverage") return renderLeverage(id);
