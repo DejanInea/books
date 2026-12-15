@@ -158,3 +158,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Nove strani (obe jezikovni različici): pregled, predgovor, pogl. 1–2; pojmi ekološka racionalnost, kognitivna refleksija, dva sistema mišljenja, razumnost, razum in cilji, diskontiranje prihodnosti, razumna nevednost/nezmožnost/tabu, Bayesovo pravilo.
 - Spletna stran: nova vrsta gradnika »orodje« (`app/public/study/tools.js`, vstavljanje z `> [!sim] id`); prvo orodje je Bayesov kalkulator z mrežo 1.000 ljudi in ponovnim testom. Začetni kviz (8 vprašanj).
 - Odprto (⚠️): slovenski naslovi poglavij (prevedeni po izvirniku), katere uganke so v 1. pogl., Pinkerjeve številke v primeru mamografije, obravnava testa s sladkorčki.
+
+## [2026-12-15] enrich | Več razumnosti: faza 2, pogl. 3–5, Monty Hall, Wason
+- Nove strani (obe jezikovni različici): pogl. 3 (logika in kritično mišljenje), 4 (verjetnost in naključje), 5 (prepričanja in dokazi); pojmi formalna logika, Wasonova naloga izbire, družinska podobnost, razlage verjetnosti, pogojna verjetnost, naključnost, naravne frekvence, prepovedane osnovne verjetnosti; napake mišljenja neformalne zmote, pristranskost prepričanja, hevristika razpoložljivosti, zmota konjunkcije, hazarderjeva zmota, teksaški ostrostrelec, zanemarjanje osnovne verjetnosti.
+- Orodji: problem Montyja Halla (3 ali 10 vrat, igra na roko + simulacija 1.000 iger; zamenjava ≈ 67 % / ≈ 90 %) in Wasonova naloga (abstraktna in »starost za pitje«). Kviz razširjen na 20 vprašanj; 111 kartic.
+- Popravek med pisanjem: verjetnosti nizov pri metu kovanca preverjene s simulacijo (niz ≥ 5 v 50 metih ≈ 82 %, ne 97 %).
+- Odprto (⚠️): Pinkerjev seznam neformalnih zmot, vroča roka (Miller in Sanjurjo), ali je Monty Hall v 4. pogl., številke iz poskusov z naravnimi frekvencami, primeri in sklep pri prepovedanih osnovnih verjetnostih.

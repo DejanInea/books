@@ -1,6 +1,61 @@
 {
  "en": [
   {
+   "page": "biases/availability-heuristic",
+   "chapter": 4,
+   "text": "background ⚠️ check whether Pinker cites this",
+   "inline": true
+  },
+  {
+   "page": "biases/availability-heuristic",
+   "chapter": 4,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "biases/availability-heuristic",
+   "chapter": 4,
+   "text": "Which risk comparisons Pinker gives and whether he cites the post-9/11 driving deaths."
+  },
+  {
+   "page": "biases/belief-bias",
+   "chapter": 3,
+   "text": "Which syllogism examples Pinker uses for belief bias."
+  },
+  {
+   "page": "biases/gamblers-fallacy",
+   "chapter": 4,
+   "text": "background ⚠️ check whether Pinker mentions the reanalysis",
+   "inline": true
+  },
+  {
+   "page": "biases/gamblers-fallacy",
+   "chapter": 4,
+   "text": "Whether Pinker treats the hot hand as a fallacy or mentions the Miller–Sanjurjo reanalysis."
+  },
+  {
+   "page": "biases/informal-fallacies",
+   "chapter": 3,
+   "text": "⚠️ Pinker's list is longer and partly different; check his names and examples",
+   "inline": true
+  },
+  {
+   "page": "biases/informal-fallacies",
+   "chapter": 3,
+   "text": "Which fallacies Pinker includes and his examples."
+  },
+  {
+   "page": "biases/texas-sharpshooter",
+   "chapter": 4,
+   "text": "⚠️ check Pinker's term",
+   "inline": true
+  },
+  {
+   "page": "biases/texas-sharpshooter",
+   "chapter": 4,
+   "text": "Whether Pinker uses the term \"Texas sharpshooter\" and which coincidence examples he gives."
+  },
+  {
    "page": "chapters/00-preface",
    "chapter": 0,
    "text": "⚠️ check the examples Pinker uses",
@@ -66,6 +121,48 @@
    "text": "Which marshmallow-test findings and caveats are mentioned."
   },
   {
+   "page": "chapters/03-logic-and-critical-thinking",
+   "chapter": 3,
+   "text": "Which informal fallacies Pinker lists, and in what order."
+  },
+  {
+   "page": "chapters/03-logic-and-critical-thinking",
+   "chapter": 3,
+   "text": "The examples he uses for family-resemblance categories (e.g. \"bachelor\", \"game\")."
+  },
+  {
+   "page": "chapters/04-probability-and-randomness",
+   "chapter": 4,
+   "text": "⚠️ check the order of topics in the chapter",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-probability-and-randomness",
+   "chapter": 4,
+   "text": "The order of the chapter's sections and which risk statistics Pinker quotes."
+  },
+  {
+   "page": "chapters/04-probability-and-randomness",
+   "chapter": 4,
+   "text": "Whether the hot-hand reanalysis (Miller and Sanjurjo) is mentioned."
+  },
+  {
+   "page": "chapters/05-beliefs-and-evidence",
+   "chapter": 5,
+   "text": "⚠️ check how much of this is in Ch. 5",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-beliefs-and-evidence",
+   "chapter": 5,
+   "text": "Whether Hume on miracles and the replication crisis are discussed in Ch. 5."
+  },
+  {
+   "page": "chapters/05-beliefs-and-evidence",
+   "chapter": 5,
+   "text": "Which examples of forbidden base rates Pinker gives."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ check his exact numbers",
@@ -99,6 +196,17 @@
    "text": "The share of students at elite universities who failed CRT items, as Pinker reports it."
   },
   {
+   "page": "concepts/conditional-probability",
+   "chapter": 4,
+   "text": "background ⚠️ check which parts of this story Pinker tells",
+   "inline": true
+  },
+  {
+   "page": "concepts/conditional-probability",
+   "chapter": 4,
+   "text": "Which parts of the Monty Hall story (vos Savant, Erdős) Pinker tells, and in which chapter."
+  },
+  {
    "page": "concepts/dual-process",
    "chapter": 1,
    "text": "⚠️ check how far Pinker uses Kahneman's terms",
@@ -108,6 +216,72 @@
    "page": "concepts/dual-process",
    "chapter": 1,
    "text": "Whether Pinker uses \"System 1 / System 2\" explicitly and how he qualifies it."
+  },
+  {
+   "page": "concepts/family-resemblance",
+   "chapter": 3,
+   "text": "⚠️ check the examples and whether Pinker discusses neural networks here",
+   "inline": true
+  },
+  {
+   "page": "concepts/family-resemblance",
+   "chapter": 3,
+   "text": "The examples Pinker uses (bachelor, game, others) and whether he links them to neural networks."
+  },
+  {
+   "page": "concepts/forbidden-base-rates",
+   "chapter": 5,
+   "text": "⚠️ check his examples and conclusion",
+   "inline": true
+  },
+  {
+   "page": "concepts/forbidden-base-rates",
+   "chapter": 5,
+   "text": "Pinker's examples (insurance, profiling, others) and his exact recommendation."
+  },
+  {
+   "page": "concepts/formal-logic",
+   "chapter": 3,
+   "text": "⚠️ check how much formal notation Pinker uses",
+   "inline": true
+  },
+  {
+   "page": "concepts/formal-logic",
+   "chapter": 3,
+   "text": "How much formal notation and which examples Pinker uses."
+  },
+  {
+   "page": "concepts/natural-frequencies",
+   "chapter": 5,
+   "text": "⚠️ check the numbers Pinker reports",
+   "inline": true
+  },
+  {
+   "page": "concepts/natural-frequencies",
+   "chapter": 5,
+   "text": "The experimental percentages Pinker reports for probabilities vs. frequencies."
+  },
+  {
+   "page": "concepts/probability-interpretations",
+   "chapter": 4,
+   "text": "⚠️ check the examples Pinker uses",
+   "inline": true
+  },
+  {
+   "page": "concepts/probability-interpretations",
+   "chapter": 4,
+   "text": "The examples Pinker uses to illustrate the interpretations (e.g. the weather forecast)."
+  },
+  {
+   "page": "concepts/randomness",
+   "chapter": 4,
+   "text": "⚠️ check which examples Pinker uses",
+   "inline": true
+  },
+  {
+   "page": "concepts/randomness",
+   "chapter": 4,
+   "text": "Whether Pinker uses the London bombing, cancer clusters and other examples."
   },
   {
    "page": "concepts/rational-ignorance",
@@ -154,6 +328,17 @@
    "text": "How Pinker presents the marshmallow test and whether he mentions the replication problems."
   },
   {
+   "page": "concepts/wason-selection-task",
+   "chapter": 3,
+   "text": "⚠️ check whether Pinker discusses the cheater-detection explanation, and how he evaluates it",
+   "inline": true
+  },
+  {
+   "page": "concepts/wason-selection-task",
+   "chapter": 3,
+   "text": "Whether Pinker presents the cheater-detection account and how he evaluates it."
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "background ⚠️ check the preface",
@@ -167,6 +352,61 @@
   }
  ],
  "sl": [
+  {
+   "page": "biases/availability-heuristic",
+   "chapter": 4,
+   "text": "ozadje ⚠️ preveri, ali to navaja Pinker",
+   "inline": true
+  },
+  {
+   "page": "biases/availability-heuristic",
+   "chapter": 4,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "biases/availability-heuristic",
+   "chapter": 4,
+   "text": "Katere primerjave tveganj navede Pinker in ali omenja smrti na cestah po 11. septembru."
+  },
+  {
+   "page": "biases/belief-bias",
+   "chapter": 3,
+   "text": "Katere primere silogizmov Pinker uporabi za pristranskost prepričanja."
+  },
+  {
+   "page": "biases/gamblers-fallacy",
+   "chapter": 4,
+   "text": "ozadje ⚠️ preveri, ali Pinker omeni novo analizo",
+   "inline": true
+  },
+  {
+   "page": "biases/gamblers-fallacy",
+   "chapter": 4,
+   "text": "Ali Pinker vročo roko obravnava kot zmoto ali omeni analizo Millerja in Sanjurja."
+  },
+  {
+   "page": "biases/informal-fallacies",
+   "chapter": 3,
+   "text": "⚠️ Pinkerjev seznam je daljši in deloma drugačen; preveri njegova imena in primere",
+   "inline": true
+  },
+  {
+   "page": "biases/informal-fallacies",
+   "chapter": 3,
+   "text": "Katere zmote Pinker vključi in njegove primere."
+  },
+  {
+   "page": "biases/texas-sharpshooter",
+   "chapter": 4,
+   "text": "⚠️ preveri Pinkerjev izraz",
+   "inline": true
+  },
+  {
+   "page": "biases/texas-sharpshooter",
+   "chapter": 4,
+   "text": "Ali Pinker uporablja izraz »teksaški ostrostrelec« in katere primere naključij navaja."
+  },
   {
    "page": "chapters/00-preface",
    "chapter": 0,
@@ -233,6 +473,48 @@
    "text": "Katere ugotovitve in pridržke glede testa s sladkorčki omenja."
   },
   {
+   "page": "chapters/03-logic-and-critical-thinking",
+   "chapter": 3,
+   "text": "Katere neformalne zmote Pinker navede in v kakšnem vrstnem redu."
+  },
+  {
+   "page": "chapters/03-logic-and-critical-thinking",
+   "chapter": 3,
+   "text": "Primere, ki jih uporabi za kategorije z družinsko podobnostjo (npr. »samec«, »igra«)."
+  },
+  {
+   "page": "chapters/04-probability-and-randomness",
+   "chapter": 4,
+   "text": "⚠️ preveri vrstni red tem v poglavju",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-probability-and-randomness",
+   "chapter": 4,
+   "text": "Vrstni red razdelkov poglavja in statistiko tveganj, ki jo navaja Pinker."
+  },
+  {
+   "page": "chapters/04-probability-and-randomness",
+   "chapter": 4,
+   "text": "Ali omeni novejšo analizo vroče roke (Miller in Sanjurjo)."
+  },
+  {
+   "page": "chapters/05-beliefs-and-evidence",
+   "chapter": 5,
+   "text": "⚠️ preveri, koliko tega je v 5. poglavju",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-beliefs-and-evidence",
+   "chapter": 5,
+   "text": "Ali sta Hume o čudežih in kriza ponovljivosti obravnavana v 5. poglavju."
+  },
+  {
+   "page": "chapters/05-beliefs-and-evidence",
+   "chapter": 5,
+   "text": "Katere primere prepovedanih osnovnih verjetnosti navaja Pinker."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ preveri njegove točne številke",
@@ -266,6 +548,17 @@
    "text": "Delež študentov elitnih univerz, ki so zgrešili vprašanja testa, kot ga navaja Pinker."
   },
   {
+   "page": "concepts/conditional-probability",
+   "chapter": 4,
+   "text": "ozadje ⚠️ preveri, katere dele te zgodbe pove Pinker",
+   "inline": true
+  },
+  {
+   "page": "concepts/conditional-probability",
+   "chapter": 4,
+   "text": "Katere dele zgodbe o Montyju Hallu (vos Savant, Erdős) pove Pinker in v katerem poglavju."
+  },
+  {
    "page": "concepts/dual-process",
    "chapter": 1,
    "text": "⚠️ preveri, koliko Pinker uporablja Kahnemanove izraze",
@@ -275,6 +568,72 @@
    "page": "concepts/dual-process",
    "chapter": 1,
    "text": "Ali Pinker izrecno uporablja »sistem 1 / sistem 2« in kako ju omeji."
+  },
+  {
+   "page": "concepts/family-resemblance",
+   "chapter": 3,
+   "text": "⚠️ preveri primere in ali Pinker tu govori o nevronskih mrežah",
+   "inline": true
+  },
+  {
+   "page": "concepts/family-resemblance",
+   "chapter": 3,
+   "text": "Primere, ki jih Pinker uporabi (samec, igra, drugi), in ali jih poveže z nevronskimi mrežami."
+  },
+  {
+   "page": "concepts/forbidden-base-rates",
+   "chapter": 5,
+   "text": "⚠️ preveri njegove primere in sklep",
+   "inline": true
+  },
+  {
+   "page": "concepts/forbidden-base-rates",
+   "chapter": 5,
+   "text": "Pinkerjeve primere (zavarovanje, profiliranje, drugi) in njegovo točno priporočilo."
+  },
+  {
+   "page": "concepts/formal-logic",
+   "chapter": 3,
+   "text": "⚠️ preveri, koliko formalnega zapisa uporabi",
+   "inline": true
+  },
+  {
+   "page": "concepts/formal-logic",
+   "chapter": 3,
+   "text": "Koliko formalnega zapisa in katere primere uporabi Pinker."
+  },
+  {
+   "page": "concepts/natural-frequencies",
+   "chapter": 5,
+   "text": "⚠️ preveri številke, ki jih navaja Pinker",
+   "inline": true
+  },
+  {
+   "page": "concepts/natural-frequencies",
+   "chapter": 5,
+   "text": "Odstotke iz poskusov z verjetnostmi in frekvencami, ki jih navaja Pinker."
+  },
+  {
+   "page": "concepts/probability-interpretations",
+   "chapter": 4,
+   "text": "⚠️ preveri, katere primere uporabi Pinker",
+   "inline": true
+  },
+  {
+   "page": "concepts/probability-interpretations",
+   "chapter": 4,
+   "text": "Primere, s katerimi Pinker ponazori razlage (npr. vremensko napoved)."
+  },
+  {
+   "page": "concepts/randomness",
+   "chapter": 4,
+   "text": "⚠️ preveri, katere primere uporabi Pinker",
+   "inline": true
+  },
+  {
+   "page": "concepts/randomness",
+   "chapter": 4,
+   "text": "Ali Pinker uporabi bombardiranje Londona, gruče raka in druge primere."
   },
   {
    "page": "concepts/rational-ignorance",
@@ -319,6 +678,17 @@
    "page": "concepts/temporal-discounting",
    "chapter": 2,
    "text": "Kako Pinker predstavi test s sladkorčki in ali omeni težave s ponovljivostjo."
+  },
+  {
+   "page": "concepts/wason-selection-task",
+   "chapter": 3,
+   "text": "⚠️ preveri, ali Pinker obravnava razlago s prepoznavanjem goljufov in kako jo oceni",
+   "inline": true
+  },
+  {
+   "page": "concepts/wason-selection-task",
+   "chapter": 3,
+   "text": "Ali Pinker predstavi razlago s prepoznavanjem goljufov in kako jo oceni."
   },
   {
    "page": "index",

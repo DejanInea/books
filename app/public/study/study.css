@@ -147,3 +147,22 @@ ul.checks li.done label { color: var(--muted); text-decoration: line-through; }
 .bayes-out .legend { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .82rem; margin: .5rem 0; }
 .bayes-out .legend i { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .25rem; vertical-align: -1px; }
 .bayes-story { line-height: 1.5; }
+
+/* tools.js: Monty Hall, Wason */
+.toolw .sim-btns button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.toolw h4 { margin: .9rem 0 .3rem; font-size: .95rem; }
+.mh-doors { display: flex; flex-wrap: wrap; gap: .5rem; margin: .4rem 0; }
+.mh-door { width: 4.2rem; height: 5.2rem; font-size: 1.7rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .1rem; border-radius: 8px; }
+.mh-door span { font-size: .75rem; color: var(--muted); }
+.mh-door.picked { outline: 3px solid var(--accent); }
+.mh-door.final { outline: 3px solid var(--read); }
+.mh-door.open { background: var(--accent-2); }
+.mh-msg { min-height: 1.5em; }
+.mh-row { display: grid; grid-template-columns: 9rem 1fr 9rem; gap: .6rem; align-items: center; font-size: .9rem; margin: .25rem 0; }
+.mh-bar { height: 12px; background: var(--line); border-radius: 6px; overflow: hidden; }
+.mh-bar i { display: block; height: 100%; background: var(--accent); }
+.w-cards { display: flex; gap: .7rem; flex-wrap: wrap; margin: .6rem 0; }
+.w-card { width: 5.5rem; height: 7.5rem; font-size: 1.3rem; font-weight: 600; border-radius: 10px; box-shadow: var(--shadow); white-space: normal; }
+.w-card.sel { outline: 3px solid var(--accent); }
+.w-card.need { background: #dcefe0; } .w-card.skip { opacity: .55; }
+@media (prefers-color-scheme: dark) { .w-card.need { background: #22382a; } }

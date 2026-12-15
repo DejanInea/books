@@ -1,6 +1,104 @@
 {
  "book": "vec-razumnosti-vodnik-za-boljso-uporabo",
  "pages": {
+  "biases/availability-heuristic": {
+   "en": {
+    "title": "Availability heuristic",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Hevristika razpoložljivosti",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "biases/base-rate-neglect": {
+   "en": {
+    "title": "Base-rate neglect",
+    "type": "bias",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zanemarjanje osnovne verjetnosti",
+    "type": "bias",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "biases/belief-bias": {
+   "en": {
+    "title": "Belief bias",
+    "type": "bias",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pristranskost prepričanja",
+    "type": "bias",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "biases/conjunction-fallacy": {
+   "en": {
+    "title": "Conjunction fallacy (Linda)",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zmota konjunkcije (Linda)",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "biases/gamblers-fallacy": {
+   "en": {
+    "title": "Gambler's fallacy",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Hazarderjeva zmota",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "biases/informal-fallacies": {
+   "en": {
+    "title": "Informal fallacies",
+    "type": "bias",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Neformalne zmote",
+    "type": "bias",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "biases/texas-sharpshooter": {
+   "en": {
+    "title": "Texas sharpshooter fallacy",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zmota teksaškega ostrostrelca",
+    "type": "bias",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
   "chapters/00-preface": {
    "en": {
     "title": "Preface",
@@ -43,6 +141,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/03-logic-and-critical-thinking": {
+   "en": {
+    "title": "Ch. 3 Logic and Critical Thinking",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Logika in kritično mišljenje",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "chapters/04-probability-and-randomness": {
+   "en": {
+    "title": "Ch. 4 Probability and Randomness",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "4. pogl. Verjetnost in naključnost",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "chapters/05-beliefs-and-evidence": {
+   "en": {
+    "title": "Ch. 5 Beliefs and Evidence (Bayesian Reasoning)",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "5. pogl. Prepričanja in dokazi (bayesovsko sklepanje)",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
   "concepts/bayes-rule": {
    "en": {
     "title": "Bayes' rule",
@@ -68,6 +208,20 @@
     "title": "Kognitivna refleksija",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/conditional-probability": {
+   "en": {
+    "title": "Conditional probability",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pogojna verjetnost",
+    "type": "concept",
+    "chapter": 4,
     "confidence": "high"
    }
   },
@@ -97,6 +251,90 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   }
+  },
+  "concepts/family-resemblance": {
+   "en": {
+    "title": "Categories and family resemblance",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kategorije in družinska podobnost",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/forbidden-base-rates": {
+   "en": {
+    "title": "Forbidden base rates",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Prepovedane osnovne verjetnosti",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "concepts/formal-logic": {
+   "en": {
+    "title": "Formal logic: validity and soundness",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Formalna logika: veljavnost in resničnost",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "concepts/natural-frequencies": {
+   "en": {
+    "title": "Natural frequencies",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Naravne frekvence",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "concepts/probability-interpretations": {
+   "en": {
+    "title": "What probability means",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Kaj pomeni verjetnost",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/randomness": {
+   "en": {
+    "title": "Randomness and clustering",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Naključnost in gručenje",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
    }
   },
   "concepts/rational-ignorance": {
@@ -152,6 +390,20 @@
     "title": "Diskontiranje prihodnosti",
     "type": "concept",
     "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/wason-selection-task": {
+   "en": {
+    "title": "The Wason selection task",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Wasonova naloga izbire",
+    "type": "concept",
+    "chapter": 3,
     "confidence": "high"
    }
   },

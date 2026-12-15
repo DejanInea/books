@@ -1,6 +1,69 @@
 {
  "nodes": [
   {
+   "id": "biases/availability-heuristic",
+   "type": "bias",
+   "chapter": 4,
+   "title": {
+    "en": "Availability heuristic",
+    "sl": "Hevristika razpoložljivosti"
+   }
+  },
+  {
+   "id": "biases/base-rate-neglect",
+   "type": "bias",
+   "chapter": 5,
+   "title": {
+    "en": "Base-rate neglect",
+    "sl": "Zanemarjanje osnovne verjetnosti"
+   }
+  },
+  {
+   "id": "biases/belief-bias",
+   "type": "bias",
+   "chapter": 3,
+   "title": {
+    "en": "Belief bias",
+    "sl": "Pristranskost prepričanja"
+   }
+  },
+  {
+   "id": "biases/conjunction-fallacy",
+   "type": "bias",
+   "chapter": 4,
+   "title": {
+    "en": "Conjunction fallacy (Linda)",
+    "sl": "Zmota konjunkcije (Linda)"
+   }
+  },
+  {
+   "id": "biases/gamblers-fallacy",
+   "type": "bias",
+   "chapter": 4,
+   "title": {
+    "en": "Gambler's fallacy",
+    "sl": "Hazarderjeva zmota"
+   }
+  },
+  {
+   "id": "biases/informal-fallacies",
+   "type": "bias",
+   "chapter": 3,
+   "title": {
+    "en": "Informal fallacies",
+    "sl": "Neformalne zmote"
+   }
+  },
+  {
+   "id": "biases/texas-sharpshooter",
+   "type": "bias",
+   "chapter": 4,
+   "title": {
+    "en": "Texas sharpshooter fallacy",
+    "sl": "Zmota teksaškega ostrostrelca"
+   }
+  },
+  {
    "id": "chapters/00-preface",
    "type": "chapter",
    "chapter": 0,
@@ -28,6 +91,33 @@
    }
   },
   {
+   "id": "chapters/03-logic-and-critical-thinking",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 Logic and Critical Thinking",
+    "sl": "3. pogl. Logika in kritično mišljenje"
+   }
+  },
+  {
+   "id": "chapters/04-probability-and-randomness",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 Probability and Randomness",
+    "sl": "4. pogl. Verjetnost in naključnost"
+   }
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 Beliefs and Evidence (Bayesian Reasoning)",
+    "sl": "5. pogl. Prepričanja in dokazi (bayesovsko sklepanje)"
+   }
+  },
+  {
    "id": "concepts/bayes-rule",
    "type": "concept",
    "chapter": 5,
@@ -46,6 +136,15 @@
    }
   },
   {
+   "id": "concepts/conditional-probability",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Conditional probability",
+    "sl": "Pogojna verjetnost"
+   }
+  },
+  {
    "id": "concepts/dual-process",
    "type": "concept",
    "chapter": 1,
@@ -61,6 +160,60 @@
    "title": {
     "en": "Ecological rationality",
     "sl": "Ekološka racionalnost"
+   }
+  },
+  {
+   "id": "concepts/family-resemblance",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Categories and family resemblance",
+    "sl": "Kategorije in družinska podobnost"
+   }
+  },
+  {
+   "id": "concepts/forbidden-base-rates",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Forbidden base rates",
+    "sl": "Prepovedane osnovne verjetnosti"
+   }
+  },
+  {
+   "id": "concepts/formal-logic",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Formal logic: validity and soundness",
+    "sl": "Formalna logika: veljavnost in resničnost"
+   }
+  },
+  {
+   "id": "concepts/natural-frequencies",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Natural frequencies",
+    "sl": "Naravne frekvence"
+   }
+  },
+  {
+   "id": "concepts/probability-interpretations",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "What probability means",
+    "sl": "Kaj pomeni verjetnost"
+   }
+  },
+  {
+   "id": "concepts/randomness",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Randomness and clustering",
+    "sl": "Naključnost in gručenje"
    }
   },
   {
@@ -100,6 +253,15 @@
    }
   },
   {
+   "id": "concepts/wason-selection-task",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "The Wason selection task",
+    "sl": "Wasonova naloga izbire"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
@@ -111,8 +273,108 @@
  ],
  "links": [
   [
+   "biases/availability-heuristic",
+   "biases/base-rate-neglect"
+  ],
+  [
+   "biases/availability-heuristic",
+   "concepts/probability-interpretations"
+  ],
+  [
+   "biases/availability-heuristic",
+   "chapters/04-probability-and-randomness"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "concepts/natural-frequencies"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "concepts/bayes-rule"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "concepts/forbidden-base-rates"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "biases/conjunction-fallacy"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "chapters/05-beliefs-and-evidence"
+  ],
+  [
+   "biases/belief-bias",
+   "concepts/formal-logic"
+  ],
+  [
+   "biases/belief-bias",
+   "concepts/dual-process"
+  ],
+  [
+   "biases/belief-bias",
+   "chapters/03-logic-and-critical-thinking"
+  ],
+  [
+   "biases/conjunction-fallacy",
+   "concepts/family-resemblance"
+  ],
+  [
+   "biases/conjunction-fallacy",
+   "concepts/natural-frequencies"
+  ],
+  [
+   "biases/conjunction-fallacy",
+   "chapters/04-probability-and-randomness"
+  ],
+  [
+   "biases/gamblers-fallacy",
+   "concepts/randomness"
+  ],
+  [
+   "biases/gamblers-fallacy",
+   "concepts/conditional-probability"
+  ],
+  [
+   "biases/gamblers-fallacy",
+   "chapters/04-probability-and-randomness"
+  ],
+  [
+   "biases/informal-fallacies",
+   "concepts/formal-logic"
+  ],
+  [
+   "biases/belief-bias",
+   "biases/informal-fallacies"
+  ],
+  [
+   "biases/informal-fallacies",
+   "chapters/03-logic-and-critical-thinking"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "concepts/randomness"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "chapters/04-probability-and-randomness"
+  ],
+  [
    "chapters/01-how-rational-an-animal",
    "concepts/cognitive-reflection"
+  ],
+  [
+   "chapters/01-how-rational-an-animal",
+   "concepts/wason-selection-task"
+  ],
+  [
+   "biases/conjunction-fallacy",
+   "chapters/01-how-rational-an-animal"
+  ],
+  [
+   "chapters/01-how-rational-an-animal",
+   "concepts/conditional-probability"
   ],
   [
    "chapters/01-how-rational-an-animal",
@@ -139,8 +401,64 @@
    "concepts/rational-ignorance"
   ],
   [
+   "chapters/03-logic-and-critical-thinking",
+   "concepts/formal-logic"
+  ],
+  [
+   "chapters/03-logic-and-critical-thinking",
+   "concepts/wason-selection-task"
+  ],
+  [
+   "chapters/03-logic-and-critical-thinking",
+   "concepts/family-resemblance"
+  ],
+  [
+   "chapters/03-logic-and-critical-thinking",
+   "concepts/dual-process"
+  ],
+  [
+   "chapters/04-probability-and-randomness",
+   "concepts/randomness"
+  ],
+  [
+   "chapters/04-probability-and-randomness",
+   "concepts/probability-interpretations"
+  ],
+  [
+   "chapters/04-probability-and-randomness",
+   "concepts/conditional-probability"
+  ],
+  [
+   "chapters/04-probability-and-randomness",
+   "concepts/bayes-rule"
+  ],
+  [
+   "chapters/05-beliefs-and-evidence",
+   "concepts/bayes-rule"
+  ],
+  [
+   "chapters/05-beliefs-and-evidence",
+   "concepts/natural-frequencies"
+  ],
+  [
+   "chapters/05-beliefs-and-evidence",
+   "concepts/forbidden-base-rates"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/natural-frequencies"
+  ],
+  [
    "concepts/bayes-rule",
    "concepts/ecological-rationality"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/forbidden-base-rates"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/conditional-probability"
   ],
   [
    "concepts/cognitive-reflection",
@@ -151,8 +469,52 @@
    "concepts/ecological-rationality"
   ],
   [
+   "biases/conjunction-fallacy",
+   "concepts/conditional-probability"
+  ],
+  [
    "concepts/dual-process",
    "concepts/ecological-rationality"
+  ],
+  [
+   "concepts/ecological-rationality",
+   "concepts/wason-selection-task"
+  ],
+  [
+   "concepts/ecological-rationality",
+   "concepts/natural-frequencies"
+  ],
+  [
+   "concepts/family-resemblance",
+   "concepts/forbidden-base-rates"
+  ],
+  [
+   "concepts/family-resemblance",
+   "concepts/formal-logic"
+  ],
+  [
+   "concepts/forbidden-base-rates",
+   "concepts/rational-ignorance"
+  ],
+  [
+   "concepts/formal-logic",
+   "concepts/wason-selection-task"
+  ],
+  [
+   "concepts/natural-frequencies",
+   "concepts/probability-interpretations"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/probability-interpretations"
+  ],
+  [
+   "concepts/conditional-probability",
+   "concepts/probability-interpretations"
+  ],
+  [
+   "concepts/probability-interpretations",
+   "concepts/randomness"
   ],
   [
    "concepts/rational-ignorance",
@@ -175,6 +537,10 @@
    "concepts/reason-and-goals"
   ],
   [
+   "biases/belief-bias",
+   "concepts/wason-selection-task"
+  ],
+  [
    "chapters/00-preface",
    "index"
   ],
@@ -187,11 +553,27 @@
    "index"
   ],
   [
+   "chapters/03-logic-and-critical-thinking",
+   "index"
+  ],
+  [
+   "chapters/04-probability-and-randomness",
+   "index"
+  ],
+  [
+   "chapters/05-beliefs-and-evidence",
+   "index"
+  ],
+  [
    "concepts/rationality",
    "index"
   ],
   [
    "concepts/ecological-rationality",
+   "index"
+  ],
+  [
+   "concepts/natural-frequencies",
    "index"
   ]
  ]

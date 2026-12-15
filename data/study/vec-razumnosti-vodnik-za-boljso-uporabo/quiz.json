@@ -1,40 +1,625 @@
 {
  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained. Grows with each phase.",
  "items": [
-  { "chapter": 0, "page": "chapters/00-preface",
-    "q": { "en": "Which paradox does the book set out to explain?", "sl": "Kateri paradoks želi knjiga pojasniti?" },
-    "o": [ { "en": "Why smart people are unhappy", "sl": "Zakaj so pametni ljudje nesrečni" },
-           { "en": "How a species capable of science also believes fake news and conspiracies", "sl": "Kako vrsta, ki zmore znanost, verjame tudi lažnim novicam in zarotam" },
-           { "en": "Why logic and emotion are opposites", "sl": "Zakaj sta logika in čustvo nasprotji" },
-           { "en": "Why IQ is rising", "sl": "Zakaj inteligenčni količnik raste" } ],
-    "a": 1, "why": { "en": "The subtitle's three questions all follow from this paradox.", "sl": "Vsa tri vprašanja iz podnaslova izhajajo iz tega paradoksa." } },
-  { "chapter": 1, "page": "concepts/cognitive-reflection",
-    "q": { "en": "A bat and ball cost $1.10; the bat costs $1 more than the ball. The ball costs…", "sl": "Palica in žogica staneta 1,10 $; palica je za 1 $ dražja od žogice. Žogica stane …" },
-    "o": [ { "en": "10 cents", "sl": "10 centov" }, { "en": "5 cents", "sl": "5 centov" }, { "en": "1 cent", "sl": "1 cent" }, { "en": "55 cents", "sl": "55 centov" } ],
-    "a": 1, "why": { "en": "Ball 0.05 + bat 1.05 = 1.10. The intuitive 10 cents gives 1.20.", "sl": "Žogica 0,05 + palica 1,05 = 1,10. Intuitivnih 10 centov da 1,20." } },
-  { "chapter": 1, "page": "concepts/ecological-rationality",
-    "q": { "en": "Why do San trackers reason well while students fail abstract puzzles?", "sl": "Zakaj sledilci Sani sklepajo dobro, študentje pa padejo pri abstraktnih ugankah?" },
-    "o": [ { "en": "The San are more intelligent", "sl": "Sani so inteligentnejši" }, { "en": "Intuition is tuned to concrete, familiar problems; abstract formats make it misfire", "sl": "Intuicija je uglašena na konkretne, znane probleme; abstraktne oblike jo zmedejo" }, { "en": "Students are lazy", "sl": "Študentje so leni" }, { "en": "Puzzles are unfair", "sl": "Uganke so nepoštene" } ],
-    "a": 1, "why": { "en": "Ecological rationality: a way of reasoning is smart relative to its environment.", "sl": "Ekološka racionalnost: način sklepanja je pameten glede na svoje okolje." } },
-  { "chapter": 1, "page": "concepts/dual-process",
-    "q": { "en": "Which statement about \"System 1\" is correct?", "sl": "Katera trditev o »sistemu 1« drži?" },
-    "o": [ { "en": "It is always irrational", "sl": "Vedno je nerazumen" }, { "en": "It is a specific brain region", "sl": "Je določen predel možganov" }, { "en": "It is fast and automatic, and can be very accurate in familiar, regular environments", "sl": "Je hiter in samodejen ter je v znanih, pravilnih okoljih lahko zelo natančen" }, { "en": "It only works in experts", "sl": "Deluje le pri strokovnjakih" } ],
-    "a": 2, "why": { "en": "Expert intuition is System 1; it fails mainly outside environments that give regular feedback.", "sl": "Strokovna intuicija je sistem 1; odpove predvsem zunaj okolij z redno povratno informacijo." } },
-  { "chapter": 2, "page": "concepts/rationality",
-    "q": { "en": "Pinker defines rationality as…", "sl": "Pinker razumnost opredeli kot …" },
-    "o": [ { "en": "Thinking without emotion", "sl": "Mišljenje brez čustev" }, { "en": "Following the rules of logic", "sl": "Upoštevanje logičnih pravil" }, { "en": "The ability to use knowledge to attain goals", "sl": "Sposobnost, da znanje uporabimo za doseganje ciljev" }, { "en": "Maximising money", "sl": "Največanje denarja" } ],
-    "a": 2, "why": { "en": "The definition is neutral about goals and strict about means.", "sl": "Opredelitev je nevtralna glede ciljev in stroga glede sredstev." } },
-  { "chapter": 2, "page": "concepts/temporal-discounting",
-    "q": { "en": "Someone prefers €110 in 366 days to €100 in 365 days, but €100 today to €110 tomorrow. This shows…", "sl": "Nekdo ima raje 110 € čez 366 dni kot 100 € čez 365 dni, a raje 100 € danes kot 110 € jutri. To kaže …" },
-    "o": [ { "en": "Exponential discounting", "sl": "Eksponentno diskontiranje" }, { "en": "Myopic (hyperbolic) discounting and a preference reversal", "sl": "Kratkovidno (hiperbolično) diskontiranje in obrat želja" }, { "en": "Rational ignorance", "sl": "Razumno nevednost" }, { "en": "Loss aversion", "sl": "Odpor do izgube" } ],
-    "a": 1, "why": { "en": "The same one-day wait is valued differently depending on how far away it is.", "sl": "Isti dan čakanja ovrednoti različno glede na to, kako daleč je." } },
-  { "chapter": 2, "page": "concepts/rational-ignorance",
-    "q": { "en": "Throwing your steering wheel out of the window in a game of chicken is an example of…", "sl": "Vreči volan skozi okno v igri kokoš je primer …" },
-    "o": [ { "en": "Rational incapacity", "sl": "Razumne nezmožnosti" }, { "en": "Irrational risk taking", "sl": "Nerazumnega tveganja" }, { "en": "Rational taboo", "sl": "Razumnega tabuja" }, { "en": "Temporal discounting", "sl": "Diskontiranja prihodnosti" } ],
-    "a": 0, "why": { "en": "Removing your own option to swerve makes the commitment credible (Schelling).", "sl": "Odstranitev lastne možnosti umika naredi zavezo verodostojno (Schelling)." } },
-  { "chapter": 5, "page": "concepts/bayes-rule",
-    "q": { "en": "Prevalence 1 %, sensitivity 90 %, false-positive rate 9 %. After a positive test, the chance of disease is about…", "sl": "Razširjenost 1 %, občutljivost 90 %, lažno pozitivni 9 %. Po pozitivnem testu je verjetnost bolezni približno …" },
-    "o": [ { "en": "90 %", "sl": "90 %" }, { "en": "81 %", "sl": "81 %" }, { "en": "9 %", "sl": "9 %" }, { "en": "1 %", "sl": "1 %" } ],
-    "a": 2, "why": { "en": "Of 1,000 people: 9 true positives vs. about 89 false positives.", "sl": "Od 1.000 ljudi: 9 pravilno pozitivnih proti približno 89 lažno pozitivnim." } }
+  {
+   "chapter": 0,
+   "page": "chapters/00-preface",
+   "q": {
+    "en": "Which paradox does the book set out to explain?",
+    "sl": "Kateri paradoks želi knjiga pojasniti?"
+   },
+   "o": [
+    {
+     "en": "Why smart people are unhappy",
+     "sl": "Zakaj so pametni ljudje nesrečni"
+    },
+    {
+     "en": "How a species capable of science also believes fake news and conspiracies",
+     "sl": "Kako vrsta, ki zmore znanost, verjame tudi lažnim novicam in zarotam"
+    },
+    {
+     "en": "Why logic and emotion are opposites",
+     "sl": "Zakaj sta logika in čustvo nasprotji"
+    },
+    {
+     "en": "Why IQ is rising",
+     "sl": "Zakaj inteligenčni količnik raste"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "The subtitle's three questions all follow from this paradox.",
+    "sl": "Vsa tri vprašanja iz podnaslova izhajajo iz tega paradoksa."
+   }
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/cognitive-reflection",
+   "q": {
+    "en": "A bat and ball cost $1.10; the bat costs $1 more than the ball. The ball costs…",
+    "sl": "Palica in žogica staneta 1,10 $; palica je za 1 $ dražja od žogice. Žogica stane …"
+   },
+   "o": [
+    {
+     "en": "10 cents",
+     "sl": "10 centov"
+    },
+    {
+     "en": "5 cents",
+     "sl": "5 centov"
+    },
+    {
+     "en": "1 cent",
+     "sl": "1 cent"
+    },
+    {
+     "en": "55 cents",
+     "sl": "55 centov"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Ball 0.05 + bat 1.05 = 1.10. The intuitive 10 cents gives 1.20.",
+    "sl": "Žogica 0,05 + palica 1,05 = 1,10. Intuitivnih 10 centov da 1,20."
+   }
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/ecological-rationality",
+   "q": {
+    "en": "Why do San trackers reason well while students fail abstract puzzles?",
+    "sl": "Zakaj sledilci Sani sklepajo dobro, študentje pa padejo pri abstraktnih ugankah?"
+   },
+   "o": [
+    {
+     "en": "The San are more intelligent",
+     "sl": "Sani so inteligentnejši"
+    },
+    {
+     "en": "Intuition is tuned to concrete, familiar problems; abstract formats make it misfire",
+     "sl": "Intuicija je uglašena na konkretne, znane probleme; abstraktne oblike jo zmedejo"
+    },
+    {
+     "en": "Students are lazy",
+     "sl": "Študentje so leni"
+    },
+    {
+     "en": "Puzzles are unfair",
+     "sl": "Uganke so nepoštene"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Ecological rationality: a way of reasoning is smart relative to its environment.",
+    "sl": "Ekološka racionalnost: način sklepanja je pameten glede na svoje okolje."
+   }
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/dual-process",
+   "q": {
+    "en": "Which statement about \"System 1\" is correct?",
+    "sl": "Katera trditev o »sistemu 1« drži?"
+   },
+   "o": [
+    {
+     "en": "It is always irrational",
+     "sl": "Vedno je nerazumen"
+    },
+    {
+     "en": "It is a specific brain region",
+     "sl": "Je določen predel možganov"
+    },
+    {
+     "en": "It is fast and automatic, and can be very accurate in familiar, regular environments",
+     "sl": "Je hiter in samodejen ter je v znanih, pravilnih okoljih lahko zelo natančen"
+    },
+    {
+     "en": "It only works in experts",
+     "sl": "Deluje le pri strokovnjakih"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Expert intuition is System 1; it fails mainly outside environments that give regular feedback.",
+    "sl": "Strokovna intuicija je sistem 1; odpove predvsem zunaj okolij z redno povratno informacijo."
+   }
+  },
+  {
+   "chapter": 2,
+   "page": "concepts/rationality",
+   "q": {
+    "en": "Pinker defines rationality as…",
+    "sl": "Pinker razumnost opredeli kot …"
+   },
+   "o": [
+    {
+     "en": "Thinking without emotion",
+     "sl": "Mišljenje brez čustev"
+    },
+    {
+     "en": "Following the rules of logic",
+     "sl": "Upoštevanje logičnih pravil"
+    },
+    {
+     "en": "The ability to use knowledge to attain goals",
+     "sl": "Sposobnost, da znanje uporabimo za doseganje ciljev"
+    },
+    {
+     "en": "Maximising money",
+     "sl": "Največanje denarja"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "The definition is neutral about goals and strict about means.",
+    "sl": "Opredelitev je nevtralna glede ciljev in stroga glede sredstev."
+   }
+  },
+  {
+   "chapter": 2,
+   "page": "concepts/temporal-discounting",
+   "q": {
+    "en": "Someone prefers €110 in 366 days to €100 in 365 days, but €100 today to €110 tomorrow. This shows…",
+    "sl": "Nekdo ima raje 110 € čez 366 dni kot 100 € čez 365 dni, a raje 100 € danes kot 110 € jutri. To kaže …"
+   },
+   "o": [
+    {
+     "en": "Exponential discounting",
+     "sl": "Eksponentno diskontiranje"
+    },
+    {
+     "en": "Myopic (hyperbolic) discounting and a preference reversal",
+     "sl": "Kratkovidno (hiperbolično) diskontiranje in obrat želja"
+    },
+    {
+     "en": "Rational ignorance",
+     "sl": "Razumno nevednost"
+    },
+    {
+     "en": "Loss aversion",
+     "sl": "Odpor do izgube"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "The same one-day wait is valued differently depending on how far away it is.",
+    "sl": "Isti dan čakanja ovrednoti različno glede na to, kako daleč je."
+   }
+  },
+  {
+   "chapter": 2,
+   "page": "concepts/rational-ignorance",
+   "q": {
+    "en": "Throwing your steering wheel out of the window in a game of chicken is an example of…",
+    "sl": "Vreči volan skozi okno v igri kokoš je primer …"
+   },
+   "o": [
+    {
+     "en": "Rational incapacity",
+     "sl": "Razumne nezmožnosti"
+    },
+    {
+     "en": "Irrational risk taking",
+     "sl": "Nerazumnega tveganja"
+    },
+    {
+     "en": "Rational taboo",
+     "sl": "Razumnega tabuja"
+    },
+    {
+     "en": "Temporal discounting",
+     "sl": "Diskontiranja prihodnosti"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Removing your own option to swerve makes the commitment credible (Schelling).",
+    "sl": "Odstranitev lastne možnosti umika naredi zavezo verodostojno (Schelling)."
+   }
+  },
+  {
+   "chapter": 3,
+   "page": "concepts/formal-logic",
+   "q": {
+    "en": "\"If it rains, the street is wet. The street is wet. So it rained.\" This is…",
+    "sl": "»Če dežuje, je cesta mokra. Cesta je mokra. Torej je deževalo.« To je …"
+   },
+   "o": [
+    {
+     "en": "Modus ponens",
+     "sl": "Modus ponens"
+    },
+    {
+     "en": "Modus tollens",
+     "sl": "Modus tollens"
+    },
+    {
+     "en": "Affirming the consequent (invalid)",
+     "sl": "Potrjevanje posledka (neveljavno)"
+    },
+    {
+     "en": "Valid and sound",
+     "sl": "Veljavno in resnično"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Something else (a sprinkler) could have wet the street.",
+    "sl": "Cesto je lahko zmočilo kaj drugega (škropilnik)."
+   }
+  },
+  {
+   "chapter": 3,
+   "page": "concepts/formal-logic",
+   "q": {
+    "en": "An argument is valid but one premise is false. It is…",
+    "sl": "Argument je veljaven, ena premisa pa je napačna. Je …"
+   },
+   "o": [
+    {
+     "en": "Sound",
+     "sl": "Resničen (sound)"
+    },
+    {
+     "en": "Valid but unsound",
+     "sl": "Veljaven, a ne resničen"
+    },
+    {
+     "en": "Invalid",
+     "sl": "Neveljaven"
+    },
+    {
+     "en": "Circular",
+     "sl": "Krožen"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Validity is about form; soundness also needs true premises.",
+    "sl": "Veljavnost zadeva obliko; resničnost zahteva še resnične premise."
+   }
+  },
+  {
+   "chapter": 3,
+   "page": "concepts/wason-selection-task",
+   "q": {
+    "en": "Rule: \"if vowel, then even number\". Cards: E, K, 4, 7. Which must you turn?",
+    "sl": "Pravilo: »če samoglasnik, potem sodo število«. Karte: E, K, 4, 7. Katere moraš obrniti?"
+   },
+   "o": [
+    {
+     "en": "E only",
+     "sl": "Samo E"
+    },
+    {
+     "en": "E and 4",
+     "sl": "E in 4"
+    },
+    {
+     "en": "E and 7",
+     "sl": "E in 7"
+    },
+    {
+     "en": "All four",
+     "sl": "Vse štiri"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Only P (E) and not-Q (7) can reveal a violation.",
+    "sl": "Kršitev lahko razkrijeta le P (E) in ne-Q (7)."
+   }
+  },
+  {
+   "chapter": 3,
+   "page": "biases/belief-bias",
+   "q": {
+    "en": "Judging an argument valid because you agree with its conclusion is…",
+    "sl": "Presojanje argumenta kot veljavnega, ker se strinjaš s sklepom, je …"
+   },
+   "o": [
+    {
+     "en": "Belief bias",
+     "sl": "Pristranskost prepričanja"
+    },
+    {
+     "en": "Straw man",
+     "sl": "Slamnati mož"
+    },
+    {
+     "en": "Availability",
+     "sl": "Razpoložljivost"
+    },
+    {
+     "en": "Modus tollens",
+     "sl": "Modus tollens"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Plausibility of the conclusion overrides the check of form.",
+    "sl": "Verjetnost sklepa povozi preverjanje oblike."
+   }
+  },
+  {
+   "chapter": 4,
+   "page": "biases/conjunction-fallacy",
+   "q": {
+    "en": "Which is more probable for Linda?",
+    "sl": "Kaj je za Lindo verjetnejše?"
+   },
+   "o": [
+    {
+     "en": "Bank teller",
+     "sl": "Bančna uslužbenka"
+    },
+    {
+     "en": "Bank teller and feminist",
+     "sl": "Bančna uslužbenka in feministka"
+    },
+    {
+     "en": "Equally probable",
+     "sl": "Enako verjetno"
+    },
+    {
+     "en": "Depends on the description",
+     "sl": "Odvisno od opisa"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "P(A and B) can never exceed P(A).",
+    "sl": "P(A in B) nikoli ne more preseči P(A)."
+   }
+  },
+  {
+   "chapter": 4,
+   "page": "concepts/conditional-probability",
+   "q": {
+    "en": "In the Monty Hall problem, switching wins…",
+    "sl": "Pri problemu Montyja Halla zamenjava zmaga …"
+   },
+   "o": [
+    {
+     "en": "1/2 of the time",
+     "sl": "v 1/2 primerov"
+    },
+    {
+     "en": "1/3 of the time",
+     "sl": "v 1/3 primerov"
+    },
+    {
+     "en": "2/3 of the time",
+     "sl": "v 2/3 primerov"
+    },
+    {
+     "en": "Always",
+     "sl": "vedno"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Your first pick is wrong 2/3 of the time, and then the remaining door is the car.",
+    "sl": "Prva izbira je napačna v 2/3 primerov, takrat pa so avto preostala vrata."
+   }
+  },
+  {
+   "chapter": 4,
+   "page": "biases/gamblers-fallacy",
+   "q": {
+    "en": "After 8 reds in a row on a fair roulette wheel, the chance of black on the next spin is…",
+    "sl": "Po 8 rdečih zapored na pošteni ruleti je verjetnost črne v naslednjem metu …"
+   },
+   "o": [
+    {
+     "en": "Higher than usual",
+     "sl": "Večja kot običajno"
+    },
+    {
+     "en": "Lower than usual",
+     "sl": "Manjša kot običajno"
+    },
+    {
+     "en": "The same as always",
+     "sl": "Enaka kot vedno"
+    },
+    {
+     "en": "Exactly 50 %",
+     "sl": "Natanko 50 %"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Spins are independent. (Not exactly 50 %: the green zero takes a share.)",
+    "sl": "Meti so neodvisni. (Ne natanko 50 %: delež vzame zelena ničla.)"
+   }
+  },
+  {
+   "chapter": 4,
+   "page": "biases/availability-heuristic",
+   "q": {
+    "en": "People overestimate deaths from terrorism and plane crashes mainly because of…",
+    "sl": "Ljudje precenjujemo smrti zaradi terorizma in letalskih nesreč predvsem zaradi …"
+   },
+   "o": [
+    {
+     "en": "The availability heuristic",
+     "sl": "Hevristike razpoložljivosti"
+    },
+    {
+     "en": "The conjunction fallacy",
+     "sl": "Zmote konjunkcije"
+    },
+    {
+     "en": "Regression to the mean",
+     "sl": "Regresije k povprečju"
+    },
+    {
+     "en": "Sunk costs",
+     "sl": "Utopljenih stroškov"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Vivid, heavily reported events come to mind easily.",
+    "sl": "Živi, medijsko odmevni dogodki pridejo na misel zlahka."
+   }
+  },
+  {
+   "chapter": 4,
+   "page": "biases/texas-sharpshooter",
+   "q": {
+    "en": "A researcher tests 20 outcomes and reports the one with p < 0.05. This resembles…",
+    "sl": "Raziskovalec preizkusi 20 izidov in poroča o tistem s p < 0,05. To spominja na …"
+   },
+   "o": [
+    {
+     "en": "The Texas sharpshooter fallacy",
+     "sl": "Zmoto teksaškega ostrostrelca"
+    },
+    {
+     "en": "Modus ponens",
+     "sl": "Modus ponens"
+    },
+    {
+     "en": "Natural frequencies",
+     "sl": "Naravne frekvence"
+    },
+    {
+     "en": "Rational ignorance",
+     "sl": "Razumno nevednost"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "Drawing the target after the shots: with 20 tests, one false positive is expected.",
+    "sl": "Risanje tarče po strelih: pri 20 testih je en lažno pozitiven pričakovan."
+   }
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/bayes-rule",
+   "q": {
+    "en": "Prevalence 1 %, sensitivity 90 %, false-positive rate 9 %. After a positive test, the chance of disease is about…",
+    "sl": "Razširjenost 1 %, občutljivost 90 %, lažno pozitivni 9 %. Po pozitivnem testu je verjetnost bolezni približno …"
+   },
+   "o": [
+    {
+     "en": "90 %",
+     "sl": "90 %"
+    },
+    {
+     "en": "81 %",
+     "sl": "81 %"
+    },
+    {
+     "en": "9 %",
+     "sl": "9 %"
+    },
+    {
+     "en": "1 %",
+     "sl": "1 %"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Of 1,000 people: 9 true positives vs. about 89 false positives.",
+    "sl": "Od 1.000 ljudi: 9 pravilno pozitivnih proti približno 89 lažno pozitivnim."
+   }
+  },
+  {
+   "chapter": 5,
+   "page": "biases/base-rate-neglect",
+   "q": {
+    "en": "15 % of cabs are Blue; a witness (80 % reliable) says the cab was Blue. Probability it was Blue?",
+    "sl": "15 % taksijev je modrih; priča (zanesljiva v 80 %) pravi, da je bil taksi moder. Verjetnost, da je bil moder?"
+   },
+   "o": [
+    {
+     "en": "80 %",
+     "sl": "80 %"
+    },
+    {
+     "en": "About 41 %",
+     "sl": "Približno 41 %"
+    },
+    {
+     "en": "15 %",
+     "sl": "15 %"
+    },
+    {
+     "en": "12 %",
+     "sl": "12 %"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "0.15×0.8 / (0.15×0.8 + 0.85×0.2) ≈ 0.41.",
+    "sl": "0,15×0,8 / (0,15×0,8 + 0,85×0,2) ≈ 0,41."
+   }
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/natural-frequencies",
+   "q": {
+    "en": "What makes Bayesian problems much easier for most people?",
+    "sl": "Kaj večini ljudi močno olajša bayesovske probleme?"
+   },
+   "o": [
+    {
+     "en": "More decimal places",
+     "sl": "Več decimalnih mest"
+    },
+    {
+     "en": "Natural frequencies (counts out of 1,000)",
+     "sl": "Naravne frekvence (števila od 1.000)"
+    },
+    {
+     "en": "Relative risks",
+     "sl": "Relativna tveganja"
+    },
+    {
+     "en": "Longer explanations",
+     "sl": "Daljša pojasnila"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "The base rate is built into the counts.",
+    "sl": "Osnovna verjetnost je vgrajena v števila."
+   }
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/forbidden-base-rates",
+   "q": {
+    "en": "According to Pinker, how should we handle statistically informative but morally fraught group base rates?",
+    "sl": "Kako naj po Pinkerju ravnamo s statistično informativnimi, a moralno spornimi osnovnimi verjetnostmi skupin?"
+   },
+   "o": [
+    {
+     "en": "Deny that they exist",
+     "sl": "Zanikati, da obstajajo"
+    },
+    {
+     "en": "Always use them",
+     "sl": "Vedno jih uporabiti"
+    },
+    {
+     "en": "Acknowledge them and decide openly, as policy, when fairness overrides accuracy",
+     "sl": "Priznati jih in odkrito, kot politiko, odločiti, kdaj pravičnost prevlada nad natančnostjo"
+    },
+    {
+     "en": "Leave it to algorithms",
+     "sl": "Prepustiti algoritmom"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Accuracy and fairness are both values; the trade-off should be explicit.",
+    "sl": "Natančnost in pravičnost sta obe vrednoti; kompromis naj bo izrečen."
+   }
+  }
  ]
 }

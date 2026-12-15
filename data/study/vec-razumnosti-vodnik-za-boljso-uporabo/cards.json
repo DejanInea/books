@@ -1,6 +1,181 @@
 {
  "en": [
   {
+   "id": "biases/availability-heuristic#1",
+   "page": "biases/availability-heuristic",
+   "kind": "recall",
+   "q": "What is the availability heuristic?",
+   "a": "Judging frequency or probability by how easily examples come to mind."
+  },
+  {
+   "id": "biases/availability-heuristic#2",
+   "page": "biases/availability-heuristic",
+   "kind": "recall",
+   "q": "Why does the media environment make it worse?",
+   "a": "News selects rare, dramatic events, so easy recall no longer tracks real frequency."
+  },
+  {
+   "id": "biases/availability-heuristic#3",
+   "page": "biases/availability-heuristic",
+   "kind": "recall",
+   "q": "Give an example where availability cost lives.",
+   "a": "After 9/11, people switched from flying to driving and road deaths rose."
+  },
+  {
+   "id": "biases/base-rate-neglect#1",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "What is base-rate neglect?",
+   "a": "Ignoring the prior frequency of a category and judging only by how well the evidence fits it."
+  },
+  {
+   "id": "biases/base-rate-neglect#2",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "In the cab problem (15 % Blue, witness 80 % reliable), what is the probability the cab was Blue?",
+   "a": "About 41 %."
+  },
+  {
+   "id": "biases/base-rate-neglect#3",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "Why do very accurate detectors of rare events flag mostly innocents?",
+   "a": "Because the huge number of innocents times a small false-positive rate outnumbers the few real cases."
+  },
+  {
+   "id": "biases/base-rate-neglect#4",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "When are base rates used better?",
+   "a": "When they seem causally relevant rather than merely statistical, and when presented as natural frequencies."
+  },
+  {
+   "id": "biases/belief-bias#1",
+   "page": "biases/belief-bias",
+   "kind": "recall",
+   "q": "What is belief bias?",
+   "a": "Judging an argument's validity by how believable its conclusion is."
+  },
+  {
+   "id": "biases/belief-bias#2",
+   "page": "biases/belief-bias",
+   "kind": "recall",
+   "q": "\"All mammals can walk; whales are mammals; so whales can walk.\" Valid or invalid?",
+   "a": "Valid; it is unsound because the first premise is false."
+  },
+  {
+   "id": "biases/belief-bias#3",
+   "page": "biases/belief-bias",
+   "kind": "recall",
+   "q": "What simple trick exposes the form of an argument?",
+   "a": "Replace the content words with letters and check the abstract form."
+  },
+  {
+   "id": "biases/conjunction-fallacy#1",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "State the conjunction rule.",
+   "a": "P(A and B) can never exceed P(A) or P(B)."
+  },
+  {
+   "id": "biases/conjunction-fallacy#2",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "Why do people choose \"feminist bank teller\" for Linda?",
+   "a": "Representativeness: it matches the description better, which feels like being more probable."
+  },
+  {
+   "id": "biases/conjunction-fallacy#3",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "A plan has five independent steps, each 80 % likely. How likely is the whole plan?",
+   "a": "About 33 % (0.8⁵)."
+  },
+  {
+   "id": "biases/conjunction-fallacy#4",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "What reduces the conjunction fallacy?",
+   "a": "Asking in frequencies (out of 100 women like Linda…)."
+  },
+  {
+   "id": "biases/gamblers-fallacy#1",
+   "page": "biases/gamblers-fallacy",
+   "kind": "recall",
+   "q": "What is the gambler's fallacy?",
+   "a": "Believing that after a streak in an independent random process, the opposite outcome is due."
+  },
+  {
+   "id": "biases/gamblers-fallacy#2",
+   "page": "biases/gamblers-fallacy",
+   "kind": "recall",
+   "q": "How does the law of large numbers actually even things out?",
+   "a": "By dilution: early deviations are swamped by many later trials, not cancelled by compensating outcomes."
+  },
+  {
+   "id": "biases/gamblers-fallacy#3",
+   "page": "biases/gamblers-fallacy",
+   "kind": "recall",
+   "q": "What happened to the \"hot hand fallacy\" after 2018?",
+   "a": "Miller and Sanjurjo found a statistical bias in the original analysis; corrected data suggest a small real hot hand."
+  },
+  {
+   "id": "biases/informal-fallacies#1",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "What is the difference between a formal and an informal fallacy?",
+   "a": "A formal fallacy has an invalid logical form; an informal one may be valid in form but relies on an irrelevant appeal (person, crowd, emotion, distortion)."
+  },
+  {
+   "id": "biases/informal-fallacies#2",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "What is a straw man, and what's the remedy?",
+   "a": "Refuting a distorted, weaker version of the opponent's claim; the remedy is to restate the strongest version (steelman) first."
+  },
+  {
+   "id": "biases/informal-fallacies#3",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "Why is appeal to authority not always a fallacy?",
+   "a": "Deferring to genuine experts in their field is usually a good heuristic; it is fallacious when it replaces the evidence or the authority is outside their expertise."
+  },
+  {
+   "id": "biases/informal-fallacies#4",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "What is the \"fallacy fallacy\"?",
+   "a": "Concluding that a claim is false because an argument for it contained a fallacy."
+  },
+  {
+   "id": "biases/texas-sharpshooter#1",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "What is the Texas sharpshooter fallacy?",
+   "a": "Drawing the target around the data after the fact, then treating the pattern's improbability as evidence."
+  },
+  {
+   "id": "biases/texas-sharpshooter#2",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "Why is it not surprising that two of 23 people share a birthday?",
+   "a": "There are 253 pairs, so the chance of at least one match exceeds 50 %."
+  },
+  {
+   "id": "biases/texas-sharpshooter#3",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "How does p-hacking relate to the Texas sharpshooter?",
+   "a": "Running many analyses and reporting the significant one is choosing the target after seeing the shots."
+  },
+  {
+   "id": "biases/texas-sharpshooter#4",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "What is the remedy in science?",
+   "a": "Pre-registration of hypotheses and analyses, and replication in new data."
+  },
+  {
    "id": "chapters/00-preface#1",
    "page": "chapters/00-preface",
    "kind": "recall",
@@ -85,6 +260,111 @@
    "a": "Goals come from desires; reason is the means of achieving them, and can't by itself supply the ultimate goals."
   },
   {
+   "id": "chapters/03-logic-and-critical-thinking#1",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "What is the difference between a valid and a sound argument?",
+   "a": "Valid: the conclusion follows from the premises by form. Sound: valid and the premises are true."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#2",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "\"If it rains, the street is wet. The street is wet. So it rained.\" What's wrong?",
+   "a": "Affirming the consequent: the street could be wet for other reasons. The argument is invalid."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#3",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "Which cards must be turned in the Wason task \"if vowel then even\" with E, K, 4, 7?",
+   "a": "E and 7 (P and not-Q)."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#4",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "Why isn't naming a fallacy enough to win an argument?",
+   "a": "Because an argument can contain a fallacy and still have a true conclusion, and many \"fallacies\" (appeal to experts, slippery slopes) are sometimes reasonable heuristics."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#5",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "Why can't most concepts be captured by logical definitions?",
+   "a": "Their members share overlapping features (family resemblance) rather than a common defining set, and membership is graded around prototypes."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#1",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Why do random sequences look non-random to us?",
+   "a": "Real randomness produces streaks and clusters; we expect more alternation than it gives, so we read patterns into clumps."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#2",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Name the four interpretations of probability.",
+   "a": "Classical, frequentist, propensity and subjective (Bayesian)."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#3",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Why are deaths from terrorism overestimated compared with car crashes?",
+   "a": "Availability: terrorism is vivid and heavily reported, so examples come to mind easily."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#4",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "What does the conjunction rule say?",
+   "a": "The probability of two things both being true can't exceed the probability of either one."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#5",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "What is wrong with computing the odds of a coincidence after it happens?",
+   "a": "You pick the target after seeing the outcome; among the many coincidences that could have happened, some almost certainly will."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#1",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "Why does a positive test for a rare disease often mean the patient is probably healthy?",
+   "a": "Because the many healthy people produce more false positives than the few sick people produce true positives."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#2",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "What is representativeness, and how does it cause base-rate neglect?",
+   "a": "Judging probability by how well a case matches a category's prototype; we look at fit and ignore how rare the category is."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#3",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "What makes Bayesian problems easier?",
+   "a": "Natural frequencies: counts of people rather than single-event probabilities."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#4",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "Explain \"extraordinary claims require extraordinary evidence\" in Bayesian terms.",
+   "a": "A low prior needs a very high likelihood ratio to produce a high posterior."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#5",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "What is a \"forbidden base rate\"?",
+   "a": "A statistically informative group base rate that people refuse to use, for reasons of fairness or morality."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -148,6 +428,41 @@
    "a": "Fewer errors on several bias tasks, less belief in paranormal and conspiracy claims, better discernment of true and false news."
   },
   {
+   "id": "concepts/conditional-probability#1",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Define conditional probability.",
+   "a": "P(A | B) = P(A and B) / P(B): the probability of A among the cases where B is true."
+  },
+  {
+   "id": "concepts/conditional-probability#2",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Why should you switch in the Monty Hall problem?",
+   "a": "Your first pick is right with probability 1/3; the host, who must avoid the car, leaves it behind the other door whenever your pick was wrong, so switching wins 2/3 of the time."
+  },
+  {
+   "id": "concepts/conditional-probability#3",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "When would Monty Hall be 50–50?",
+   "a": "If the host opened a door at random and it happened to show a goat."
+  },
+  {
+   "id": "concepts/conditional-probability#4",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Give an example of confusing P(A | B) with P(B | A).",
+   "a": "\"Most heroin users used cannabis first\" read as \"most cannabis users move on to heroin\"; or the prosecutor's fallacy."
+  },
+  {
+   "id": "concepts/conditional-probability#5",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "What went wrong in the Sally Clark case?",
+   "a": "Two cot deaths in one family were treated as independent, producing a wildly small probability."
+  },
+  {
    "id": "concepts/dual-process#1",
    "page": "concepts/dual-process",
    "kind": "recall",
@@ -195,6 +510,146 @@
    "kind": "recall",
    "q": "Why doesn't Pinker conclude that intuition is enough?",
    "a": "Because modern life is full of problems (statistics, rare risks, large institutions) outside the environments intuition was tuned for; there only formal tools work."
+  },
+  {
+   "id": "concepts/family-resemblance#1",
+   "page": "concepts/family-resemblance",
+   "kind": "recall",
+   "q": "What is a family-resemblance category?",
+   "a": "One whose members share overlapping features but no single defining feature, with membership graded around prototypes."
+  },
+  {
+   "id": "concepts/family-resemblance#2",
+   "page": "concepts/family-resemblance",
+   "kind": "recall",
+   "q": "Why is \"is the Pope a bachelor?\" a problem for logic?",
+   "a": "He meets the definition (unmarried adult man) but is not a typical bachelor; our judgments follow resemblance to the prototype, not the definition."
+  },
+  {
+   "id": "concepts/family-resemblance#3",
+   "page": "concepts/family-resemblance",
+   "kind": "recall",
+   "q": "Why do laws draw sharp lines through fuzzy concepts?",
+   "a": "Because decisions need predictability; an arbitrary but clear line (age 18) is better than case-by-case judgment of \"maturity\"."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#1",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "What is a forbidden base rate?",
+   "a": "A statistically informative group base rate that people refuse or are not allowed to use in judging individuals."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#2",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "Give two reasons that can justify not using a base rate.",
+   "a": "Individuals should be judged on their own actions; using it can create a self-fulfilling prophecy or a feedback loop that confirms the bias."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#3",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "Why is the accuracy cost of ignoring group base rates often small?",
+   "a": "Because individual evidence is usually far more informative than group membership."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#4",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "What does Pinker recommend instead of denying base rates?",
+   "a": "Acknowledge them and decide openly, as a policy choice, when fairness should override accuracy."
+  },
+  {
+   "id": "concepts/formal-logic#1",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Define a valid and a sound argument.",
+   "a": "Valid: if the premises are true, the conclusion must be true. Sound: valid, and the premises are in fact true."
+  },
+  {
+   "id": "concepts/formal-logic#2",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Name the two valid and the two invalid conditional forms.",
+   "a": "Valid: modus ponens (P → Q) and modus tollens (not Q → not P). Invalid: affirming the consequent (Q → P) and denying the antecedent (not P → not Q)."
+  },
+  {
+   "id": "concepts/formal-logic#3",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Why do the invalid forms feel natural?",
+   "a": "Everyday \"if\" often means \"if and only if\", for which they would be valid."
+  },
+  {
+   "id": "concepts/formal-logic#4",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Can an invalid argument have a true conclusion?",
+   "a": "Yes; invalidity only means the premises don't guarantee it."
+  },
+  {
+   "id": "concepts/natural-frequencies#1",
+   "page": "concepts/natural-frequencies",
+   "kind": "recall",
+   "q": "What are natural frequencies?",
+   "a": "Counts from one reference population, split in the order of experience (e.g. 10 of 1,000 are ill; 9 of those 10 test positive; 89 of the 990 healthy test positive)."
+  },
+  {
+   "id": "concepts/natural-frequencies#2",
+   "page": "concepts/natural-frequencies",
+   "kind": "recall",
+   "q": "Why do they make Bayesian problems easier?",
+   "a": "The base rate is built into the counts, so the answer is a simple ratio of counts."
+  },
+  {
+   "id": "concepts/natural-frequencies#3",
+   "page": "concepts/natural-frequencies",
+   "kind": "recall",
+   "q": "Why is \"the drug doubles the risk\" potentially misleading?",
+   "a": "It's a relative risk; if the absolute risk goes from 1 to 2 in 10,000, the real change is tiny."
+  },
+  {
+   "id": "concepts/probability-interpretations#1",
+   "page": "concepts/probability-interpretations",
+   "kind": "recall",
+   "q": "Name the four interpretations of probability with an example each.",
+   "a": "Classical (die: 1/6), frequentist (share of boy births), propensity (chance of atomic decay), subjective (degree of belief that the meeting moved)."
+  },
+  {
+   "id": "concepts/probability-interpretations#2",
+   "page": "concepts/probability-interpretations",
+   "kind": "recall",
+   "q": "What does \"30 % chance of rain\" mean?",
+   "a": "Of days with conditions like these, about 30 % had rain (or: 30 % confidence it will rain at your location), not rain over 30 % of the area or time."
+  },
+  {
+   "id": "concepts/probability-interpretations#3",
+   "page": "concepts/probability-interpretations",
+   "kind": "recall",
+   "q": "What is the reference class problem?",
+   "a": "A frequency depends on which group you count the case in, and a single case belongs to many groups."
+  },
+  {
+   "id": "concepts/randomness#1",
+   "page": "concepts/randomness",
+   "kind": "recall",
+   "q": "Do random sequences tend to alternate or to clump?",
+   "a": "To clump: they contain longer runs and tighter clusters than people expect."
+  },
+  {
+   "id": "concepts/randomness#2",
+   "page": "concepts/randomness",
+   "kind": "recall",
+   "q": "What did the analysis of the WWII bombing of London show?",
+   "a": "That the hits, which seemed targeted, fitted a random (Poisson) distribution."
+  },
+  {
+   "id": "concepts/randomness#3",
+   "page": "concepts/randomness",
+   "kind": "recall",
+   "q": "Why would a brain evolve to over-detect patterns?",
+   "a": "Missing a real pattern (e.g. a predator) was costlier than reacting to a false one."
   },
   {
    "id": "concepts/rational-ignorance#1",
@@ -293,9 +748,212 @@
    "kind": "recall",
    "q": "What did later research find about the marshmallow test?",
    "a": "Much weaker links to later outcomes once family background and early ability were controlled for."
+  },
+  {
+   "id": "concepts/wason-selection-task#1",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "Which cards must you turn for \"if vowel then even\" with E, K, 4, 7, and why?",
+   "a": "E and 7: only a card with a vowel and an odd number breaks the rule, and only these two could be such a card."
+  },
+  {
+   "id": "concepts/wason-selection-task#2",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "Why is turning the 4 a mistake?",
+   "a": "Nothing behind it can break the rule; choosing it reflects a search for confirmation."
+  },
+  {
+   "id": "concepts/wason-selection-task#3",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "What is the content effect?",
+   "a": "The same logical task becomes easy when framed as a social rule about permissions (e.g. drinking age)."
+  },
+  {
+   "id": "concepts/wason-selection-task#4",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "What explanation did Cosmides and Tooby give?",
+   "a": "An evolved mechanism for detecting cheaters on social contracts."
   }
  ],
  "sl": [
+  {
+   "id": "biases/availability-heuristic#1",
+   "page": "biases/availability-heuristic",
+   "kind": "recall",
+   "q": "Kaj je hevristika razpoložljivosti?",
+   "a": "Presojanje pogostosti ali verjetnosti po tem, kako zlahka se spomnimo primerov."
+  },
+  {
+   "id": "biases/availability-heuristic#2",
+   "page": "biases/availability-heuristic",
+   "kind": "recall",
+   "q": "Zakaj jo medijsko okolje poslabša?",
+   "a": "Novice izbirajo redke, dramatične dogodke, zato lahkota priklica ne sledi več dejanski pogostosti."
+  },
+  {
+   "id": "biases/availability-heuristic#3",
+   "page": "biases/availability-heuristic",
+   "kind": "recall",
+   "q": "Navedi primer, ko je razpoložljivost stala življenja.",
+   "a": "Po 11. septembru so ljudje letenje zamenjali z vožnjo in smrti na cestah so narasle."
+  },
+  {
+   "id": "biases/base-rate-neglect#1",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "Kaj je zanemarjanje osnovne verjetnosti?",
+   "a": "Prezremo apriorno pogostost kategorije in presojamo le po tem, kako dobro se dokaz ujema z njo."
+  },
+  {
+   "id": "biases/base-rate-neglect#2",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "Pri problemu taksija (15 % modrih, priča zanesljiva v 80 %): kolikšna je verjetnost, da je bil taksi moder?",
+   "a": "Približno 41 %."
+  },
+  {
+   "id": "biases/base-rate-neglect#3",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "Zakaj zelo natančni detektorji redkih dogodkov označijo večinoma nedolžne?",
+   "a": "Ker ogromno število nedolžnih, pomnoženo z majhnim deležem lažno pozitivnih, preseže peščico resničnih primerov."
+  },
+  {
+   "id": "biases/base-rate-neglect#4",
+   "page": "biases/base-rate-neglect",
+   "kind": "recall",
+   "q": "Kdaj osnovne verjetnosti uporabimo bolje?",
+   "a": "Ko se zdijo vzročno pomembne, ne le statistične, in ko so predstavljene kot naravne frekvence."
+  },
+  {
+   "id": "biases/belief-bias#1",
+   "page": "biases/belief-bias",
+   "kind": "recall",
+   "q": "Kaj je pristranskost prepričanja?",
+   "a": "Presojanje veljavnosti argumenta po tem, kako verjeten je njegov sklep."
+  },
+  {
+   "id": "biases/belief-bias#2",
+   "page": "biases/belief-bias",
+   "kind": "recall",
+   "q": "»Vsi sesalci znajo hoditi; kiti so sesalci; torej kiti znajo hoditi.« Veljavno ali neveljavno?",
+   "a": "Veljavno; ni pa resnično, ker je prva premisa napačna."
+  },
+  {
+   "id": "biases/belief-bias#3",
+   "page": "biases/belief-bias",
+   "kind": "recall",
+   "q": "Kateri preprost trik razkrije obliko argumenta?",
+   "a": "Vsebinske besede zamenjaš s črkami in preveriš abstraktno obliko."
+  },
+  {
+   "id": "biases/conjunction-fallacy#1",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "Navedi pravilo konjunkcije.",
+   "a": "P(A in B) nikoli ne more preseči P(A) ali P(B)."
+  },
+  {
+   "id": "biases/conjunction-fallacy#2",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "Zakaj ljudje pri Lindi izberejo »feministična bančna uslužbenka«?",
+   "a": "Reprezentativnost: bolje se ujema z opisom, kar se zdi kot večja verjetnost."
+  },
+  {
+   "id": "biases/conjunction-fallacy#3",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "Načrt ima pet neodvisnih korakov, vsak je verjeten 80 %. Kako verjeten je celoten načrt?",
+   "a": "Približno 33 % (0,8⁵)."
+  },
+  {
+   "id": "biases/conjunction-fallacy#4",
+   "page": "biases/conjunction-fallacy",
+   "kind": "recall",
+   "q": "Kaj zmanjša zmoto konjunkcije?",
+   "a": "Vprašanje v frekvencah (od 100 žensk, kot je Linda …)."
+  },
+  {
+   "id": "biases/gamblers-fallacy#1",
+   "page": "biases/gamblers-fallacy",
+   "kind": "recall",
+   "q": "Kaj je hazarderjeva zmota?",
+   "a": "Prepričanje, da je po nizu v neodvisnem naključnem procesu na vrsti nasprotni izid."
+  },
+  {
+   "id": "biases/gamblers-fallacy#2",
+   "page": "biases/gamblers-fallacy",
+   "kind": "recall",
+   "q": "Kako zakon velikih števil dejansko izravna stvari?",
+   "a": "Z razredčitvijo: zgodnja odstopanja preplavijo številni poznejši poskusi, ne izničijo jih nasprotni izidi."
+  },
+  {
+   "id": "biases/gamblers-fallacy#3",
+   "page": "biases/gamblers-fallacy",
+   "kind": "recall",
+   "q": "Kaj se je po letu 2018 zgodilo z »zmoto vroče roke«?",
+   "a": "Miller in Sanjurjo sta v izvirni analizi našla statistično pristranskost; popravljeni podatki kažejo majhno resnično vročo roko."
+  },
+  {
+   "id": "biases/informal-fallacies#1",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "Kakšna je razlika med formalno in neformalno zmoto?",
+   "a": "Formalna ima neveljavno logično obliko; neformalna je lahko po obliki veljavna, a se opira na nepomembno sklicevanje (oseba, množica, čustvo, popačenje)."
+  },
+  {
+   "id": "biases/informal-fallacies#2",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "Kaj je slamnati mož in kakšno je zdravilo?",
+   "a": "Ovržba popačene, šibkejše različice nasprotnikove trditve; zdravilo je, da najprej poveš njeno najmočnejšo različico (jekleni mož)."
+  },
+  {
+   "id": "biases/informal-fallacies#3",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "Zakaj sklicevanje na avtoriteto ni vedno zmota?",
+   "a": "Zaupanje pravim strokovnjakom na njihovem področju je običajno dobra hevristika; zmota je, ko nadomesti dokaze ali ko je avtoriteta zunaj svoje stroke."
+  },
+  {
+   "id": "biases/informal-fallacies#4",
+   "page": "biases/informal-fallacies",
+   "kind": "recall",
+   "q": "Kaj je »zmota zmote«?",
+   "a": "Sklep, da je trditev napačna, ker je argument zanjo vseboval zmoto."
+  },
+  {
+   "id": "biases/texas-sharpshooter#1",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "Kaj je zmota teksaškega ostrostrelca?",
+   "a": "Naknadno risanje tarče okoli podatkov in obravnavanje neverjetnosti vzorca kot dokaza."
+  },
+  {
+   "id": "biases/texas-sharpshooter#2",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "Zakaj ni presenetljivo, da imata dva od 23 ljudi isti rojstni dan?",
+   "a": "Parov je 253, zato je verjetnost vsaj enega ujemanja več kot 50 %."
+  },
+  {
+   "id": "biases/texas-sharpshooter#3",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "Kako je p-hacking povezan s teksaškim ostrostrelcem?",
+   "a": "Izvajanje mnogih analiz in poročanje o značilni je izbira tarče, potem ko vidiš strele."
+  },
+  {
+   "id": "biases/texas-sharpshooter#4",
+   "page": "biases/texas-sharpshooter",
+   "kind": "recall",
+   "q": "Kakšno je zdravilo v znanosti?",
+   "a": "Predhodna registracija domnev in analiz ter ponovitev na novih podatkih."
+  },
   {
    "id": "chapters/00-preface#1",
    "page": "chapters/00-preface",
@@ -381,6 +1039,111 @@
    "a": "Cilji izvirajo iz želja; razum je sredstvo za njihovo doseganje in sam ne more dati končnih ciljev."
   },
   {
+   "id": "chapters/03-logic-and-critical-thinking#1",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "Kakšna je razlika med veljavnim in resničnim argumentom?",
+   "a": "Veljaven: sklep sledi iz premis po obliki. Resničen (*sound*): veljaven in premise so resnične."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#2",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "»Če dežuje, je cesta mokra. Cesta je mokra. Torej je deževalo.« Kaj je narobe?",
+   "a": "Potrjevanje posledka: cesta je lahko mokra iz drugih razlogov. Argument je neveljaven."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#3",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "Katere karte je treba obrniti v Wasonovi nalogi »če samoglasnik, potem sodo« s kartami E, K, 4, 7?",
+   "a": "E in 7 (P in ne-Q)."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#4",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "Zakaj poimenovanje zmote ni dovolj za zmago v razpravi?",
+   "a": "Ker ima argument z zmoto lahko vseeno resničen sklep, mnoge »zmote« (sklicevanje na strokovnjake, spolzki klanci) pa so včasih razumne hevristike."
+  },
+  {
+   "id": "chapters/03-logic-and-critical-thinking#5",
+   "page": "chapters/03-logic-and-critical-thinking",
+   "kind": "recall",
+   "q": "Zakaj večine pojmov ni mogoče zajeti z logičnimi definicijami?",
+   "a": "Njihovi člani si delijo prekrivajoče se lastnosti (družinska podobnost), ne skupnega definirajočega nabora, pripadnost pa je stopnjevana okoli prototipov."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#1",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Zakaj se nam naključna zaporedja zdijo nenaključna?",
+   "a": "Prava naključnost ustvarja nize in gruče; pričakujemo več izmenjevanja, kot ga da, zato v gručah vidimo vzorce."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#2",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Naštej štiri razlage verjetnosti.",
+   "a": "Klasična, frekventistična, nagnjenostna in subjektivna (bayesovska)."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#3",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Zakaj smrti zaradi terorizma precenjujemo v primerjavi s prometnimi nesrečami?",
+   "a": "Razpoložljivost: terorizem je živ in o njem se veliko poroča, zato se primerov zlahka spomnimo."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#4",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Kaj pravi pravilo konjunkcije?",
+   "a": "Verjetnost, da sta resnični dve stvari hkrati, ne more biti večja od verjetnosti katere koli od njiju."
+  },
+  {
+   "id": "chapters/04-probability-and-randomness#5",
+   "page": "chapters/04-probability-and-randomness",
+   "kind": "recall",
+   "q": "Kaj je narobe z izračunom verjetnosti naključja, potem ko se je zgodilo?",
+   "a": "Tarčo izbereš, ko že vidiš izid; med mnogimi naključji, ki bi se lahko zgodila, se nekatera skoraj gotovo zgodijo."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#1",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "Zakaj pozitiven test za redko bolezen pogosto pomeni, da je bolnik verjetno zdrav?",
+   "a": "Ker množica zdravih ustvari več lažno pozitivnih izvidov, kot jih peščica bolnih ustvari pravilno pozitivnih."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#2",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "Kaj je reprezentativnost in kako povzroči zanemarjanje osnovne verjetnosti?",
+   "a": "Presojanje verjetnosti po tem, kako dobro se primer ujema s prototipom kategorije; gledamo ujemanje in prezremo, kako redka je kategorija."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#3",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "Kaj olajša bayesovske probleme?",
+   "a": "Naravne frekvence: števila ljudi namesto verjetnosti posameznih dogodkov."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#4",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "Pojasni »izjemne trditve zahtevajo izjemne dokaze« v bayesovskem jeziku.",
+   "a": "Majhna apriorna verjetnost potrebuje zelo veliko razmerje verjetij, da da veliko posteriorno."
+  },
+  {
+   "id": "chapters/05-beliefs-and-evidence#5",
+   "page": "chapters/05-beliefs-and-evidence",
+   "kind": "recall",
+   "q": "Kaj je »prepovedana osnovna verjetnost«?",
+   "a": "Statistično informativna osnovna verjetnost za skupino, ki je ljudje nočejo uporabiti zaradi pravičnosti ali morale."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -444,6 +1207,41 @@
    "a": "Manj napak pri več nalogah s pristranskostmi, manj verjetja v paranormalno in zarote, boljše razločevanje resničnih in lažnih novic."
   },
   {
+   "id": "concepts/conditional-probability#1",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Opredeli pogojno verjetnost.",
+   "a": "P(A | B) = P(A in B) / P(B): verjetnost A med primeri, kjer velja B."
+  },
+  {
+   "id": "concepts/conditional-probability#2",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Zakaj bi moral pri problemu Montyja Halla zamenjati?",
+   "a": "Prva izbira je pravilna z verjetnostjo 1/3; voditelj, ki se mora izogniti avtu, ga pusti za drugimi vrati vsakič, ko je bila tvoja izbira napačna, zato zamenjava zmaga v 2/3."
+  },
+  {
+   "id": "concepts/conditional-probability#3",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Kdaj bi bil Monty Hall 50 : 50?",
+   "a": "Če bi voditelj odprl naključna vrata in bi slučajno pokazala kozo."
+  },
+  {
+   "id": "concepts/conditional-probability#4",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Navedi primer zamenjave P(A | B) s P(B | A).",
+   "a": "»Večina uživalcev heroina je najprej uživala konopljo«, razumljeno kot »večina uživalcev konoplje preide na heroin«; ali tožilčeva zmota."
+  },
+  {
+   "id": "concepts/conditional-probability#5",
+   "page": "concepts/conditional-probability",
+   "kind": "recall",
+   "q": "Kaj je šlo narobe v primeru Sally Clark?",
+   "a": "Dve nenadni smrti dojenčkov v isti družini so obravnavali kot neodvisni, kar je dalo absurdno majhno verjetnost."
+  },
+  {
    "id": "concepts/dual-process#1",
    "page": "concepts/dual-process",
    "kind": "recall",
@@ -491,6 +1289,146 @@
    "kind": "recall",
    "q": "Zakaj Pinker ne sklene, da je intuicija dovolj?",
    "a": "Ker je sodobno življenje polno problemov (statistika, redka tveganja, velike ustanove) zunaj okolij, za katera je intuicija uglašena; tam delujejo le formalna orodja."
+  },
+  {
+   "id": "concepts/family-resemblance#1",
+   "page": "concepts/family-resemblance",
+   "kind": "recall",
+   "q": "Kaj je kategorija z družinsko podobnostjo?",
+   "a": "Kategorija, katere člani si delijo prekrivajoče se lastnosti, nobene definirajoče pa ne, pripadnost pa je stopnjevana okoli prototipov."
+  },
+  {
+   "id": "concepts/family-resemblance#2",
+   "page": "concepts/family-resemblance",
+   "kind": "recall",
+   "q": "Zakaj je »ali je papež samec?« problem za logiko?",
+   "a": "Ustreza definiciji (neporočen odrasel moški), ni pa tipičen samec; naše sodbe sledijo podobnosti s prototipom, ne definiciji."
+  },
+  {
+   "id": "concepts/family-resemblance#3",
+   "page": "concepts/family-resemblance",
+   "kind": "recall",
+   "q": "Zakaj zakoni skozi zabrisane pojme vlečejo ostre meje?",
+   "a": "Ker odločitve potrebujejo predvidljivost; poljubna, a jasna meja (18 let) je boljša od presojanja »zrelosti« od primera do primera."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#1",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "Kaj je prepovedana osnovna verjetnost?",
+   "a": "Statistično informativna osnovna verjetnost za skupino, ki je ljudje pri presoji posameznikov nočejo ali ne smejo uporabiti."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#2",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "Navedi dva razloga, ki lahko upravičita neuporabo osnovne verjetnosti.",
+   "a": "Posameznike je treba presojati po njihovih dejanjih; uporaba lahko ustvari samouresničujočo se prerokbo ali povratno zanko, ki pristranskost potrdi."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#3",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "Zakaj je cena za natančnost, če prezremo osnovne verjetnosti skupin, pogosto majhna?",
+   "a": "Ker so dokazi o posamezniku običajno veliko bolj informativni od pripadnosti skupini."
+  },
+  {
+   "id": "concepts/forbidden-base-rates#4",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "recall",
+   "q": "Kaj Pinker priporoča namesto zanikanja osnovnih verjetnosti?",
+   "a": "Da jih priznamo in odkrito, kot odločitev o politiki, odločimo, kdaj naj pravičnost prevlada nad natančnostjo."
+  },
+  {
+   "id": "concepts/formal-logic#1",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Opredeli veljaven in resničen argument.",
+   "a": "Veljaven: če so premise resnične, mora biti sklep resničen. Resničen (*sound*): veljaven, premise pa so dejansko resnične."
+  },
+  {
+   "id": "concepts/formal-logic#2",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Naštej obe veljavni in obe neveljavni pogojni obliki.",
+   "a": "Veljavni: modus ponens (P → Q) in modus tollens (ne Q → ne P). Neveljavni: potrjevanje posledka (Q → P) in zanikanje antecedensa (ne P → ne Q)."
+  },
+  {
+   "id": "concepts/formal-logic#3",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Zakaj se neveljavni obliki zdita naravni?",
+   "a": "Vsakdanji »če« pogosto pomeni »če in samo če«, za kar bi bili veljavni."
+  },
+  {
+   "id": "concepts/formal-logic#4",
+   "page": "concepts/formal-logic",
+   "kind": "recall",
+   "q": "Ima lahko neveljaven argument resničen sklep?",
+   "a": "Da; neveljavnost pomeni le, da ga premise ne zagotavljajo."
+  },
+  {
+   "id": "concepts/natural-frequencies#1",
+   "page": "concepts/natural-frequencies",
+   "kind": "recall",
+   "q": "Kaj so naravne frekvence?",
+   "a": "Števila iz ene referenčne populacije, razdeljena v vrstnem redu izkušnje (npr. 10 od 1.000 je bolnih; 9 od teh 10 ima pozitiven test; 89 od 990 zdravih ima pozitiven test)."
+  },
+  {
+   "id": "concepts/natural-frequencies#2",
+   "page": "concepts/natural-frequencies",
+   "kind": "recall",
+   "q": "Zakaj olajšajo bayesovske probleme?",
+   "a": "Osnovna verjetnost je vgrajena v števila, zato je odgovor preprosto razmerje števil."
+  },
+  {
+   "id": "concepts/natural-frequencies#3",
+   "page": "concepts/natural-frequencies",
+   "kind": "recall",
+   "q": "Zakaj je »zdravilo podvoji tveganje« lahko zavajajoče?",
+   "a": "To je relativno tveganje; če gre absolutno tveganje z 1 na 2 od 10.000, je dejanska sprememba drobna."
+  },
+  {
+   "id": "concepts/probability-interpretations#1",
+   "page": "concepts/probability-interpretations",
+   "kind": "recall",
+   "q": "Naštej štiri razlage verjetnosti, vsako s primerom.",
+   "a": "Klasična (kocka: 1/6), frekventistična (delež rojstev dečkov), nagnjenostna (verjetnost razpada atoma), subjektivna (stopnja prepričanja, da so sestanek prestavili)."
+  },
+  {
+   "id": "concepts/probability-interpretations#2",
+   "page": "concepts/probability-interpretations",
+   "kind": "recall",
+   "q": "Kaj pomeni »30-odstotna verjetnost dežja«?",
+   "a": "Od dni s takimi razmerami je v približno 30 % deževalo (ali: 30-odstotno prepričanje, da bo na tvojem kraju deževalo), ne dež na 30 % območja ali časa."
+  },
+  {
+   "id": "concepts/probability-interpretations#3",
+   "page": "concepts/probability-interpretations",
+   "kind": "recall",
+   "q": "Kaj je problem referenčnega razreda?",
+   "a": "Frekvenca je odvisna od skupine, v kateri primer štejemo, posamezen primer pa spada v mnogo skupin."
+  },
+  {
+   "id": "concepts/randomness#1",
+   "page": "concepts/randomness",
+   "kind": "recall",
+   "q": "Ali se naključna zaporedja nagibajo k izmenjevanju ali gručenju?",
+   "a": "K gručenju: vsebujejo daljše nize in tesnejše gruče, kot ljudje pričakujemo."
+  },
+  {
+   "id": "concepts/randomness#2",
+   "page": "concepts/randomness",
+   "kind": "recall",
+   "q": "Kaj je pokazala analiza bombardiranja Londona med drugo svetovno vojno?",
+   "a": "Da se zadetki, ki so se zdeli ciljani, ujemajo z naključno (Poissonovo) porazdelitvijo."
+  },
+  {
+   "id": "concepts/randomness#3",
+   "page": "concepts/randomness",
+   "kind": "recall",
+   "q": "Zakaj bi se razvili možgani, ki zaznajo preveč vzorcev?",
+   "a": "Spregledati pravi vzorec (npr. plenilca) je bilo dražje kot odzvati se na lažnega."
   },
   {
    "id": "concepts/rational-ignorance#1",
@@ -589,6 +1527,34 @@
    "kind": "recall",
    "q": "Kaj so poznejše raziskave ugotovile o testu s sladkorčki?",
    "a": "Veliko šibkejšo povezavo s poznejšimi izidi, ko so upoštevali družinsko ozadje in zgodnje sposobnosti."
+  },
+  {
+   "id": "concepts/wason-selection-task#1",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "Katere karte moraš obrniti pri pravilu »če samoglasnik, potem sodo« s kartami E, K, 4, 7 in zakaj?",
+   "a": "E in 7: pravilo prekrši le karta s samoglasnikom in lihim številom, in le ti dve bi lahko bili taki."
+  },
+  {
+   "id": "concepts/wason-selection-task#2",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "Zakaj je obračanje štirice napaka?",
+   "a": "Nič na njenem hrbtu ne more prekršiti pravila; izbira kaže iskanje potrditve."
+  },
+  {
+   "id": "concepts/wason-selection-task#3",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "Kaj je učinek vsebine?",
+   "a": "Ista logična naloga postane lahka, ko je zastavljena kot družbeno pravilo o dovoljenjih (npr. starost za pitje)."
+  },
+  {
+   "id": "concepts/wason-selection-task#4",
+   "page": "concepts/wason-selection-task",
+   "kind": "recall",
+   "q": "Kakšno razlago sta ponudila Cosmidesova in Tooby?",
+   "a": "Evolucijsko razvit mehanizem za prepoznavanje goljufov pri družbenih pogodbah."
   }
  ]
 }
