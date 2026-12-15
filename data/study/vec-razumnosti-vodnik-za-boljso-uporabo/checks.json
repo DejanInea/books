@@ -45,6 +45,11 @@
    "text": "Which fallacies Pinker includes and his examples."
   },
   {
+   "page": "biases/regression-fallacy",
+   "chapter": 9,
+   "text": "Whether Pinker cites the flight-instructor example, and which other examples of the regression fallacy he gives."
+  },
+  {
    "page": "biases/sunk-cost-fallacy",
    "chapter": 6,
    "text": "Whether Pinker discusses the sunk-cost fallacy in Ch. 6 or elsewhere (perhaps Ch. 1, 2 or 10)."
@@ -244,6 +249,27 @@
    "text": "How explicitly he links game theory to morality and impartiality."
   },
   {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "⚠️ check whether Pinker uses this example",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "Which spurious correlations and examples of regression Pinker cites."
+  },
+  {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "Whether he mentions Pearl, Simpson's paradox and natural experiments."
+  },
+  {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "Whether he uses the rectangle-area example for interacting causes."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ check his exact numbers",
@@ -264,6 +290,17 @@
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "Which applications of Bayes (paranormal claims, replication, medicine) he discusses."
+  },
+  {
+   "page": "concepts/causation",
+   "chapter": 9,
+   "text": "⚠️ check whether this is Pinker's example",
+   "inline": true
+  },
+  {
+   "page": "concepts/causation",
+   "chapter": 9,
+   "text": "Whether Pinker mentions Pearl, potential outcomes and Hill's criteria."
   },
   {
    "page": "concepts/chicken-and-coordination",
@@ -305,6 +342,11 @@
    "text": "Which parts of the Monty Hall story (vos Savant, Erdős) Pinker tells, and in which chapter."
   },
   {
+   "page": "concepts/confounding",
+   "chapter": 9,
+   "text": "Which examples of confounding and reverse causation Pinker cites."
+  },
+  {
    "page": "concepts/diminishing-marginal-utility",
    "chapter": 6,
    "text": "background; ⚠️ check whether Pinker cites this in this chapter",
@@ -326,6 +368,11 @@
    "chapter": 6,
    "text": "background; ⚠️ check Pinker's names",
    "inline": true
+  },
+  {
+   "page": "concepts/experiments",
+   "chapter": 9,
+   "text": "Whether Pinker describes natural experiments, and which (Snow, regression discontinuity, twins)."
   },
   {
    "page": "concepts/family-resemblance",
@@ -566,6 +613,11 @@
    "text": "Katere zmote Pinker vključi in njegove primere."
   },
   {
+   "page": "biases/regression-fallacy",
+   "chapter": 9,
+   "text": "Ali Pinker navaja primer učiteljev letenja in katere druge primere zmote regresije."
+  },
+  {
    "page": "biases/sunk-cost-fallacy",
    "chapter": 6,
    "text": "Ali Pinker zmoto utopljenih stroškov obravnava v 6. poglavju ali drugje (morda v 1., 2. ali 10.)."
@@ -765,6 +817,27 @@
    "text": "Kako izrecno poveže teorijo iger z moralo in nepristranskostjo."
   },
   {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "⚠️ preveri, ali Pinker uporabi ta primer",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "Katere lažne korelacije in primere regresije Pinker navaja."
+  },
+  {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "Ali omenja Pearla, Simpsonov paradoks in naravne poskuse."
+  },
+  {
+   "page": "chapters/09-correlation-and-causation",
+   "chapter": 9,
+   "text": "Ali uporabi primer s ploščino pravokotnika za součinkovanje vzrokov."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ preveri njegove točne številke",
@@ -785,6 +858,17 @@
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "Katere uporabe Bayesa (paranormalne trditve, ponovljivost, medicina) obravnava."
+  },
+  {
+   "page": "concepts/causation",
+   "chapter": 9,
+   "text": "⚠️ preveri, ali je to Pinkerjev primer",
+   "inline": true
+  },
+  {
+   "page": "concepts/causation",
+   "chapter": 9,
+   "text": "Ali Pinker omenja Pearla, potencialne izide in Hillove kriterije."
   },
   {
    "page": "concepts/chicken-and-coordination",
@@ -826,6 +910,11 @@
    "text": "Katere dele zgodbe o Montyju Hallu (vos Savant, Erdős) pove Pinker in v katerem poglavju."
   },
   {
+   "page": "concepts/confounding",
+   "chapter": 9,
+   "text": "Katere primere motilcev in obratne vzročnosti Pinker navaja."
+  },
+  {
    "page": "concepts/diminishing-marginal-utility",
    "chapter": 6,
    "text": "ozadje; ⚠️ preveri, ali Pinker to navaja v tem poglavju",
@@ -847,6 +936,11 @@
    "chapter": 6,
    "text": "ozadje; Pinkerjeva imena ⚠️ preveri",
    "inline": true
+  },
+  {
+   "page": "concepts/experiments",
+   "chapter": 9,
+   "text": "Ali Pinker opiše naravne poskuse in katere (Snow, prekinjena regresija, dvojčki)."
   },
   {
    "page": "concepts/family-resemblance",

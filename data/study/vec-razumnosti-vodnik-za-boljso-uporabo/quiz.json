@@ -1178,6 +1178,223 @@
     "en": "A third way between Leviathan and privatisation.",
     "sl": "Tretja pot med Levijatanom in privatizacijo."
    }
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/regression-to-the-mean",
+   "q": {
+    "en": "Test–retest correlation is 0.5. Someone scored 130 (mean 100). Expected retest score?",
+    "sl": "Korelacija med testoma je 0,5. Nekdo je dosegel 130 (povprečje 100). Pričakovani rezultat ponovitve?"
+   },
+   "o": [
+    {
+     "en": "130",
+     "sl": "130"
+    },
+    {
+     "en": "115",
+     "sl": "115"
+    },
+    {
+     "en": "100",
+     "sl": "100"
+    },
+    {
+     "en": "70",
+     "sl": "70"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "100 + 0.5 × 30 = 115.",
+    "sl": "100 + 0,5 × 30 = 115."
+   }
+  },
+  {
+   "chapter": 9,
+   "page": "biases/regression-fallacy",
+   "q": {
+    "en": "Flight instructors found that praise was followed by worse landings and criticism by better ones. The best explanation is…",
+    "sl": "Učitelji letenja so opazili, da pohvali sledi slabši pristanek, graji pa boljši. Najboljša razlaga je …"
+   },
+   "o": [
+    {
+     "en": "Praise makes pilots complacent",
+     "sl": "pohvala uspava pilote"
+    },
+    {
+     "en": "Criticism motivates",
+     "sl": "graja motivira"
+    },
+    {
+     "en": "Regression to the mean",
+     "sl": "regresija k povprečju"
+    },
+    {
+     "en": "The base rate",
+     "sl": "osnovna verjetnost"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Extreme performances are followed by less extreme ones whatever you say.",
+    "sl": "Skrajnim nastopom sledijo manj skrajni, ne glede na to, kaj rečeš."
+   }
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/correlation",
+   "q": {
+    "en": "A correlation of 0.3 explains about what share of the variance?",
+    "sl": "Približno kolikšen delež variance pojasni korelacija 0,3?"
+   },
+   "o": [
+    {
+     "en": "30 %",
+     "sl": "30 %"
+    },
+    {
+     "en": "9 %",
+     "sl": "9 %"
+    },
+    {
+     "en": "3 %",
+     "sl": "3 %"
+    },
+    {
+     "en": "70 %",
+     "sl": "70 %"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "r² = 0.09.",
+    "sl": "r² = 0,09."
+   }
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/confounding",
+   "q": {
+    "en": "Ice-cream sales correlate with drownings. The most likely explanation is…",
+    "sl": "Prodaja sladoleda korelira z utopitvami. Najverjetnejša razlaga je …"
+   },
+   "o": [
+    {
+     "en": "Ice cream causes cramps",
+     "sl": "sladoled povzroča krče"
+    },
+    {
+     "en": "A confounder: hot weather",
+     "sl": "motilna spremenljivka: vroče vreme"
+    },
+    {
+     "en": "Reverse causation",
+     "sl": "obratna vzročnost"
+    },
+    {
+     "en": "Regression to the mean",
+     "sl": "regresija k povprečju"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Heat drives both.",
+    "sl": "Vročina poganja oboje."
+   }
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/confounding",
+   "q": {
+    "en": "Doctors give a helpful drug mainly to the sickest patients. In raw observational data the drug may look…",
+    "sl": "Zdravniki koristno zdravilo dajejo predvsem najbolj bolnim. V surovih opazovalnih podatkih je zdravilo lahko videti …"
+   },
+   "o": [
+    {
+     "en": "More helpful than it is",
+     "sl": "bolj koristno, kot je"
+    },
+    {
+     "en": "Useless or harmful",
+     "sl": "neuporabno ali škodljivo"
+    },
+    {
+     "en": "Exactly as helpful as it is",
+     "sl": "natanko tako koristno, kot je"
+    },
+    {
+     "en": "It can't be studied",
+     "sl": "tega ni mogoče preučiti"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Severity confounds: it raises treatment and worsens outcomes, masking the benefit.",
+    "sl": "Resnost bolezni moti: poveča zdravljenje in poslabša izid ter tako skrije korist."
+   }
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/experiments",
+   "q": {
+    "en": "Why is randomisation better than statistical control for confounders?",
+    "sl": "Zakaj je randomizacija boljša od statističnega nadzora motilcev?"
+   },
+   "o": [
+    {
+     "en": "It needs fewer people",
+     "sl": "potrebuje manj ljudi"
+    },
+    {
+     "en": "It also handles unknown, unmeasured confounders",
+     "sl": "nadzoruje tudi neznane, neizmerjene motilce"
+    },
+    {
+     "en": "It is always ethical",
+     "sl": "je vedno etična"
+    },
+    {
+     "en": "It removes chance",
+     "sl": "odpravi naključje"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Chance decides treatment, so treatment is independent of every other trait.",
+    "sl": "O zdravljenju odloči naključje, zato je neodvisno od vseh drugih lastnosti."
+   }
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/causation",
+   "q": {
+    "en": "\"X caused Y if Y would not have happened without X\" is the … definition of causation.",
+    "sl": "»X je povzročil Y, če se Y brez X ne bi zgodil« je … opredelitev vzročnosti."
+   },
+   "o": [
+    {
+     "en": "counterfactual",
+     "sl": "protidejstvena"
+    },
+    {
+     "en": "statistical",
+     "sl": "statistična"
+    },
+    {
+     "en": "Bayesian",
+     "sl": "bayesovska"
+    },
+    {
+     "en": "regression",
+     "sl": "regresijska"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "We never observe both worlds, hence the need for experiments.",
+    "sl": "Obeh svetov nikoli ne vidimo, zato potrebujemo poskuse."
+   }
   }
  ]
 }

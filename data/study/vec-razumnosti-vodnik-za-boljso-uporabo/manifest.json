@@ -99,6 +99,20 @@
     "confidence": "medium"
    }
   },
+  "biases/regression-fallacy": {
+   "en": {
+    "title": "Regression fallacy",
+    "type": "bias",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zmota regresije",
+    "type": "bias",
+    "chapter": 9,
+    "confidence": "high"
+   }
+  },
   "biases/sunk-cost-fallacy": {
    "en": {
     "title": "Sunk-cost fallacy",
@@ -253,6 +267,20 @@
     "confidence": "medium"
    }
   },
+  "chapters/09-correlation-and-causation": {
+   "en": {
+    "title": "Ch. 9 Correlation and Causation",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "9. pogl. Korelacija in vzročnost",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
   "concepts/bayes-rule": {
    "en": {
     "title": "Bayes' rule",
@@ -265,6 +293,20 @@
     "type": "concept",
     "chapter": 5,
     "confidence": "high"
+   }
+  },
+  "concepts/causation": {
+   "en": {
+    "title": "Causation and counterfactuals",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Vzročnost in protidejstva",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
    }
   },
   "concepts/chicken-and-coordination": {
@@ -306,6 +348,34 @@
     "title": "Pogojna verjetnost",
     "type": "concept",
     "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/confounding": {
+   "en": {
+    "title": "Confounding and reverse causation",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Motilne spremenljivke in obratna vzročnost",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   }
+  },
+  "concepts/correlation": {
+   "en": {
+    "title": "Correlation",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Korelacija",
+    "type": "concept",
+    "chapter": 9,
     "confidence": "high"
    }
   },
@@ -362,6 +432,20 @@
     "title": "Pričakovana korist",
     "type": "concept",
     "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "concepts/experiments": {
+   "en": {
+    "title": "Randomized and natural experiments",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Randomizirani in naravni poskusi",
+    "type": "concept",
+    "chapter": 9,
     "confidence": "high"
    }
   },
@@ -544,6 +628,20 @@
     "title": "Razum in cilji",
     "type": "concept",
     "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/regression-to-the-mean": {
+   "en": {
+    "title": "Regression to the mean",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Regresija k povprečju",
+    "type": "concept",
+    "chapter": 9,
     "confidence": "high"
    }
   },

@@ -549,6 +549,159 @@ function mountDilemma(el, lang) {
   draw();
 }
 
+// ---------- Regression to the mean: the same people measured twice ----------
+const gauss = (r) => { let u = 0; while (!u) u = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * r()); };
+const mean = (a) => a.reduce((s, x) => s + x, 0) / (a.length || 1);
+// test score = ability + luck; r is the test–retest correlation (the share of variance that is ability)
+export function regressionSample(r, n = 500, seed = 11) {
+  const R = rng(seed), a = Math.sqrt(r), e = Math.sqrt(1 - r);
+  return Array.from({ length: n }, () => { const t = gauss(R); return [100 + 15 * (a * t + e * gauss(R)), 100 + 15 * (a * t + e * gauss(R))]; });
+}
+export function regressionGroup(pts, group, pill = 0) {
+  const s = [...pts].sort((p, q) => p[0] - q[0]), k = Math.round(pts.length * 0.1);
+  const g = group === "top" ? s.slice(-k) : s.slice(0, k);
+  return { g, m1: mean(g.map((p) => p[0])), m2: mean(g.map((p) => p[1])) + pill };
+}
+const REG_T = {
+  en: {
+    title: "Regression to the mean: measure the same people twice", r: "Test–retest correlation (how much of the score is skill rather than luck)",
+    top: "Select the top 10 % on test 1", bottom: "Select the bottom 10 % on test 1", pill: "Give the selected group a useless pill", fresh: "New sample",
+    t1: "Test 1", t2: "Test 2", diag: "no change", line: "expected retest",
+    story: (g, a, b, r) => `The ${g} averaged <b>${a}</b> on test 1 and <b>${b}</b> on test 2, with nothing done to them. The expected retest score is 100 + ${r} × (${a} − 100).`,
+    pillStory: (g, a, b, r) => `The ${g} averaged <b>${a}</b> on test 1. They then took a useless pill and averaged <b>${b}</b> on test 2. It looks as if the pill worked, but the same people score exactly this without it: the expected retest score is 100 + ${r} × (${a} − 100).`,
+    topG: "top 10 %", bottomG: "bottom 10 %",
+    tryThis: ["Select the top 10 %: they do worse on test 2, without any \"jinx\".", "Select the bottom 10 % and give them the pill: an apparent cure.", "Set the correlation to 1 (pure skill): regression disappears. Set it to 0 (pure luck): the group falls all the way back to 100.", "Kahneman's flight instructors praised good landings and criticised bad ones, then saw the opposite happen next time. Which group are they looking at?"],
+  },
+  sl: {
+    title: "Regresija k povprečju: iste ljudi izmeri dvakrat", r: "Korelacija med testoma (koliko rezultata je znanje in koliko sreča)",
+    top: "Izberi zgornjih 10 % na 1. testu", bottom: "Izberi spodnjih 10 % na 1. testu", pill: "Izbrani skupini daj neučinkovito tableto", fresh: "Nov vzorec",
+    t1: "1. test", t2: "2. test", diag: "brez spremembe", line: "pričakovani 2. test",
+    story: (g, a, b, r) => `Skupina ${g} je imela na 1. testu povprečje <b>${a}</b>, na 2. testu pa <b>${b}</b>, ne da bi z njimi kaj naredili. Pričakovani rezultat ponovitve je 100 + ${r} × (${a} − 100).`,
+    pillStory: (g, a, b, r) => `Skupina ${g} je imela na 1. testu povprečje <b>${a}</b>. Nato so vzeli neučinkovito tableto in na 2. testu dosegli <b>${b}</b>. Videti je, da tableta deluje, a natanko toliko isti ljudje dosežejo tudi brez nje: pričakovani rezultat ponovitve je 100 + ${r} × (${a} − 100).`,
+    topG: "zgornjih 10 %", bottomG: "spodnjih 10 %",
+    tryThis: ["Izberi zgornjih 10 %: na 2. testu se odrežejo slabše, brez kakršnega koli »prekletstva«.", "Izberi spodnjih 10 % in jim daj tableto: navidezno ozdravljenje.", "Korelacijo nastavi na 1 (čisto znanje): regresija izgine. Nastavi jo na 0 (čista sreča): skupina pade vse do 100.", "Kahnemanovi učitelji letenja so hvalili dobre pristanke in grajali slabe, nato pa videli, da je naslednjič obratno. Katero skupino gledajo?"],
+  },
+};
+function mountRegression(el, lang) {
+  const tx = REG_T[lang] || REG_T.en, L = lang === "sl";
+  let r = 0.5, group = "top", pill = false, seed = 11, pts = regressionSample(r, 500, seed);
+  el.classList.add("simw", "toolw");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns"><button class="small ghost" data-fresh>${esc(tx.fresh)}</button></span></div>
+    <div class="sim-body">
+      <div class="sim-controls">
+        ${slider("r", tx.r, 0, 1, 0.05, r)}
+        <label class="chk-l small"><input type="radio" name="rg" value="top" checked> ${esc(tx.top)}</label>
+        <label class="chk-l small"><input type="radio" name="rg" value="bottom"> ${esc(tx.bottom)}</label>
+        <label class="chk-l small"><input type="checkbox" data-pill> ${esc(tx.pill)}</label>
+      </div>
+      <div><svg data-sc viewBox="0 0 300 300" class="reg-sc"></svg><p class="small" data-story></p></div>
+    </div>
+    <div class="sim-try"><b>${L ? "Poskusi" : "Try this"}</b><ul>${tx.tryThis.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  const draw = () => {
+    const { g, m1, m2 } = regressionGroup(pts, group), inG = new Set(g);
+    const S = (v) => 30 + ((Math.max(40, Math.min(160, v)) - 40) / 120) * 260, Yv = (v) => 270 - ((Math.max(40, Math.min(160, v)) - 40) / 120) * 260;
+    const ticks = [60, 80, 100, 120, 140].map((v) => `<line x1="${S(v)}" y1="270" x2="${S(v)}" y2="274" class="ax"/><text x="${S(v)}" y="284" font-size="8" text-anchor="middle">${v}</text><line x1="26" y1="${Yv(v)}" x2="30" y2="${Yv(v)}" class="ax"/><text x="24" y="${Yv(v) + 3}" font-size="8" text-anchor="end">${v}</text>`).join("");
+    el.querySelector("[data-sc]").innerHTML = `<rect x="30" y="10" width="260" height="260" class="frame"/>${ticks}
+      ${pts.filter((p) => !inG.has(p)).map((p) => `<circle cx="${S(p[0]).toFixed(1)}" cy="${Yv(p[1]).toFixed(1)}" r="1.6" class="dot"/>`).join("")}
+      ${g.map((p) => `<circle cx="${S(p[0]).toFixed(1)}" cy="${Yv(p[1]).toFixed(1)}" r="2.2" class="dot sel"/>`).join("")}
+      <line x1="${S(40)}" y1="${Yv(40)}" x2="${S(160)}" y2="${Yv(160)}" class="ax" stroke-dasharray="3 3"/>
+      <line x1="${S(40)}" y1="${Yv(100 + r * -60)}" x2="${S(160)}" y2="${Yv(100 + r * 60)}" class="curve"/>
+      <line x1="${S(m1)}" y1="${Yv(m1)}" x2="${S(m1)}" y2="${Yv(m2)}" class="arrow"/><circle cx="${S(m1)}" cy="${Yv(m1)}" r="4" class="m1"/><circle cx="${S(m1)}" cy="${Yv(m2)}" r="4" class="m2"/>
+      <text x="160" y="298" font-size="9" text-anchor="middle">${tx.t1}</text><text x="8" y="140" font-size="9" text-anchor="middle" transform="rotate(-90 8 140)">${tx.t2}</text>
+      <text x="${S(150)}" y="${Yv(150) - 4}" font-size="8" text-anchor="end" class="muted">${tx.diag}</text><text x="${S(155)}" y="${Yv(100 + r * 55) + 12}" font-size="8" text-anchor="end" style="fill:#c0632d">${tx.line}</text>`;
+    const f = (x) => num(x, lang, 1), rs = L ? String(r).replace(".", ",") : String(r);
+    el.querySelector("[data-story]").innerHTML = (pill ? tx.pillStory : tx.story)(group === "top" ? tx.topG : tx.bottomG, f(m1), f(m2), rs);
+  };
+  el.querySelector('[data-p="r"]').oninput = (e) => { r = Number(e.target.value); el.querySelector('[data-o="r"]').textContent = L ? String(r).replace(".", ",") : r; pts = regressionSample(r, 500, seed); draw(); };
+  el.querySelectorAll('input[name="rg"]').forEach((i) => (i.onchange = () => { group = i.value; draw(); }));
+  el.querySelector("[data-pill]").onchange = (e) => { pill = e.target.checked; draw(); };
+  el.querySelector("[data-fresh]").onclick = () => { seed = Math.floor(Math.random() * 1e6); pts = regressionSample(r, 500, seed); draw(); };
+  draw();
+}
+
+// ---------- Confounding: a third variable Z drives both X and Y ----------
+// Z ~ N(0,1); X = γZ + √(1−γ²)·e; Y = βX + δZ + e. The naive slope of Y on X is β + γδ; adjusting for Z or randomising X recovers β.
+export function confoundSample({ beta, gamma, delta }, n = 400, seed = 5, randomise = false) {
+  const R = rng(seed);
+  return Array.from({ length: n }, () => {
+    const z = gauss(R), x = randomise ? gauss(R) : gamma * z + Math.sqrt(1 - gamma * gamma) * gauss(R);
+    return [x, beta * x + delta * z + 0.6 * gauss(R), z];
+  });
+}
+export function slopes(d) {
+  const mx = mean(d.map((p) => p[0])), my = mean(d.map((p) => p[1])), mz = mean(d.map((p) => p[2]));
+  let sxx = 0, sxy = 0, sxz = 0, szz = 0, szy = 0, syy = 0;
+  d.forEach(([x, y, z]) => { x -= mx; y -= my; z -= mz; sxx += x * x; sxy += x * y; sxz += x * z; szz += z * z; szy += z * y; syy += y * y; });
+  return { naive: sxy / sxx, adjusted: (sxy * szz - sxz * szy) / (sxx * szz - sxz * sxz), r: sxy / Math.sqrt(sxx * syy) };
+}
+export const CONF_PRESETS = {
+  icecream: { beta: 0, gamma: 0.8, delta: 0.8 },
+  both: { beta: 0.3, gamma: 0.6, delta: 0.5 },
+  masked: { beta: 0.4, gamma: 0.7, delta: -0.6 },
+};
+const CONF_T = {
+  en: {
+    title: "Confounding: when a third variable makes the link", presets: { icecream: "Ice cream and drowning", both: "Real effect + confounder", masked: "Hidden benefit" },
+    vars: { icecream: ["ice-cream sales", "drownings", "temperature"], both: ["exercise", "health", "income"], masked: ["treatment", "recovery", "severity of illness"] },
+    beta: "True effect of X on Y (β)", gamma: "Effect of Z on X (γ)", delta: "Effect of Z on Y (δ)", fresh: "New sample", rand: "Run a randomised experiment instead",
+    obs: "Observational data", exp: "Randomised experiment (X assigned by coin flip)", colour: "colour = Z (low · middle · high)",
+    naive: "Naive slope (Y on X)", adj: "Controlling for Z", rnd: "Randomised experiment", truth: "True effect", corr: "correlation",
+    tryThis: ["Ice cream and drowning: a strong correlation with no causal effect at all. Look within one colour: the link is gone.", "Hidden benefit: doctors give the treatment to the sickest patients, so in the raw data it looks useless. Controlling for severity reveals the benefit.", "Tick the randomised experiment: the coin flip cuts the arrow from Z to X, and the naive slope becomes the true effect.", "Set γ or δ to 0: with no path through Z, correlation is causation (in this model)."],
+  },
+  sl: {
+    title: "Motilna spremenljivka: ko povezavo ustvari tretja", presets: { icecream: "Sladoled in utopitve", both: "Pravi učinek + motilec", masked: "Skrita korist" },
+    vars: { icecream: ["prodaja sladoleda", "utopitve", "temperatura"], both: ["telovadba", "zdravje", "dohodek"], masked: ["zdravljenje", "okrevanje", "resnost bolezni"] },
+    beta: "Pravi učinek X na Y (β)", gamma: "Učinek Z na X (γ)", delta: "Učinek Z na Y (δ)", fresh: "Nov vzorec", rand: "Namesto tega izvedi randomiziran poskus",
+    obs: "Opazovalni podatki", exp: "Randomiziran poskus (X dodeljen z metom kovanca)", colour: "barva = Z (nizek · srednji · visok)",
+    naive: "Naivni naklon (Y na X)", adj: "Ob nadzoru Z", rnd: "Randomiziran poskus", truth: "Pravi učinek", corr: "korelacija",
+    tryThis: ["Sladoled in utopitve: močna korelacija brez kakršnega koli vzročnega učinka. Poglej znotraj ene barve: povezave ni.", "Skrita korist: zdravniki zdravijo najbolj bolne, zato je zdravljenje v surovih podatkih videti neuporabno. Nadzor resnosti bolezni korist razkrije.", "Označi randomiziran poskus: met kovanca preseka puščico od Z do X in naivni naklon postane pravi učinek.", "γ ali δ nastavi na 0: brez poti prek Z je korelacija vzročnost (v tem modelu)."],
+  },
+};
+function mountConfounder(el, lang) {
+  const tx = CONF_T[lang] || CONF_T.en, L = lang === "sl";
+  let pre = "icecream", p = { ...CONF_PRESETS.icecream }, seed = 5, randomise = false;
+  el.classList.add("simw", "toolw");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns">${Object.keys(CONF_PRESETS).map((k) => `<button class="small" data-pre="${k}">${esc(tx.presets[k])}</button>`).join("")}<button class="small ghost" data-fresh>${esc(tx.fresh)}</button></span></div>
+    <div class="sim-body">
+      <div class="sim-controls">
+        <svg viewBox="0 0 220 100" class="dag" data-dag></svg>
+        ${slider("beta", tx.beta, -1, 1, 0.05, p.beta)}${slider("gamma", tx.gamma, 0, 0.95, 0.05, p.gamma)}${slider("delta", tx.delta, -1, 1, 0.05, p.delta)}
+        <label class="chk-l small"><input type="checkbox" data-rand> ${esc(tx.rand)}</label>
+      </div>
+      <div><p class="small"><b data-mode></b> · <span class="muted">${tx.colour}</span> <i class="sw" style="background:#2f6f8f"></i><i class="sw" style="background:#d9a441"></i><i class="sw" style="background:#c0632d"></i></p><svg data-sc viewBox="0 0 300 260" class="reg-sc"></svg><table class="risk-tab" data-tab></table></div>
+    </div>
+    <div class="sim-try"><b>${L ? "Poskusi" : "Try this"}</b><ul>${tx.tryThis.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  const f = (x) => num(x, lang, 2);
+  const draw = () => {
+    const v = tx.vars[pre], d = confoundSample(p, 400, seed, randomise), s = slopes(d), sr = slopes(confoundSample(p, 400, seed + 1, true));
+    el.querySelectorAll("[data-pre]").forEach((b) => b.classList.toggle("on", b.dataset.pre === pre));
+    const arrow = (x1, y1, x2, y2, w, lbl, cut, dx = 0, dy = -4) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="dag-a${cut ? " cut" : ""}" stroke-width="${0.8 + 3 * Math.abs(w)}" marker-end="url(#ah)"/><text x="${(x1 + x2) / 2 + dx}" y="${(y1 + y2) / 2 + dy}" font-size="8" text-anchor="middle">${lbl} ${f(w)}</text>`;
+    el.querySelector("[data-dag]").innerHTML = `<defs><marker id="ah" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0L6,3L0,6z" fill="currentColor"/></marker></defs>
+      <text x="110" y="11" font-size="9" text-anchor="middle"><tspan font-weight="700">Z</tspan> ${esc(v[2])}</text>
+      <text x="4" y="96" font-size="9" text-anchor="start"><tspan font-weight="700">X</tspan> ${esc(v[0])}</text><text x="216" y="96" font-size="9" text-anchor="end"><tspan font-weight="700">Y</tspan> ${esc(v[1])}</text>
+      ${arrow(100, 17, 30, 72, randomise ? 0 : p.gamma, "γ", randomise, -22, 0)}${arrow(120, 17, 190, 72, p.delta, "δ", false, 24, 0)}${arrow(36, 82, 184, 82, p.beta, "β", false, 0, -4)}`;
+    el.querySelector("[data-mode]").textContent = randomise ? tx.exp : tx.obs;
+    const S = (x) => 30 + ((Math.max(-3, Math.min(3, x)) + 3) / 6) * 260, Y = (y) => 230 - ((Math.max(-3.5, Math.min(3.5, y)) + 3.5) / 7) * 220;
+    const col = (z) => (z < -0.43 ? "#2f6f8f" : z > 0.43 ? "#c0632d" : "#d9a441");
+    const my = mean(d.map((q) => q[1])), mx = mean(d.map((q) => q[0]));
+    el.querySelector("[data-sc]").innerHTML = `<rect x="30" y="10" width="260" height="220" class="frame"/>
+      ${d.map((q) => `<circle cx="${S(q[0]).toFixed(1)}" cy="${Y(q[1]).toFixed(1)}" r="1.8" fill="${col(q[2])}" opacity=".75"/>`).join("")}
+      <line x1="${S(-3)}" y1="${Y(my + s.naive * (-3 - mx))}" x2="${S(3)}" y2="${Y(my + s.naive * (3 - mx))}" class="curve" style="stroke:var(--ink)"/>
+      <text x="160" y="248" font-size="9" text-anchor="middle">X: ${esc(v[0])}</text><text x="12" y="120" font-size="9" text-anchor="middle" transform="rotate(-90 12 120)">Y: ${esc(v[1])}</text>`;
+    el.querySelector("[data-tab]").innerHTML = `<tr><th>${tx.naive} <small class="muted">(${tx.corr} ${f(s.r)})</small></th><td><b>${f(s.naive)}</b></td></tr>
+      <tr><th>${tx.adj}</th><td><b>${f(s.adjusted)}</b></td></tr><tr><th>${tx.rnd}</th><td><b>${f(sr.naive)}</b></td></tr><tr><th>${tx.truth} β</th><td class="win"><b>${f(p.beta)}</b></td></tr>`;
+  };
+  const set = (k, val) => { p[k] = val; el.querySelector(`[data-p="${k}"]`).value = val; el.querySelector(`[data-o="${k}"]`).textContent = f(val); };
+  el.querySelectorAll("input[data-p]").forEach((i) => (i.oninput = () => { set(i.dataset.p, Number(i.value)); draw(); }));
+  el.querySelectorAll("[data-pre]").forEach((b) => (b.onclick = () => { pre = b.dataset.pre; Object.entries(CONF_PRESETS[pre]).forEach(([k, val]) => set(k, val)); draw(); }));
+  el.querySelector("[data-rand]").onchange = (e) => { randomise = e.target.checked; draw(); };
+  el.querySelector("[data-fresh]").onclick = () => { seed = Math.floor(Math.random() * 1e6); draw(); };
+  Object.keys(p).forEach((k) => set(k, p[k]));
+  draw();
+}
+
 export const TOOLS = {
   bayes: { title: { en: BAYES_T.en.title, sl: BAYES_T.sl.title }, mount: mountBayes },
   montyhall: { title: { en: MH_T.en.title, sl: MH_T.sl.title }, mount: mountMontyHall },
@@ -556,4 +709,6 @@ export const TOOLS = {
   risk: { title: { en: RISK_T.en.title, sl: RISK_T.sl.title }, mount: mountRisk },
   signal: { title: { en: SDT_T.en.title, sl: SDT_T.sl.title }, mount: mountSignal },
   dilemma: { title: { en: PD_T.en.title, sl: PD_T.sl.title }, mount: mountDilemma },
+  regression: { title: { en: REG_T.en.title, sl: REG_T.sl.title }, mount: mountRegression },
+  confounder: { title: { en: CONF_T.en.title, sl: CONF_T.sl.title }, mount: mountConfounder },
 };

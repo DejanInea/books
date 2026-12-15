@@ -176,3 +176,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Orodje »Zapornikova dilema«: igra na roko proti izbranemu ali skrivnostnemu nasprotniku (10 krogov), turnir vsak z vsakim (9 strategij, šum, število krogov) in evolucija (dinamika replikatorja, 150 generacij). Številke v besedilu so iz orodja: majhno polje – turnir zmaga »vedno izdaj« (2,51), evolucija »milo za drago« 93 %; ob 5 % šuma velikodušni »milo za drago« 76 %.
 - Kviz: 38 vprašanj; 178 kartic.
 - Odprto (⚠️): katere igre in primere navaja Pinker, ali omenja Axelrodove turnirje, povezava z moralo, podnebje in Ostrom v 8. pogl.
+
+## [2026-12-15] enrich | Več razumnosti: faza 5, pogl. 9, regresija in motilne spremenljivke
+- Nove strani (obe jezikovni različici): pogl. 9 (korelacija in vzročnost); pojmi korelacija (Anscombe, Simpson, ekološka zmota), regresija k povprečju (Galton), vzročnost in protidejstva (potencialni izidi, Pearlova lestev, Hill), motilne spremenljivke in obratna vzročnost (Berksonov paradoks), randomizirani in naravni poskusi (Snow, prekinjena regresija, razlika v razlikah); napaka mišljenja zmota regresije.
+- Orodji: »Regresija k povprečju« (500 ljudi, dvakrat izmerjenih; izbira zgornjih / spodnjih 10 %, neučinkovita tableta) in »Motilna spremenljivka« (vzročni diagram Z → X, Z → Y, X → Y; naivni naklon, nadzor Z, randomiziran poskus; primeri sladoled in utopitve, pravi učinek + motilec, skrita korist). Vseh 8 načrtovanih orodij je zdaj narejenih.
+- Številke iz orodij: pri r = 0,5 zgornjih 10 % 127,5 → 112,7; sladoled in utopitve korelacija 0,59, ob nadzoru 0; skrita korist naivno 0,00, ob nadzoru 0,39 (pravi 0,4). Kviz: 45 vprašanj; 212 kartic.
+- Odprto (⚠️): katere primere lažnih korelacij in regresije navaja Pinker, ali omenja Pearla, Simpsona, naravne poskuse, primer s pravokotnikom.

@@ -64,6 +64,15 @@
    }
   },
   {
+   "id": "biases/regression-fallacy",
+   "type": "bias",
+   "chapter": 9,
+   "title": {
+    "en": "Regression fallacy",
+    "sl": "Zmota regresije"
+   }
+  },
+  {
    "id": "biases/sunk-cost-fallacy",
    "type": "bias",
    "chapter": 6,
@@ -163,12 +172,30 @@
    }
   },
   {
+   "id": "chapters/09-correlation-and-causation",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Ch. 9 Correlation and Causation",
+    "sl": "9. pogl. Korelacija in vzročnost"
+   }
+  },
+  {
    "id": "concepts/bayes-rule",
    "type": "concept",
    "chapter": 5,
    "title": {
     "en": "Bayes' rule",
     "sl": "Bayesovo pravilo"
+   }
+  },
+  {
+   "id": "concepts/causation",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Causation and counterfactuals",
+    "sl": "Vzročnost in protidejstva"
    }
   },
   {
@@ -196,6 +223,24 @@
    "title": {
     "en": "Conditional probability",
     "sl": "Pogojna verjetnost"
+   }
+  },
+  {
+   "id": "concepts/confounding",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Confounding and reverse causation",
+    "sl": "Motilne spremenljivke in obratna vzročnost"
+   }
+  },
+  {
+   "id": "concepts/correlation",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Correlation",
+    "sl": "Korelacija"
    }
   },
   {
@@ -232,6 +277,15 @@
    "title": {
     "en": "Expected utility",
     "sl": "Pričakovana korist"
+   }
+  },
+  {
+   "id": "concepts/experiments",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Randomized and natural experiments",
+    "sl": "Randomizirani in naravni poskusi"
    }
   },
   {
@@ -349,6 +403,15 @@
    "title": {
     "en": "Reason and goals",
     "sl": "Razum in cilji"
+   }
+  },
+  {
+   "id": "concepts/regression-to-the-mean",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Regression to the mean",
+    "sl": "Regresija k povprečju"
    }
   },
   {
@@ -492,6 +555,10 @@
   ],
   [
    "biases/gamblers-fallacy",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "biases/gamblers-fallacy",
    "chapters/04-probability-and-randomness"
   ],
   [
@@ -505,6 +572,26 @@
   [
    "biases/informal-fallacies",
    "chapters/03-logic-and-critical-thinking"
+  ],
+  [
+   "biases/regression-fallacy",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "biases/regression-fallacy",
+   "concepts/experiments"
+  ],
+  [
+   "biases/gamblers-fallacy",
+   "biases/regression-fallacy"
+  ],
+  [
+   "biases/regression-fallacy",
+   "concepts/causation"
+  ],
+  [
+   "biases/regression-fallacy",
+   "chapters/09-correlation-and-causation"
   ],
   [
    "biases/sunk-cost-fallacy",
@@ -691,6 +778,42 @@
    "concepts/expected-utility"
   ],
   [
+   "chapters/09-correlation-and-causation",
+   "concepts/correlation"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
+   "concepts/causation"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
+   "concepts/confounding"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
+   "concepts/experiments"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
+   "concepts/statistical-significance"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "chapters/09-correlation-and-causation"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
+   "concepts/randomness"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
+   "concepts/bayes-rule"
+  ],
+  [
    "concepts/bayes-rule",
    "concepts/natural-frequencies"
   ],
@@ -709,6 +832,18 @@
   [
    "concepts/bayes-rule",
    "concepts/statistical-significance"
+  ],
+  [
+   "concepts/causation",
+   "concepts/experiments"
+  ],
+  [
+   "concepts/causation",
+   "concepts/confounding"
+  ],
+  [
+   "concepts/causation",
+   "concepts/correlation"
   ],
   [
    "biases/sunk-cost-fallacy",
@@ -737,6 +872,30 @@
   [
    "biases/conjunction-fallacy",
    "concepts/conditional-probability"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "concepts/confounding"
+  ],
+  [
+   "concepts/confounding",
+   "concepts/correlation"
+  ],
+  [
+   "concepts/confounding",
+   "concepts/experiments"
+  ],
+  [
+   "concepts/confounding",
+   "concepts/forbidden-base-rates"
+  ],
+  [
+   "concepts/correlation",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "concepts/correlation",
+   "concepts/statistical-significance"
   ],
   [
    "concepts/diminishing-marginal-utility",
@@ -773,6 +932,14 @@
   [
    "concepts/expected-utility",
    "concepts/signal-detection"
+  ],
+  [
+   "concepts/experiments",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "concepts/experiments",
+   "concepts/statistical-significance"
   ],
   [
    "concepts/family-resemblance",
@@ -829,6 +996,10 @@
   [
    "biases/availability-heuristic",
    "concepts/prospect-theory"
+  ],
+  [
+   "concepts/randomness",
+   "concepts/regression-to-the-mean"
   ],
   [
    "concepts/chicken-and-coordination",
@@ -908,6 +1079,10 @@
   ],
   [
    "chapters/08-self-and-others",
+   "index"
+  ],
+  [
+   "chapters/09-correlation-and-causation",
    "index"
   ],
   [

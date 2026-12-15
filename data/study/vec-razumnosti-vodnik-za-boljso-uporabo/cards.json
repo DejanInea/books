@@ -176,6 +176,34 @@
    "a": "Concluding that a claim is false because an argument for it contained a fallacy."
   },
   {
+   "id": "biases/regression-fallacy#1",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "What is the regression fallacy?",
+   "a": "Attributing the natural return of an extreme score towards the mean to some cause (an intervention)."
+  },
+  {
+   "id": "biases/regression-fallacy#2",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "What did Kahneman's flight instructors conclude, and why were they wrong?",
+   "a": "That criticism improves performance and praise worsens it; in fact it was regression after extremely good and bad attempts."
+  },
+  {
+   "id": "biases/regression-fallacy#3",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "Why do remedies for fluctuating conditions seem to work even when they don't?",
+   "a": "Because we take them when we feel worst, and then the condition returns towards the average."
+  },
+  {
+   "id": "biases/regression-fallacy#4",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "How do you guard against the regression fallacy?",
+   "a": "With a control group selected on the same criterion, and by comparing with the long-run average."
+  },
+  {
    "id": "biases/sunk-cost-fallacy#1",
    "page": "biases/sunk-cost-fallacy",
    "kind": "recall",
@@ -533,6 +561,41 @@
    "a": "In a tournament it exploits naive players; in evolution these disappear, defectors earn little against each other, while reciprocators cooperate among themselves."
   },
   {
+   "id": "chapters/09-correlation-and-causation#1",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Why does regression to the mean happen?",
+   "a": "Because an extreme score is partly luck (noise), which doesn't repeat when measured again; it happens whenever the correlation between the measurements is imperfect."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#2",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "How does Pinker define causation?",
+   "a": "Counterfactually: X caused Y if Y would not have happened without X."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#3",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Name three reasons why correlation is not causation.",
+   "a": "A confounding variable, reverse causation, selection (a biased sample); and of course chance."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#4",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Why does randomisation remove confounders?",
+   "a": "Because chance decides who gets the treatment, so the treatment can't be linked to any other factor."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#5",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Why does \"how much is due to genes and how much to environment\" sometimes make no sense?",
+   "a": "Because when causes interact, their effects multiply rather than add, and can't be split into shares."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -566,6 +629,41 @@
    "kind": "recall",
    "q": "What is the prosecutor's fallacy?",
    "a": "Confusing the probability of the evidence given innocence with the probability of innocence given the evidence."
+  },
+  {
+   "id": "concepts/causation#1",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "What is the counterfactual definition of causation?",
+   "a": "X caused Y if Y would not have happened without X, all else being equal."
+  },
+  {
+   "id": "concepts/causation#2",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "What is the fundamental problem of causal inference?",
+   "a": "For an individual we see only one potential outcome (with or without the cause), never both."
+  },
+  {
+   "id": "concepts/causation#3",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "What are the three rungs of Pearl's ladder?",
+   "a": "Association (observing), intervention (what happens if I do X), counterfactuals (what would have been, if)."
+  },
+  {
+   "id": "concepts/causation#4",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "What does it mean that a cause is probabilistic?",
+   "a": "It raises the probability of the outcome rather than always producing it (smoking and cancer)."
+  },
+  {
+   "id": "concepts/causation#5",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "Name three of Hill's criteria.",
+   "a": "E.g. strength of association, temporal order, dose–response gradient (also: consistency, mechanism, coherence …)."
   },
   {
    "id": "concepts/chicken-and-coordination#1",
@@ -664,6 +762,76 @@
    "kind": "recall",
    "q": "What went wrong in the Sally Clark case?",
    "a": "Two cot deaths in one family were treated as independent, producing a wildly small probability."
+  },
+  {
+   "id": "concepts/confounding#1",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "What is a confounding variable?",
+   "a": "A third variable that affects both X and Y and so creates a link between them."
+  },
+  {
+   "id": "concepts/confounding#2",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Can a confounder also hide an effect?",
+   "a": "Yes; if Z raises X and lowers Y (e.g. severity of illness and treatment), the naive association can be zero or even reversed."
+  },
+  {
+   "id": "concepts/confounding#3",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "What is Berkson's paradox?",
+   "a": "A spurious (usually negative) association that appears when we look only at cases selected on a combination of two traits."
+  },
+  {
+   "id": "concepts/confounding#4",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Why do moderate drinkers look healthier than teetotallers in some studies?",
+   "a": "Because the teetotallers include people who stopped drinking because of illness (reverse causation / selection)."
+  },
+  {
+   "id": "concepts/confounding#5",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Why is randomisation better than statistical control?",
+   "a": "Because it also handles unknown and unmeasured confounders."
+  },
+  {
+   "id": "concepts/correlation#1",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "What does r² mean, and how much variance does a correlation of 0.3 explain?",
+   "a": "The share of variance explained; 0.3² = 9 %."
+  },
+  {
+   "id": "concepts/correlation#2",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "Why can a correlation be near zero even though two variables are strongly dependent?",
+   "a": "Because r measures only linear association; a curved relationship (e.g. y = x²) can give r ≈ 0."
+  },
+  {
+   "id": "concepts/correlation#3",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "What is Simpson's paradox?",
+   "a": "The relationship within each subgroup is the opposite of the relationship in the pooled data, because the groups differ on a third factor."
+  },
+  {
+   "id": "concepts/correlation#4",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "What is the ecological fallacy?",
+   "a": "Inferring something about individuals from a correlation between group averages."
+  },
+  {
+   "id": "concepts/correlation#5",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "Why does a restricted range shrink a correlation?",
+   "a": "Because the sample leaves out the part of the range where the relationship would show, while the noise remains."
   },
   {
    "id": "concepts/diminishing-marginal-utility#1",
@@ -769,6 +937,41 @@
    "kind": "recall",
    "q": "Does expected-utility theory tell you what to value?",
    "a": "No; it only requires your choices to be consistent."
+  },
+  {
+   "id": "concepts/experiments#1",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "Why does randomisation remove confounders, even unknown ones?",
+   "a": "Because chance decides who is treated, so treatment can't be linked to any other trait."
+  },
+  {
+   "id": "concepts/experiments#2",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "What does a control group capture besides the comparison with treatment?",
+   "a": "Regression to the mean, the natural course of the disease, and the placebo effect."
+  },
+  {
+   "id": "concepts/experiments#3",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "What is a natural experiment? Give an example.",
+   "a": "A situation where chance or an outside circumstance sorts people as an experiment would; e.g. Snow's water companies and cholera."
+  },
+  {
+   "id": "concepts/experiments#4",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "How does regression discontinuity work?",
+   "a": "It compares those just above and just below a cut-off, where assignment is almost random."
+  },
+  {
+   "id": "concepts/experiments#5",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "Name two limits of randomised trials.",
+   "a": "Ethics (some things can't be assigned) and external validity (the result may not hold elsewhere); also cost and time."
   },
   {
    "id": "concepts/family-resemblance#1",
@@ -1121,6 +1324,41 @@
    "a": "Both are about a means (indicator, money) being treated as an end; asking \"what is this for?\" exposes the substitution."
   },
   {
+   "id": "concepts/regression-to-the-mean#1",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "What is the expected second measurement at correlation r?",
+   "a": "E[X₂ | X₁] = μ + r · (X₁ − μ): the distance from the mean shrinks to r times as much."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#2",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Why wasn't Galton's observation a biological force?",
+   "a": "Because it also works in reverse (from children to parents), which a causal effect wouldn't."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#3",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Does regression mean the population collapses towards the mean over time?",
+   "a": "No; the spread stays the same, the extremes are just replaced by others."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#4",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "How do you guard against attributing regression to an intervention?",
+   "a": "With a control group selected on the same criterion but without the intervention."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#5",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "How would Kahneman advise predicting a future score?",
+   "a": "Start from the mean and move away from it only r times as far as the current score is."
+  },
+  {
    "id": "concepts/signal-detection#1",
    "page": "concepts/signal-detection",
    "kind": "recall",
@@ -1422,6 +1660,34 @@
    "kind": "recall",
    "q": "Kaj je »zmota zmote«?",
    "a": "Sklep, da je trditev napačna, ker je argument zanjo vseboval zmoto."
+  },
+  {
+   "id": "biases/regression-fallacy#1",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "Kaj je zmota regresije?",
+   "a": "Pripisovanje naravne vrnitve skrajnega rezultata proti povprečju nekemu vzroku (posegu)."
+  },
+  {
+   "id": "biases/regression-fallacy#2",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "Kaj so sklepali Kahnemanovi učitelji letenja in zakaj so se motili?",
+   "a": "Da graja izboljša in pohvala poslabša nastop; v resnici je šlo za regresijo po skrajno dobrih in slabih poskusih."
+  },
+  {
+   "id": "biases/regression-fallacy#3",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "Zakaj se zdi, da zdravila za nihajoča stanja delujejo, čeprav ne?",
+   "a": "Ker jih vzamemo, ko nam je najhuje, potem pa se stanje vrne proti povprečju."
+  },
+  {
+   "id": "biases/regression-fallacy#4",
+   "page": "biases/regression-fallacy",
+   "kind": "recall",
+   "q": "Kako se zaščitiš pred zmoto regresije?",
+   "a": "S kontrolno skupino, izbrano po istem merilu, in s primerjavo z dolgoročnim povprečjem."
   },
   {
    "id": "biases/sunk-cost-fallacy#1",
@@ -1781,6 +2047,41 @@
    "a": "V turnirju izkorišča naivne igralce; v evoluciji ti izginejo, izdajalci pa med sabo dobijo malo, medtem ko recipročni igralci med sabo sodelujejo."
   },
   {
+   "id": "chapters/09-correlation-and-causation#1",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Zakaj pride do regresije k povprečju?",
+   "a": "Ker je skrajni rezultat deloma posledica sreče (šuma), ki se pri ponovni meritvi ne ponovi; velja vedno, ko korelacija med meritvama ni popolna."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#2",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Kako Pinker opredeli vzročnost?",
+   "a": "Protidejstveno: X je povzročil Y, če Y ne bi bilo brez X."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#3",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Naštej tri razloge, zakaj korelacija ni vzročnost.",
+   "a": "Motilna spremenljivka, obratna vzročnost, selekcija (pristranski vzorec); in seveda naključje."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#4",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Zakaj randomizacija odpravi motilce?",
+   "a": "Ker o tem, kdo je deležen zdravljenja, odloči naključje, zato zdravljenje ne more biti povezano z nobenim drugim dejavnikom."
+  },
+  {
+   "id": "chapters/09-correlation-and-causation#5",
+   "page": "chapters/09-correlation-and-causation",
+   "kind": "recall",
+   "q": "Zakaj vprašanje »koliko je zaradi genov in koliko zaradi okolja« včasih nima smisla?",
+   "a": "Ker se pri součinkovanju vpliva ne seštevata, ampak množita; ni ju mogoče razdeliti na deleže."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -1814,6 +2115,41 @@
    "kind": "recall",
    "q": "Kaj je tožilčeva zmota?",
    "a": "Zamenjava verjetnosti dokaza ob nedolžnosti z verjetnostjo nedolžnosti ob dokazu."
+  },
+  {
+   "id": "concepts/causation#1",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "Kaj je protidejstvena opredelitev vzročnosti?",
+   "a": "X je povzročil Y, če se Y ne bi zgodil brez X, pri čemer je vse drugo enako."
+  },
+  {
+   "id": "concepts/causation#2",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "Kaj je temeljni problem vzročnega sklepanja?",
+   "a": "Za posameznika vidimo le en potencialni izid (z vzrokom ali brez), nikoli obeh."
+  },
+  {
+   "id": "concepts/causation#3",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "Katere so tri stopnice Pearlove lestve?",
+   "a": "Povezanost (opazovanje), poseg (kaj se zgodi, če naredim X), protidejstva (kaj bi bilo, če)."
+  },
+  {
+   "id": "concepts/causation#4",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "Kaj pomeni, da je vzrok verjetnosten?",
+   "a": "Da poveča verjetnost izida, ne pa da ga vedno povzroči (kajenje in rak)."
+  },
+  {
+   "id": "concepts/causation#5",
+   "page": "concepts/causation",
+   "kind": "recall",
+   "q": "Naštej tri Hillove kriterije.",
+   "a": "Npr. moč povezave, časovni vrstni red, gradient odmerka (še: doslednost, mehanizem, skladnost …)."
   },
   {
    "id": "concepts/chicken-and-coordination#1",
@@ -1912,6 +2248,76 @@
    "kind": "recall",
    "q": "Kaj je šlo narobe v primeru Sally Clark?",
    "a": "Dve nenadni smrti dojenčkov v isti družini so obravnavali kot neodvisni, kar je dalo absurdno majhno verjetnost."
+  },
+  {
+   "id": "concepts/confounding#1",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Kaj je motilna spremenljivka?",
+   "a": "Tretja spremenljivka, ki vpliva na X in na Y in tako ustvari povezavo med njima."
+  },
+  {
+   "id": "concepts/confounding#2",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Ali lahko motilec učinek tudi skrije?",
+   "a": "Da; če Z poveča X in zmanjša Y (npr. resnost bolezni in zdravljenje), je lahko naivna povezava nič ali celo nasprotna."
+  },
+  {
+   "id": "concepts/confounding#3",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Kaj je Berksonov paradoks?",
+   "a": "Navidezna (običajno negativna) povezava, ki nastane, ko gledamo le primere, izbrane po kombinaciji dveh lastnosti."
+  },
+  {
+   "id": "concepts/confounding#4",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Zakaj zmerni pivci v nekaterih študijah izgledajo bolj zdravi od abstinentov?",
+   "a": "Ker so med abstinenti tudi tisti, ki so nehali piti zaradi bolezni (obratna vzročnost / selekcija)."
+  },
+  {
+   "id": "concepts/confounding#5",
+   "page": "concepts/confounding",
+   "kind": "recall",
+   "q": "Zakaj je randomizacija boljša od statističnega nadzora?",
+   "a": "Ker nadzoruje tudi neznane in neizmerjene motilce."
+  },
+  {
+   "id": "concepts/correlation#1",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "Kaj pomeni r² in koliko variance pojasni korelacija 0,3?",
+   "a": "Delež pojasnjene variance; 0,3² = 9 %."
+  },
+  {
+   "id": "concepts/correlation#2",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "Zakaj je lahko korelacija blizu nič, čeprav sta spremenljivki močno odvisni?",
+   "a": "Ker r meri le premočrtno povezavo; ukrivljena povezava (npr. y = x²) lahko da r ≈ 0."
+  },
+  {
+   "id": "concepts/correlation#3",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "Kaj je Simpsonov paradoks?",
+   "a": "Povezava znotraj vsake podskupine je nasprotna povezavi v celotnih podatkih, ker se skupine razlikujejo po tretjem dejavniku."
+  },
+  {
+   "id": "concepts/correlation#4",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "Kaj je ekološka zmota?",
+   "a": "Sklepanje o posameznikih iz korelacije med povprečji skupin."
+  },
+  {
+   "id": "concepts/correlation#5",
+   "page": "concepts/correlation",
+   "kind": "recall",
+   "q": "Zakaj omejen razpon zmanjša korelacijo?",
+   "a": "Ker vzorec izpusti del razpona, v katerem bi bila povezava vidna, ostane pa šum."
   },
   {
    "id": "concepts/diminishing-marginal-utility#1",
@@ -2017,6 +2423,41 @@
    "kind": "recall",
    "q": "Ali teorija pričakovane koristi pove, kaj naj ceniš?",
    "a": "Ne; zahteva le skladnost izbir."
+  },
+  {
+   "id": "concepts/experiments#1",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "Zakaj randomizacija odpravi motilce, tudi neznane?",
+   "a": "Ker o tem, kdo je zdravljen, odloči naključje, zato zdravljenje ne more biti povezano z nobeno drugo lastnostjo."
+  },
+  {
+   "id": "concepts/experiments#2",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "Čemu služi kontrolna skupina poleg primerjave z zdravljenjem?",
+   "a": "Zajame regresijo k povprečju, naravni potek bolezni in placebo učinek."
+  },
+  {
+   "id": "concepts/experiments#3",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "Kaj je naravni poskus? Navedi primer.",
+   "a": "Položaj, kjer naključje ali zunanja okoliščina razvrsti ljudi kot v poskusu; npr. Snowova vodovodna podjetja in kolera."
+  },
+  {
+   "id": "concepts/experiments#4",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "Kako deluje prekinjena regresija?",
+   "a": "Primerja tiste tik nad in tik pod mejo, kjer je razvrstitev skoraj naključna."
+  },
+  {
+   "id": "concepts/experiments#5",
+   "page": "concepts/experiments",
+   "kind": "recall",
+   "q": "Navedi dve omejitvi randomiziranih poskusov.",
+   "a": "Etika (nekaterih stvari ne smemo dodeliti) in zunanja veljavnost (rezultat morda ne velja drugje); tudi cena in čas."
   },
   {
    "id": "concepts/family-resemblance#1",
@@ -2367,6 +2808,41 @@
    "kind": "recall",
    "q": "Kako je to povezano s pastjo »zasledovanje napačnega cilja« pri Meadowsovi?",
    "a": "Pri obeh gre za to, da sredstvo (kazalnik, denar) obravnavamo kot cilj; vprašanje »čemu služi?« razkrije zamenjavo."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#1",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Kakšna je pričakovana druga meritev pri korelaciji r?",
+   "a": "E[X₂ | X₁] = μ + r · (X₁ − μ): odmik od povprečja se zmanjša na r-krat toliko."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#2",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Zakaj Galtonovo opažanje ni bilo biološka sila?",
+   "a": "Ker deluje tudi v obratni smeri (od otrok k staršem), kar vzročni učinek ne bi."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#3",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Ali regresija pomeni, da se populacija s časom zbija k povprečju?",
+   "a": "Ne; razpršenost ostane, skrajneže le zamenjajo drugi."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#4",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Kako se zaščitiš pred napačnim pripisovanjem regresije posegu?",
+   "a": "S kontrolno skupino, izbrano po istem merilu, a brez posega."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#5",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Kako bi Kahneman svetoval napovedati prihodnji rezultat?",
+   "a": "Začni pri povprečju in se mu oddalji le za r-krat toliko, kolikor je oddaljen trenutni rezultat."
   },
   {
    "id": "concepts/signal-detection#1",

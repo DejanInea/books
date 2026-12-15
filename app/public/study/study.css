@@ -205,3 +205,14 @@ table.pd-matrix th, table.pd-matrix td { border: 1px solid var(--line); padding:
 i.sw { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .3rem; vertical-align: -1px; }
 svg.pd-evo { width: 100%; max-width: 560px; }
 .nw { white-space: nowrap; }
+
+/* tools.js: regression to the mean, confounding */
+svg.reg-sc { width: 100%; max-width: 420px; }
+.toolw svg .dot { fill: var(--muted); opacity: .45; }
+.toolw svg .dot.sel { fill: #c0632d; opacity: .9; }
+.toolw svg .arrow { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 2 2; }
+.toolw svg .m1 { fill: #fff; stroke: #c0632d; stroke-width: 2; }
+.toolw svg .m2 { fill: #2f6f8f; }
+svg.dag { width: 100%; max-width: 260px; margin-bottom: .4rem; color: var(--ink); }
+svg.dag .dag-a { stroke: var(--ink); }
+svg.dag .dag-a.cut { stroke: var(--muted); stroke-dasharray: 3 3; }
