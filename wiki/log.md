@@ -170,3 +170,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Orodji: »Ena izbira, tri teorije tveganja« (pričakovana vrednost, pričakovana korist, teorija obetov; primeri azijska bolezen v obeh okvirih, srečka, zavarovanje, met kovanca; graf funkcije vrednosti in uteževanja verjetnosti) in »Zaznavanje signala« (porazdelitvi šuma in signala, kriterij, optimalni kriterij iz osnovne verjetnosti in cen napak, krivulja ROC; primeri presejanje, porota po Blackstonu, dimni alarm, letališče).
 - Vse številke v besedilu preverjene z računskimi funkcijami orodij (npr. teorija obetov: srečka 81 €, zavarovanje −44 €, met kovanca −15 €; letališče: 9 zadetkov in 6.680 lažnih alarmov na 100.000). Kviz: 31 vprašanj; 153 kartic.
 - Odprto (⚠️): Pinkerjeva imena aksiomov, kje obravnava svete vrednote in utopljene stroške, pravni primeri v 7. pogl. (univerzitetni postopki), ali je statistična značilnost v 7. ali 9. pogl.
+
+## [2026-12-15] enrich | Več razumnosti: faza 4, pogl. 8, turnir zapornikove dileme
+- Nove strani (obe jezikovni različici): pogl. 8 (jaz in drugi, teorija iger); pojmi teorija iger in Nashevo ravnovesje, zapornikova dilema, kokoš / koordinacija / prostovoljčeva dilema, javne dobrine in tragedija skupnega.
+- Orodje »Zapornikova dilema«: igra na roko proti izbranemu ali skrivnostnemu nasprotniku (10 krogov), turnir vsak z vsakim (9 strategij, šum, število krogov) in evolucija (dinamika replikatorja, 150 generacij). Številke v besedilu so iz orodja: majhno polje – turnir zmaga »vedno izdaj« (2,51), evolucija »milo za drago« 93 %; ob 5 % šuma velikodušni »milo za drago« 76 %.
+- Kviz: 38 vprašanj; 178 kartic.
+- Odprto (⚠️): katere igre in primere navaja Pinker, ali omenja Axelrodove turnirje, povezava z moralo, podnebje in Ostrom v 8. pogl.

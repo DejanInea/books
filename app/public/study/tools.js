@@ -416,10 +416,144 @@ function mountSignal(el, lang) {
   draw();
 }
 
+// ---------- Prisoner's dilemma: play by hand, round-robin tournament, ecological evolution ----------
+// Moves: true = cooperate, false = defect. A strategy sees (my history, their history, rng) and returns a move.
+export const PD_STRATS = {
+  allc: { f: () => true },
+  alld: { f: () => false },
+  tft: { f: (m, t) => (t.length ? t[t.length - 1] : true) },
+  grim: { f: (m, t) => !t.includes(false) },
+  tf2t: { f: (m, t) => !(t.length >= 2 && !t[t.length - 1] && !t[t.length - 2]) },
+  gtft: { f: (m, t, r) => (t.length && !t[t.length - 1] ? r() < 1 / 3 : true) }, // forgives a third of defections
+  pavlov: { f: (m, t) => (m.length ? (m[m.length - 1] === t[t.length - 1]) : true) }, // win-stay, lose-shift
+  stft: { f: (m, t) => (t.length ? t[t.length - 1] : false) }, // suspicious tit for tat: opens with D
+  rand: { f: (m, t, r) => r() < 0.5 },
+};
+export const PD_PAY = { T: 5, R: 3, P: 1, S: 0 };
+export const rng = (seed) => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const pay = (a, b, P) => (a ? (b ? [P.R, P.R] : [P.S, P.T]) : b ? [P.T, P.S] : [P.P, P.P]);
+export function playMatch(a, b, rounds, noise, r, P = PD_PAY) {
+  const ma = [], mb = []; let sa = 0, sb = 0;
+  for (let i = 0; i < rounds; i++) {
+    let x = PD_STRATS[a].f(ma, mb, r), y = PD_STRATS[b].f(mb, ma, r);
+    if (noise && r() < noise) x = !x; if (noise && r() < noise) y = !y; // trembling hand
+    const [pa, pb] = pay(x, y, P); sa += pa; sb += pb; ma.push(x); mb.push(y);
+  }
+  return [sa / rounds, sb / rounds, ma, mb];
+}
+// average score per round of every strategy against every other (self-play included, as in Axelrod's tournament)
+export function scoreMatrix(list, rounds, noise, seed = 1, reps = 5, P = PD_PAY) {
+  const r = rng(seed), M = {};
+  list.forEach((a) => (M[a] = {}));
+  list.forEach((a, i) => list.slice(i).forEach((b) => {
+    let sa = 0, sb = 0;
+    for (let k = 0; k < reps; k++) { const [x, y] = playMatch(a, b, rounds, noise, r, P); sa += x; sb += y; }
+    M[a][b] = sa / reps; M[b][a] = a === b ? sa / reps : sb / reps;
+  }));
+  return M;
+}
+export function tournament(list, rounds, noise, seed, P) {
+  const M = scoreMatrix(list, rounds, noise, seed, 5, P);
+  return { M, ranking: list.map((a) => ({ s: a, avg: list.reduce((t, b) => t + M[a][b], 0) / list.length })).sort((x, y) => y.avg - x.avg) };
+}
+// ecological (replicator) dynamics: shares grow in proportion to their average payoff against the current population
+export function ecology(list, M, gens = 150) {
+  let x = Object.fromEntries(list.map((a) => [a, 1 / list.length])); const hist = [x];
+  for (let g = 0; g < gens; g++) {
+    const f = Object.fromEntries(list.map((a) => [a, list.reduce((t, b) => t + x[b] * M[a][b], 0)]));
+    const mean = list.reduce((t, a) => t + x[a] * f[a], 0);
+    x = Object.fromEntries(list.map((a) => [a, (x[a] * f[a]) / mean])); hist.push(x);
+  }
+  return hist;
+}
+const PD_T = {
+  en: {
+    title: "The prisoner's dilemma: play, tournament, evolution", modes: { play: "Play", tour: "Tournament", evo: "Evolution" },
+    names: { allc: "Always cooperate", alld: "Always defect", tft: "Tit for Tat", grim: "Grim trigger", tf2t: "Tit for Two Tats", gtft: "Generous Tit for Tat", pavlov: "Pavlov (win-stay, lose-shift)", stft: "Suspicious Tit for Tat", rand: "Random" },
+    desc: { allc: "Always cooperates.", alld: "Always defects.", tft: "Cooperates first, then copies your last move.", grim: "Cooperates until you defect once, then defects forever.", tf2t: "Defects only after two defections in a row.", gtft: "Like Tit for Tat, but forgives a third of defections.", pavlov: "Repeats its move if both did the same last round, switches otherwise.", stft: "Like Tit for Tat, but opens by defecting.", rand: "Flips a coin." },
+    matrix: "Points per round (you, them)", coop: "Cooperate", defect: "Defect", you: "You", them: "Opponent", mystery: "Mystery opponent", round: "Round", of: "of", total: "Total",
+    reveal: (n, a, b) => `Your opponent was <b>${n}</b>. You scored <b>${a}</b>, they scored <b>${b}</b>. Mutual cooperation every round would have given each of you 30.`,
+    again: "New game", players: "Players", rounds: "Rounds per match", noise: "Noise (chance a move is flipped by mistake)", run: "Run",
+    presets: { axelrod: "All, no noise", noisy: "All, 5 % noise", small: "Small field" }, rank: "Average points per round", gens: "Generation", share: "Share of population",
+    tryThis: ["Play a few games against the mystery opponent and try to work out who it is.", "Small field: Always defect wins the tournament, but in the Evolution tab Tit for Tat takes over once there is no one left to exploit.", "Add 5 % noise: one mistake sends two Tit for Tat players into a long feud, and forgiving strategies come out ahead.", "Tit for Tat never scores more than its opponent in a single match, yet it does well overall."],
+  },
+  sl: {
+    title: "Zapornikova dilema: igra, turnir, evolucija", modes: { play: "Igraj", tour: "Turnir", evo: "Evolucija" },
+    names: { allc: "Vedno sodeluj", alld: "Vedno izdaj", tft: "Milo za drago", grim: "Neizprosni", tf2t: "Milo za dvakrat drago", gtft: "Velikodušni milo za drago", pavlov: "Pavlov (zmaga ostani, poraz zamenjaj)", stft: "Nezaupljivi milo za drago", rand: "Naključni" },
+    desc: { allc: "Vedno sodeluje.", alld: "Vedno izda.", tft: "Najprej sodeluje, nato ponovi tvojo zadnjo potezo.", grim: "Sodeluje, dokler enkrat ne izdaš, nato izdaja za vedno.", tf2t: "Izda šele po dveh zaporednih izdajah.", gtft: "Kot milo za drago, a odpusti tretjino izdaj.", pavlov: "Ponovi potezo, če sta prejšnji krog oba igrala enako, sicer zamenja.", stft: "Kot milo za drago, a začne z izdajo.", rand: "Vrže kovanec." },
+    matrix: "Točke na krog (ti, nasprotnik)", coop: "Sodeluj", defect: "Izdaj", you: "Ti", them: "Nasprotnik", mystery: "Skrivnostni nasprotnik", round: "Krog", of: "od", total: "Skupaj",
+    reveal: (n, a, b) => `Tvoj nasprotnik je bil <b>${n}</b>. Tvoje točke: <b>${a}</b>, nasprotnikove: <b>${b}</b>. Ob sodelovanju v vsakem krogu bi imela oba po 30.`,
+    again: "Nova igra", players: "Igralci", rounds: "Krogov na tekmo", noise: "Šum (verjetnost, da se poteza po pomoti obrne)", run: "Poženi",
+    presets: { axelrod: "Vsi, brez šuma", noisy: "Vsi, 5 % šuma", small: "Majhno polje" }, rank: "Povprečne točke na krog", gens: "Generacija", share: "Delež populacije",
+    tryThis: ["Odigraj nekaj iger s skrivnostnim nasprotnikom in ugani, kdo je.", "Majhno polje: turnir zmaga »vedno izdaj«, v zavihku Evolucija pa prevlada »milo za drago«, ko ni več nikogar za izkoriščanje.", "Dodaj 5 % šuma: ena napaka zaplete dva igralca »milo za drago« v dolgo maščevanje, odpuščajoče strategije pa pridejo v ospredje.", "»Milo za drago« v nobeni posamezni tekmi ne dobi več točk od nasprotnika, skupno pa se odreže dobro."],
+  },
+};
+const PD_COL = { allc: "#3c8a4f", alld: "#8c2f2f", tft: "#c0632d", grim: "#6b4a8a", tf2t: "#d9a441", gtft: "#2f6f8f", pavlov: "#4fa3a5", stft: "#9a7b5f", rand: "#8c8680" };
+function mountDilemma(el, lang) {
+  const tx = PD_T[lang] || PD_T.en, L = lang === "sl", all = Object.keys(PD_STRATS);
+  const PRE = { axelrod: [all, 0], noisy: [all, 0.05], small: [["allc", "alld", "tft", "rand"], 0] };
+  let mode = "play", sel = new Set(all), noise = 0, rounds = 200, res = null;
+  let opp = "mystery", game = null;
+  const fmt = (x, d = 2) => (L ? x.toFixed(d).replace(".", ",") : x.toFixed(d));
+  const newGame = () => { const pick = opp === "mystery" ? all[Math.floor(Math.random() * all.length)] : opp; game = { s: pick, me: [], them: [], a: 0, b: 0, r: Math.random }; };
+  newGame();
+  el.classList.add("simw", "toolw");
+  const move = (c) => {
+    const y = PD_STRATS[game.s].f(game.them, game.me, game.r); const [pa, pb] = pay(c, y, PD_PAY);
+    game.me.push(c); game.them.push(y); game.a += pa; game.b += pb; draw();
+  };
+  const run = () => { const list = all.filter((s) => sel.has(s)); if (list.length < 2) return; const t = tournament(list, rounds, noise, 7); res = { list, ...t, hist: ecology(list, t.M, 150) }; };
+  const icon = (c) => (c ? "🤝" : "🗡️");
+  const draw = () => {
+    const head = `<div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns">${Object.keys(tx.modes).map((m) => `<button class="small ${mode === m ? "on" : "ghost"}" data-m="${m}">${tx.modes[m]}</button>`).join("")}</span></div>`;
+    let body = "";
+    if (mode === "play") {
+      const done = game.me.length >= 10;
+      body = `<div class="pd-play"><div><label class="small">${tx.them}: <select data-opp><option value="mystery">${tx.mystery}</option>${all.map((s) => `<option value="${s}" ${opp === s ? "selected" : ""}>${esc(tx.names[s])}</option>`).join("")}</select></label>
+        <table class="pd-matrix"><caption class="small muted">${tx.matrix}</caption><tr><th></th><th>${tx.them}: ${icon(true)}</th><th>${tx.them}: ${icon(false)}</th></tr>
+        <tr><th>${tx.you}: ${icon(true)}</th><td>3, 3</td><td>0, 5</td></tr><tr><th>${tx.you}: ${icon(false)}</th><td>5, 0</td><td>1, 1</td></tr></table></div>
+        <div><p>${tx.round} <b>${Math.min(game.me.length + 1, 10)}</b> ${tx.of} 10 · ${tx.you} <b>${game.a}</b> · ${tx.them} <b>${game.b}</b></p>
+        <div class="pd-hist"><div><span>${tx.you}</span>${game.me.map(icon).join("")}</div><div><span>${tx.them}</span>${game.them.map(icon).join("")}</div></div>
+        <div class="actions">${done ? `<button data-again>${tx.again}</button>` : `<button class="primary" data-c="1">🤝 ${tx.coop}</button><button data-c="0">🗡️ ${tx.defect}</button>`}</div>
+        ${done ? `<p>${tx.reveal(esc(tx.names[game.s]), game.a, game.b)}</p><p class="muted small">${esc(tx.desc[game.s])}</p>` : ""}</div></div>`;
+    } else {
+      if (!res) run();
+      const controls = `<div class="sim-controls"><div class="small"><b>${tx.players}</b></div>
+        ${all.map((s) => `<label class="chk-l small" title="${esc(tx.desc[s])}"><input type="checkbox" data-s="${s}" ${sel.has(s) ? "checked" : ""}><i class="sw" style="background:${PD_COL[s]}"></i>${esc(tx.names[s])}</label>`).join("")}
+        ${slider("noise", tx.noise, 0, 0.2, 0.01, noise)}${slider("rounds", tx.rounds, 10, 400, 10, rounds)}
+        <div class="sim-btns">${Object.keys(PRE).map((k) => `<button class="small ghost" data-pre="${k}">${tx.presets[k]}</button>`).join("")}</div></div>`;
+      let out;
+      if (mode === "tour") {
+        const max = res.ranking[0].avg;
+        out = `<p class="small"><b>${tx.rank}</b></p>${res.ranking.map((x, i) => `<div class="mh-row pd-row"><span>${i + 1}. ${esc(tx.names[x.s])}</span><span class="mh-bar"><i style="width:${(100 * x.avg) / Math.max(max, 3)}%;background:${PD_COL[x.s]}"></i></span><span>${fmt(x.avg)}</span></div>`).join("")}`;
+      } else {
+        const G = res.hist.length - 1, X = (g) => 30 + (g / G) * 370, Y = (v) => 170 - v * 160;
+        const lines = res.list.map((s) => `<path d="${res.hist.map((h, g) => `${g ? "L" : "M"}${X(g).toFixed(1)},${Y(h[s]).toFixed(1)}`).join("")}" fill="none" stroke="${PD_COL[s]}" stroke-width="2"/>`).join("");
+        const last = res.hist[G];
+        out = `<svg viewBox="0 0 410 195" class="pd-evo"><line x1="30" y1="170" x2="400" y2="170" class="ax"/><line x1="30" y1="10" x2="30" y2="170" class="ax"/>
+          <text x="26" y="14" font-size="8" text-anchor="end">100 %</text><text x="26" y="172" font-size="8" text-anchor="end">0</text><text x="400" y="184" font-size="8" text-anchor="end">${tx.gens} ${G}</text>${lines}</svg>
+          <p class="small">${res.list.filter((s) => last[s] > 0.005).sort((a, b) => last[b] - last[a]).map((s) => `<span class="nw"><i class="sw" style="background:${PD_COL[s]}"></i>${esc(tx.names[s])} <b>${Math.round(last[s] * 100)}&nbsp;%</b></span>`).join(" · ")}</p>`;
+      }
+      body = `<div class="sim-body">${controls}<div>${out}</div></div>`;
+    }
+    el.innerHTML = head + body + `<div class="sim-try"><b>${L ? "Poskusi" : "Try this"}</b><ul>${tx.tryThis.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+    el.querySelectorAll("[data-m]").forEach((b) => (b.onclick = () => { mode = b.dataset.m; draw(); }));
+    el.querySelectorAll("[data-c]").forEach((b) => (b.onclick = () => move(b.dataset.c === "1")));
+    const ag = el.querySelector("[data-again]"); if (ag) ag.onclick = () => { newGame(); draw(); };
+    const so = el.querySelector("[data-opp]"); if (so) so.onchange = () => { opp = so.value; newGame(); draw(); };
+    el.querySelectorAll("[data-s]").forEach((c) => (c.onchange = () => { c.checked ? sel.add(c.dataset.s) : sel.delete(c.dataset.s); run(); draw(); }));
+    el.querySelectorAll("input[data-p]").forEach((i) => (i.onchange = () => { if (i.dataset.p === "noise") noise = Number(i.value); else rounds = Number(i.value); run(); draw(); }));
+    el.querySelectorAll("input[data-p]").forEach((i) => (i.oninput = () => (el.querySelector(`[data-o="${i.dataset.p}"]`).textContent = L ? i.value.replace(".", ",") : i.value)));
+    el.querySelectorAll("[data-pre]").forEach((b) => (b.onclick = () => { const [l, n] = PRE[b.dataset.pre]; sel = new Set(l); noise = n; run(); draw(); }));
+  };
+  draw();
+}
+
 export const TOOLS = {
   bayes: { title: { en: BAYES_T.en.title, sl: BAYES_T.sl.title }, mount: mountBayes },
   montyhall: { title: { en: MH_T.en.title, sl: MH_T.sl.title }, mount: mountMontyHall },
   wason: { title: { en: WT.en.title, sl: WT.sl.title }, mount: mountWason },
   risk: { title: { en: RISK_T.en.title, sl: RISK_T.sl.title }, mount: mountRisk },
   signal: { title: { en: SDT_T.en.title, sl: SDT_T.sl.title }, mount: mountSignal },
+  dilemma: { title: { en: PD_T.en.title, sl: PD_T.sl.title }, mount: mountDilemma },
 };

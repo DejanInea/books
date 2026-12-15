@@ -239,6 +239,20 @@
     "confidence": "medium"
    }
   },
+  "chapters/08-self-and-others": {
+   "en": {
+    "title": "Ch. 8 Self and Others (Game Theory)",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "8. pogl. Jaz in drugi (teorija iger)",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
   "concepts/bayes-rule": {
    "en": {
     "title": "Bayes' rule",
@@ -251,6 +265,20 @@
     "type": "concept",
     "chapter": 5,
     "confidence": "high"
+   }
+  },
+  "concepts/chicken-and-coordination": {
+   "en": {
+    "title": "Chicken, coordination and volunteer's dilemmas",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kokoš, koordinacija in prostovoljčeva dilema",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
    }
   },
   "concepts/cognitive-reflection": {
@@ -379,6 +407,20 @@
     "confidence": "high"
    }
   },
+  "concepts/game-theory": {
+   "en": {
+    "title": "Game theory and the Nash equilibrium",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Teorija iger in Nashevo ravnovesje",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "high"
+   }
+  },
   "concepts/natural-frequencies": {
    "en": {
     "title": "Natural frequencies",
@@ -390,6 +432,20 @@
     "title": "Naravne frekvence",
     "type": "concept",
     "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "concepts/prisoners-dilemma": {
+   "en": {
+    "title": "The prisoner's dilemma",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zapornikova dilema",
+    "type": "concept",
+    "chapter": 8,
     "confidence": "high"
    }
   },
@@ -418,6 +474,20 @@
     "title": "Teorija obetov",
     "type": "concept",
     "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "concepts/public-goods": {
+   "en": {
+    "title": "Public goods and the tragedy of the commons",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Javne dobrine in tragedija skupnega",
+    "type": "concept",
+    "chapter": 8,
     "confidence": "high"
    }
   },

@@ -217,6 +217,33 @@
    "text": "Whether statistical significance is treated in this chapter or in Ch. 9."
   },
   {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "⚠️ check the order and selection",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "⚠️ check how explicitly he makes this link",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "Which games Pinker covers, and in what order."
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "Whether he mentions Axelrod's tournaments and Tit for Tat."
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "How explicitly he links game theory to morality and impartiality."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ check his exact numbers",
@@ -237,6 +264,23 @@
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "Which applications of Bayes (paranormal claims, replication, medicine) he discusses."
+  },
+  {
+   "page": "concepts/chicken-and-coordination",
+   "chapter": 8,
+   "text": "⚠️ check which games and examples he gives",
+   "inline": true
+  },
+  {
+   "page": "concepts/chicken-and-coordination",
+   "chapter": 8,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "concepts/chicken-and-coordination",
+   "chapter": 8,
+   "text": "Which of these games (coordination, chicken, volunteer's dilemma, escalation) Pinker covers, and with which examples."
   },
   {
    "page": "concepts/cognitive-reflection",
@@ -317,6 +361,12 @@
    "text": "How much formal notation and which examples Pinker uses."
   },
   {
+   "page": "concepts/game-theory",
+   "chapter": 8,
+   "text": "⚠️ check the examples",
+   "inline": true
+  },
+  {
    "page": "concepts/natural-frequencies",
    "chapter": 5,
    "text": "⚠️ check the numbers Pinker reports",
@@ -326,6 +376,11 @@
    "page": "concepts/natural-frequencies",
    "chapter": 5,
    "text": "The experimental percentages Pinker reports for probabilities vs. frequencies."
+  },
+  {
+   "page": "concepts/prisoners-dilemma",
+   "chapter": 8,
+   "text": "Whether Pinker describes Axelrod's tournaments and Tit for Tat."
   },
   {
    "page": "concepts/probability-interpretations",
@@ -353,6 +408,17 @@
    "page": "concepts/prospect-theory",
    "chapter": 6,
    "text": "Whether he offers an evolutionary explanation of loss aversion."
+  },
+  {
+   "page": "concepts/public-goods",
+   "chapter": 8,
+   "text": "⚠️ check whether in this chapter or in *Enlightenment Now",
+   "inline": true
+  },
+  {
+   "page": "concepts/public-goods",
+   "chapter": 8,
+   "text": "Whether Pinker discusses the climate and Ostrom in Ch. 8."
   },
   {
    "page": "concepts/randomness",
@@ -672,6 +738,33 @@
    "text": "Ali je statistična značilnost obravnavana v tem poglavju ali v 9."
   },
   {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "⚠️ preveri vrstni red in izbor",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "⚠️ preveri, kako izrecno to poveže",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "Katere igre Pinker obravnava in v kakšnem vrstnem redu."
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "Ali omenja Axelrodove turnirje in strategijo »milo za drago«."
+  },
+  {
+   "page": "chapters/08-self-and-others",
+   "chapter": 8,
+   "text": "Kako izrecno poveže teorijo iger z moralo in nepristranskostjo."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ preveri njegove točne številke",
@@ -692,6 +785,23 @@
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "Katere uporabe Bayesa (paranormalne trditve, ponovljivost, medicina) obravnava."
+  },
+  {
+   "page": "concepts/chicken-and-coordination",
+   "chapter": 8,
+   "text": "⚠️ preveri, katere igre in primere navaja",
+   "inline": true
+  },
+  {
+   "page": "concepts/chicken-and-coordination",
+   "chapter": 8,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "concepts/chicken-and-coordination",
+   "chapter": 8,
+   "text": "Katere od teh iger (koordinacija, kokoš, prostovoljčeva dilema, stopnjevanje) Pinker obravnava in s katerimi primeri."
   },
   {
    "page": "concepts/cognitive-reflection",
@@ -772,6 +882,12 @@
    "text": "Koliko formalnega zapisa in katere primere uporabi Pinker."
   },
   {
+   "page": "concepts/game-theory",
+   "chapter": 8,
+   "text": "⚠️ preveri primere",
+   "inline": true
+  },
+  {
    "page": "concepts/natural-frequencies",
    "chapter": 5,
    "text": "⚠️ preveri številke, ki jih navaja Pinker",
@@ -781,6 +897,11 @@
    "page": "concepts/natural-frequencies",
    "chapter": 5,
    "text": "Odstotke iz poskusov z verjetnostmi in frekvencami, ki jih navaja Pinker."
+  },
+  {
+   "page": "concepts/prisoners-dilemma",
+   "chapter": 8,
+   "text": "Ali Pinker opiše Axelrodove turnirje in strategijo »milo za drago«."
   },
   {
    "page": "concepts/probability-interpretations",
@@ -808,6 +929,17 @@
    "page": "concepts/prospect-theory",
    "chapter": 6,
    "text": "Ali ponudi evolucijsko razlago nenaklonjenosti izgubi."
+  },
+  {
+   "page": "concepts/public-goods",
+   "chapter": 8,
+   "text": "⚠️ preveri, ali v tem poglavju ali v *Razsvetljenstvu zdaj",
+   "inline": true
+  },
+  {
+   "page": "concepts/public-goods",
+   "chapter": 8,
+   "text": "Ali Pinker v 8. poglavju obravnava podnebje in Ostrom."
   },
   {
    "page": "concepts/randomness",

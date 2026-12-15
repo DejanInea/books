@@ -498,6 +498,41 @@
    "a": "The probability that the null hypothesis is true (or that the result is due to chance)."
   },
   {
+   "id": "chapters/08-self-and-others#1",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Why is defecting \"rational\" in the prisoner's dilemma, yet the outcome bad?",
+   "a": "Defecting is the dominant strategy (best whatever the other does), but when both defect they are worse off than if both had cooperated."
+  },
+  {
+   "id": "chapters/08-self-and-others#2",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "What is a Nash equilibrium?",
+   "a": "A combination of strategies in which no player can improve their outcome by changing only their own strategy."
+  },
+  {
+   "id": "chapters/08-self-and-others#3",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Why is it rational to play randomly in rock–paper–scissors?",
+   "a": "Because any predictable behaviour can be exploited; the only equilibrium is the mixed strategy (each option with ⅓)."
+  },
+  {
+   "id": "chapters/08-self-and-others#4",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Name three ways people escape the prisoner's dilemma.",
+   "a": "Repetition with reputation (Tit for Tat), laws and contracts that change the payoffs (Leviathan), norms, sanctions and moral emotions."
+  },
+  {
+   "id": "chapters/08-self-and-others#5",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Why can Always defect win a tournament but lose in evolution?",
+   "a": "In a tournament it exploits naive players; in evolution these disappear, defectors earn little against each other, while reciprocators cooperate among themselves."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -531,6 +566,41 @@
    "kind": "recall",
    "q": "What is the prosecutor's fallacy?",
    "a": "Confusing the probability of the evidence given innocence with the probability of innocence given the evidence."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#1",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "What is a focal point?",
+   "a": "A choice that seems \"obvious\" to people without communication and lets them coordinate (Schelling)."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#2",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Why is it rational in chicken to publicly \"throw the steering wheel out of the window\"?",
+   "a": "A credible commitment forces the opponent to swerve."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#3",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "What is the volunteer's dilemma, and how is it related to the bystander effect?",
+   "a": "Someone has to bear a cost for everyone; the more people there are, the less likely any individual is to act."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#4",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Why do bids in the dollar auction often exceed one dollar?",
+   "a": "Because both top bidders pay; each raise makes sense so as not to lose everything already bid."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#5",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Why does a convention like QWERTY persist even when a better one exists?",
+   "a": "It is a coordination equilibrium; switching alone doesn't help until everyone switches."
   },
   {
    "id": "concepts/cognitive-reflection#1",
@@ -778,6 +848,41 @@
    "a": "Yes; invalidity only means the premises don't guarantee it."
   },
   {
+   "id": "concepts/game-theory#1",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "What is a dominant strategy?",
+   "a": "A strategy that is best whatever the other players do."
+  },
+  {
+   "id": "concepts/game-theory#2",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "Is a Nash equilibrium always good for everyone?",
+   "a": "No; it is only stable. In the prisoner's dilemma the equilibrium (defect, defect) is worse for both than cooperation."
+  },
+  {
+   "id": "concepts/game-theory#3",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "What did Nash prove about mixed strategies?",
+   "a": "That every finite game has at least one equilibrium if mixed strategies are allowed."
+  },
+  {
+   "id": "concepts/game-theory#4",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "How can limiting your own options be a strategic advantage?",
+   "a": "Commitment makes a threat or promise credible, so the other side adjusts its behaviour (Schelling)."
+  },
+  {
+   "id": "concepts/game-theory#5",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "What does the ultimatum game show?",
+   "a": "That people reject unfair offers even though they would gain something; they care about fairness, not only payoffs."
+  },
+  {
    "id": "concepts/natural-frequencies#1",
    "page": "concepts/natural-frequencies",
    "kind": "recall",
@@ -797,6 +902,41 @@
    "kind": "recall",
    "q": "Why is \"the drug doubles the risk\" potentially misleading?",
    "a": "It's a relative risk; if the absolute risk goes from 1 to 2 in 10,000, the real change is tiny."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#1",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "What is the order of payoffs in the prisoner's dilemma?",
+   "a": "T > R > P > S (temptation > reward > punishment > sucker)."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#2",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "What is the Tit for Tat strategy?",
+   "a": "Cooperate in the first round, then copy the opponent's previous move."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#3",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Which four traits of successful strategies did Axelrod list?",
+   "a": "Nice, retaliatory, forgiving, clear."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#4",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Why does Tit for Tat struggle in a noisy world?",
+   "a": "A single mistake sets off a chain of alternating retaliation; generous strategies do better."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#5",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Why does cooperation collapse when the last round is known?",
+   "a": "Backward induction: defecting is rational in the last round, hence in the one before, and so on to the first."
   },
   {
    "id": "concepts/probability-interpretations#1",
@@ -853,6 +993,41 @@
    "kind": "recall",
    "q": "Why do people reject a +150 / −100 coin flip despite its positive expected value?",
    "a": "Loss aversion: losing 100 weighs more than gaining 150."
+  },
+  {
+   "id": "concepts/public-goods#1",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "How does a public good differ from a commons?",
+   "a": "Both are non-excludable, but a public good isn't used up by use, while a commons is."
+  },
+  {
+   "id": "concepts/public-goods#2",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "What happens to contributions over rounds of the public-goods game?",
+   "a": "They start at 40–60 % and fall towards zero, unless punishment is allowed."
+  },
+  {
+   "id": "concepts/public-goods#3",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "What is altruistic punishment?",
+   "a": "Willingness to pay out of your own pocket to punish those who don't contribute."
+  },
+  {
+   "id": "concepts/public-goods#4",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "What did Elinor Ostrom show?",
+   "a": "That communities can successfully manage common resources with their own rules, monitoring and graduated sanctions, without the state or privatisation."
+  },
+  {
+   "id": "concepts/public-goods#5",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "Why is climate change a tragedy of the commons?",
+   "a": "The benefit of emitting is local and immediate, while the harm is global, diffuse and delayed."
   },
   {
    "id": "concepts/randomness#1",
@@ -1571,6 +1746,41 @@
    "a": "Verjetnost, da je ničelna domneva resnična (ali da je rezultat naključje)."
   },
   {
+   "id": "chapters/08-self-and-others#1",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Zakaj je pri zapornikovi dilemi izdaja »razumna«, izid pa slab?",
+   "a": "Izdaja je dominantna strategija (najboljša ne glede na drugega), a ko oba izdata, sta na slabšem, kot če bi oba sodelovala."
+  },
+  {
+   "id": "chapters/08-self-and-others#2",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Kaj je Nashevo ravnovesje?",
+   "a": "Kombinacija strategij, pri kateri nobeden od igralcev ne more izboljšati svojega izida, če spremeni le svojo strategijo."
+  },
+  {
+   "id": "chapters/08-self-and-others#3",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Zakaj je pri kamnu–škarjah–papirju razumno igrati naključno?",
+   "a": "Ker vsako predvidljivo vedenje nasprotnik izkoristi; edino ravnovesje je mešana strategija (vsaka možnost s ⅓)."
+  },
+  {
+   "id": "chapters/08-self-and-others#4",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Navedi tri načine, kako ljudje pobegnejo iz zapornikove dileme.",
+   "a": "Ponavljanje z ugledom (milo za drago), zakoni in pogodbe, ki spremenijo izplačila (Levijatan), norme, sankcije in moralna čustva."
+  },
+  {
+   "id": "chapters/08-self-and-others#5",
+   "page": "chapters/08-self-and-others",
+   "kind": "recall",
+   "q": "Zakaj »vedno izdaj« lahko zmaga turnir, a izgubi v evoluciji?",
+   "a": "V turnirju izkorišča naivne igralce; v evoluciji ti izginejo, izdajalci pa med sabo dobijo malo, medtem ko recipročni igralci med sabo sodelujejo."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -1604,6 +1814,41 @@
    "kind": "recall",
    "q": "Kaj je tožilčeva zmota?",
    "a": "Zamenjava verjetnosti dokaza ob nedolžnosti z verjetnostjo nedolžnosti ob dokazu."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#1",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Kaj je žariščna točka?",
+   "a": "Izbira, ki se ljudem brez dogovora zdi »očitna« in jim omogoči uskladitev (Schelling)."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#2",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Zakaj je pri kokoši razumno javno »vreči volan skozi okno«?",
+   "a": "Verodostojna zaveza prisili nasprotnika, da se umakne."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#3",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Kaj je prostovoljčeva dilema in kako je povezana z učinkom opazovalcev?",
+   "a": "Nekdo mora prevzeti strošek za vse; več ko je ljudi, manj verjetno je, da ukrepa posameznik."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#4",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Zakaj ponudbe v dražbi za dolar pogosto presežejo 1 dolar?",
+   "a": "Ker plačata oba najvišja ponudnika; vsak dvig je smiseln, da ne izgubiš vsega, kar si že ponudil."
+  },
+  {
+   "id": "concepts/chicken-and-coordination#5",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "recall",
+   "q": "Zakaj konvencija, kot je QWERTY, ostane, čeprav obstaja boljša?",
+   "a": "Ker je koordinacijsko ravnovesje; posamezna sprememba ne pomaga, dokler ne zamenjajo vsi."
   },
   {
    "id": "concepts/cognitive-reflection#1",
@@ -1851,6 +2096,41 @@
    "a": "Da; neveljavnost pomeni le, da ga premise ne zagotavljajo."
   },
   {
+   "id": "concepts/game-theory#1",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "Kaj je dominantna strategija?",
+   "a": "Strategija, ki je najboljša ne glede na to, kaj storijo drugi igralci."
+  },
+  {
+   "id": "concepts/game-theory#2",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "Ali je Nashevo ravnovesje vedno dobro za vse?",
+   "a": "Ne; je le stabilno. V zapornikovi dilemi je ravnovesje (izdaja, izdaja) slabše za oba od sodelovanja."
+  },
+  {
+   "id": "concepts/game-theory#3",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "Kaj je Nash dokazal o mešanih strategijah?",
+   "a": "Da ima vsaka končna igra vsaj eno ravnovesje, če dovolimo mešane strategije."
+  },
+  {
+   "id": "concepts/game-theory#4",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "Kako je lahko omejitev lastnih možnosti strateška prednost?",
+   "a": "Zaveza naredi grožnjo ali obljubo verodostojno, zato nasprotnik prilagodi svoje vedenje (Schelling)."
+  },
+  {
+   "id": "concepts/game-theory#5",
+   "page": "concepts/game-theory",
+   "kind": "recall",
+   "q": "Kaj pokaže igra ultimat?",
+   "a": "Da ljudje zavrnejo nepravične ponudbe, čeprav bi s tem kaj dobili; upoštevajo pravičnost, ne le izplačila."
+  },
+  {
    "id": "concepts/natural-frequencies#1",
    "page": "concepts/natural-frequencies",
    "kind": "recall",
@@ -1870,6 +2150,41 @@
    "kind": "recall",
    "q": "Zakaj je »zdravilo podvoji tveganje« lahko zavajajoče?",
    "a": "To je relativno tveganje; če gre absolutno tveganje z 1 na 2 od 10.000, je dejanska sprememba drobna."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#1",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Kakšen je vrstni red izplačil v zapornikovi dilemi?",
+   "a": "T > R > P > S (skušnjava > nagrada > kazen > naivnež)."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#2",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Kaj je strategija »milo za drago«?",
+   "a": "V prvem krogu sodeluj, nato ponovi nasprotnikovo prejšnjo potezo."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#3",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Katere štiri lastnosti uspešnih strategij je naštel Axelrod?",
+   "a": "Prijazna, maščevalna, odpuščajoča, jasna."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#4",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Zakaj ima »milo za drago« težave v hrupnem svetu?",
+   "a": "Ena napaka sproži verigo izmeničnih maščevanj; bolje se odrežejo velikodušne strategije."
+  },
+  {
+   "id": "concepts/prisoners-dilemma#5",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "recall",
+   "q": "Zakaj sodelovanje propade, če je znan zadnji krog?",
+   "a": "Vzvratna indukcija: v zadnjem krogu je izdaja razumna, zato tudi v predzadnjem in tako do prvega."
   },
   {
    "id": "concepts/probability-interpretations#1",
@@ -1926,6 +2241,41 @@
    "kind": "recall",
    "q": "Zakaj ljudje zavrnejo met kovanca +150 / −100, čeprav ima pozitivno pričakovano vrednost?",
    "a": "Zaradi nenaklonjenosti izgubi: izguba 100 tehta več kot dobiček 150."
+  },
+  {
+   "id": "concepts/public-goods#1",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "Kako se javna dobrina razlikuje od skupnega vira?",
+   "a": "Obe sta neizključljivi, a javne dobrine uporaba ne porabi, skupni vir pa."
+  },
+  {
+   "id": "concepts/public-goods#2",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "Kaj se v igri javnih dobrin zgodi s prispevki skozi kroge?",
+   "a": "Začnejo pri 40–60 % in padajo proti nič, razen če je dovoljeno kaznovanje."
+  },
+  {
+   "id": "concepts/public-goods#3",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "Kaj je altruistično kaznovanje?",
+   "a": "Pripravljenost plačati iz svojega, da kaznuješ tiste, ki ne prispevajo."
+  },
+  {
+   "id": "concepts/public-goods#4",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "Kaj je pokazala Elinor Ostrom?",
+   "a": "Da skupnosti lahko uspešno upravljajo skupne vire z lastnimi pravili, nadzorom in stopnjevanimi sankcijami, brez države ali privatizacije."
+  },
+  {
+   "id": "concepts/public-goods#5",
+   "page": "concepts/public-goods",
+   "kind": "recall",
+   "q": "Zakaj so podnebne spremembe tragedija skupnega?",
+   "a": "Korist izpustov je krajevna in takojšnja, škoda pa globalna, razpršena in zamaknjena."
   },
   {
    "id": "concepts/randomness#1",

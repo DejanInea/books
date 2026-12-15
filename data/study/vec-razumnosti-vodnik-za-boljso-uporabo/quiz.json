@@ -961,6 +961,223 @@
     "en": "1 − 0.95²⁰ ≈ 0.64.",
     "sl": "1 − 0,95²⁰ ≈ 0,64."
    }
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/prisoners-dilemma",
+   "q": {
+    "en": "In a one-shot prisoner's dilemma, defecting is…",
+    "sl": "V enkratni zapornikovi dilemi je izdaja …"
+   },
+   "o": [
+    {
+     "en": "A dominant strategy",
+     "sl": "dominantna strategija"
+    },
+    {
+     "en": "Irrational",
+     "sl": "nerazumna"
+    },
+    {
+     "en": "Worse than cooperating whatever the other does",
+     "sl": "slabša od sodelovanja ne glede na drugega"
+    },
+    {
+     "en": "Only rational if the other cooperates",
+     "sl": "razumna le, če drugi sodeluje"
+    }
+   ],
+   "a": 0,
+   "why": {
+    "en": "It pays more whatever the other player does, yet mutual defection is worse for both than mutual cooperation.",
+    "sl": "Prinese več ne glede na drugega, a obojestranska izdaja je za oba slabša od sodelovanja."
+   }
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/game-theory",
+   "q": {
+    "en": "A Nash equilibrium is…",
+    "sl": "Nashevo ravnovesje je …"
+   },
+   "o": [
+    {
+     "en": "The best outcome for everyone",
+     "sl": "najboljši izid za vse"
+    },
+    {
+     "en": "A state where no player gains by changing only their own strategy",
+     "sl": "stanje, v katerem noben igralec ne pridobi s spremembo le svoje strategije"
+    },
+    {
+     "en": "Always unique",
+     "sl": "vedno edino"
+    },
+    {
+     "en": "A zero-sum outcome",
+     "sl": "izid z ničelno vsoto"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Stable, not necessarily good: the prisoner's dilemma equilibrium is bad for both.",
+    "sl": "Stabilno, ne nujno dobro: ravnovesje zapornikove dileme je slabo za oba."
+   }
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/prisoners-dilemma",
+   "q": {
+    "en": "Which strategy won both of Axelrod's tournaments?",
+    "sl": "Katera strategija je zmagala na obeh Axelrodovih turnirjih?"
+   },
+   "o": [
+    {
+     "en": "Always defect",
+     "sl": "Vedno izdaj"
+    },
+    {
+     "en": "Tit for Tat",
+     "sl": "Milo za drago"
+    },
+    {
+     "en": "Grim trigger",
+     "sl": "Neizprosni"
+    },
+    {
+     "en": "Random",
+     "sl": "Naključni"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Nice, retaliatory, forgiving, clear.",
+    "sl": "Prijazna, maščevalna, odpuščajoča, jasna."
+   }
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/prisoners-dilemma",
+   "q": {
+    "en": "Why do generous strategies outperform Tit for Tat when moves are noisy?",
+    "sl": "Zakaj se ob šumu velikodušne strategije odrežejo bolje od »milo za drago«?"
+   },
+   "o": [
+    {
+     "en": "They exploit others",
+     "sl": "Izkoriščajo druge"
+    },
+    {
+     "en": "They break the chain of retaliation a single mistake starts",
+     "sl": "Prekinejo verigo maščevanj, ki jo sproži ena napaka"
+    },
+    {
+     "en": "They defect first",
+     "sl": "Izdajo prve"
+    },
+    {
+     "en": "Noise favours defectors",
+     "sl": "Šum koristi izdajalcem"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Two Tit for Tat players echo each mistake back and forth.",
+    "sl": "Dva igralca »milo za drago« si napako vračata sem in tja."
+   }
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/chicken-and-coordination",
+   "q": {
+    "en": "In the game of chicken, it can be rational to…",
+    "sl": "Pri igri kokoš je lahko razumno …"
+   },
+   "o": [
+    {
+     "en": "Always swerve",
+     "sl": "se vedno umakniti"
+    },
+    {
+     "en": "Visibly commit to not swerving",
+     "sl": "vidno se zavezati, da se ne umakneš"
+    },
+    {
+     "en": "Randomise 50 : 50",
+     "sl": "naključno izbirati 50 : 50"
+    },
+    {
+     "en": "Refuse to play",
+     "sl": "zavrniti igro"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "A credible commitment forces the other to give way (Schelling).",
+    "sl": "Verodostojna zaveza prisili drugega, da popusti (Schelling)."
+   }
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/public-goods",
+   "q": {
+    "en": "In repeated public-goods games without punishment, contributions typically…",
+    "sl": "V ponavljajočih se igrah javnih dobrin brez kaznovanja prispevki običajno …"
+   },
+   "o": [
+    {
+     "en": "Rise to 100 %",
+     "sl": "zrastejo na 100 %"
+    },
+    {
+     "en": "Stay constant",
+     "sl": "ostanejo enaki"
+    },
+    {
+     "en": "Start around half and decline towards zero",
+     "sl": "začnejo pri približno polovici in padajo proti nič"
+    },
+    {
+     "en": "Start at zero",
+     "sl": "začnejo pri nič"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Cooperators withdraw once they see free-riders; allowing punishment sustains cooperation.",
+    "sl": "Sodelujoči odnehajo, ko opazijo zastonjkarje; kaznovanje sodelovanje ohrani."
+   }
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/public-goods",
+   "q": {
+    "en": "Elinor Ostrom showed that commons can be managed well by…",
+    "sl": "Elinor Ostrom je pokazala, da lahko skupne vire dobro upravljajo …"
+   },
+   "o": [
+    {
+     "en": "Only the state",
+     "sl": "le država"
+    },
+    {
+     "en": "Only private owners",
+     "sl": "le zasebni lastniki"
+    },
+    {
+     "en": "Communities with their own rules, monitoring and graduated sanctions",
+     "sl": "skupnosti z lastnimi pravili, nadzorom in stopnjevanimi sankcijami"
+    },
+    {
+     "en": "Nobody; tragedy is inevitable",
+     "sl": "nihče; tragedija je neizogibna"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "A third way between Leviathan and privatisation.",
+    "sl": "Tretja pot med Levijatanom in privatizacijo."
+   }
   }
  ]
 }

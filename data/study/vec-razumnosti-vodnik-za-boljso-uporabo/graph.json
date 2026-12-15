@@ -154,12 +154,30 @@
    }
   },
   {
+   "id": "chapters/08-self-and-others",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Ch. 8 Self and Others (Game Theory)",
+    "sl": "8. pogl. Jaz in drugi (teorija iger)"
+   }
+  },
+  {
    "id": "concepts/bayes-rule",
    "type": "concept",
    "chapter": 5,
    "title": {
     "en": "Bayes' rule",
     "sl": "Bayesovo pravilo"
+   }
+  },
+  {
+   "id": "concepts/chicken-and-coordination",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Chicken, coordination and volunteer's dilemmas",
+    "sl": "Kokoš, koordinacija in prostovoljčeva dilema"
    }
   },
   {
@@ -244,12 +262,30 @@
    }
   },
   {
+   "id": "concepts/game-theory",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Game theory and the Nash equilibrium",
+    "sl": "Teorija iger in Nashevo ravnovesje"
+   }
+  },
+  {
    "id": "concepts/natural-frequencies",
    "type": "concept",
    "chapter": 5,
    "title": {
     "en": "Natural frequencies",
     "sl": "Naravne frekvence"
+   }
+  },
+  {
+   "id": "concepts/prisoners-dilemma",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "The prisoner's dilemma",
+    "sl": "Zapornikova dilema"
    }
   },
   {
@@ -268,6 +304,15 @@
    "title": {
     "en": "Prospect theory",
     "sl": "Teorija obetov"
+   }
+  },
+  {
+   "id": "concepts/public-goods",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Public goods and the tragedy of the commons",
+    "sl": "Javne dobrine in tragedija skupnega"
    }
   },
   {
@@ -622,6 +667,30 @@
    "concepts/expected-utility"
   ],
   [
+   "chapters/08-self-and-others",
+   "concepts/game-theory"
+  ],
+  [
+   "chapters/08-self-and-others",
+   "concepts/chicken-and-coordination"
+  ],
+  [
+   "chapters/08-self-and-others",
+   "concepts/prisoners-dilemma"
+  ],
+  [
+   "chapters/08-self-and-others",
+   "concepts/public-goods"
+  ],
+  [
+   "chapters/08-self-and-others",
+   "concepts/reason-and-goals"
+  ],
+  [
+   "chapters/08-self-and-others",
+   "concepts/expected-utility"
+  ],
+  [
    "concepts/bayes-rule",
    "concepts/natural-frequencies"
   ],
@@ -640,6 +709,22 @@
   [
    "concepts/bayes-rule",
    "concepts/statistical-significance"
+  ],
+  [
+   "biases/sunk-cost-fallacy",
+   "concepts/chicken-and-coordination"
+  ],
+  [
+   "concepts/chicken-and-coordination",
+   "concepts/game-theory"
+  ],
+  [
+   "concepts/chicken-and-coordination",
+   "concepts/prisoners-dilemma"
+  ],
+  [
+   "concepts/chicken-and-coordination",
+   "concepts/public-goods"
   ],
   [
    "concepts/cognitive-reflection",
@@ -706,6 +791,26 @@
    "concepts/wason-selection-task"
   ],
   [
+   "concepts/game-theory",
+   "concepts/rational-ignorance"
+  ],
+  [
+   "concepts/game-theory",
+   "concepts/prisoners-dilemma"
+  ],
+  [
+   "concepts/game-theory",
+   "concepts/public-goods"
+  ],
+  [
+   "concepts/expected-utility",
+   "concepts/game-theory"
+  ],
+  [
+   "concepts/prisoners-dilemma",
+   "concepts/public-goods"
+  ],
+  [
    "concepts/natural-frequencies",
    "concepts/probability-interpretations"
   ],
@@ -724,6 +829,10 @@
   [
    "biases/availability-heuristic",
    "concepts/prospect-theory"
+  ],
+  [
+   "concepts/chicken-and-coordination",
+   "concepts/rational-ignorance"
   ],
   [
    "concepts/rational-ignorance",
@@ -795,6 +904,10 @@
   ],
   [
    "chapters/07-hits-and-false-alarms",
+   "index"
+  ],
+  [
+   "chapters/08-self-and-others",
    "index"
   ],
   [

@@ -193,3 +193,15 @@ svg.sdt[data-dist] { width: 100%; max-width: 560px; }
 .toolw svg .crit { stroke: var(--ink); stroke-width: 2; }
 .toolw svg .copt { stroke: #3c8a4f; stroke-width: 1.5; stroke-dasharray: 4 3; }
 .toolw svg .pt { fill: #c0632d; }
+
+/* tools.js: prisoner's dilemma */
+.pd-play { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-top: .4rem; }
+.pd-play select { margin-left: .3rem; }
+table.pd-matrix { border-collapse: collapse; margin-top: .6rem; font-size: .9rem; }
+table.pd-matrix th, table.pd-matrix td { border: 1px solid var(--line); padding: .35rem .6rem; text-align: center; }
+.pd-hist div { display: flex; gap: .15rem; align-items: center; min-height: 1.6rem; font-size: 1.1rem; }
+.pd-hist span { width: 6.5rem; font-size: .8rem; color: var(--muted); }
+.pd-row { grid-template-columns: 13rem 1fr 3.5rem; }
+i.sw { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .3rem; vertical-align: -1px; }
+svg.pd-evo { width: 100%; max-width: 560px; }
+.nw { white-space: nowrap; }
