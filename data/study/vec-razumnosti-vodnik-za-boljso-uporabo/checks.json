@@ -45,6 +45,12 @@
    "text": "Which fallacies Pinker includes and his examples."
   },
   {
+   "page": "biases/myside-bias",
+   "chapter": 10,
+   "text": "⚠️ check the exact claim",
+   "inline": true
+  },
+  {
    "page": "biases/regression-fallacy",
    "chapter": 9,
    "text": "Whether Pinker cites the flight-instructor example, and which other examples of the regression fallacy he gives."
@@ -270,6 +276,60 @@
    "text": "Whether he uses the rectangle-area example for interacting causes."
   },
   {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "⚠️ check how strongly he puts this",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "⚠️ check which remedies Pinker explicitly proposes",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "Whether Pinker explicitly claims the classic biases are not the main culprit."
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "Whose idea the reality/mythology distinction is (does Pinker credit Mercier or others?)."
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "Which remedies he proposes and how he criticises academia and the media."
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "⚠️ check the chapter's structure",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "⚠️ check the closing thought",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "The chapter's structure and which studies on the consequences of rational decision-making it cites."
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "Which historical examples of moral progress it quotes."
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "The book's closing thought."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ check his exact numbers",
@@ -347,6 +407,17 @@
    "text": "Which examples of confounding and reverse causation Pinker cites."
   },
   {
+   "page": "concepts/conspiracy-thinking",
+   "chapter": 10,
+   "text": "⚠️ check which he explicitly gives",
+   "inline": true
+  },
+  {
+   "page": "concepts/conspiracy-thinking",
+   "chapter": 10,
+   "text": "Which explanations of conspiracy thinking Pinker gives (evolution, coalitions, signalling)."
+  },
+  {
    "page": "concepts/diminishing-marginal-utility",
    "chapter": 6,
    "text": "background; ⚠️ check whether Pinker cites this in this chapter",
@@ -411,6 +482,29 @@
    "page": "concepts/game-theory",
    "chapter": 8,
    "text": "⚠️ check the examples",
+   "inline": true
+  },
+  {
+   "page": "concepts/moral-progress",
+   "chapter": 11,
+   "text": "⚠️ check the examples and the scope of the claim",
+   "inline": true
+  },
+  {
+   "page": "concepts/moral-progress",
+   "chapter": 11,
+   "text": "background; ⚠️ check which Pinker cites",
+   "inline": true
+  },
+  {
+   "page": "concepts/moral-progress",
+   "chapter": 11,
+   "text": "Which historical examples Pinker cites, and how he answers the objection that progress was driven by struggle."
+  },
+  {
+   "page": "concepts/motivated-reasoning",
+   "chapter": 10,
+   "text": "⚠️ check how much Pinker relies on Mercier and Sperber",
    "inline": true
   },
   {
@@ -490,6 +584,51 @@
    "text": "Which examples Pinker uses for rational ignorance, incapacity and taboo."
   },
   {
+   "page": "concepts/rationality-and-progress",
+   "chapter": 11,
+   "text": "⚠️ check which he cites",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-and-progress",
+   "chapter": 11,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-and-progress",
+   "chapter": 11,
+   "text": "Whether Pinker cites the decision-making competence scale and the *What's the Harm?* website."
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "⚠️ check the attribution",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "background ⚠️ check the example",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "⚠️ check which he explicitly proposes",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "To whom Pinker attributes the phrase, and which examples (HPV, climate) are his."
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "Which remedies he explicitly proposes."
+  },
+  {
    "page": "concepts/rationality",
    "chapter": 2,
    "text": "⚠️ the magnet-and-Romeo example is William James'; check whether Pinker uses it",
@@ -510,6 +649,28 @@
    "page": "concepts/rationality",
    "chapter": 2,
    "text": "Where the argument that reason is non-negotiable is made."
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "⚠️ check the exact terms and whom he credits",
+   "inline": true
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "The exact terms for the two mindsets and to whom Pinker credits the idea."
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "Whether he mentions \"Pizzagate\" and Mercier's distinction."
   },
   {
    "page": "concepts/signal-detection",
@@ -553,6 +714,17 @@
    "page": "concepts/wason-selection-task",
    "chapter": 3,
    "text": "Whether Pinker presents the cheater-detection account and how he evaluates it."
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ check the Slovenian edition's terms",
+   "inline": true
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "Whether the Slovenian translation uses the same terms (e.g. for *myside bias*, *base rate*, *prospect theory*)."
   },
   {
    "page": "index",
@@ -611,6 +783,12 @@
    "page": "biases/informal-fallacies",
    "chapter": 3,
    "text": "Katere zmote Pinker vključi in njegove primere."
+  },
+  {
+   "page": "biases/myside-bias",
+   "chapter": 10,
+   "text": "⚠️ preveri točno trditev",
+   "inline": true
   },
   {
    "page": "biases/regression-fallacy",
@@ -838,6 +1016,60 @@
    "text": "Ali uporabi primer s ploščino pravokotnika za součinkovanje vzrokov."
   },
   {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "⚠️ preveri, kako ostro to izrazi",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "⚠️ preveri, katera zdravila Pinker izrecno predlaga",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "Ali Pinker izrecno trdi, da klasične pristranskosti niso glavni krivec."
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "Čigava je delitev na miselnost resničnosti in mitologije (Pinker se sklicuje na Mercierja in drugi?)."
+  },
+  {
+   "page": "chapters/10-whats-wrong-with-people",
+   "chapter": 10,
+   "text": "Katera zdravila predlaga in kako kritizira akademijo in medije."
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "⚠️ preveri zgradbo poglavja",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "⚠️ preveri sklepno misel",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "Zgradba poglavja in katere študije o posledicah razumnega odločanja navaja."
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "Katere zgodovinske primere moralnega napredka citira."
+  },
+  {
+   "page": "chapters/11-why-rationality-matters",
+   "chapter": 11,
+   "text": "Sklepna misel knjige."
+  },
+  {
    "page": "concepts/bayes-rule",
    "chapter": 5,
    "text": "⚠️ preveri njegove točne številke",
@@ -915,6 +1147,17 @@
    "text": "Katere primere motilcev in obratne vzročnosti Pinker navaja."
   },
   {
+   "page": "concepts/conspiracy-thinking",
+   "chapter": 10,
+   "text": "⚠️ preveri, katere izrecno navaja",
+   "inline": true
+  },
+  {
+   "page": "concepts/conspiracy-thinking",
+   "chapter": 10,
+   "text": "Katere razlage zarotniškega mišljenja Pinker navaja (evolucija, koalicije, signaliziranje)."
+  },
+  {
    "page": "concepts/diminishing-marginal-utility",
    "chapter": 6,
    "text": "ozadje; ⚠️ preveri, ali Pinker to navaja v tem poglavju",
@@ -979,6 +1222,29 @@
    "page": "concepts/game-theory",
    "chapter": 8,
    "text": "⚠️ preveri primere",
+   "inline": true
+  },
+  {
+   "page": "concepts/moral-progress",
+   "chapter": 11,
+   "text": "⚠️ preveri primere in obseg trditve",
+   "inline": true
+  },
+  {
+   "page": "concepts/moral-progress",
+   "chapter": 11,
+   "text": "ozadje; ⚠️ preveri, katere navaja Pinker",
+   "inline": true
+  },
+  {
+   "page": "concepts/moral-progress",
+   "chapter": 11,
+   "text": "Katere zgodovinske primere Pinker navaja in kako odgovori na ugovor, da je napredek gnal boj."
+  },
+  {
+   "page": "concepts/motivated-reasoning",
+   "chapter": 10,
+   "text": "⚠️ preveri, koliko se Pinker opira na Mercierja in Sperberja",
    "inline": true
   },
   {
@@ -1058,6 +1324,51 @@
    "text": "Katere primere Pinker uporabi za razumno nevednost, nezmožnost in tabu."
   },
   {
+   "page": "concepts/rationality-and-progress",
+   "chapter": 11,
+   "text": "⚠️ preveri, katere navaja",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-and-progress",
+   "chapter": 11,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-and-progress",
+   "chapter": 11,
+   "text": "Ali Pinker navaja lestvico sposobnosti odločanja in stran *What's the Harm?*."
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "⚠️ preveri pripis",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "ozadje ⚠️ preveri primer",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "⚠️ preveri, katera izrecno predlaga",
+   "inline": true
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "Komu Pinker pripiše izraz in kateri primeri (HPV, podnebje) so njegovi."
+  },
+  {
+   "page": "concepts/rationality-commons",
+   "chapter": 10,
+   "text": "Katera zdravila izrecno predlaga."
+  },
+  {
    "page": "concepts/rationality",
    "chapter": 2,
    "text": "⚠️ primer z magnetom in Romeom je od Williama Jamesa; preveri, ali ga uporabi Pinker",
@@ -1078,6 +1389,28 @@
    "page": "concepts/rationality",
    "chapter": 2,
    "text": "Kje je podan argument, da se o razumu ni mogoče pogajati."
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "⚠️ preveri natančne izraze in komu jih pripiše",
+   "inline": true
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "Natančna izraza za obe miselnosti in komu Pinker pripiše zamisel."
+  },
+  {
+   "page": "concepts/reality-and-mythology",
+   "chapter": 10,
+   "text": "Ali omenja primer »Pizzagate« in Mercierjevo razlikovanje."
   },
   {
    "page": "concepts/signal-detection",
@@ -1121,6 +1454,17 @@
    "page": "concepts/wason-selection-task",
    "chapter": 3,
    "text": "Ali Pinker predstavi razlago s prepoznavanjem goljufov in kako jo oceni."
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ preveri izraze slovenskega prevoda",
+   "inline": true
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "Ali slovenski prevod uporablja iste izraze (npr. za *myside bias*, *base rate*, *prospect theory*)."
   },
   {
    "page": "index",

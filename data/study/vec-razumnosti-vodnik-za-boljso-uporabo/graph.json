@@ -64,6 +64,15 @@
    }
   },
   {
+   "id": "biases/myside-bias",
+   "type": "bias",
+   "chapter": 10,
+   "title": {
+    "en": "Myside bias",
+    "sl": "Pristranskost v prid svoji strani"
+   }
+  },
+  {
    "id": "biases/regression-fallacy",
    "type": "bias",
    "chapter": 9,
@@ -181,6 +190,33 @@
    }
   },
   {
+   "id": "chapters/10-whats-wrong-with-people",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "Ch. 10 What's Wrong with People?",
+    "sl": "10. pogl. Kaj je narobe z ljudmi?"
+   }
+  },
+  {
+   "id": "chapters/11-why-rationality-matters",
+   "type": "chapter",
+   "chapter": 11,
+   "title": {
+    "en": "Ch. 11 Why Rationality Matters",
+    "sl": "11. pogl. Zakaj je razumnost pomembna"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/bayes-rule",
    "type": "concept",
    "chapter": 5,
@@ -232,6 +268,15 @@
    "title": {
     "en": "Confounding and reverse causation",
     "sl": "Motilne spremenljivke in obratna vzročnost"
+   }
+  },
+  {
+   "id": "concepts/conspiracy-thinking",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Conspiracy thinking",
+    "sl": "Zarotniško mišljenje"
    }
   },
   {
@@ -325,6 +370,24 @@
    }
   },
   {
+   "id": "concepts/moral-progress",
+   "type": "concept",
+   "chapter": 11,
+   "title": {
+    "en": "Rationality and moral progress",
+    "sl": "Razumnost in moralni napredek"
+   }
+  },
+  {
+   "id": "concepts/motivated-reasoning",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Motivated reasoning",
+    "sl": "Motivirano sklepanje"
+   }
+  },
+  {
    "id": "concepts/natural-frequencies",
    "type": "concept",
    "chapter": 5,
@@ -388,12 +451,39 @@
    }
   },
   {
+   "id": "concepts/rationality-and-progress",
+   "type": "concept",
+   "chapter": 11,
+   "title": {
+    "en": "Rationality and progress",
+    "sl": "Razumnost in napredek"
+   }
+  },
+  {
+   "id": "concepts/rationality-commons",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "The tragedy of the rationality commons",
+    "sl": "Tragedija skupnega pri razumnosti"
+   }
+  },
+  {
    "id": "concepts/rationality",
    "type": "concept",
    "chapter": 2,
    "title": {
     "en": "Rationality",
     "sl": "Razumnost (racionalnost)"
+   }
+  },
+  {
+   "id": "concepts/reality-and-mythology",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Reality and mythology mindsets",
+    "sl": "Miselnost resničnosti in miselnost mitologije"
    }
   },
   {
@@ -451,6 +541,15 @@
    }
   },
   {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
@@ -499,6 +598,10 @@
   ],
   [
    "biases/belief-bias",
+   "biases/myside-bias"
+  ],
+  [
+   "biases/belief-bias",
    "concepts/formal-logic"
   ],
   [
@@ -516,6 +619,10 @@
   [
    "biases/conjunction-fallacy",
    "concepts/natural-frequencies"
+  ],
+  [
+   "biases/conjunction-fallacy",
+   "concepts/conspiracy-thinking"
   ],
   [
    "biases/conjunction-fallacy",
@@ -571,7 +678,31 @@
   ],
   [
    "biases/informal-fallacies",
+   "biases/myside-bias"
+  ],
+  [
+   "biases/informal-fallacies",
    "chapters/03-logic-and-critical-thinking"
+  ],
+  [
+   "biases/myside-bias",
+   "concepts/rationality-commons"
+  ],
+  [
+   "biases/myside-bias",
+   "concepts/motivated-reasoning"
+  ],
+  [
+   "biases/myside-bias",
+   "concepts/reality-and-mythology"
+  ],
+  [
+   "biases/myside-bias",
+   "biases/sunk-cost-fallacy"
+  ],
+  [
+   "biases/myside-bias",
+   "chapters/10-whats-wrong-with-people"
   ],
   [
    "biases/regression-fallacy",
@@ -612,6 +743,10 @@
   [
    "biases/texas-sharpshooter",
    "concepts/statistical-significance"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "concepts/conspiracy-thinking"
   ],
   [
    "biases/texas-sharpshooter",
@@ -814,6 +949,150 @@
    "concepts/bayes-rule"
   ],
   [
+   "chapters/10-whats-wrong-with-people",
+   "concepts/motivated-reasoning"
+  ],
+  [
+   "chapters/10-whats-wrong-with-people",
+   "concepts/reality-and-mythology"
+  ],
+  [
+   "chapters/10-whats-wrong-with-people",
+   "concepts/conspiracy-thinking"
+  ],
+  [
+   "chapters/10-whats-wrong-with-people",
+   "concepts/rationality-commons"
+  ],
+  [
+   "chapters/10-whats-wrong-with-people",
+   "concepts/public-goods"
+  ],
+  [
+   "biases/belief-bias",
+   "chapters/10-whats-wrong-with-people"
+  ],
+  [
+   "chapters/10-whats-wrong-with-people",
+   "concepts/rational-ignorance"
+  ],
+  [
+   "chapters/10-whats-wrong-with-people",
+   "concepts/bayes-rule"
+  ],
+  [
+   "chapters/11-why-rationality-matters",
+   "concepts/rationality-and-progress"
+  ],
+  [
+   "chapters/11-why-rationality-matters",
+   "concepts/moral-progress"
+  ],
+  [
+   "chapters/11-why-rationality-matters",
+   "concepts/rationality"
+  ],
+  [
+   "chapters/11-why-rationality-matters",
+   "concepts/reason-and-goals"
+  ],
+  [
+   "chapters/11-why-rationality-matters",
+   "concepts/rationality-commons"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/formal-logic"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/conditional-probability"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/bayes-rule"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/expected-utility"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/signal-detection"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/game-theory"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/causation"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "cheat-sheet"
+  ],
+  [
+   "biases/availability-heuristic",
+   "cheat-sheet"
+  ],
+  [
+   "biases/conjunction-fallacy",
+   "cheat-sheet"
+  ],
+  [
+   "biases/gamblers-fallacy",
+   "cheat-sheet"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "cheat-sheet"
+  ],
+  [
+   "biases/belief-bias",
+   "cheat-sheet"
+  ],
+  [
+   "biases/informal-fallacies",
+   "cheat-sheet"
+  ],
+  [
+   "biases/framing-effect",
+   "cheat-sheet"
+  ],
+  [
+   "biases/sunk-cost-fallacy",
+   "cheat-sheet"
+  ],
+  [
+   "biases/regression-fallacy",
+   "cheat-sheet"
+  ],
+  [
+   "biases/myside-bias",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/wason-selection-task"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/prospect-theory"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/prisoners-dilemma"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/confounding"
+  ],
+  [
    "concepts/bayes-rule",
    "concepts/natural-frequencies"
   ],
@@ -890,6 +1169,34 @@
    "concepts/forbidden-base-rates"
   ],
   [
+   "concepts/conspiracy-thinking",
+   "concepts/signal-detection"
+  ],
+  [
+   "concepts/conspiracy-thinking",
+   "concepts/randomness"
+  ],
+  [
+   "concepts/conspiracy-thinking",
+   "concepts/reality-and-mythology"
+  ],
+  [
+   "concepts/conspiracy-thinking",
+   "concepts/formal-logic"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/conspiracy-thinking"
+  ],
+  [
+   "biases/myside-bias",
+   "concepts/conspiracy-thinking"
+  ],
+  [
+   "concepts/conspiracy-thinking",
+   "concepts/motivated-reasoning"
+  ],
+  [
    "concepts/correlation",
    "concepts/regression-to-the-mean"
   ],
@@ -908,6 +1215,10 @@
   [
    "concepts/diminishing-marginal-utility",
    "concepts/temporal-discounting"
+  ],
+  [
+   "concepts/dual-process",
+   "concepts/motivated-reasoning"
   ],
   [
    "concepts/dual-process",
@@ -974,6 +1285,50 @@
    "concepts/game-theory"
   ],
   [
+   "concepts/formal-logic",
+   "concepts/moral-progress"
+  ],
+  [
+   "concepts/moral-progress",
+   "concepts/reason-and-goals"
+  ],
+  [
+   "concepts/moral-progress",
+   "concepts/rationality-and-progress"
+  ],
+  [
+   "concepts/moral-progress",
+   "concepts/prisoners-dilemma"
+  ],
+  [
+   "concepts/moral-progress",
+   "concepts/rationality"
+  ],
+  [
+   "concepts/motivated-reasoning",
+   "concepts/wason-selection-task"
+  ],
+  [
+   "concepts/motivated-reasoning",
+   "concepts/rationality-commons"
+  ],
+  [
+   "concepts/motivated-reasoning",
+   "concepts/reason-and-goals"
+  ],
+  [
+   "concepts/bayes-rule",
+   "concepts/motivated-reasoning"
+  ],
+  [
+   "biases/belief-bias",
+   "concepts/motivated-reasoning"
+  ],
+  [
+   "biases/sunk-cost-fallacy",
+   "concepts/motivated-reasoning"
+  ],
+  [
    "concepts/prisoners-dilemma",
    "concepts/public-goods"
   ],
@@ -998,6 +1353,10 @@
    "concepts/prospect-theory"
   ],
   [
+   "concepts/public-goods",
+   "concepts/rationality-commons"
+  ],
+  [
    "concepts/randomness",
    "concepts/regression-to-the-mean"
   ],
@@ -1010,12 +1369,60 @@
    "concepts/temporal-discounting"
   ],
   [
+   "biases/framing-effect",
+   "concepts/rationality-and-progress"
+  ],
+  [
+   "biases/sunk-cost-fallacy",
+   "concepts/rationality-and-progress"
+  ],
+  [
+   "concepts/rationality-and-progress",
+   "concepts/reality-and-mythology"
+  ],
+  [
+   "concepts/experiments",
+   "concepts/rationality-and-progress"
+  ],
+  [
+   "concepts/confounding",
+   "concepts/rationality-and-progress"
+  ],
+  [
+   "concepts/rationality",
+   "concepts/rationality-and-progress"
+  ],
+  [
+   "concepts/rationality-and-progress",
+   "concepts/rationality-commons"
+  ],
+  [
+   "concepts/prisoners-dilemma",
+   "concepts/rationality-commons"
+  ],
+  [
+   "concepts/rationality-commons",
+   "concepts/reality-and-mythology"
+  ],
+  [
+   "concepts/rational-ignorance",
+   "concepts/rationality-commons"
+  ],
+  [
    "concepts/rationality",
    "concepts/reason-and-goals"
   ],
   [
    "concepts/ecological-rationality",
    "concepts/rationality"
+  ],
+  [
+   "concepts/rational-ignorance",
+   "concepts/reality-and-mythology"
+  ],
+  [
+   "concepts/ecological-rationality",
+   "concepts/reality-and-mythology"
   ],
   [
    "concepts/reason-and-goals",
@@ -1044,6 +1451,186 @@
   [
    "biases/belief-bias",
    "concepts/wason-selection-task"
+  ],
+  [
+   "biases/myside-bias",
+   "concepts/wason-selection-task"
+  ],
+  [
+   "concepts/rationality",
+   "glossary"
+  ],
+  [
+   "concepts/ecological-rationality",
+   "glossary"
+  ],
+  [
+   "concepts/dual-process",
+   "glossary"
+  ],
+  [
+   "concepts/cognitive-reflection",
+   "glossary"
+  ],
+  [
+   "concepts/temporal-discounting",
+   "glossary"
+  ],
+  [
+   "concepts/rational-ignorance",
+   "glossary"
+  ],
+  [
+   "concepts/formal-logic",
+   "glossary"
+  ],
+  [
+   "concepts/wason-selection-task",
+   "glossary"
+  ],
+  [
+   "biases/belief-bias",
+   "glossary"
+  ],
+  [
+   "biases/informal-fallacies",
+   "glossary"
+  ],
+  [
+   "concepts/family-resemblance",
+   "glossary"
+  ],
+  [
+   "concepts/conditional-probability",
+   "glossary"
+  ],
+  [
+   "concepts/bayes-rule",
+   "glossary"
+  ],
+  [
+   "biases/base-rate-neglect",
+   "glossary"
+  ],
+  [
+   "concepts/natural-frequencies",
+   "glossary"
+  ],
+  [
+   "concepts/forbidden-base-rates",
+   "glossary"
+  ],
+  [
+   "biases/availability-heuristic",
+   "glossary"
+  ],
+  [
+   "biases/conjunction-fallacy",
+   "glossary"
+  ],
+  [
+   "biases/gamblers-fallacy",
+   "glossary"
+  ],
+  [
+   "biases/texas-sharpshooter",
+   "glossary"
+  ],
+  [
+   "concepts/expected-utility",
+   "glossary"
+  ],
+  [
+   "concepts/diminishing-marginal-utility",
+   "glossary"
+  ],
+  [
+   "concepts/prospect-theory",
+   "glossary"
+  ],
+  [
+   "biases/framing-effect",
+   "glossary"
+  ],
+  [
+   "biases/sunk-cost-fallacy",
+   "glossary"
+  ],
+  [
+   "concepts/signal-detection",
+   "glossary"
+  ],
+  [
+   "concepts/statistical-significance",
+   "glossary"
+  ],
+  [
+   "concepts/game-theory",
+   "glossary"
+  ],
+  [
+   "concepts/prisoners-dilemma",
+   "glossary"
+  ],
+  [
+   "concepts/chicken-and-coordination",
+   "glossary"
+  ],
+  [
+   "concepts/public-goods",
+   "glossary"
+  ],
+  [
+   "concepts/correlation",
+   "glossary"
+  ],
+  [
+   "concepts/regression-to-the-mean",
+   "glossary"
+  ],
+  [
+   "biases/regression-fallacy",
+   "glossary"
+  ],
+  [
+   "concepts/causation",
+   "glossary"
+  ],
+  [
+   "concepts/confounding",
+   "glossary"
+  ],
+  [
+   "concepts/experiments",
+   "glossary"
+  ],
+  [
+   "concepts/motivated-reasoning",
+   "glossary"
+  ],
+  [
+   "biases/myside-bias",
+   "glossary"
+  ],
+  [
+   "concepts/reality-and-mythology",
+   "glossary"
+  ],
+  [
+   "concepts/conspiracy-thinking",
+   "glossary"
+  ],
+  [
+   "concepts/rationality-commons",
+   "glossary"
+  ],
+  [
+   "concepts/rationality-and-progress",
+   "glossary"
+  ],
+  [
+   "concepts/moral-progress",
+   "glossary"
   ],
   [
    "chapters/00-preface",
@@ -1086,6 +1673,14 @@
    "index"
   ],
   [
+   "chapters/10-whats-wrong-with-people",
+   "index"
+  ],
+  [
+   "chapters/11-why-rationality-matters",
+   "index"
+  ],
+  [
    "concepts/rationality",
    "index"
   ],
@@ -1095,6 +1690,14 @@
   ],
   [
    "concepts/natural-frequencies",
+   "index"
+  ],
+  [
+   "biases/myside-bias",
+   "index"
+  ],
+  [
+   "concepts/rationality-commons",
    "index"
   ]
  ]

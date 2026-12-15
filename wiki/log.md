@@ -182,3 +182,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Orodji: »Regresija k povprečju« (500 ljudi, dvakrat izmerjenih; izbira zgornjih / spodnjih 10 %, neučinkovita tableta) in »Motilna spremenljivka« (vzročni diagram Z → X, Z → Y, X → Y; naivni naklon, nadzor Z, randomiziran poskus; primeri sladoled in utopitve, pravi učinek + motilec, skrita korist). Vseh 8 načrtovanih orodij je zdaj narejenih.
 - Številke iz orodij: pri r = 0,5 zgornjih 10 % 127,5 → 112,7; sladoled in utopitve korelacija 0,59, ob nadzoru 0; skrita korist naivno 0,00, ob nadzoru 0,39 (pravi 0,4). Kviz: 45 vprašanj; 212 kartic.
 - Odprto (⚠️): katere primere lažnih korelacij in regresije navaja Pinker, ali omenja Pearla, Simpsona, naravne poskuse, primer s pravokotnikom.
+
+## [2026-12-15] enrich | Več razumnosti: faza 6, pogl. 10–11, slovarček, plonk listek
+- Novo (SL + EN): poglavji 10 in 11; pojmi motivirano sklepanje, miselnost resničnosti in mitologije, zarotniško mišljenje, tragedija skupnega pri razumnosti, razumnost in napredek, razumnost in moralni napredek; pristranskost v prid svoji strani.
+- Slovarček (tematski vnosi + tabela izrazov EN↔SL) in plonk listek (7 orodij, napaka → popravek, 8 interaktivnih orodij, 10 vprašanj za vsako trditev).
+- Kviz: 53 vprašanj (pogl. 0–11). Build: 295 kartic, 135 točk za preverjanje, 0 težav, 0 manjkajočih strani. Vodič je dokončan.

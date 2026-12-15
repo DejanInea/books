@@ -1395,6 +1395,254 @@
     "en": "We never observe both worlds, hence the need for experiments.",
     "sl": "Obeh svetov nikoli ne vidimo, zato potrebujemo poskuse."
    }
+  },
+  {
+   "chapter": 10,
+   "page": "biases/myside-bias",
+   "q": {
+    "en": "What did Kahan and colleagues find when the same data were framed as a gun-control result?",
+    "sl": "Kaj so ugotovili Kahan in sodelavci, ko so iste podatke predstavili kot rezultat o nadzoru orožja?"
+   },
+   "o": [
+    {
+     "en": "Numerate people interpreted them correctly regardless of politics",
+     "sl": "Matematično vešči so jih pravilno razložili ne glede na politiko"
+    },
+    {
+     "en": "Numerate people were the most biased in favour of their side",
+     "sl": "Matematično vešči so bili najbolj pristranski v prid svoji strani"
+    },
+    {
+     "en": "Nobody could interpret them",
+     "sl": "Nihče jih ni znal razložiti"
+    },
+    {
+     "en": "Only conservatives were biased",
+     "sl": "Pristranski so bili le konservativci"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Numeracy helped people reach the answer that suited their side, not the correct one.",
+    "sl": "Matematična veščina je ljudem pomagala do odgovora, ki je ustrezal njihovi strani, ne do pravilnega."
+   }
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/motivated-reasoning",
+   "q": {
+    "en": "In Mercier and Sperber's view, what is reasoning primarily for?",
+    "sl": "Čemu po Mercierju in Sperberju predvsem služi sklepanje?"
+   },
+   "o": [
+    {
+     "en": "Finding the truth alone",
+     "sl": "Iskanju resnice v samoti"
+    },
+    {
+     "en": "Arguing: persuading others and evaluating their arguments",
+     "sl": "Argumentiranju: prepričevanju drugih in presojanju njihovih argumentov"
+    },
+    {
+     "en": "Calculating probabilities",
+     "sl": "Računanju verjetnosti"
+    },
+    {
+     "en": "Controlling emotions",
+     "sl": "Obvladovanju čustev"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "That explains why we are lenient with our own arguments and sharp with others'; groups that argue can reach the truth.",
+    "sl": "To pojasni, zakaj smo do svojih argumentov prizanesljivi, do tujih pa ostri; skupine, ki se prepirajo, lahko pridejo do resnice."
+   }
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/reality-and-mythology",
+   "q": {
+    "en": "Which belief is most likely held in the \"mythology zone\"?",
+    "sl": "Katero prepričanje je najverjetneje v »coni mitologije«?"
+   },
+   "o": [
+    {
+     "en": "Whether there is milk in the fridge",
+     "sl": "Ali je v hladilniku mleko"
+    },
+    {
+     "en": "Whether my car needs new brakes",
+     "sl": "Ali moj avto potrebuje nove zavore"
+    },
+    {
+     "en": "Who really controls world events",
+     "sl": "Kdo v resnici upravlja svetovne dogodke"
+    },
+    {
+     "en": "When my train leaves",
+     "sl": "Kdaj odpelje moj vlak"
+    }
+   ],
+   "a": 2,
+   "why": {
+    "en": "Distant matters with no personal consequences are held as stories that express values, not as testable claims.",
+    "sl": "Oddaljene stvari brez osebnih posledic sprejemamo kot zgodbe, ki izražajo vrednote, ne kot preverljive trditve."
+   }
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/conspiracy-thinking",
+   "q": {
+    "en": "Why are conspiracy theories so resistant to counter-evidence?",
+    "sl": "Zakaj so teorije zarote tako odporne na nasprotne dokaze?"
+   },
+   "o": [
+    {
+     "en": "Because they are usually true",
+     "sl": "Ker so običajno resnične"
+    },
+    {
+     "en": "Because absence of evidence and counter-evidence are read as proof of the cover-up",
+     "sl": "Ker manjkajoče in nasprotne dokaze razlagajo kot dokaz prikrivanja"
+    },
+    {
+     "en": "Because believers are less intelligent",
+     "sl": "Ker so verniki manj inteligentni"
+    },
+    {
+     "en": "Because nobody ever tests them",
+     "sl": "Ker jih nihče nikoli ne preveri"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "The structure makes the theory unfalsifiable: every refutation becomes part of the plot.",
+    "sl": "Zgradba naredi teorijo neovrgljivo: vsaka ovržba postane del zarote."
+   }
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/rationality-commons",
+   "q": {
+    "en": "Why is the tragedy of the rationality commons a prisoner's dilemma?",
+    "sl": "Zakaj je tragedija skupnega pri razumnosti zapornikova dilema?"
+   },
+   "o": [
+    {
+     "en": "Because people are lying on purpose",
+     "sl": "Ker ljudje namerno lažejo"
+    },
+    {
+     "en": "Because adopting the group's view pays for each person, yet everyone loses shared facts",
+     "sl": "Ker se vsakemu izplača sprejeti mnenje skupine, vsi skupaj pa izgubijo skupna dejstva"
+    },
+    {
+     "en": "Because there are only two players",
+     "sl": "Ker sta le dva igralca"
+    },
+    {
+     "en": "Because the truth is unknowable",
+     "sl": "Ker resnice ni mogoče spoznati"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Individual rationality and collective rationality diverge, exactly as in the commons.",
+    "sl": "Posamezna in skupna razumnost se razideta, natanko kot pri skupnem pašniku."
+   }
+  },
+  {
+   "chapter": 11,
+   "page": "concepts/rationality-and-progress",
+   "q": {
+    "en": "What did the Adult Decision-Making Competence scale predict?",
+    "sl": "Kaj je napovedovala lestvica sposobnosti odločanja odraslih?"
+   },
+   "o": [
+    {
+     "en": "Income only",
+     "sl": "Le dohodek"
+    },
+    {
+     "en": "Fewer bad life events, even controlling for intelligence",
+     "sl": "Manj slabih življenjskih dogodkov, tudi ob upoštevanju inteligence"
+    },
+    {
+     "en": "Nothing beyond IQ",
+     "sl": "Nič več kot IQ"
+    },
+    {
+     "en": "Political views",
+     "sl": "Politična stališča"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Rational decision-making has measurable personal consequences beyond intelligence.",
+    "sl": "Razumno odločanje ima merljive osebne posledice, ki presegajo inteligenco."
+   }
+  },
+  {
+   "chapter": 11,
+   "page": "concepts/moral-progress",
+   "q": {
+    "en": "What logical form do many arguments for moral progress take?",
+    "sl": "Kakšno logično obliko imajo mnogi argumenti za moralni napredek?"
+   },
+   "o": [
+    {
+     "en": "An appeal to tradition",
+     "sl": "Sklicevanje na tradicijo"
+    },
+    {
+     "en": "An argument from consistency: you accept P, practice Q contradicts it, so drop Q",
+     "sl": "Argument doslednosti: sprejemaš P, praksa Q mu nasprotuje, torej opusti Q"
+    },
+    {
+     "en": "An appeal to majority",
+     "sl": "Sklicevanje na večino"
+    },
+    {
+     "en": "A cost–benefit calculation",
+     "sl": "Izračun stroškov in koristi"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "Douglass, King and others showed that prevailing practice contradicted values people already held.",
+    "sl": "Douglass, King in drugi so pokazali, da prevladujoča praksa nasprotuje vrednotam, ki so jih ljudje že imeli."
+   }
+  },
+  {
+   "chapter": 11,
+   "page": "concepts/moral-progress",
+   "q": {
+    "en": "What principle is shared by good reasoning and morality, according to Pinker?",
+    "sl": "Katero načelo je po Pinkerju skupno dobremu sklepanju in morali?"
+   },
+   "o": [
+    {
+     "en": "Loyalty to one's group",
+     "sl": "Zvestoba svoji skupini"
+    },
+    {
+     "en": "Impartiality",
+     "sl": "Nepristranskost"
+    },
+    {
+     "en": "Obedience to authority",
+     "sl": "Poslušnost avtoriteti"
+    },
+    {
+     "en": "Maximising one's own utility",
+     "sl": "Maksimiranje lastne koristnosti"
+    }
+   ],
+   "a": 1,
+   "why": {
+    "en": "My interests and opinions don't count for more just because they are mine.",
+    "sl": "Moji interesi in mnenja niso pomembnejši le zato, ker so moji."
+   }
   }
  ]
 }

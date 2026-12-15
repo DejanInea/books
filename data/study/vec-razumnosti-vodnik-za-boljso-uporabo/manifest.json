@@ -99,6 +99,20 @@
     "confidence": "medium"
    }
   },
+  "biases/myside-bias": {
+   "en": {
+    "title": "Myside bias",
+    "type": "bias",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pristranskost v prid svoji strani",
+    "type": "bias",
+    "chapter": 10,
+    "confidence": "high"
+   }
+  },
   "biases/regression-fallacy": {
    "en": {
     "title": "Regression fallacy",
@@ -281,6 +295,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/10-whats-wrong-with-people": {
+   "en": {
+    "title": "Ch. 10 What's Wrong with People?",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "10. pogl. Kaj je narobe z ljudmi?",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
+  "chapters/11-why-rationality-matters": {
+   "en": {
+    "title": "Ch. 11 Why Rationality Matters",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "11. pogl. Zakaj je razumnost pomembna",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "high"
+   }
+  },
   "concepts/bayes-rule": {
    "en": {
     "title": "Bayes' rule",
@@ -363,6 +419,20 @@
     "type": "concept",
     "chapter": 9,
     "confidence": "high"
+   }
+  },
+  "concepts/conspiracy-thinking": {
+   "en": {
+    "title": "Conspiracy thinking",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zarotniško mišljenje",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
    }
   },
   "concepts/correlation": {
@@ -505,6 +575,34 @@
     "confidence": "high"
    }
   },
+  "concepts/moral-progress": {
+   "en": {
+    "title": "Rationality and moral progress",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Razumnost in moralni napredek",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "concepts/motivated-reasoning": {
+   "en": {
+    "title": "Motivated reasoning",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Motivirano sklepanje",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "high"
+   }
+  },
   "concepts/natural-frequencies": {
    "en": {
     "title": "Natural frequencies",
@@ -603,6 +701,34 @@
     "confidence": "medium"
    }
   },
+  "concepts/rationality-and-progress": {
+   "en": {
+    "title": "Rationality and progress",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Razumnost in napredek",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "concepts/rationality-commons": {
+   "en": {
+    "title": "The tragedy of the rationality commons",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Tragedija skupnega pri razumnosti",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
   "concepts/rationality": {
    "en": {
     "title": "Rationality",
@@ -615,6 +741,20 @@
     "type": "concept",
     "chapter": 2,
     "confidence": "high"
+   }
+  },
+  "concepts/reality-and-mythology": {
+   "en": {
+    "title": "Reality and mythology mindsets",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Miselnost resničnosti in miselnost mitologije",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
    }
   },
   "concepts/reason-and-goals": {
@@ -698,6 +838,20 @@
     "title": "Wasonova naloga izbire",
     "type": "concept",
     "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
     "confidence": "high"
    }
   },

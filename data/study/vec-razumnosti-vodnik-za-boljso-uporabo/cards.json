@@ -176,6 +176,41 @@
    "a": "Concluding that a claim is false because an argument for it contained a fallacy."
   },
   {
+   "id": "biases/myside-bias#1",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "What is myside bias?",
+   "a": "Judging evidence and arguments by whether they support our group's position, regardless of their quality."
+  },
+  {
+   "id": "biases/myside-bias#2",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "What did Kahan's motivated-numeracy experiment show?",
+   "a": "That on the politically charged version of the task, the most numerate were the most polarised; they used their skill to reach the desired answer."
+  },
+  {
+   "id": "biases/myside-bias#3",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "Is myside bias stronger on the left or the right?",
+   "a": "Ditto and colleagues' meta-analysis suggests it is about equal."
+  },
+  {
+   "id": "biases/myside-bias#4",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "Why does Stanovich call this bias an outlier?",
+   "a": "Because, unlike many others, it is unrelated to intelligence."
+  },
+  {
+   "id": "biases/myside-bias#5",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "What is the switch-sides test?",
+   "a": "Asking how you would judge the same act or claim if it came from the other side."
+  },
+  {
    "id": "biases/regression-fallacy#1",
    "page": "biases/regression-fallacy",
    "kind": "recall",
@@ -596,6 +631,69 @@
    "a": "Because when causes interact, their effects multiply rather than add, and can't be split into shares."
   },
   {
+   "id": "chapters/10-whats-wrong-with-people#1",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "According to Pinker, what is the main cause of widespread irrational beliefs?",
+   "a": "Motivated reasoning, above all myside bias, not the classic cognitive biases or ignorance."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#2",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "What are the reality mindset and the mythology mindset?",
+   "a": "Realistic, evidence-based belief about one's immediate surroundings, versus belief about distant, unverifiable matters chosen because it is edifying or bonds the group."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#3",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "Why can it be rational for an individual to believe a false claim their group believes?",
+   "a": "Because being wrong about a distant issue costs them nothing, while breaking with the group can cost them friends and standing."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#4",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "Are more educated people less prone to myside bias?",
+   "a": "No; it is unrelated to intelligence, and on politically charged issues it can even be stronger."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#5",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "What kind of remedies does Pinker propose?",
+   "a": "Mostly institutional: institutions that reward truth, depoliticising issues, viewpoint diversity, norms that value changing one's mind."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#1",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "What did Bruine de Bruin and colleagues' decision-making competence scale show?",
+   "a": "That better decision-making predicts fewer bad life events, even after controlling for intelligence."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#2",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "How does Pinker link rationality to moral progress?",
+   "a": "Many moral changes were started by arguments that exposed a mismatch between practice and values people already held."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#3",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "What do rationality and morality have in common, according to Pinker?",
+   "a": "Impartiality: my interests don't count for more just because they're mine, just as my opinion isn't true just because it's mine."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#4",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "Which objection must be weighed against the claim that reason drove moral progress?",
+   "a": "That change was also driven by interests, economics and struggle; arguments may only have accompanied it."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -797,6 +895,34 @@
    "kind": "recall",
    "q": "Why is randomisation better than statistical control?",
    "a": "Because it also handles unknown and unmeasured confounders."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#1",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "Why is conspiracy thinking understandable in evolutionary terms?",
+   "a": "Because coalitional plots were real in the ancestral world, and a false alarm was cheaper than a miss."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#2",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "Why do conspiracy theories resist evidence?",
+   "a": "Because they are self-sealing: absence of evidence or contrary evidence becomes part of the plot."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#3",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "What does the finding that people believe even contradictory conspiracies show?",
+   "a": "That conspiracism is more a general stance of distrust than belief in a specific claim."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#4",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "Name two questions for testing a conspiracy theory.",
+   "a": "How many people would have to keep quiet; is the theory falsifiable (also: prior probability, simpler explanations)."
   },
   {
    "id": "concepts/correlation#1",
@@ -1086,6 +1212,76 @@
    "a": "That people reject unfair offers even though they would gain something; they care about fairness, not only payoffs."
   },
   {
+   "id": "concepts/moral-progress#1",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "What logical form does a typical moral argument for change take?",
+   "a": "An argument from consistency (modus tollens): you accept principle P, practice Q contradicts it, so you must give up Q."
+  },
+  {
+   "id": "concepts/moral-progress#2",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "What is impartiality, and why is it shared by reason and morality?",
+   "a": "The principle that my interests or opinions don't count for more just because they are mine; both good reasoning and morality require it."
+  },
+  {
+   "id": "concepts/moral-progress#3",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "What is Singer's \"expanding circle\"?",
+   "a": "The historical widening of moral concern from family and tribe to all people and all sentient beings."
+  },
+  {
+   "id": "concepts/moral-progress#4",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "Give two historical examples of arguments that preceded moral change.",
+   "a": "E.g. Bentham's essay on same-sex relations (around 1785), Douglass's Fourth of July speech (1852), King's Letter from Birmingham Jail (1963)."
+  },
+  {
+   "id": "concepts/moral-progress#5",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "What is the main objection to this thesis?",
+   "a": "That change was driven mainly by interests, wars and struggle, with arguments merely accompanying it."
+  },
+  {
+   "id": "concepts/motivated-reasoning#1",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "What is motivated reasoning?",
+   "a": "Reasoning driven by the desire for a particular conclusion: a biased search for reasons that justify it."
+  },
+  {
+   "id": "concepts/motivated-reasoning#2",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "Which asymmetry of questions drives it?",
+   "a": "With welcome evidence \"Can I believe this?\", with unwelcome evidence \"Must I believe this?\"."
+  },
+  {
+   "id": "concepts/motivated-reasoning#3",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "What did the Lord, Ross and Lepper study show?",
+   "a": "That the same mixed evidence on the death penalty increased polarisation, because each side rated the study favouring it as better."
+  },
+  {
+   "id": "concepts/motivated-reasoning#4",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "What does Mercier and Sperber's argumentative theory of reasoning claim?",
+   "a": "That reason evolved for persuading and evaluating others' arguments; so we are biased advocates but good critics, and groups reason better than individuals."
+  },
+  {
+   "id": "concepts/motivated-reasoning#5",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "Name two ways to protect yourself against motivated reasoning.",
+   "a": "The symmetry test (how would I rate the opposite result) and stating in advance what would convince you; also separating identity from opinion."
+  },
+  {
    "id": "concepts/natural-frequencies#1",
    "page": "concepts/natural-frequencies",
    "kind": "recall",
@@ -1275,6 +1471,55 @@
    "a": "A trade-off between a sacred value (life, loyalty) and a secular one (money). Refusing to consider it signals commitment and makes you trustworthy to others."
   },
   {
+   "id": "concepts/rationality-and-progress#1",
+   "page": "concepts/rationality-and-progress",
+   "kind": "recall",
+   "q": "What does the Adult Decision-Making Competence scale measure, and what does it predict?",
+   "a": "Resistance to framing and sunk costs, consistency in risk perception, etc.; it predicts fewer bad life events, even controlling for intelligence."
+  },
+  {
+   "id": "concepts/rationality-and-progress#2",
+   "page": "concepts/rationality-and-progress",
+   "kind": "recall",
+   "q": "To what does Pinker credit material progress since 1800?",
+   "a": "Institutionalised rationality: science, evidence-based medicine, public health, institutions that settle disputes with arguments."
+  },
+  {
+   "id": "concepts/rationality-and-progress#3",
+   "page": "concepts/rationality-and-progress",
+   "kind": "recall",
+   "q": "Which two objections must be weighed?",
+   "a": "That reason also served evil (eugenics, colonialism), and that the causal direction is unclear (reason, or wealth and energy)."
+  },
+  {
+   "id": "concepts/rationality-commons#1",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "What is the tragedy of the rationality commons?",
+   "a": "It is rational for individuals to adopt their group's opinions, since being wrong costs nothing and breaking ranks costs a lot; when everyone does this, society loses its shared factual ground."
+  },
+  {
+   "id": "concepts/rationality-commons#2",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "Why is this a prisoner's dilemma?",
+   "a": "Because for each person the tribal opinion is best whatever others do, yet together everyone is worse off."
+  },
+  {
+   "id": "concepts/rationality-commons#3",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "When does a scientific question become a tribal badge?",
+   "a": "When influential voices tie it to one side's identity."
+  },
+  {
+   "id": "concepts/rationality-commons#4",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "Name three of Pinker's remedies.",
+   "a": "Institutions that reward truth; depoliticising issues; viewpoint diversity and free speech (also norms that value changing one's mind)."
+  },
+  {
    "id": "concepts/rationality#1",
    "page": "concepts/rationality",
    "kind": "recall",
@@ -1301,6 +1546,34 @@
    "kind": "recall",
    "q": "Why is \"rational = unemotional\" a misunderstanding?",
    "a": "Emotions and desires supply the goals that reason serves; rationality is about means, not about suppressing feeling."
+  },
+  {
+   "id": "concepts/reality-and-mythology#1",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "How do the reality and mythology mindsets differ?",
+   "a": "In domain (immediate or distant), criterion (truth or edification/belonging), checkability, and cost of error."
+  },
+  {
+   "id": "concepts/reality-and-mythology#2",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "What does the \"Pizzagate\" case show about how people believe?",
+   "a": "Most believers didn't act as they would on a real belief; the belief was \"reflective\" and didn't guide action."
+  },
+  {
+   "id": "concepts/reality-and-mythology#3",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "Why does correcting mythological beliefs with facts often fail?",
+   "a": "Because the belief wasn't serving prediction but belonging or story."
+  },
+  {
+   "id": "concepts/reality-and-mythology#4",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "According to Pinker, what is historically new about the Enlightenment?",
+   "a": "The demand that beliefs about distant matters, too, be judged by evidence."
   },
   {
    "id": "concepts/reason-and-goals#1",
@@ -1483,6 +1756,314 @@
    "kind": "recall",
    "q": "What explanation did Cosmides and Tooby give?",
    "a": "An evolved mechanism for detecting cheaters on social contracts."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/rationality",
+   "kind": "term",
+   "q": "Rationality (razumnost)",
+   "a": "the ability to use knowledge to attain goals; not one talent but a kit of normative tools (logic, probability, decision, games, causation)."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/ecological-rationality",
+   "kind": "term",
+   "q": "Ecological rationality (ekološka razumnost)",
+   "a": "heuristics that work superbly in the environment they evolved for but fail on abstract, unfamiliar tasks."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/dual-process",
+   "kind": "term",
+   "q": "System 1 and System 2 (sistem 1 in sistem 2)",
+   "a": "fast, automatic, intuitive thinking versus slow, effortful, deliberate thinking."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/cognitive-reflection",
+   "kind": "term",
+   "q": "Cognitive Reflection Test (test kognitivne refleksije)",
+   "a": "problems with an attractive wrong answer (bat and ball) that measure whether you check your intuition."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/temporal-discounting",
+   "kind": "term",
+   "q": "Temporal discounting (časovno diskontiranje)",
+   "a": "valuing future goods less; hyperbolic discounting makes preferences reverse as a reward draws near."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/rational-ignorance",
+   "kind": "term",
+   "q": "Rational ignorance (razumna nevednost)",
+   "a": "deliberately choosing not to know something because the knowledge would hinder you or isn't worth it; also commitments and \"tied hands\"."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/formal-logic",
+   "kind": "term",
+   "q": "Validity and soundness (veljavnost in utemeljenost)",
+   "a": "an argument is valid if the conclusion necessarily follows from true premises; sound if it is valid and the premises really are true."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/wason-selection-task",
+   "kind": "term",
+   "q": "Modus tollens (modus tollens)",
+   "a": "if P then Q; not Q; therefore not P. The rule most people overlook in the Wason task."
+  },
+  {
+   "id": "term#9",
+   "page": "biases/belief-bias",
+   "kind": "term",
+   "q": "Belief bias (pristranskost prepričanj)",
+   "a": "judging an argument by whether we believe its conclusion rather than by its logical form."
+  },
+  {
+   "id": "term#10",
+   "page": "biases/informal-fallacies",
+   "kind": "term",
+   "q": "Informal fallacies (neformalne zmote)",
+   "a": "errors of argument that aren't about form: ad hominem, straw man, appeal to authority, genetic fallacy …"
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/family-resemblance",
+   "kind": "term",
+   "q": "Family resemblance (družinska podobnost)",
+   "a": "categories without necessary and sufficient conditions (game), held together by overlapping features."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/conditional-probability",
+   "kind": "term",
+   "q": "Conditional probability (pogojna verjetnost)",
+   "a": "P(A | B), the probability of A given that B holds; often confused with P(B | A)."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/bayes-rule",
+   "kind": "term",
+   "q": "Bayes's rule (Bayesovo pravilo)",
+   "a": "posterior = prior × likelihood / evidence; how evidence should update a belief."
+  },
+  {
+   "id": "term#14",
+   "page": "biases/base-rate-neglect",
+   "kind": "term",
+   "q": "Base rate (osnovna stopnja)",
+   "a": "how common something is in the population before any evidence; neglecting it is the most common Bayesian error."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/natural-frequencies",
+   "kind": "term",
+   "q": "Natural frequencies (naravne frekvence)",
+   "a": "\"8 of the 10 sick out of 1,000\" instead of percentages; Bayes becomes counting."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "term",
+   "q": "Forbidden base rates (prepovedane osnovne stopnje)",
+   "a": "statistically informative rates that we may not morally or legally apply to an individual."
+  },
+  {
+   "id": "term#17",
+   "page": "biases/availability-heuristic",
+   "kind": "term",
+   "q": "Availability heuristic (hevristika razpoložljivosti)",
+   "a": "judging probability by how easily examples come to mind."
+  },
+  {
+   "id": "term#18",
+   "page": "biases/conjunction-fallacy",
+   "kind": "term",
+   "q": "Conjunction fallacy (zmota konjunkcije)",
+   "a": "rating \"Linda is a bank teller and a feminist\" as more probable than \"Linda is a bank teller\"."
+  },
+  {
+   "id": "term#19",
+   "page": "biases/gamblers-fallacy",
+   "kind": "term",
+   "q": "Gambler's fallacy (hazarderjeva zmota)",
+   "a": "the belief that independent events \"even out\" a streak (after five reds, black is due)."
+  },
+  {
+   "id": "term#20",
+   "page": "biases/texas-sharpshooter",
+   "kind": "term",
+   "q": "Texas sharpshooter fallacy (teksaški ostrostrelec)",
+   "a": "drawing the target around the hits after seeing them; a pattern in randomness found after the fact."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/expected-utility",
+   "kind": "term",
+   "q": "Expected utility (pričakovana koristnost)",
+   "a": "the sum of outcomes' utilities weighted by their probabilities; the von Neumann–Morgenstern axioms."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "term",
+   "q": "Diminishing marginal utility (padajoča mejna koristnost)",
+   "a": "each extra euro brings less satisfaction; the reason for risk aversion."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/prospect-theory",
+   "kind": "term",
+   "q": "Prospect theory (teorija obetov)",
+   "a": "people value changes from a reference point, losses hurt about twice as much, and small probabilities are overweighted."
+  },
+  {
+   "id": "term#24",
+   "page": "biases/framing-effect",
+   "kind": "term",
+   "q": "Framing effect (učinek uokvirjanja)",
+   "a": "the same choice, described as a gain or a loss, leads to different decisions."
+  },
+  {
+   "id": "term#25",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "term",
+   "q": "Sunk cost fallacy (zmota utopljenih stroškov)",
+   "a": "persisting because of what has already been spent and can't be recovered."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/signal-detection",
+   "kind": "term",
+   "q": "Signal detection theory (teorija zaznavanja signala)",
+   "a": "separating sensitivity (d′) from the criterion (c); the criterion is set by the base rate and the costs of errors."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/statistical-significance",
+   "kind": "term",
+   "q": "Statistical significance (statistična značilnost)",
+   "a": "p < 0.05 means the data would be rare *if there were no effect*; it doesn't mean a 95 % probability that the effect is real."
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/game-theory",
+   "kind": "term",
+   "q": "Game theory (teorija iger)",
+   "a": "rational choice when the outcome depends on others' choices; the Nash equilibrium."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "term",
+   "q": "Prisoner's dilemma (zapornikova dilema)",
+   "a": "each does better by defecting, yet both end up worse off; repetition makes cooperation possible (tit for tat)."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "term",
+   "q": "Chicken and coordination (strahopetec in koordinacija)",
+   "a": "games where commitment or shared expectation matters, not dominance."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/public-goods",
+   "kind": "term",
+   "q": "Public goods (javne dobrine)",
+   "a": "goods that can be enjoyed without contributing; a many-player prisoner's dilemma and the tragedy of the commons."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/correlation",
+   "kind": "term",
+   "q": "Correlation (korelacija)",
+   "a": "r from −1 to +1, how tightly points lie along a line; r² is the share of variance explained."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "term",
+   "q": "Regression to the mean (regresija proti povprečju)",
+   "a": "extreme values are on average closer to the mean when measured again, whenever the correlation is imperfect."
+  },
+  {
+   "id": "term#34",
+   "page": "biases/regression-fallacy",
+   "kind": "term",
+   "q": "Regression fallacy (regresijska zmota)",
+   "a": "crediting a natural return toward the mean to a treatment, a punishment or a \"cover jinx\"."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/causation",
+   "kind": "term",
+   "q": "Causation (vzročnost)",
+   "a": "the counterfactual sense: \"had X not happened, Y would not have\"; causes are probabilistic and often multiple."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/confounding",
+   "kind": "term",
+   "q": "Confounder (motilna spremenljivka)",
+   "a": "a third factor that affects X and Y and creates correlation without causation."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/experiments",
+   "kind": "term",
+   "q": "Randomised controlled trial (randomiziran poskus)",
+   "a": "random assignment cuts every path from confounders to treatment."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/motivated-reasoning",
+   "kind": "term",
+   "q": "Motivated reasoning (motivirano sklepanje)",
+   "a": "reasoning steered by a desired conclusion rather than by the truth."
+  },
+  {
+   "id": "term#39",
+   "page": "biases/myside-bias",
+   "kind": "term",
+   "q": "Myside bias (pristranskost v prid svoji strani)",
+   "a": "judging evidence and arguments more harshly when they go against our group's position; unrelated to intelligence."
+  },
+  {
+   "id": "term#40",
+   "page": "concepts/reality-and-mythology",
+   "kind": "term",
+   "q": "Reality and mythology mindsets (miselnost resničnosti in mitologije)",
+   "a": "beliefs about the everyday world are checked, while beliefs about distant things (history, the cosmos, politics) are held as stories that express values."
+  },
+  {
+   "id": "term#41",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "term",
+   "q": "Conspiracy thinking (zarotniško mišljenje)",
+   "a": "explaining events by the hidden action of powerful groups; its structure makes it resistant to counter-evidence."
+  },
+  {
+   "id": "term#42",
+   "page": "concepts/rationality-commons",
+   "kind": "term",
+   "q": "Tragedy of the rationality commons (tragedija skupnega pri razumnosti)",
+   "a": "it pays each person to adopt their group's opinion, yet together society loses its shared facts."
+  },
+  {
+   "id": "term#43",
+   "page": "concepts/rationality-and-progress",
+   "kind": "term",
+   "q": "Decision-making competence (sposobnost odločanja)",
+   "a": "a measurable skill at avoiding the errors in this guide; it predicts fewer bad life events."
+  },
+  {
+   "id": "term#44",
+   "page": "concepts/moral-progress",
+   "kind": "term",
+   "q": "Expanding circle (širjenje kroga)",
+   "a": "the historical widening of moral concern to ever more beings, often driven by the argument from impartiality."
   }
  ],
  "sl": [
@@ -1660,6 +2241,41 @@
    "kind": "recall",
    "q": "Kaj je »zmota zmote«?",
    "a": "Sklep, da je trditev napačna, ker je argument zanjo vseboval zmoto."
+  },
+  {
+   "id": "biases/myside-bias#1",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "Kaj je pristranskost v prid svoji strani?",
+   "a": "Ocenjevanje dokazov in argumentov glede na to, ali podpirajo stališče naše skupine, ne glede na njihovo kakovost."
+  },
+  {
+   "id": "biases/myside-bias#2",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "Kaj je pokazal Kahanov poskus z motivirano numeričnostjo?",
+   "a": "Da so pri politično nabiti različici naloge najbolj numerično spretni najbolj polarizirani; spretnost so uporabili za želeni odgovor."
+  },
+  {
+   "id": "biases/myside-bias#3",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "Ali je pristranskost v prid svoji strani bolj izrazita na levici ali na desnici?",
+   "a": "Metaanaliza Ditta in sodelavcev kaže, da je približno enaka."
+  },
+  {
+   "id": "biases/myside-bias#4",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "Zakaj Stanovich to pristranskost imenuje izjema?",
+   "a": "Ker v nasprotju z mnogimi drugimi ni povezana z inteligenco."
+  },
+  {
+   "id": "biases/myside-bias#5",
+   "page": "biases/myside-bias",
+   "kind": "recall",
+   "q": "Kaj je preizkus zamenjave strani?",
+   "a": "Vprašanje, kako bi ocenil isto dejanje ali trditev, če bi prišla od nasprotne strani."
   },
   {
    "id": "biases/regression-fallacy#1",
@@ -2082,6 +2698,69 @@
    "a": "Ker se pri součinkovanju vpliva ne seštevata, ampak množita; ni ju mogoče razdeliti na deleže."
   },
   {
+   "id": "chapters/10-whats-wrong-with-people#1",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "Kaj je po Pinkerju glavni vzrok razširjenih nerazumnih prepričanj?",
+   "a": "Motivirano sklepanje, predvsem pristranskost v prid svoji strani, ne pa klasične kognitivne pristranskosti ali neznanje."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#2",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "Kaj sta miselnost resničnosti in miselnost mitologije?",
+   "a": "Realistično, na dokazih temelječe prepričanje o neposrednem okolju, in prepričanje o oddaljenih, nepreverljivih stvareh, izbrano zato, ker je vzgojno ali povezuje skupino."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#3",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "Zakaj je za posameznika lahko razumno verjeti napačni trditvi, ki jo verjame njegova skupina?",
+   "a": "Ker ga napaka o oddaljenem vprašanju ne stane nič, odstop od skupine pa ga lahko stane prijateljev in ugleda."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#4",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "Ali so bolj izobraženi ljudje manj pristranski v prid svoji strani?",
+   "a": "Ne; ta pristranskost ni povezana z inteligenco, pri politično obarvanih vprašanjih se lahko celo okrepi."
+  },
+  {
+   "id": "chapters/10-whats-wrong-with-people#5",
+   "page": "chapters/10-whats-wrong-with-people",
+   "kind": "recall",
+   "q": "Kakšne vrste so Pinkerjeva zdravila?",
+   "a": "Pretežno institucionalna: ustanove, ki nagrajujejo resnico, depolitizacija vprašanj, raznolikost mnenj, norme, ki cenijo spremembo mnenja."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#1",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "Kaj je pokazala lestvica sposobnosti odločanja Bruine de Bruin in sodelavcev?",
+   "a": "Da boljše odločanje napoveduje manj slabih življenjskih dogodkov, tudi ob upoštevanju inteligence."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#2",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "Kako Pinker poveže razumnost z moralnim napredkom?",
+   "a": "Mnoge moralne spremembe so začeli argumenti, ki so pokazali neskladje med prakso in vrednotami, ki jih ljudje že imajo."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#3",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "Kaj imata skupnega razumnost in morala po Pinkerju?",
+   "a": "Nepristranskost: moji interesi niso pomembnejši le zato, ker so moji, tako kot moje mnenje ni resnično le zato, ker je moje."
+  },
+  {
+   "id": "chapters/11-why-rationality-matters#4",
+   "page": "chapters/11-why-rationality-matters",
+   "kind": "recall",
+   "q": "Kateri ugovor je treba upoštevati pri trditvi, da je razum gnal moralni napredek?",
+   "a": "Da so spremembe poganjali tudi interesi, gospodarstvo in boj; argumenti so morda le spremljali spremembo."
+  },
+  {
    "id": "concepts/bayes-rule#1",
    "page": "concepts/bayes-rule",
    "kind": "recall",
@@ -2283,6 +2962,34 @@
    "kind": "recall",
    "q": "Zakaj je randomizacija boljša od statističnega nadzora?",
    "a": "Ker nadzoruje tudi neznane in neizmerjene motilce."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#1",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "Zakaj je zarotniško mišljenje evolucijsko razumljivo?",
+   "a": "Ker so bile zarote koalicij v svetu prednikov resnične, lažni alarm pa je bil cenejši od zgrešitve."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#2",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "Zakaj so teorije zarote odporne na dokaze?",
+   "a": "Ker so samozapirajoče: odsotnost dokazov ali nasprotni dokazi postanejo del zarote."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#3",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "Kaj pokaže ugotovitev, da ljudje verjamejo tudi v nasprotujoče si zarote?",
+   "a": "Da je zarotniško mišljenje bolj splošno stališče nezaupanja kot verjetje v določeno trditev."
+  },
+  {
+   "id": "concepts/conspiracy-thinking#4",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "recall",
+   "q": "Naštej dve vprašanji, s katerima preveriš teorijo zarote.",
+   "a": "Koliko ljudi bi moralo molčati; ali je teorija ovrgljiva (tudi: apriorna verjetnost, preprostejše razlage)."
   },
   {
    "id": "concepts/correlation#1",
@@ -2572,6 +3279,76 @@
    "a": "Da ljudje zavrnejo nepravične ponudbe, čeprav bi s tem kaj dobili; upoštevajo pravičnost, ne le izplačila."
   },
   {
+   "id": "concepts/moral-progress#1",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "Kakšno logično obliko ima tipičen moralni argument za spremembo?",
+   "a": "Argument doslednosti (modus tollens): sprejemaš načelo P, praksa Q mu nasprotuje, torej moraš opustiti Q."
+  },
+  {
+   "id": "concepts/moral-progress#2",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "Kaj je nepristranskost in zakaj je skupna razumu in morali?",
+   "a": "Načelo, da moji interesi ali mnenja niso pomembnejši le zato, ker so moji; ga zahtevata dobro sklepanje in morala."
+  },
+  {
+   "id": "concepts/moral-progress#3",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "Kaj je Singerjev »širjenje kroga«?",
+   "a": "Zgodovinsko širjenje moralne skrbi od družine in plemena na vse ljudi in čuteča bitja."
+  },
+  {
+   "id": "concepts/moral-progress#4",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "Navedi dva zgodovinska primera argumentov pred moralno spremembo.",
+   "a": "Npr. Benthamov esej o istospolnih odnosih (okoli 1785), Douglassov govor o četrtem juliju (1852), Kingovo pismo iz Birminghama (1963)."
+  },
+  {
+   "id": "concepts/moral-progress#5",
+   "page": "concepts/moral-progress",
+   "kind": "recall",
+   "q": "Kateri je glavni ugovor tej tezi?",
+   "a": "Da so spremembe poganjali predvsem interesi, vojne in boj, argumenti pa so jih le spremljali."
+  },
+  {
+   "id": "concepts/motivated-reasoning#1",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "Kaj je motivirano sklepanje?",
+   "a": "Sklepanje, ki ga vodi želja po določenem sklepu: pristransko iskanje razlogov, ki ga upravičijo."
+  },
+  {
+   "id": "concepts/motivated-reasoning#2",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "Katera asimetrija vprašanj ga poganja?",
+   "a": "Pri prijetnem dokazu »Ali lahko to verjamem?«, pri neprijetnem »Ali moram to verjeti?«."
+  },
+  {
+   "id": "concepts/motivated-reasoning#3",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus Lorda, Rossa in Lepperja?",
+   "a": "Da isti mešani dokazi o smrtni kazni povečajo polarizacijo, ker vsaka stran ugodnejšo študijo oceni kot boljšo."
+  },
+  {
+   "id": "concepts/motivated-reasoning#4",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "Kaj trdi Mercierjeva in Sperberjeva teorija argumentativnega razuma?",
+   "a": "Da je razum nastal za prepričevanje in ocenjevanje argumentov drugih; zato smo pristranski zagovorniki, a dobri kritiki, in skupine sklepajo bolje od posameznikov."
+  },
+  {
+   "id": "concepts/motivated-reasoning#5",
+   "page": "concepts/motivated-reasoning",
+   "kind": "recall",
+   "q": "Naštej dva načina, kako se zaščititi pred motiviranim sklepanjem.",
+   "a": "Simetrični preizkus (kako bi ocenil nasproten izid) in vnaprej povedati, kaj bi te prepričalo; tudi ločiti identiteto od mnenja."
+  },
+  {
    "id": "concepts/natural-frequencies#1",
    "page": "concepts/natural-frequencies",
    "kind": "recall",
@@ -2761,6 +3538,55 @@
    "a": "Kompromis med sveto vrednoto (življenje, zvestoba) in posvetno (denar). Zavrnitev tehtanja sporoča zavezo in te naredi vrednega zaupanja."
   },
   {
+   "id": "concepts/rationality-and-progress#1",
+   "page": "concepts/rationality-and-progress",
+   "kind": "recall",
+   "q": "Kaj meri lestvica sposobnosti odločanja odraslih in kaj napoveduje?",
+   "a": "Odpornost na uokvirjanje in utopljene stroške, skladnost ocen tveganja ipd.; napoveduje manj slabih življenjskih dogodkov, tudi ob upoštevanju inteligence."
+  },
+  {
+   "id": "concepts/rationality-and-progress#2",
+   "page": "concepts/rationality-and-progress",
+   "kind": "recall",
+   "q": "Katerim dejavnikom Pinker pripiše materialni napredek od leta 1800?",
+   "a": "Institucionalizirani razumnosti: znanosti, medicini na podlagi dokazov, javnemu zdravju, ustanovam za reševanje sporov z argumenti."
+  },
+  {
+   "id": "concepts/rationality-and-progress#3",
+   "page": "concepts/rationality-and-progress",
+   "kind": "recall",
+   "q": "Katera dva ugovora je treba upoštevati?",
+   "a": "Da je razum služil tudi zlu (evgenika, kolonializem) in da je vzročna smer nejasna (razum ali bogastvo in energija)."
+  },
+  {
+   "id": "concepts/rationality-commons#1",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "Kaj je tragedija skupnega pri razumnosti?",
+   "a": "Za posameznika je razumno sprejeti mnenja svoje skupine, ker napaka nič ne stane, odstop pa veliko; ko vsi tako ravnajo, družba izgubi skupno podlago dejstev."
+  },
+  {
+   "id": "concepts/rationality-commons#2",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "Zakaj je to zapornikova dilema?",
+   "a": "Ker je za vsakega najboljše izbrati plemensko mnenje ne glede na druge, skupaj pa so vsi na slabšem."
+  },
+  {
+   "id": "concepts/rationality-commons#3",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "Kdaj znanstveno vprašanje postane plemenski znak?",
+   "a": "Ko ga vplivni glasovi povežejo z identiteto ene strani."
+  },
+  {
+   "id": "concepts/rationality-commons#4",
+   "page": "concepts/rationality-commons",
+   "kind": "recall",
+   "q": "Naštej tri Pinkerjeva zdravila.",
+   "a": "Ustanove, ki nagrajujejo resnico; depolitizacija vprašanj; raznolikost mnenj in svoboda govora (tudi norme, ki cenijo spremembo mnenja)."
+  },
+  {
    "id": "concepts/rationality#1",
    "page": "concepts/rationality",
    "kind": "recall",
@@ -2787,6 +3613,34 @@
    "kind": "recall",
    "q": "Zakaj je »razumen = brez čustev« nesporazum?",
    "a": "Čustva in želje dajejo cilje, ki jim razum služi; razumnost zadeva sredstva, ne zatiranja čustev."
+  },
+  {
+   "id": "concepts/reality-and-mythology#1",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "Po čem se ločita miselnost resničnosti in miselnost mitologije?",
+   "a": "Po področju (neposredno ali oddaljeno), merilu (resnica ali vzgojnost/pripadnost), preverljivosti in ceni napake."
+  },
+  {
+   "id": "concepts/reality-and-mythology#2",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "Kaj pove primer »Pizzagate« o tem, kako ljudje verjamejo?",
+   "a": "Večina vernikov ni ukrepala, kot bi ob resničnem prepričanju; prepričanje je bilo »refleksivno«, ne vodilo je dejanj."
+  },
+  {
+   "id": "concepts/reality-and-mythology#3",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "Zakaj popravljanje z dejstvi pri mitoloških prepričanjih pogosto ne deluje?",
+   "a": "Ker prepričanje ni služilo napovedovanju, ampak pripadnosti ali zgodbi."
+  },
+  {
+   "id": "concepts/reality-and-mythology#4",
+   "page": "concepts/reality-and-mythology",
+   "kind": "recall",
+   "q": "Kaj je po Pinkerju zgodovinsko novo pri razsvetljenstvu?",
+   "a": "Zahteva, da tudi prepričanja o oddaljenem presojamo po dokazih."
   },
   {
    "id": "concepts/reason-and-goals#1",
@@ -2969,6 +3823,314 @@
    "kind": "recall",
    "q": "Kakšno razlago sta ponudila Cosmidesova in Tooby?",
    "a": "Evolucijsko razvit mehanizem za prepoznavanje goljufov pri družbenih pogodbah."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/rationality",
+   "kind": "term",
+   "q": "Razumnost (rationality)",
+   "a": "sposobnost uporabe znanja za doseganje ciljev; ne en sam talent, ampak zbirka normativnih orodij (logika, verjetnost, odločanje, igre, vzročnost)."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/ecological-rationality",
+   "kind": "term",
+   "q": "Ekološka razumnost (ecological rationality)",
+   "a": "hevristike, ki odlično delujejo v okolju, v katerem so nastale, odpovedo pa pri abstraktnih in neznanih nalogah."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/dual-process",
+   "kind": "term",
+   "q": "Sistem 1 in sistem 2 (System 1 and System 2)",
+   "a": "hitro, samodejno, intuitivno mišljenje proti počasnemu, napornemu, premišljenemu."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/cognitive-reflection",
+   "kind": "term",
+   "q": "Test kognitivne refleksije (Cognitive Reflection Test)",
+   "a": "naloge s privlačnim napačnim odgovorom (žogica in lopar), ki merijo, ali preveriš svojo intuicijo."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/temporal-discounting",
+   "kind": "term",
+   "q": "Časovno diskontiranje (temporal discounting)",
+   "a": "manjše vrednotenje prihodnjih dobrin; hiperbolično diskontiranje povzroči, da preference preobrnejo, ko se nagrada približa."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/rational-ignorance",
+   "kind": "term",
+   "q": "Razumna nevednost (rational ignorance)",
+   "a": "zavestna odločitev, da nečesa ne izveš, ker bi te znanje oviralo ali ker se ne izplača; tudi zaveze in »zvezane roke«."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/formal-logic",
+   "kind": "term",
+   "q": "Veljavnost in utemeljenost (validity, soundness)",
+   "a": "sklep je veljaven, če iz resničnih premis nujno sledi; utemeljen, če je veljaven in so premise res resnične."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/wason-selection-task",
+   "kind": "term",
+   "q": "Modus tollens (modus tollens)",
+   "a": "če P, potem Q; ne Q; torej ne P. Edino pravilo, ki ga večina spregleda pri Wasonovi nalogi."
+  },
+  {
+   "id": "term#9",
+   "page": "biases/belief-bias",
+   "kind": "term",
+   "q": "Pristranskost prepričanj (belief bias)",
+   "a": "sklep ocenimo po tem, ali verjamemo zaključku, ne po njegovi logični obliki."
+  },
+  {
+   "id": "term#10",
+   "page": "biases/informal-fallacies",
+   "kind": "term",
+   "q": "Neformalne zmote (informal fallacies)",
+   "a": "napake v argumentiranju, ki niso v obliki: napad na osebo, slamnati mož, sklicevanje na avtoriteto, genetična zmota …"
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/family-resemblance",
+   "kind": "term",
+   "q": "Družinska podobnost (family resemblance)",
+   "a": "kategorije brez nujnih in zadostnih pogojev (igra), ki jih drži skupaj prekrivanje lastnosti."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/conditional-probability",
+   "kind": "term",
+   "q": "Pogojna verjetnost (conditional probability)",
+   "a": "P(A | B), verjetnost A, kadar vemo, da velja B; pogosto jo zamenjamo s P(B | A)."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/bayes-rule",
+   "kind": "term",
+   "q": "Bayesovo pravilo (Bayes's rule)",
+   "a": "posteriorna verjetnost = prior × verjetje / dokaz; kako naj dokaz posodobi prepričanje."
+  },
+  {
+   "id": "term#14",
+   "page": "biases/base-rate-neglect",
+   "kind": "term",
+   "q": "Osnovna stopnja (base rate)",
+   "a": "pogostost pojava v populaciji pred katerim koli dokazom; njeno zanemarjanje je najpogostejša bayesovska napaka."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/natural-frequencies",
+   "kind": "term",
+   "q": "Naravne frekvence (natural frequencies)",
+   "a": "»8 od 10 bolnih od 1000« namesto odstotkov; Bayes postane štetje."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/forbidden-base-rates",
+   "kind": "term",
+   "q": "Prepovedane osnovne stopnje (forbidden base rates)",
+   "a": "statistično informativne stopnje, ki jih moralno ali pravno ne smemo uporabiti za posameznika."
+  },
+  {
+   "id": "term#17",
+   "page": "biases/availability-heuristic",
+   "kind": "term",
+   "q": "Hevristika razpoložljivosti (availability heuristic)",
+   "a": "verjetnost ocenimo po tem, kako hitro se spomnimo primerov."
+  },
+  {
+   "id": "term#18",
+   "page": "biases/conjunction-fallacy",
+   "kind": "term",
+   "q": "Zmota konjunkcije (conjunction fallacy)",
+   "a": "»Linda je bančna uslužbenka in feministka« ocenimo kot verjetnejše od »Linda je bančna uslužbenka«."
+  },
+  {
+   "id": "term#19",
+   "page": "biases/gamblers-fallacy",
+   "kind": "term",
+   "q": "Hazarderjeva zmota (gambler's fallacy)",
+   "a": "prepričanje, da neodvisni dogodki »izravnavajo« niz (po petih rdečih mora priti črna)."
+  },
+  {
+   "id": "term#20",
+   "page": "biases/texas-sharpshooter",
+   "kind": "term",
+   "q": "Teksaški ostrostrelec (Texas sharpshooter fallacy)",
+   "a": "tarčo narišemo okoli zadetkov, ko jih že vidimo; vzorec v naključju po dejstvu."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/expected-utility",
+   "kind": "term",
+   "q": "Pričakovana koristnost (expected utility)",
+   "a": "vsota koristnosti izidov, uteženih z verjetnostmi; aksiomi von Neumanna in Morgensterna."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/diminishing-marginal-utility",
+   "kind": "term",
+   "q": "Padajoča mejna koristnost (diminishing marginal utility)",
+   "a": "vsak dodaten evro prinese manj zadovoljstva; razlog za nenaklonjenost tveganju."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/prospect-theory",
+   "kind": "term",
+   "q": "Teorija obetov (prospect theory)",
+   "a": "ljudje vrednotijo spremembe od referenčne točke, izgube bolijo približno dvakrat bolj, majhne verjetnosti precenjujemo."
+  },
+  {
+   "id": "term#24",
+   "page": "biases/framing-effect",
+   "kind": "term",
+   "q": "Učinek uokvirjanja (framing effect)",
+   "a": "ista izbira, opisana kot dobiček ali izguba, vodi v različne odločitve."
+  },
+  {
+   "id": "term#25",
+   "page": "biases/sunk-cost-fallacy",
+   "kind": "term",
+   "q": "Zmota utopljenih stroškov (sunk cost fallacy)",
+   "a": "vztrajanje zaradi že vloženega, ki ga ni mogoče vrniti."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/signal-detection",
+   "kind": "term",
+   "q": "Teorija zaznavanja signala (signal detection theory)",
+   "a": "ločitev občutljivosti (d′) od kriterija (c); kriterij določajo osnovna stopnja in cena napak."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/statistical-significance",
+   "kind": "term",
+   "q": "Statistična značilnost (statistical significance)",
+   "a": "p < 0,05 pomeni, da bi bili podatki redki, *če ni učinka*; ne pomeni 95-odstotne verjetnosti, da učinek obstaja."
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/game-theory",
+   "kind": "term",
+   "q": "Teorija iger (game theory)",
+   "a": "razumna izbira, kadar je izid odvisen od izbir drugih; Nashevo ravnovesje."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/prisoners-dilemma",
+   "kind": "term",
+   "q": "Zapornikova dilema (prisoner's dilemma)",
+   "a": "vsakemu se izplača izdati, skupaj pa sta oba na slabšem; ponavljanje omogoči sodelovanje (milo za drago)."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/chicken-and-coordination",
+   "kind": "term",
+   "q": "Igra strahopetca in koordinacija (chicken, coordination)",
+   "a": "igre, kjer šteje zaveza ali skupno pričakovanje, ne prevlada."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/public-goods",
+   "kind": "term",
+   "q": "Javne dobrine (public goods)",
+   "a": "dobrine, ki jih je mogoče uživati brez prispevka; zapornikova dilema z mnogimi igralci in tragedija skupnega."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/correlation",
+   "kind": "term",
+   "q": "Korelacija (correlation)",
+   "a": "r od −1 do +1, kako tesno točke ležijo ob premici; r² je delež pojasnjene variance."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "term",
+   "q": "Regresija proti povprečju (regression to the mean)",
+   "a": "skrajne vrednosti so pri naslednjem merjenju povprečno bližje povprečju, kadar korelacija ni popolna."
+  },
+  {
+   "id": "term#34",
+   "page": "biases/regression-fallacy",
+   "kind": "term",
+   "q": "Regresijska zmota (regression fallacy)",
+   "a": "naravni povratek proti povprečju pripišemo zdravilu, kazni ali »prekletstvu naslovnice«."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/causation",
+   "kind": "term",
+   "q": "Vzročnost (causation)",
+   "a": "protidejstveni pomen: »če X ne bi bilo, Y ne bi bilo«; vzroki so verjetnostni in pogosto večkratni."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/confounding",
+   "kind": "term",
+   "q": "Motilna spremenljivka (confounder)",
+   "a": "tretji dejavnik, ki vpliva na X in Y in ustvari korelacijo brez vzročnosti."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/experiments",
+   "kind": "term",
+   "q": "Randomiziran poskus (randomised controlled trial)",
+   "a": "naključna razporeditev prekine vse poti od motilcev do zdravljenja."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/motivated-reasoning",
+   "kind": "term",
+   "q": "Motivirano sklepanje (motivated reasoning)",
+   "a": "sklepanje, ki ga vodi želeni zaključek, ne resnica."
+  },
+  {
+   "id": "term#39",
+   "page": "biases/myside-bias",
+   "kind": "term",
+   "q": "Pristranskost v prid svoji strani (myside bias)",
+   "a": "dokaze in argumente ocenjujemo strožje, kadar nasprotujejo stališču naše skupine; ni povezana z inteligenco."
+  },
+  {
+   "id": "term#40",
+   "page": "concepts/reality-and-mythology",
+   "kind": "term",
+   "q": "Miselnost resničnosti in mitologije (reality and mythology mindsets)",
+   "a": "prepričanja o vsakdanjem svetu preverjamo, prepričanja o oddaljenih stvareh (zgodovina, kozmos, politika) pa sprejemamo kot zgodbe, ki izražajo vrednote."
+  },
+  {
+   "id": "term#41",
+   "page": "concepts/conspiracy-thinking",
+   "kind": "term",
+   "q": "Zarotniško mišljenje (conspiracy thinking)",
+   "a": "razlaga dogodkov s skritim delovanjem mogočnih skupin; zaradi zgradbe je odporno na nasprotne dokaze."
+  },
+  {
+   "id": "term#42",
+   "page": "concepts/rationality-commons",
+   "kind": "term",
+   "q": "Tragedija skupnega pri razumnosti (tragedy of the rationality commons)",
+   "a": "vsakemu se izplača sprejeti mnenje svoje skupine, skupaj pa družba izgubi skupna dejstva."
+  },
+  {
+   "id": "term#43",
+   "page": "concepts/rationality-and-progress",
+   "kind": "term",
+   "q": "Sposobnost odločanja (decision-making competence)",
+   "a": "merljiva spretnost izogibanja napakam iz tega vodiča; napoveduje manj slabih življenjskih dogodkov."
+  },
+  {
+   "id": "term#44",
+   "page": "concepts/moral-progress",
+   "kind": "term",
+   "q": "Širjenje kroga (expanding circle)",
+   "a": "zgodovinsko širjenje moralne skrbi na vse več bitij, ki ga pogosto poganja argument nepristranskosti."
   }
  ]
 }
