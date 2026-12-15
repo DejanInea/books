@@ -143,3 +143,6 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 ## [2026-12-14] enrich | Thinking in Systems — 7. poglavje: življenje v svetu sistemov (SL + EN)
 - Nove strani (obe jezikovni različici): `chapters/07-living-in-a-world-of-systems` in 15 modrosti v `wisdoms/` (lažja predloga: smernica, pomen, praksa na štirih področjih, povezave, vprašanje za razmislek).
 - Odprto (⚠️): podoba »plesa« s sistemi in uvodni odlomek o mejah nadzora, Montrealski protokol kot primer povratne politike, primer z zajemom vode (notranja odgovornost), podoba poti pri časovnih obzorjih.
+
+## [2026-12-15] query | Prompt za sistemsko analizo organizacije
+- Shranjena predloga `notes/prompt-sistemska-analiza-organizacije.md`: prompt v 9 korakih (meje, vedenje skozi čas, zaloge in tokovi, zanke, zamiki, prevlada, pasti, točke vzvoda, odprta vprašanja), za uporabo v drugem pogovoru.
