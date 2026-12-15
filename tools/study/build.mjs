@@ -86,6 +86,63 @@ function writeManifest(files) {
   return Object.keys(pages).length;
 }
 
+// 5. Study data for the site, both languages: flashcards, concept graph, items to check against the book.
+//    cards.json  — every folded question callout "> [!question]- Q / > A" (recall + self-check) and every
+//                  glossary entry "- **Term** (*other language*): definition → [[link]]"; cards without a real
+//                  answer (personal reflection, answer in brackets) are skipped.
+//    graph.json  — pages as nodes (type, chapter, titles) and wiki links between them as edges.
+//    checks.json — "⚠️" items: bullets of "[!warning] ⚠️" callouts and inline "(… ⚠️ …)" remarks, per page.
+const relKey = (f) => path.relative(DIR, f).split(path.sep).join("/").replace(/(\.en)?\.md$/, "");
+const plain = (s) => s.replace(/\[\[[^\]|\\]+(?:\\?\|([^\]]+))?\]\]/g, (m, label) => label || m.slice(2, -2).split("/").pop()).trim();
+
+function writeStudyData(files) {
+  const cards = { en: [], sl: [] }, checks = { en: [], sl: [] }, nodes = {}, edges = new Set();
+  for (const f of files) {
+    const key = relKey(f), lang = langOf(f);
+    if (key.startsWith("my-notes/")) continue;
+    const text = fs.readFileSync(f, "utf8").replace(/\r\n/g, "\n");
+    const fm = frontmatter(text);
+    const lines = text.split("\n");
+    let qn = 0, tn = 0;
+    for (let i = 0; i < lines.length; i++) {
+      const q = lines[i].match(/^>\s*\[!question\]-\s*(.+)$/);
+      if (q) {
+        const body = [];
+        while (i + 1 < lines.length && /^>/.test(lines[i + 1])) body.push(lines[++i].replace(/^>\s?/, ""));
+        const a = body.join("\n").trim();
+        qn++; // numbered before filtering, so SL and EN cards of the same question share an id
+        if (a && !/^\(.*\)$/.test(a)) cards[lang].push({ id: key + "#" + qn, page: key, kind: "recall", q: plain(q[1]), a: plain(a) });
+        continue;
+      }
+      const g = fm.type === "glossary" && lines[i].match(/^- \*\*(.+?)\*\*(?: \(\*(.+?)\*\))?: (.+?)(?: →\s*\[\[([^\]|\\]+).*)?$/);
+      if (g) {
+        const target = g[4] ? g[4].replace(`study/${BOOK}/`, "").replace(/\.en$/, "") : key;
+        cards[lang].push({ id: "term#" + ++tn, page: target, kind: "term", q: g[1] + (g[2] ? ` (${g[2]})` : ""), a: plain(g[3]) });
+      }
+      if (/^>\s*\[!warning\].*⚠️/.test(lines[i])) {
+        while (i + 1 < lines.length && /^>/.test(lines[i + 1])) {
+          const item = lines[++i].replace(/^>\s?/, "").replace(/^[-*]\s+/, "").trim();
+          if (item) checks[lang].push({ page: key, chapter: fm.chapter ?? null, text: plain(item) });
+        }
+        continue;
+      }
+      for (const m of lines[i].matchAll(/\(([^()]*⚠️[^()]*)\)/g)) checks[lang].push({ page: key, chapter: fm.chapter ?? null, text: plain(m[1].replace(/^[*\s]+|[*\s]+$/g, "")), inline: true });
+    }
+    if (lang === "sl" || !nodes[key]) nodes[key] = { ...(nodes[key] || {}), type: fm.type || "", chapter: fm.chapter ?? null };
+    (nodes[key].title ||= {})[lang] = fm.title || key;
+    if (lang === "sl") for (const m of text.matchAll(/\[\[study\/[^/]+\/([^\]|\\]+?)(?:\.en)?(?:\\?\|[^\]]*)?\]\]/g)) {
+      const to = m[1].trim();
+      if (to !== key && !to.startsWith("my-notes/")) edges.add([key, to].sort().join("→"));
+    }
+  }
+  const out = (name, data) => fs.writeFileSync(path.join(ROOT, "data", "study", BOOK, name), JSON.stringify(data, null, 1) + "\n", "utf8");
+  const links = [...edges].map((e) => e.split("→")).filter(([a, b]) => nodes[a] && nodes[b]);
+  out("cards.json", cards);
+  out("graph.json", { nodes: Object.entries(nodes).map(([id, n]) => ({ id, ...n })), links });
+  out("checks.json", checks);
+  return { cards: cards.sl.length + "/" + cards.en.length, links: links.length, checks: checks.sl.length + "/" + checks.en.length };
+}
+
 // 4. Lint: broken links, links to pages that are not even planned, missing confidence / frontmatter.
 function lint(files) {
   const book = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "study", BOOK, "book.json"), "utf8"));
@@ -127,6 +184,8 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     .map((e) => ({ id: e.name, title: JSON.parse(fs.readFileSync(path.join(ROOT, "data", "study", e.name, "book.json"), "utf8")).title }));
   fs.writeFileSync(path.join(ROOT, "data", "study", "index.json"), JSON.stringify(idx, null, 1) + "\n", "utf8");
   console.log(`${BOOK}: ${files.length} files, ${n} pages in manifest, ${charts} behavior-over-time charts generated.`);
+  const sd = writeStudyData(files);
+  console.log(`study data: ${sd.cards} flashcards (sl/en), ${sd.links} concept-map links, ${sd.checks} items to check (sl/en).`);
   const { problems, pending } = lint(files);
   console.log(`lint: ${problems.length} problem(s); ${pending.length} linked page(s) planned but not written yet.`);
   problems.forEach((x) => console.log("  ✗ " + x));

@@ -146,3 +146,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 
 ## [2026-12-15] query | Prompt za sistemsko analizo organizacije
 - Shranjena predloga `notes/prompt-sistemska-analiza-organizacije.md`: prompt v 9 korakih (meje, vedenje skozi čas, zaloge in tokovi, zanke, zamiki, prevlada, pasti, točke vzvoda, odprta vprašanja), za uporabo v drugem pogovoru.
+
+## [2026-12-15] enrich | Thinking in Systems: dodatek, slovarček, plonk listek, kartice, kviz, pojmovni zemljevid
+- Nove strani (obe jezikovni različici): `chapters/08-appendix` (zgradba dodatka, povzetek sistemskih načel po poglavjih, enačbe modelov te strani), `glossary` (55 izrazov po temah + tabela prevodnih odločitev EN↔SL), `cheat-sheet` (knjiga na eni strani: besednjak, od vedenja k strukturi, 8 pasti z izhodi, 12 točk vzvoda, 15 modrosti, 10 vprašanj za vsak sistem).
+- Spletna stran: kartice z Leitnerjevim ponavljanjem (242 kartic: vprašanja za priklic + izrazi iz slovarčka), kviz (34 izbirnih vprašanj po poglavjih, `data/study/…/quiz.json`), pojmovni zemljevid (74 strani, 431 povezav), seznam za preverjanje ⚠️ (158 postavk po poglavjih, s kljukicami).
+- `build.mjs` zdaj ustvari še `cards.json`, `graph.json`, `checks.json`; CLAUDE.md dobil razdelek »Postopek za novo knjigo«.
+- Študijski vodič za *Thinking in Systems* je s tem dokončan; naslednja knjiga: *Več razumnosti* (Pinker).

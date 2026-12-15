@@ -6,7 +6,7 @@ chapter: null
 lang: "en"
 confidence: "high"
 tags: ["overview"]
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 # Thinking in Systems: A Primer, overview
 
@@ -52,7 +52,9 @@ The arc moves from **seeing** (Part One), to **understanding why** (Part Two), t
 - **Fast refresher:** the [[study/thinking-in-systems-a-primer/cheat-sheet.en|cheat sheet]], then the chapter pages.
 - **Deep dive:** each concept page has *Going deeper*: the mathematics behind the picture, debates, and links to other books in this library.
 - **Play:** every dynamic idea has a simulation. Change one slider at a time and predict the result before you press play.
-- **Test yourself:** the recall questions on every page fold open only when you click them.
+- **Test yourself:** the recall questions on every page fold open only when you click them. On the site, all of them (plus the [[study/thinking-in-systems-a-primer/glossary.en|glossary]] terms) are also **flashcards** with Leitner-box review, and there is a **quiz** per chapter.
+- **See the whole:** the **concept map** on the site draws every page and the links between them.
+- **Check against your copy:** the site lists every ⚠️ item by chapter under **To check against the book**, with a tick box for each.
 - **Write back:** the *My notes* box on each page is yours. Export it and it becomes part of the wiki.
 
 ## In this library

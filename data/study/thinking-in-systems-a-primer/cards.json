@@ -1,0 +1,3394 @@
+{
+ "en": [
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What does the Slinky demonstration show, in one sentence?",
+   "a": "The same outside action (letting go) produces a bounce only because of the Slinky's own structure. Behavior is latent in structure, and events release it."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Why is \"a problem that persists despite many solutions\" evidence of a system problem?",
+   "a": "If many capable people and policies fail, the cause is unlikely to be any one of them. A structure is probably regenerating the behavior."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What is the difference between a trigger and a cause, in systems terms?",
+   "a": "A trigger is the outside event that releases a behavior. The cause is the structure (stocks and feedback) that determines what the behavior is."
+  },
+  {
+   "id": "chapters/00-introduction#4",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Name one limit of systems thinking that Meadows acknowledges.",
+   "a": "It doesn't give certainty or prediction of specific events. It improves understanding of behavior patterns, and it complements reductionist analysis rather than replacing it."
+  },
+  {
+   "id": "chapters/00-introduction#5",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Give one everyday problem in your life that keeps recurring despite repeated \"fixes\". What might the structure be?",
+   "a": "Your own answer. A good candidate has a stock (clutter, backlog, weight, debt) and a fix that addresses the event rather than the flows."
+  },
+  {
+   "id": "chapters/01-the-basics#1",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "Why do elements matter least for a system's behavior?",
+   "a": "You can replace all the elements (players, employees, cells) and the system often behaves the same, because behavior comes from the interconnections and purpose. Change the rules or the goal, and the behavior changes even with the same elements."
+  },
+  {
+   "id": "chapters/01-the-basics#2",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "A company says its purpose is customer satisfaction, but it rewards only quarterly sales. What is its purpose, systemically?",
+   "a": "Quarterly sales. Purpose is read from behavior, and behavior follows incentives and feedback, not mission statements."
+  },
+  {
+   "id": "chapters/01-the-basics#3",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "You want more water in the tub. Name both ways, and say which one people usually forget.",
+   "a": "Increase the inflow or decrease the outflow. The outflow is usually forgotten."
+  },
+  {
+   "id": "chapters/01-the-basics#4",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "A coffee cup cools, and an iced coffee warms. Which loop type is that, and what is its goal?",
+   "a": "A balancing loop whose goal is room temperature. The larger the gap, the faster the flow that closes it, so the approach slows as it nears the goal."
+  },
+  {
+   "id": "chapters/01-the-basics#5",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "Something grows 7 % a year. Roughly how long does it take to double, and why does that matter?",
+   "a": "About 10 years (70 ÷ 7). Exponential growth looks slow early and then explodes. Each doubling adds as much as all the previous growth combined."
+  },
+  {
+   "id": "chapters/02-systems-zoo#1",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "Why does a thermostat-heated room settle below the setting, and how can you fix it?",
+   "a": "Heat keeps leaking out while the furnace works. The room settles where furnace heat equals the leak, which is below the setting. Set the thermostat higher, insulate, or use a controller that keeps adding heat as long as any gap remains."
+  },
+  {
+   "id": "chapters/02-systems-zoo#2",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "A car dealer reacts faster to an inventory shortfall. What happens to the oscillation?",
+   "a": "It gets worse. Faster reaction means ordering harder while earlier orders are still in the pipeline, so the overshoot grows. Slowing the reaction damps the swings."
+  },
+  {
+   "id": "chapters/02-systems-zoo#3",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "What is the difference between a stock-limited and a flow-limited resource?",
+   "a": "A non-renewable resource is limited by its stock: it can be extracted at any rate until it runs out. A renewable resource is limited by its regeneration flow: harvesting above that rate depletes the stock."
+  },
+  {
+   "id": "chapters/02-systems-zoo#4",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "If oil reserves double, how much later does extraction peak, roughly?",
+   "a": "Only by about one doubling time of the extraction capital (a few years to a decade), because exponential growth uses up a doubled stock in one more doubling period."
+  },
+  {
+   "id": "chapters/02-systems-zoo#5",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "Name the three possible outcomes of the fishery model and the factor that decides between them.",
+   "a": "Equilibrium, oscillation, or overshoot and collapse. The decisive factor is how strongly the fleet's catch (and so its profit) falls as fish become scarce: the more efficient the fleet is at low densities, the weaker the balancing signal."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#1",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "How can a system be stable but not resilient?",
+   "a": "It can hold steady because conditions happen to be calm, or because all its buffers are being used to hold the line. When a disturbance exceeds what its few restoring loops can handle, it fails abruptly."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#2",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "What is meta-resilience?",
+   "a": "Feedback loops that restore or rebuild the restoring loops themselves, and at the highest level, the capacity to learn, create and evolve new structure."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#3",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "Why do organisations often suppress self-organization?",
+   "a": "Self-organization produces variety, experiments and unpredictable outcomes. Managers and bureaucracies value control and predictability, so they standardise and constrain."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#4",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "What is the original purpose of a hierarchy, in Meadows' view?",
+   "a": "To help the subsystems do their jobs better: to coordinate them and serve them, not the other way round."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#5",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "Name the two ways a hierarchy can malfunction.",
+   "a": "Suboptimization (a subsystem pursues its own goals at the whole's expense) and too much central control (the top overrides the parts' ability to regulate themselves)."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#1",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "What are the three levels at which we can explain what a system does?",
+   "a": "Events (what happened), behavior (patterns over time), and structure (stocks, flows, feedback loops, information, goals). Only structure explains why the behavior happens."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#2",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "Why do nonlinearities cause surprise?",
+   "a": "Because they change the relative strength of loops as the system moves. A loop that dominated can be overtaken, so the system's behavior switches without any new outside cause."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#3",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "What is Liebig's law of the minimum?",
+   "a": "Growth is limited by the scarcest essential input, not by the total amount of inputs. Adding more of an abundant input does nothing."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#4",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "Why does Meadows say the right system boundary depends on the question?",
+   "a": "Every system is connected to others. To answer a question you must include the parts that matter for it, which may cross disciplinary or political borders, and leave out what doesn't."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#5",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "How does bounded rationality explain the tragedy of the commons?",
+   "a": "Each herder decides rationally with the information and incentives they have: the gain is theirs, the damage shared. Their decisions add up to overgrazing, which none of them wants."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#1",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "Why are these structures called \"traps\"?",
+   "a": "Because the problem behavior persists whoever the actors are, until the structure changes; effort within the structure often makes it worse."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#2",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "Which traps hide a reinforcing loop?",
+   "a": "Escalation, success to the successful, drift to low performance and shifting the burden (and the rule spiral in rule beating)."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#3",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "What do most of the ways out have in common?",
+   "a": "They change goals, information flows or rules, rather than pushing harder on parameters."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#4",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "How does drift to low performance become an opportunity?",
+   "a": "If standards follow the best performance instead of the worst, the same reinforcing loop drives performance upward."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#5",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "You see a team that depends on one person who \"fixes everything\". Which trap, and what's the way out?",
+   "a": "Shifting the burden. Use that person to build the team's own capability (teaching, pairing), then gradually withdraw them."
+  },
+  {
+   "id": "chapters/06-leverage-points#1",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Why are parameters at the bottom of the list, even though they get most attention?",
+   "a": "They rarely change the system's behavior pattern, only its size or timing; the structure stays the same."
+  },
+  {
+   "id": "chapters/06-leverage-points#2",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Why does adding an information flow rank above strengthening a loop?",
+   "a": "It creates a new feedback loop where none existed, often cheaply."
+  },
+  {
+   "id": "chapters/06-leverage-points#3",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "What does Forrester's observation about leverage points say?",
+   "a": "People often know intuitively where the leverage points are, but push them in the wrong direction."
+  },
+  {
+   "id": "chapters/06-leverage-points#4",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Why are goals above self-organization and rules?",
+   "a": "The goal is what all the lower points serve; change it and they realign."
+  },
+  {
+   "id": "chapters/06-leverage-points#5",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "What is the difference between #2 and #1?",
+   "a": "#2 changes one paradigm for another; #1 holds every paradigm lightly, knowing none is the whole truth."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#1",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "What does Meadows say systems thinking can't do, and what can it do instead?",
+   "a": "It can't give us prediction and control of complex systems; it can help us design, redesign, learn and \"dance\" with them."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#2",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "Which wisdom applies the trap \"drift to low performance\" to ethics?",
+   "a": "Don't erode the goal of goodness."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#3",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "Which wisdom corresponds to designing information flows so decision-makers feel the consequences?",
+   "a": "Locate responsibility in the system (intrinsic responsibility)."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#4",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "Why does \"get the beat of the system\" come first?",
+   "a": "Because acting on behavior you haven't observed, or on a problem defined by its solution, leads to the classic mistakes; observation comes before intervention."
+  },
+  {
+   "id": "chapters/08-appendix#1",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "What single equation sits under every model in the book?",
+   "a": "Stock at the next moment = stock now + (inflows − outflows) × time step. Everything else is a rule for how flows depend on stocks."
+  },
+  {
+   "id": "chapters/08-appendix#2",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "Without looking, list the eight traps and one way out for each.",
+   "a": "Policy resistance (let go, find goals that align); tragedy of the commons (educate, privatise or regulate access); drift to low performance (keep standards absolute, let the best result raise them); escalation (unilateral disarmament or negotiation); success to the successful (diversify, level the playing field); shifting the burden (help build the system's own capacity, then withdraw); rule beating (redesign rules to serve the purpose); seeking the wrong goal (indicators that reflect real welfare)."
+  },
+  {
+   "id": "chapters/08-appendix#3",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "Name the four groups of leverage points from weakest to strongest.",
+   "a": "Parameters (12–10), feedbacks (9–7), design (6–4), intent (3–1), in the grouping used by Abson et al. (2017), not Meadows herself."
+  },
+  {
+   "id": "chapters/08-appendix#4",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "Why are the simulations here not the same as the book's equations?",
+   "a": "They are our own versions, built to reproduce the same behaviors (oscillation, overshoot, collapse) with parameters you can change; the book's equations were written for desktop simulation software."
+  },
+  {
+   "id": "concepts/balancing-loop#1",
+   "page": "concepts/balancing-loop",
+   "kind": "recall",
+   "q": "Name the four parts of any balancing loop.",
+   "a": "A stock, a goal, a perception of the gap between them, and a response that changes a flow to close the gap."
+  },
+  {
+   "id": "concepts/balancing-loop#2",
+   "page": "concepts/balancing-loop",
+   "kind": "recall",
+   "q": "Why does a room heated by a thermostat settle slightly below the setting?",
+   "a": "A second balancing loop, heat loss to the outside, pulls toward the outside temperature. The room settles where furnace heat equals heat loss, which is below the setting."
+  },
+  {
+   "id": "concepts/balancing-loop#3",
+   "page": "concepts/balancing-loop",
+   "kind": "recall",
+   "q": "Why does a coffee cup cool fast at first and slowly later?",
+   "a": "The cooling rate is proportional to the gap with room temperature. As the gap shrinks, so does the flow."
+  },
+  {
+   "id": "concepts/behavior-over-time-graph#1",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "recall",
+   "q": "What structure typically produces oscillation?",
+   "a": "A balancing loop with a significant delay between the stock and the corrective response."
+  },
+  {
+   "id": "concepts/behavior-over-time-graph#2",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "recall",
+   "q": "What does an S-curve tell you about loop dominance?",
+   "a": "A reinforcing loop dominates early (accelerating growth), then a balancing loop strengthens as a limit nears and takes over (growth slows and levels off)."
+  },
+  {
+   "id": "concepts/behavior-over-time-graph#3",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "recall",
+   "q": "Why must the time window be long enough?",
+   "a": "Short windows can hide the shape. Early exponential growth looks linear, and a peak before a collapse looks like healthy growth."
+  },
+  {
+   "id": "concepts/boundaries#1",
+   "page": "concepts/boundaries",
+   "kind": "recall",
+   "q": "What do the clouds in a stock-and-flow diagram represent?",
+   "a": "The boundary of the model: sources and sinks we chose not to examine. They aren't the edge of the real system."
+  },
+  {
+   "id": "concepts/boundaries#2",
+   "page": "concepts/boundaries",
+   "kind": "recall",
+   "q": "How should you choose a system boundary?",
+   "a": "By the question: include the parts whose feedback matters for it, regardless of disciplinary or political lines, and leave out the rest on purpose."
+  },
+  {
+   "id": "concepts/boundaries#3",
+   "page": "concepts/boundaries",
+   "kind": "recall",
+   "q": "Why does building more roads often fail to cure congestion?",
+   "a": "The boundary was drawn around current traffic. Shorter travel times attract more trips, which fill the new capacity: a feedback outside the original boundary."
+  },
+  {
+   "id": "concepts/bounded-rationality#1",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "What does \"satisficing\" mean?",
+   "a": "Choosing the first option that's good enough among the ones you notice, instead of searching for the optimum."
+  },
+  {
+   "id": "concepts/bounded-rationality#2",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "Why does replacing a person rarely change the behavior of the system?",
+   "a": "The successor gets the same information and incentives from the same position and makes similar decisions."
+  },
+  {
+   "id": "concepts/bounded-rationality#3",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "In the commons model, what changes between the \"10 herders\" and \"1 owner\" scenarios?",
+   "a": "Only how strongly the decision-maker feels the shared loss (the information flow), and that alone turns collapse into a stable herd."
+  },
+  {
+   "id": "concepts/bounded-rationality#4",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "What two leverage points does bounded rationality point to?",
+   "a": "Information flows (#6) and rules or incentives (#5)."
+  },
+  {
+   "id": "concepts/delays#1",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "What is the typical behavior of a balancing loop with a significant delay?",
+   "a": "Oscillation: overshoot and undershoot around the goal."
+  },
+  {
+   "id": "concepts/delays#2",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "In the car dealership model, what happens when the dealer reacts faster?",
+   "a": "The oscillation gets bigger. Slower reaction damps it."
+  },
+  {
+   "id": "concepts/delays#3",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "Name three kinds of delay in a typical feedback loop.",
+   "a": "Perception (information about the stock), response (decision → action), delivery (action → effect on the stock)."
+  },
+  {
+   "id": "concepts/delays#4",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "Why is delay length a weak leverage point in practice?",
+   "a": "It's often physical and can't be changed, even though changing it would have a large effect."
+  },
+  {
+   "id": "concepts/dynamic-equilibrium#1",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "recall",
+   "q": "Is a stock in dynamic equilibrium unchanging inside?",
+   "a": "No. Its contents are continuously replaced. Only the level is constant, because inflow = outflow."
+  },
+  {
+   "id": "concepts/dynamic-equilibrium#2",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "recall",
+   "q": "A lake holds 1,000 million m³ and 10 million m³ flow through per year. How long does water stay, on average?",
+   "a": "About 100 years (1,000 ÷ 10), so pollution entering it will also linger a long time."
+  },
+  {
+   "id": "concepts/dynamic-equilibrium#3",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "recall",
+   "q": "What is the difference between a coincidental and a maintained equilibrium?",
+   "a": "A coincidental one exists only because the flows happen to match. A maintained one has a balancing loop that adjusts a flow whenever the stock drifts."
+  },
+  {
+   "id": "concepts/elements#1",
+   "page": "concepts/elements",
+   "kind": "recall",
+   "q": "Why is replacing elements usually the weakest way to change a system?",
+   "a": "Behavior is produced mainly by interconnections and purpose. New elements in the old structure are pressed into the old behavior."
+  },
+  {
+   "id": "concepts/elements#2",
+   "page": "concepts/elements",
+   "kind": "recall",
+   "q": "When can changing an element change the whole system?",
+   "a": "When the element also changes interconnections or goals, for example a leader who rewrites incentives, or a keystone species."
+  },
+  {
+   "id": "concepts/elements#3",
+   "page": "concepts/elements",
+   "kind": "recall",
+   "q": "Give an intangible element of a university.",
+   "a": "Its reputation, school spirit, or academic standards."
+  },
+  {
+   "id": "concepts/events-behavior-structure#1",
+   "page": "concepts/events-behavior-structure",
+   "kind": "recall",
+   "q": "Why does Meadows call events \"beguiling\"?",
+   "a": "They are vivid and feel like explanations, but explaining events with other events doesn't predict the future or reveal how to change it."
+  },
+  {
+   "id": "concepts/events-behavior-structure#2",
+   "page": "concepts/events-behavior-structure",
+   "kind": "recall",
+   "q": "What can behavior-level analysis do that event-level can't, and where does it fail?",
+   "a": "It reveals patterns and can extrapolate trends. It fails when the underlying structure changes, because it doesn't know why the pattern exists."
+  },
+  {
+   "id": "concepts/events-behavior-structure#3",
+   "page": "concepts/events-behavior-structure",
+   "kind": "recall",
+   "q": "Give the event, behavior and structure of a problem in your own life.",
+   "a": "Your own answer. Check that the structure level names a stock, a feedback loop or a delay, not just another event."
+  },
+  {
+   "id": "concepts/feedback-loop#1",
+   "page": "concepts/feedback-loop",
+   "kind": "recall",
+   "q": "Define a feedback loop in terms of stocks and flows.",
+   "a": "A chain from a stock, through something that depends on its level (a decision, rule or physical law), back to a flow of that same stock."
+  },
+  {
+   "id": "concepts/feedback-loop#2",
+   "page": "concepts/feedback-loop",
+   "kind": "recall",
+   "q": "A loop has three links: +, −, −. Reinforcing or balancing?",
+   "a": "Reinforcing: two negatives make an even count."
+  },
+  {
+   "id": "concepts/feedback-loop#3",
+   "page": "concepts/feedback-loop",
+   "kind": "recall",
+   "q": "Why can't a feedback loop correct the present moment?",
+   "a": "Its information is about the stock as it already is, so the corrective flow can only change the stock from now on. There is always a delay, however small."
+  },
+  {
+   "id": "concepts/flow#1",
+   "page": "concepts/flow",
+   "kind": "recall",
+   "q": "How can you tell whether something is a stock or a flow?",
+   "a": "By its units. A stock is a quantity at an instant (litres, people). A flow is a quantity per unit of time (L/min, people/year)."
+  },
+  {
+   "id": "concepts/flow#2",
+   "page": "concepts/flow",
+   "kind": "recall",
+   "q": "Where do decisions act in a system: on stocks or on flows?",
+   "a": "On flows. Stocks change only as a result of flows."
+  },
+  {
+   "id": "concepts/flow#3",
+   "page": "concepts/flow",
+   "kind": "recall",
+   "q": "A company spends heavily on new customers while 30 % leave every year. What is the overlooked lever?",
+   "a": "The outflow, churn. Reducing it raises the stock of customers as effectively as more acquisition, often more cheaply."
+  },
+  {
+   "id": "concepts/hierarchy#1",
+   "page": "concepts/hierarchy",
+   "kind": "recall",
+   "q": "Why do complex systems tend to be hierarchical?",
+   "a": "They evolve much faster when built from stable subassemblies, and hierarchy reduces the amount of information each part and the whole must handle."
+  },
+  {
+   "id": "concepts/hierarchy#2",
+   "page": "concepts/hierarchy",
+   "kind": "recall",
+   "q": "What is suboptimization?",
+   "a": "When a subsystem's goals dominate at the expense of the whole system's goals."
+  },
+  {
+   "id": "concepts/hierarchy#3",
+   "page": "concepts/hierarchy",
+   "kind": "recall",
+   "q": "What does \"hierarchies evolve from the bottom up\" imply for leaders?",
+   "a": "The upper levels exist to help the lower ones function. Leadership that forgets this and serves itself, or controls too much, breaks the hierarchy's purpose."
+  },
+  {
+   "id": "concepts/interconnections#1",
+   "page": "concepts/interconnections",
+   "kind": "recall",
+   "q": "Name the two broad kinds of interconnections.",
+   "a": "Physical flows (matter, energy, money) and information flows (signals that feed decisions)."
+  },
+  {
+   "id": "concepts/interconnections#2",
+   "page": "concepts/interconnections",
+   "kind": "recall",
+   "q": "Why does changing the rules of a game change it more than changing its players?",
+   "a": "The rules are interconnections. They determine how the elements interact and what they aim at, so they generate the behavior."
+  },
+  {
+   "id": "concepts/interconnections#3",
+   "page": "concepts/interconnections",
+   "kind": "recall",
+   "q": "A city installs public displays showing current air pollution. Which system part changed, and what might happen?",
+   "a": "An information interconnection was added. It can close a feedback loop: people and politicians react to a visible signal, and behavior may shift."
+  },
+  {
+   "id": "concepts/layers-of-limits#1",
+   "page": "concepts/layers-of-limits",
+   "kind": "recall",
+   "q": "What does Liebig's law of the minimum say?",
+   "a": "Growth is limited by the scarcest essential input; adding more of an abundant one has no effect."
+  },
+  {
+   "id": "concepts/layers-of-limits#2",
+   "page": "concepts/layers-of-limits",
+   "kind": "recall",
+   "q": "Why does fixing a bottleneck often disappoint?",
+   "a": "Growth then hits the next limit, often sooner than expected, especially under exponential growth."
+  },
+  {
+   "id": "concepts/layers-of-limits#3",
+   "page": "concepts/layers-of-limits",
+   "kind": "recall",
+   "q": "What is the alternative to having limits imposed by the system?",
+   "a": "Choosing limits deliberately, with a margin, before the system imposes them through overshoot."
+  },
+  {
+   "id": "concepts/nonlinearity#1",
+   "page": "concepts/nonlinearity",
+   "kind": "recall",
+   "q": "Why do nonlinearities make systems surprising?",
+   "a": "They change the relative strengths of feedback loops as the system moves, so behavior can switch modes without any new external cause."
+  },
+  {
+   "id": "concepts/nonlinearity#2",
+   "page": "concepts/nonlinearity",
+   "kind": "recall",
+   "q": "What is hysteresis?",
+   "a": "When a system that crossed a threshold doesn't return to its old state simply by reversing the cause; it needs a much larger push back."
+  },
+  {
+   "id": "concepts/nonlinearity#3",
+   "page": "concepts/nonlinearity",
+   "kind": "recall",
+   "q": "Give an example where more of something produces less of the desired result.",
+   "a": "More cars on a congested road reduce throughput; more people on a late project slow it further; higher doses of a drug cause harm."
+  },
+  {
+   "id": "concepts/purpose#1",
+   "page": "concepts/purpose",
+   "kind": "recall",
+   "q": "How do you find out a system's purpose?",
+   "a": "Watch its behavior over time. The purpose is what it reliably produces, not what it claims."
+  },
+  {
+   "id": "concepts/purpose#2",
+   "page": "concepts/purpose",
+   "kind": "recall",
+   "q": "Why is purpose the most powerful of the three parts?",
+   "a": "It organises everything else. Change the goal and the same elements and links get rewired to pursue it."
+  },
+  {
+   "id": "concepts/purpose#3",
+   "page": "concepts/purpose",
+   "kind": "recall",
+   "q": "What is suboptimisation?",
+   "a": "When a sub-system's purpose (a department's target, a player's personal stats) dominates at the expense of the whole system's purpose."
+  },
+  {
+   "id": "concepts/reinforcing-loop#1",
+   "page": "concepts/reinforcing-loop",
+   "kind": "recall",
+   "q": "What does the rule of 70 say?",
+   "a": "Doubling time ≈ 70 ÷ growth rate in percent. At 5 % a year, about 14 years."
+  },
+  {
+   "id": "concepts/reinforcing-loop#2",
+   "page": "concepts/reinforcing-loop",
+   "kind": "recall",
+   "q": "Why is \"positive feedback\" a misleading name?",
+   "a": "It suggests \"good\", but reinforcing loops amplify in either direction, so they can drive collapse just as easily as growth."
+  },
+  {
+   "id": "concepts/reinforcing-loop#3",
+   "page": "concepts/reinforcing-loop",
+   "kind": "recall",
+   "q": "Why can no reinforcing loop dominate forever?",
+   "a": "Growth eventually meets a limit (resources, space, demand) where a balancing loop strengthens and takes over."
+  },
+  {
+   "id": "concepts/resilience#1",
+   "page": "concepts/resilience",
+   "kind": "recall",
+   "q": "What makes a system resilient, structurally?",
+   "a": "Many feedback loops that can restore it in different ways and on different time scales, with redundancy, plus higher-level loops that rebuild those loops and let the system learn."
+  },
+  {
+   "id": "concepts/resilience#2",
+   "page": "concepts/resilience",
+   "kind": "recall",
+   "q": "Why is resilience so often sacrificed?",
+   "a": "Its benefits are invisible in normal times, while the efficiency gained by removing it shows up immediately in output and costs."
+  },
+  {
+   "id": "concepts/resilience#3",
+   "page": "concepts/resilience",
+   "kind": "recall",
+   "q": "Give an example of a system that fluctuates a lot but is very resilient.",
+   "a": "A natural ecosystem with seasonal population swings, or a human body whose heart rate and temperature vary all the time but always return to their normal range."
+  },
+  {
+   "id": "concepts/self-organization#1",
+   "page": "concepts/self-organization",
+   "kind": "recall",
+   "q": "What does self-organization need in order to flourish?",
+   "a": "Freedom to vary and experiment, some tolerance for disorder, and a way for what works to persist (selection)."
+  },
+  {
+   "id": "concepts/self-organization#2",
+   "page": "concepts/self-organization",
+   "kind": "recall",
+   "q": "Why is self-organization often suppressed?",
+   "a": "It produces unpredictable, heterogeneous outcomes, which conflict with control, standardisation and short-term productivity."
+  },
+  {
+   "id": "concepts/self-organization#3",
+   "page": "concepts/self-organization",
+   "kind": "recall",
+   "q": "Give an example of simple rules generating complex structure.",
+   "a": "A snowflake (physics of freezing water), an organism (a genome), a city (property and trade rules), the web (open protocols)."
+  },
+  {
+   "id": "concepts/stock#1",
+   "page": "concepts/stock",
+   "kind": "recall",
+   "q": "What are the only two ways to raise a stock?",
+   "a": "Increase the inflow, or decrease the outflow. Both work the same way on the level. The outflow is often the cheaper lever."
+  },
+  {
+   "id": "concepts/stock#2",
+   "page": "concepts/stock",
+   "kind": "recall",
+   "q": "Annual emissions have been flat for five years. Is atmospheric CO₂ stable?",
+   "a": "No. As long as emissions (inflow) are greater than natural uptake (outflow), the stock keeps rising, even with a flat inflow."
+  },
+  {
+   "id": "concepts/stock#3",
+   "page": "concepts/stock",
+   "kind": "recall",
+   "q": "Why do stocks give a system momentum?",
+   "a": "A stock can only change as fast as the gap between its flows allows, so it can't jump. Whatever level it has reached carries forward and takes time to change."
+  },
+  {
+   "id": "concepts/stocks-as-buffers#1",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "recall",
+   "q": "What does it mean that a stock \"decouples\" its inflow and outflow?",
+   "a": "The two flows don't have to be equal at every moment. The stock absorbs the difference, so each can run at its own pace for a while."
+  },
+  {
+   "id": "concepts/stocks-as-buffers#2",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "recall",
+   "q": "Why can a very efficient system be fragile?",
+   "a": "Efficiency often means removing buffers. Without them, any disruption in one flow passes straight through to the other."
+  },
+  {
+   "id": "concepts/stocks-as-buffers#3",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "recall",
+   "q": "Is the inertia of a big stock good or bad?",
+   "a": "Both. It protects against noise and shocks, but slows deliberate change. Judge it by whether the system's response speed fits its environment."
+  },
+  {
+   "id": "concepts/system#1",
+   "page": "concepts/system",
+   "kind": "recall",
+   "q": "What three kinds of parts does every system have?",
+   "a": "Elements, interconnections, and a purpose (for human systems) or function (for non-human ones)."
+  },
+  {
+   "id": "concepts/system#2",
+   "page": "concepts/system",
+   "kind": "recall",
+   "q": "What distinguishes a system from a mere collection?",
+   "a": "Its parts are interconnected so that the whole produces a characteristic behavior that persists and that none of the parts produces alone."
+  },
+  {
+   "id": "concepts/system#3",
+   "page": "concepts/system",
+   "kind": "recall",
+   "q": "Why are systems often hard to change, even when everyone inside wants change?",
+   "a": "They are self-maintaining. Feedback loops restore their behavior, and the structure keeps producing the same outcomes whoever fills the roles."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/system",
+   "kind": "term",
+   "q": "System (sistem)",
+   "a": "a set of elements interconnected so that together they produce their own pattern of behavior over time, and serve some purpose."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/elements",
+   "kind": "term",
+   "q": "Element (element)",
+   "a": "a part of a system, often the most visible one and usually the least important for its behavior."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/interconnections",
+   "kind": "term",
+   "q": "Interconnection (povezava)",
+   "a": "a relationship that holds the elements together, often a flow of information or material."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/purpose",
+   "kind": "term",
+   "q": "Purpose or function (namen, funkcija)",
+   "a": "what a system actually does, deduced from its behavior rather than from what anyone says. \"Function\" is used for non-human systems."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/stock",
+   "kind": "term",
+   "q": "Stock (zaloga)",
+   "a": "an accumulation that can be seen, counted or measured at a moment in time: water in a tub, money in an account, trust in a team."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/flow",
+   "kind": "term",
+   "q": "Flow (tok)",
+   "a": "a rate of change of a stock over time; inflows add to it, outflows drain it."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "term",
+   "q": "Dynamic equilibrium (dinamično ravnovesje)",
+   "a": "the state where inflows equal outflows, so the stock holds steady even though material keeps moving through it."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "term",
+   "q": "Buffer (blažilnik)",
+   "a": "a stock large relative to its flows, which stabilises the system and lets inflow and outflow differ for a while."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/boundaries",
+   "kind": "term",
+   "q": "Source and sink (vir in ponor)",
+   "a": "where a flow comes from and goes to when they lie outside the system's boundary; drawn as clouds in stock-and-flow diagrams."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/feedback-loop",
+   "kind": "term",
+   "q": "Feedback loop (povratna zanka)",
+   "a": "a closed chain of causes in which a change in a stock affects the flows into or out of that same stock."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/balancing-loop",
+   "kind": "term",
+   "q": "Balancing loop (B) (uravnoteževalna zanka)",
+   "a": "a goal-seeking loop that opposes change and pulls a stock toward a target."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/reinforcing-loop",
+   "kind": "term",
+   "q": "Reinforcing loop (R) (krepilna zanka)",
+   "a": "a loop that amplifies change in the same direction, producing exponential growth or runaway decline."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/feedback-loop",
+   "kind": "term",
+   "q": "Polarity (predznak, polarnost)",
+   "a": "whether a link moves its target in the same (+) or opposite (−) direction; a loop with an even number of \"−\" links is reinforcing, odd is balancing."
+  },
+  {
+   "id": "term#14",
+   "page": "zoo/thermostat",
+   "kind": "term",
+   "q": "Goal or setpoint (cilj, nastavitev)",
+   "a": "the target level a balancing loop compares the stock against."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/balancing-loop",
+   "kind": "term",
+   "q": "Discrepancy (razkorak)",
+   "a": "the gap between the goal and the actual level; it drives the corrective flow of a balancing loop."
+  },
+  {
+   "id": "term#16",
+   "page": "zoo/shifting-dominance",
+   "kind": "term",
+   "q": "Loop dominance (prevlada zanke)",
+   "a": "which loop most determines behavior at a given time; when it changes, the behavior changes."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/reinforcing-loop",
+   "kind": "term",
+   "q": "Exponential growth (eksponentna rast)",
+   "a": "growth by a constant percentage per period, the signature of a dominant reinforcing loop."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/reinforcing-loop",
+   "kind": "term",
+   "q": "Doubling time (čas podvojitve)",
+   "a": "the time a stock growing exponentially needs to double; roughly 70 divided by the growth rate in percent."
+  },
+  {
+   "id": "term#19",
+   "page": "zoo/inventory-with-delays",
+   "kind": "term",
+   "q": "Oscillation (nihanje)",
+   "a": "repeated overshooting and undershooting of a goal, usually caused by delays in a balancing loop."
+  },
+  {
+   "id": "term#20",
+   "page": "zoo/renewable-resource",
+   "kind": "term",
+   "q": "Overshoot and collapse (preseganje in zlom)",
+   "a": "growth beyond what a resource can sustain, followed by decline that may damage the resource itself."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "term",
+   "q": "Behavior-over-time graph (graf vedenja skozi čas)",
+   "a": "a sketch of how a stock or flow changes over time; the first tool for seeing a system's pattern."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/delays",
+   "kind": "term",
+   "q": "Delay (zamik)",
+   "a": "time between a change and the response to it, in perception, decision or physical flow."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/stock",
+   "kind": "term",
+   "q": "Stock-and-flow diagram (diagram zalog in tokov)",
+   "a": "boxes for stocks, pipes with valves for flows, clouds for sources and sinks; shows what accumulates."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/feedback-loop",
+   "kind": "term",
+   "q": "Causal loop diagram (diagram vzročnih zank)",
+   "a": "variables joined by signed arrows, with loops labelled R or B; shows feedback but hides accumulation. *(background)*"
+  },
+  {
+   "id": "term#25",
+   "page": "chapters/02-systems-zoo",
+   "kind": "term",
+   "q": "Model (model)",
+   "a": "a simplified representation of a system; \"all models are wrong\", but they can still be useful for learning."
+  },
+  {
+   "id": "term#26",
+   "page": "wisdoms/expose-mental-models",
+   "kind": "term",
+   "q": "Mental model (miselni model)",
+   "a": "the picture of the system each of us carries in our head, always incomplete."
+  },
+  {
+   "id": "term#27",
+   "page": "index",
+   "kind": "term",
+   "q": "System dynamics (sistemska dinamika)",
+   "a": "the modelling method founded by Jay Forrester at MIT on which the book rests. *(background)*"
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/resilience",
+   "kind": "term",
+   "q": "Resilience (odpornost, prožnost)",
+   "a": "the ability to survive and recover from disturbance, coming from many overlapping feedback loops. Not the same as stability."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/self-organization",
+   "kind": "term",
+   "q": "Self-organization (samoorganizacija)",
+   "a": "the capacity of a system to make its own structure more complex: to learn, diversify and evolve."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/hierarchy",
+   "kind": "term",
+   "q": "Hierarchy (hierarhija)",
+   "a": "systems nested within systems, where higher levels serve the purposes of the lower ones and coordinate them."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/hierarchy",
+   "kind": "term",
+   "q": "Suboptimization (suboptimizacija)",
+   "a": "a subsystem pursuing its own goal at the expense of the whole."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/events-behavior-structure",
+   "kind": "term",
+   "q": "Events, behavior, structure (dogodki, vedenje, struktura)",
+   "a": "three levels of explanation; events are the surface, behavior over time shows the pattern, structure explains it."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/nonlinearity",
+   "kind": "term",
+   "q": "Nonlinearity (nelinearnost)",
+   "a": "a relationship where cause and effect are not proportional, so loop dominance can shift."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/boundaries",
+   "kind": "term",
+   "q": "Boundary (meja sistema)",
+   "a": "the line drawn around what we include in a system; always a choice made for a purpose."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/layers-of-limits",
+   "kind": "term",
+   "q": "Limiting factor (omejujoči dejavnik)",
+   "a": "the input that is scarcest relative to need and therefore sets growth; growth moves the limit elsewhere."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/layers-of-limits",
+   "kind": "term",
+   "q": "Carrying capacity (nosilnost)",
+   "a": "the largest stock an environment can sustain over time."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/bounded-rationality",
+   "kind": "term",
+   "q": "Bounded rationality (omejena racionalnost)",
+   "a": "people make reasonable decisions with the limited, delayed information they have, which can add up to bad outcomes for the whole."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/bounded-rationality",
+   "kind": "term",
+   "q": "Satisficing (zadovoljevanje)",
+   "a": "choosing the first option that is good enough rather than the best one; Herbert Simon's term. *(background)*"
+  },
+  {
+   "id": "term#39",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "term",
+   "q": "System trap or archetype (sistemska past, arhetip)",
+   "a": "a common structure that produces a typical problem behavior wherever it appears."
+  },
+  {
+   "id": "term#40",
+   "page": "traps/policy-resistance",
+   "kind": "term",
+   "q": "Policy resistance (odpor proti ukrepom)",
+   "a": "actors pulling a stock toward different goals, so every push is cancelled by the others."
+  },
+  {
+   "id": "term#41",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "term",
+   "q": "Tragedy of the commons (tragedija skupnega)",
+   "a": "a shared resource overused because each user gains the full benefit of use but bears only part of the cost."
+  },
+  {
+   "id": "term#42",
+   "page": "traps/drift-to-low-performance",
+   "kind": "term",
+   "q": "Drift to low performance (drsenje k slabšim dosežkom)",
+   "a": "a goal that follows perceived performance downward, so standards slowly erode."
+  },
+  {
+   "id": "term#43",
+   "page": "traps/escalation",
+   "kind": "term",
+   "q": "Escalation (stopnjevanje)",
+   "a": "two actors each trying to stay ahead of the other, forming a reinforcing loop."
+  },
+  {
+   "id": "term#44",
+   "page": "traps/success-to-the-successful",
+   "kind": "term",
+   "q": "Success to the successful (uspeh uspešnim)",
+   "a": "winners gain the means to win again, so small advantages become monopoly."
+  },
+  {
+   "id": "term#45",
+   "page": "traps/shifting-the-burden",
+   "kind": "term",
+   "q": "Shifting the burden (prelaganje bremena)",
+   "a": "a symptomatic fix weakens the system's own capacity to solve the problem, creating dependence (addiction)."
+  },
+  {
+   "id": "term#46",
+   "page": "traps/shifting-the-burden",
+   "kind": "term",
+   "q": "Intervenor (posrednik)",
+   "a": "an outside actor who takes over a problem the system used to handle itself."
+  },
+  {
+   "id": "term#47",
+   "page": "traps/rule-beating",
+   "kind": "term",
+   "q": "Rule beating (izigravanje pravil)",
+   "a": "behavior that obeys the letter of a rule while defeating its purpose."
+  },
+  {
+   "id": "term#48",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "term",
+   "q": "Seeking the wrong goal (zasledovanje napačnega cilja)",
+   "a": "a system faithfully producing what its indicator measures rather than what was actually wanted."
+  },
+  {
+   "id": "term#49",
+   "page": "chapters/06-leverage-points",
+   "kind": "term",
+   "q": "Leverage point (točka vzvoda)",
+   "a": "a place in a system where a small shift can produce large changes in behavior."
+  },
+  {
+   "id": "term#50",
+   "page": "leverage/lp-12-numbers",
+   "kind": "term",
+   "q": "Parameter (parameter)",
+   "a": "a number in the system (a rate, a tax, a subsidy); the most common and weakest lever."
+  },
+  {
+   "id": "term#51",
+   "page": "leverage/lp-06-information-flows",
+   "kind": "term",
+   "q": "Information flow (informacijski tok)",
+   "a": "who knows what, when; adding a missing flow can restore a broken feedback loop."
+  },
+  {
+   "id": "term#52",
+   "page": "leverage/lp-02-paradigms",
+   "kind": "term",
+   "q": "Paradigm (paradigma)",
+   "a": "the shared, unspoken assumptions from which a system's goals, rules and structure arise."
+  },
+  {
+   "id": "term#53",
+   "page": "wisdoms/locate-responsibility",
+   "kind": "term",
+   "q": "Intrinsic responsibility (notranja odgovornost)",
+   "a": "a design in which decision-makers directly feel the consequences of their decisions."
+  },
+  {
+   "id": "leverage/lp-01-transcending-paradigms#1",
+   "page": "leverage/lp-01-transcending-paradigms",
+   "kind": "recall",
+   "q": "What does \"transcending paradigms\" mean?",
+   "a": "Staying unattached to any paradigm, knowing that none is the whole truth, so you can choose and change them consciously."
+  },
+  {
+   "id": "leverage/lp-01-transcending-paradigms#2",
+   "page": "leverage/lp-01-transcending-paradigms",
+   "kind": "recall",
+   "q": "Why isn't this the same as relativism?",
+   "a": "It doesn't say every view is equally good; it says you can choose the view that best serves your purpose, aware that it's a model."
+  },
+  {
+   "id": "leverage/lp-02-paradigms#1",
+   "page": "leverage/lp-02-paradigms",
+   "kind": "recall",
+   "q": "Why are paradigms so hard to change for a society, yet sometimes easy for an individual?",
+   "a": "They're shared and invisible, taken as reality; but an individual can see the world differently in a single moment of insight."
+  },
+  {
+   "id": "leverage/lp-02-paradigms#2",
+   "page": "leverage/lp-02-paradigms",
+   "kind": "recall",
+   "q": "How does Meadows (following Kuhn) suggest paradigms can be changed?",
+   "a": "Keep pointing at the old paradigm's anomalies and failures, speak and act from the new one, put people with the new paradigm in visible and powerful places, and work with the open-minded middle rather than reactionaries."
+  },
+  {
+   "id": "leverage/lp-03-goals#1",
+   "page": "leverage/lp-03-goals",
+   "kind": "recall",
+   "q": "Why are goals higher leverage than rules and self-organization?",
+   "a": "All the lower points are bent to serve the goal; change it and they realign."
+  },
+  {
+   "id": "leverage/lp-03-goals#2",
+   "page": "leverage/lp-03-goals",
+   "kind": "recall",
+   "q": "How do you find a system's real goal?",
+   "a": "From its behavior over time, not from its stated purpose."
+  },
+  {
+   "id": "leverage/lp-04-self-organization#1",
+   "page": "leverage/lp-04-self-organization",
+   "kind": "recall",
+   "q": "Why is self-organization above rules?",
+   "a": "It's the power to change the rules themselves (and all the other lower points)."
+  },
+  {
+   "id": "leverage/lp-04-self-organization#2",
+   "page": "leverage/lp-04-self-organization",
+   "kind": "recall",
+   "q": "What are the ingredients of self-organization?",
+   "a": "A source of variety, a way of testing and selecting, and freedom to experiment and recombine."
+  },
+  {
+   "id": "leverage/lp-05-rules#1",
+   "page": "leverage/lp-05-rules",
+   "kind": "recall",
+   "q": "Where should you look first to understand a system's deepest malfunctions, according to Meadows?",
+   "a": "At its rules, and at who has power over them."
+  },
+  {
+   "id": "leverage/lp-05-rules#2",
+   "page": "leverage/lp-05-rules",
+   "kind": "recall",
+   "q": "Why do rules rank above information flows and loops?",
+   "a": "Rules decide which loops and information flows exist in the first place."
+  },
+  {
+   "id": "leverage/lp-06-information-flows#1",
+   "page": "leverage/lp-06-information-flows",
+   "kind": "recall",
+   "q": "Why is adding an information flow higher leverage than strengthening a loop?",
+   "a": "It creates a new feedback loop where none existed, usually at low cost."
+  },
+  {
+   "id": "leverage/lp-06-information-flows#2",
+   "page": "leverage/lp-06-information-flows",
+   "kind": "recall",
+   "q": "What happened in the Dutch houses in Meadows' story?",
+   "a": "Houses with the electricity meter in the front hall used about a third less electricity than identical houses with it in the basement."
+  },
+  {
+   "id": "leverage/lp-07-reinforcing-loops#1",
+   "page": "leverage/lp-07-reinforcing-loops",
+   "kind": "recall",
+   "q": "Why does Meadows prefer reducing a reinforcing loop's gain to strengthening balancing loops against it?",
+   "a": "Reducing the gain attacks the cause and avoids an escalating struggle; balancing loops correct after the fact and can be overwhelmed."
+  },
+  {
+   "id": "leverage/lp-07-reinforcing-loops#2",
+   "page": "leverage/lp-07-reinforcing-loops",
+   "kind": "recall",
+   "q": "Give two social policies that reduce the gain of \"success to the successful\".",
+   "a": "Progressive or inheritance taxes, universal public education, antitrust law."
+  },
+  {
+   "id": "leverage/lp-08-balancing-loops#1",
+   "page": "leverage/lp-08-balancing-loops",
+   "kind": "recall",
+   "q": "Why does Meadows say \"relative to the impacts they are trying to correct\"?",
+   "a": "A balancing loop is only adequate if it's as strong as the disturbance; as impacts grow, the loop must grow too."
+  },
+  {
+   "id": "leverage/lp-08-balancing-loops#2",
+   "page": "leverage/lp-08-balancing-loops",
+   "kind": "recall",
+   "q": "Why are emergency loops particularly at risk?",
+   "a": "They seem useless most of the time, so they're cut to save money, until the emergency."
+  },
+  {
+   "id": "leverage/lp-09-delays#1",
+   "page": "leverage/lp-09-delays",
+   "kind": "recall",
+   "q": "Why does Meadows measure delays \"relative to the rates of system change\"?",
+   "a": "A delay is only a problem if the system changes significantly during it; the same delay is harmless in a slow system and destabilising in a fast one."
+  },
+  {
+   "id": "leverage/lp-09-delays#2",
+   "page": "leverage/lp-09-delays",
+   "kind": "recall",
+   "q": "What can you do when a delay can't be shortened?",
+   "a": "Slow down the rate of change of the system, so the delayed feedback has time to act."
+  },
+  {
+   "id": "leverage/lp-10-stock-and-flow-structures#1",
+   "page": "leverage/lp-10-stock-and-flow-structures",
+   "kind": "recall",
+   "q": "Why does physical structure have a strong effect but rank fairly low?",
+   "a": "It determines what's possible, but it's slow and expensive to change once built."
+  },
+  {
+   "id": "leverage/lp-10-stock-and-flow-structures#2",
+   "page": "leverage/lp-10-stock-and-flow-structures",
+   "kind": "recall",
+   "q": "Where is the real leverage in stock-and-flow structure?",
+   "a": "In good initial design, and in understanding the limits and bottlenecks of existing structure."
+  },
+  {
+   "id": "leverage/lp-11-buffers#1",
+   "page": "leverage/lp-11-buffers",
+   "kind": "recall",
+   "q": "What makes a stock a buffer?",
+   "a": "Being large relative to its flows, so it absorbs fluctuations."
+  },
+  {
+   "id": "leverage/lp-11-buffers#2",
+   "page": "leverage/lp-11-buffers",
+   "kind": "recall",
+   "q": "Why is changing buffers only moderate leverage?",
+   "a": "Buffers are usually physical, slow and expensive to change, and too big a buffer makes a system inflexible."
+  },
+  {
+   "id": "leverage/lp-12-numbers#1",
+   "page": "leverage/lp-12-numbers",
+   "kind": "recall",
+   "q": "Why are parameters a weak leverage point?",
+   "a": "They change the size and timing of behavior but not its type; the loops and goals stay the same."
+  },
+  {
+   "id": "leverage/lp-12-numbers#2",
+   "page": "leverage/lp-12-numbers",
+   "kind": "recall",
+   "q": "When can a parameter become a strong leverage point?",
+   "a": "When it crosses a threshold that shifts loop dominance, or changes a delay, buffer or loop gain."
+  },
+  {
+   "id": "traps/drift-to-low-performance#1",
+   "page": "traps/drift-to-low-performance",
+   "kind": "recall",
+   "q": "What two features turn a balancing loop into a drift to low performance?",
+   "a": "The goal follows perceived performance, and the perception is biased toward the negative."
+  },
+  {
+   "id": "traps/drift-to-low-performance#2",
+   "page": "traps/drift-to-low-performance",
+   "kind": "recall",
+   "q": "Why does nobody notice the drift?",
+   "a": "It's slow, and each comparison is with the recent past, which has also drifted."
+  },
+  {
+   "id": "traps/drift-to-low-performance#3",
+   "page": "traps/drift-to-low-performance",
+   "kind": "recall",
+   "q": "How can the same structure become an opportunity?",
+   "a": "Let the standard follow the best performance instead of the worst: the drift goes upward."
+  },
+  {
+   "id": "traps/escalation#1",
+   "page": "traps/escalation",
+   "kind": "recall",
+   "q": "How do two balancing loops make a reinforcing loop?",
+   "a": "Each side's goal is set by the other's stock (plus a margin), so every correction by one side raises the other's goal."
+  },
+  {
+   "id": "traps/escalation#2",
+   "page": "traps/escalation",
+   "kind": "recall",
+   "q": "Name Meadows' two ways out.",
+   "a": "Unilateral disarmament (refuse to compete) and negotiating a system with balancing loops that limit escalation."
+  },
+  {
+   "id": "traps/escalation#3",
+   "page": "traps/escalation",
+   "kind": "recall",
+   "q": "In the model, what changes when both sides react faster?",
+   "a": "Only the pace of the race; its direction stays the same."
+  },
+  {
+   "id": "traps/policy-resistance#1",
+   "page": "traps/policy-resistance",
+   "kind": "recall",
+   "q": "What is the structure of policy resistance?",
+   "a": "Several balancing loops around the same stock, each pulling toward a different goal."
+  },
+  {
+   "id": "traps/policy-resistance#2",
+   "page": "traps/policy-resistance",
+   "kind": "recall",
+   "q": "Why does stronger effort by one actor rarely help?",
+   "a": "The others' gaps grow, so they push back harder; effort escalates and the stock barely moves."
+  },
+  {
+   "id": "traps/policy-resistance#3",
+   "page": "traps/policy-resistance",
+   "kind": "recall",
+   "q": "What are Meadows' two ways out?",
+   "a": "Let go (stop pushing so the others can relax too), and find an overarching goal that all actors share."
+  },
+  {
+   "id": "traps/rule-beating#1",
+   "page": "traps/rule-beating",
+   "kind": "recall",
+   "q": "What is rule beating?",
+   "a": "Behavior that obeys the letter of a rule while defeating its purpose."
+  },
+  {
+   "id": "traps/rule-beating#2",
+   "page": "traps/rule-beating",
+   "kind": "recall",
+   "q": "Why does tightening the rule usually not work?",
+   "a": "Each new rule has its own letter that can be met without the spirit; the loop of evasion and tightening is reinforcing."
+  },
+  {
+   "id": "traps/rule-beating#3",
+   "page": "traps/rule-beating",
+   "kind": "recall",
+   "q": "What is Meadows' way out?",
+   "a": "Treat rule beating as feedback and redesign the rules so people's creativity serves the rule's purpose."
+  },
+  {
+   "id": "traps/seeking-the-wrong-goal#1",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "recall",
+   "q": "How does seeking the wrong goal differ from rule beating?",
+   "a": "In rule beating people evade the rule's purpose; in seeking the wrong goal the system faithfully achieves a goal that was badly specified."
+  },
+  {
+   "id": "traps/seeking-the-wrong-goal#2",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "recall",
+   "q": "What is Meadows' main example?",
+   "a": "GDP as a goal for national well-being."
+  },
+  {
+   "id": "traps/seeking-the-wrong-goal#3",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "recall",
+   "q": "What confusion does Meadows warn against in particular?",
+   "a": "Confusing effort with result."
+  },
+  {
+   "id": "traps/shifting-the-burden#1",
+   "page": "traps/shifting-the-burden",
+   "kind": "recall",
+   "q": "What three loops make up the trap?",
+   "a": "A fast symptomatic balancing loop (the fix), a slow fundamental balancing loop (own capability), and a reinforcing loop created by the fix's side effect on the capability."
+  },
+  {
+   "id": "traps/shifting-the-burden#2",
+   "page": "traps/shifting-the-burden",
+   "kind": "recall",
+   "q": "Why does the symptom come back worse after withdrawal?",
+   "a": "The system's own capability has declined while the fix was doing the work, so there's less to meet the problem with."
+  },
+  {
+   "id": "traps/shifting-the-burden#3",
+   "page": "traps/shifting-the-burden",
+   "kind": "recall",
+   "q": "What distinguishes a good intervention from the trap?",
+   "a": "A good intervention strengthens the system's own capability and then withdraws; the trap replaces it."
+  },
+  {
+   "id": "traps/success-to-the-successful#1",
+   "page": "traps/success-to-the-successful",
+   "kind": "recall",
+   "q": "What makes success self-reinforcing?",
+   "a": "Winning brings resources that increase the chance of winning again, while the loser's resources shrink."
+  },
+  {
+   "id": "traps/success-to-the-successful#2",
+   "page": "traps/success-to-the-successful",
+   "kind": "recall",
+   "q": "Why does a tiny head start lead to the same outcome?",
+   "a": "The structure amplifies any difference; a smaller difference just takes longer to grow."
+  },
+  {
+   "id": "traps/success-to-the-successful#3",
+   "page": "traps/success-to-the-successful",
+   "kind": "recall",
+   "q": "Name three of Meadows' ways out.",
+   "a": "Diversification (the loser plays a different game), limiting the winners' take (antitrust), and levelling the playing field (redistribution, public education, inheritance taxes)."
+  },
+  {
+   "id": "traps/tragedy-of-the-commons#1",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "recall",
+   "q": "What makes a commons a trap rather than just a shared resource?",
+   "a": "The feedback from the resource's condition to each user's decision is too weak (diluted to 1/N) or too slow. Each user's growth loop then dominates until the resource is damaged."
+  },
+  {
+   "id": "traps/tragedy-of-the-commons#2",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "recall",
+   "q": "Name Meadows' three ways out.",
+   "a": "Educate and exhort; privatize so that each user bears their own consequences; regulate with \"mutual coercion, mutually agreed upon\"."
+  },
+  {
+   "id": "traps/tragedy-of-the-commons#3",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "recall",
+   "q": "Which leverage point does an app that shows each household its water use next to the neighbourhood average use?",
+   "a": "#6 information flows. It puts the missing feedback in front of the person who decides."
+  },
+  {
+   "id": "wisdoms/celebrate-complexity#1",
+   "page": "wisdoms/celebrate-complexity",
+   "kind": "recall",
+   "q": "Where are you trying to simplify something that would be healthier left diverse?",
+   "a": "What would you gain, and what would you risk, by allowing more variety?"
+  },
+  {
+   "id": "wisdoms/defy-the-disciplines#1",
+   "page": "wisdoms/defy-the-disciplines",
+   "kind": "recall",
+   "q": "Which discipline would you need to learn from to understand a problem you care about, and what's stopping you?",
+   "a": "Who from that field could you ask a basic question this week?"
+  },
+  {
+   "id": "wisdoms/dont-erode-the-goal-of-goodness#1",
+   "page": "wisdoms/dont-erode-the-goal-of-goodness",
+   "kind": "recall",
+   "q": "Where have you lowered a moral standard because \"that's just how people are\"?",
+   "a": "What example of better behavior could you keep in view instead?"
+  },
+  {
+   "id": "wisdoms/expand-the-boundary-of-caring#1",
+   "page": "wisdoms/expand-the-boundary-of-caring",
+   "kind": "recall",
+   "q": "Who or what is just outside the boundary of your caring, but affected by your decisions?",
+   "a": "What would change if you brought them inside?"
+  },
+  {
+   "id": "wisdoms/expand-time-horizons#1",
+   "page": "wisdoms/expand-time-horizons",
+   "kind": "recall",
+   "q": "Which decision you're facing looks different on a ten-year horizon than on a one-year one?",
+   "a": "Which horizon is it actually being decided on?"
+  },
+  {
+   "id": "wisdoms/expose-mental-models#1",
+   "page": "wisdoms/expose-mental-models",
+   "kind": "recall",
+   "q": "Which belief about how your work or life works have you never drawn, written down or let anyone challenge?",
+   "a": "Draw it as a small loop diagram. What did you have to decide that you hadn't noticed before?"
+  },
+  {
+   "id": "wisdoms/feedback-policies#1",
+   "page": "wisdoms/feedback-policies",
+   "kind": "recall",
+   "q": "Which fixed rule you follow (or enforce) would work better if it responded to the state of the system?",
+   "a": "What would you measure, and how would the rule change in response?"
+  },
+  {
+   "id": "wisdoms/get-the-beat#1",
+   "page": "wisdoms/get-the-beat",
+   "kind": "recall",
+   "q": "Which system in your life are you trying to change without having watched its behavior over time first?",
+   "a": "Pick one, and for the next few weeks only observe and record. Note what surprises you."
+  },
+  {
+   "id": "wisdoms/go-for-the-good-of-the-whole#1",
+   "page": "wisdoms/go-for-the-good-of-the-whole",
+   "kind": "recall",
+   "q": "Where are you (or your team) optimising a part at the expense of the whole?",
+   "a": "What would change if you measured the whole instead?"
+  },
+  {
+   "id": "wisdoms/honor-information#1",
+   "page": "wisdoms/honor-information",
+   "kind": "recall",
+   "q": "Where in a system you belong to does information arrive late, distorted or not at all, and who benefits from that?",
+   "a": "What would be the smallest change that gets the right information to the person who decides?"
+  },
+  {
+   "id": "wisdoms/listen-to-the-system#1",
+   "page": "wisdoms/listen-to-the-system",
+   "kind": "recall",
+   "q": "In a system you want to improve, what is already working that you haven't noticed or valued?",
+   "a": "How could your intervention strengthen it rather than replace it?"
+  },
+  {
+   "id": "wisdoms/locate-responsibility#1",
+   "page": "wisdoms/locate-responsibility",
+   "kind": "recall",
+   "q": "Who in a system you know makes decisions without feeling their consequences?",
+   "a": "What change would let them feel those consequences directly?"
+  },
+  {
+   "id": "wisdoms/pay-attention-to-what-is-important#1",
+   "page": "wisdoms/pay-attention-to-what-is-important",
+   "kind": "recall",
+   "q": "What important thing in your life or work has no number attached, and is therefore quietly losing to things that do?",
+   "a": "How could you give it a voice in your decisions without turning it into another metric?"
+  },
+  {
+   "id": "wisdoms/stay-humble#1",
+   "page": "wisdoms/stay-humble",
+   "kind": "recall",
+   "q": "When did you last defend a decision you already suspected was wrong?",
+   "a": "What would have made it easier to say \"I was wrong, let's adjust\"?"
+  },
+  {
+   "id": "wisdoms/use-language-with-care#1",
+   "page": "wisdoms/use-language-with-care",
+   "kind": "recall",
+   "q": "Which systems concept from this book has become part of your everyday vocabulary, and what can you now see that you couldn't before?",
+   "a": "And which euphemism in your workplace hides something that should be discussed openly?"
+  },
+  {
+   "id": "zoo/inventory-with-delays#1",
+   "page": "zoo/inventory-with-delays",
+   "kind": "recall",
+   "q": "Name the three delays in the car dealer model.",
+   "a": "The perception delay (averaging sales before believing a change), the response delay (closing the gap gradually) and the delivery delay (from order to arrival)."
+  },
+  {
+   "id": "zoo/inventory-with-delays#2",
+   "page": "zoo/inventory-with-delays",
+   "kind": "recall",
+   "q": "Why does reacting faster make the oscillation worse?",
+   "a": "The dealer orders more strongly while earlier orders are still on their way. When they all arrive, the inventory overshoots further, and the cut-back overshoots the other way."
+  },
+  {
+   "id": "zoo/inventory-with-delays#3",
+   "page": "zoo/inventory-with-delays",
+   "kind": "recall",
+   "q": "What single piece of information would most improve the dealer's policy?",
+   "a": "Knowing how many cars are already ordered but not delivered (the supply line), so she stops ordering for gaps that are already being filled."
+  },
+  {
+   "id": "zoo/nonrenewable-resource#1",
+   "page": "zoo/nonrenewable-resource",
+   "kind": "recall",
+   "q": "Why does extraction decline while oil remains in the ground?",
+   "a": "Each rig yields less as the field is depleted. When profit per rig no longer covers depreciation, the capital stock shrinks, so extraction falls before the resource is physically gone."
+  },
+  {
+   "id": "zoo/nonrenewable-resource#2",
+   "page": "zoo/nonrenewable-resource",
+   "kind": "recall",
+   "q": "Doubling the resource postpones the peak by how much?",
+   "a": "By about one doubling time of the extraction capital: in this model, about 7 years at 10 % growth."
+  },
+  {
+   "id": "zoo/nonrenewable-resource#3",
+   "page": "zoo/nonrenewable-resource",
+   "kind": "recall",
+   "q": "What does \"stock-limited\" mean for a non-renewable resource?",
+   "a": "Its total use is fixed by the stock; any extraction rate is possible until it runs out. The real choice is the rate, and so how long it lasts."
+  },
+  {
+   "id": "zoo/population-and-capital#1",
+   "page": "zoo/population-and-capital",
+   "kind": "recall",
+   "q": "Why do population and industrial capital behave alike?",
+   "a": "Both are a stock with a reinforcing inflow proportional to the stock (births, investment) and a balancing outflow proportional to the stock (deaths, depreciation). Same structure, same behaviors."
+  },
+  {
+   "id": "zoo/population-and-capital#2",
+   "page": "zoo/population-and-capital",
+   "kind": "recall",
+   "q": "Name two ways to make capital grow faster.",
+   "a": "Invest a larger share of output, or make capital last longer (lower depreciation)."
+  },
+  {
+   "id": "zoo/population-and-capital#3",
+   "page": "zoo/population-and-capital",
+   "kind": "recall",
+   "q": "What does a population model with constant rates not tell you?",
+   "a": "Whether the birth and death rates will actually stay constant. The model shows consequences of assumptions, not what drives the assumptions."
+  },
+  {
+   "id": "zoo/renewable-resource#1",
+   "page": "zoo/renewable-resource",
+   "kind": "recall",
+   "q": "What does \"flow-limited\" mean for a renewable resource?",
+   "a": "It can be harvested sustainably only up to its regeneration rate. The flow, not the stock, sets the limit."
+  },
+  {
+   "id": "zoo/renewable-resource#2",
+   "page": "zoo/renewable-resource",
+   "kind": "recall",
+   "q": "Why can a more efficient fleet cause a collapse?",
+   "a": "Efficiency keeps catch per ship high even when fish are scarce, so profit doesn't fall early enough to stop the fleet growing. The balancing signal arrives too late."
+  },
+  {
+   "id": "zoo/renewable-resource#3",
+   "page": "zoo/renewable-resource",
+   "kind": "recall",
+   "q": "What decides between equilibrium, oscillation and collapse in this model?",
+   "a": "How strongly and how quickly the catch per ship (and so investment) responds to falling fish numbers, together with how fast the fleet can grow."
+  },
+  {
+   "id": "zoo/shifting-dominance#1",
+   "page": "zoo/shifting-dominance",
+   "kind": "recall",
+   "q": "What makes dominance shift if nothing outside the system changes?",
+   "a": "The loops' strengths depend on the stocks. As the stocks change, one loop can become stronger than another."
+  },
+  {
+   "id": "zoo/shifting-dominance#2",
+   "page": "zoo/shifting-dominance",
+   "kind": "recall",
+   "q": "Where on an S-curve does dominance start to shift from R to B?",
+   "a": "At the inflection point, where growth is fastest. After it, the balancing loop gains relative strength and growth slows."
+  },
+  {
+   "id": "zoo/shifting-dominance#3",
+   "page": "zoo/shifting-dominance",
+   "kind": "recall",
+   "q": "Why is extrapolating a trend risky in systems terms?",
+   "a": "A trend shows only the loop that dominates now. Other loops may take over as the stocks move, reversing the behavior."
+  },
+  {
+   "id": "zoo/thermostat#1",
+   "page": "zoo/thermostat",
+   "kind": "recall",
+   "q": "Why does the room settle below the setting?",
+   "a": "Heat leaks out while the furnace is heating. The room settles where heat in equals heat out, which happens before the setting is reached."
+  },
+  {
+   "id": "zoo/thermostat#2",
+   "page": "zoo/thermostat",
+   "kind": "recall",
+   "q": "Name three ways to bring the room closer to the setting.",
+   "a": "Set the thermostat higher (compensate the goal), insulate (weaken the leak loop), or use a stronger or integral-acting furnace control (strengthen the corrective loop)."
+  },
+  {
+   "id": "zoo/thermostat#3",
+   "page": "zoo/thermostat",
+   "kind": "recall",
+   "q": "What does \"feedback can only affect the future\" mean here?",
+   "a": "The thermostat reacts to the temperature it measures now, which is the result of past flows. Its response changes only what happens next."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kaj v enem stavku pokaže poskus s Slinkyjem?",
+   "a": "Isto zunanje dejanje (spust) povzroči poskakovanje le zaradi lastne strukture Slinkyja. Vedenje je skrito v strukturi, dogodki ga sprostijo."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Zakaj je »problem, ki vztraja kljub mnogim rešitvam« dokaz za sistemski problem?",
+   "a": "Če spodleti veliko sposobnih ljudi in ukrepov, vzrok verjetno ni nobeden od njih. Vedenje verjetno znova in znova ustvarja struktura."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kakšna je v sistemskem smislu razlika med sprožilcem in vzrokom?",
+   "a": "Sprožilec je zunanji dogodek, ki vedenje sprosti. Vzrok je struktura (zaloge in povratne zanke), ki določa, kakšno je to vedenje."
+  },
+  {
+   "id": "chapters/00-introduction#4",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Navedi eno omejitev sistemskega razmišljanja, ki jo Meadows priznava.",
+   "a": "Ne daje gotovosti ali napovedi posameznih dogodkov. Izboljša razumevanje vzorcev vedenja in redukcionistično analizo dopolnjuje, ne nadomešča."
+  },
+  {
+   "id": "chapters/00-introduction#5",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Navedi en vsakdanji problem v svojem življenju, ki se kljub ponavljajočim »popravkom« vrača. Kakšna bi lahko bila struktura?",
+   "a": "Tvoj odgovor. Dober kandidat ima zalogo (nered, zaostanek dela, težo, dolg) in popravek, ki naslavlja dogodek namesto tokov."
+  },
+  {
+   "id": "chapters/01-the-basics#1",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "Zakaj so elementi za vedenje sistema najmanj pomembni?",
+   "a": "Lahko zamenjaš vse elemente (igralce, zaposlene, celice) in sistem se pogosto vede enako, ker vedenje izvira iz povezav in namena. Spremeni pravila ali cilj in vedenje se spremeni tudi z istimi elementi."
+  },
+  {
+   "id": "chapters/01-the-basics#2",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "Podjetje pravi, da je njegov namen zadovoljstvo strank, nagrajuje pa le četrtletno prodajo. Kaj je sistemsko gledano njegov namen?",
+   "a": "Četrtletna prodaja. Namen beremo iz vedenja, vedenje pa sledi spodbudam in povratnim zvezam, ne izjavam o poslanstvu."
+  },
+  {
+   "id": "chapters/01-the-basics#3",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "V kadi želiš več vode. Navedi oba načina in povej, na katerega ljudje običajno pozabijo.",
+   "a": "Povečaš dotok ali zmanjšaš odtok. Na odtok običajno pozabimo."
+  },
+  {
+   "id": "chapters/01-the-basics#4",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "Skodelica kave se ohlaja, ledena kava se segreva. Katera vrsta zanke je to in kakšen je njen cilj?",
+   "a": "Uravnoteževalna zanka s ciljem sobne temperature. Večja ko je vrzel, hitrejši je tok, ki jo zapira, zato se približevanje upočasnjuje, ko se bliža cilju."
+  },
+  {
+   "id": "chapters/01-the-basics#5",
+   "page": "chapters/01-the-basics",
+   "kind": "recall",
+   "q": "Nekaj raste 7 % na leto. Približno koliko časa potrebuje za podvojitev in zakaj je to pomembno?",
+   "a": "Približno 10 let (70 ÷ 7). Eksponentna rast je sprva videti počasna, nato eksplodira. Vsaka podvojitev doda toliko kot vsa prejšnja rast skupaj."
+  },
+  {
+   "id": "chapters/02-systems-zoo#1",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "Zakaj se soba, ki jo ogreva termostat, ustali pod nastavitvijo, in kako to popraviš?",
+   "a": "Toplota ves čas uhaja, medtem ko peč dela. Soba se ustali tam, kjer je toplota iz peči enaka izgubam, kar je pod nastavitvijo. Termostat nastavi višje, izoliraj ali uporabi regulator, ki dodaja toploto, dokler obstaja kakršnakoli vrzel."
+  },
+  {
+   "id": "chapters/02-systems-zoo#2",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "Prodajalec avtomobilov se na primanjkljaj v zalogi odzove hitreje. Kaj se zgodi z nihanjem?",
+   "a": "Poslabša se. Hitrejši odziv pomeni močnejše naročanje, medtem ko so prejšnja naročila še na poti, zato se prenihaj poveča. Upočasnitev odziva nihanja duši."
+  },
+  {
+   "id": "chapters/02-systems-zoo#3",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "Kakšna je razlika med virom, ki ga omejuje zaloga, in virom, ki ga omejuje tok?",
+   "a": "Neobnovljiv vir omejuje njegova zaloga: črpaš ga lahko s katerokoli hitrostjo, dokler ga ne zmanjka. Obnovljiv vir omejuje njegov tok obnove: izkoriščanje nad to hitrostjo zalogo izčrpa."
+  },
+  {
+   "id": "chapters/02-systems-zoo#4",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "Če se zaloge nafte podvojijo, približno koliko pozneje doseže črpanje vrh?",
+   "a": "Le za približno en čas podvojitve kapitala za črpanje (nekaj let do desetletje), ker eksponentna rast podvojeno zalogo porabi v enem dodatnem obdobju podvojitve."
+  },
+  {
+   "id": "chapters/02-systems-zoo#5",
+   "page": "chapters/02-systems-zoo",
+   "kind": "recall",
+   "q": "Naštej tri možne izide modela ribištva in dejavnik, ki odloča med njimi.",
+   "a": "Ravnovesje, nihanje ali preseganje meja in zlom. Odloča, kako močno ulov flote (in s tem njen dobiček) pade, ko rib zmanjkuje: bolj ko je flota učinkovita pri nizki gostoti, šibkejši je uravnoteževalni signal."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#1",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "Kako je lahko sistem stabilen, a ne odporen?",
+   "a": "Stalen je lahko, ker so razmere slučajno mirne, ali ker porabi vse blažilnike za držanje linije. Ko motnja preseže, kar zmore nekaj obnavljajočih zank, nenadoma odpove."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#2",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "Kaj je meta-odpornost?",
+   "a": "Povratne zanke, ki obnavljajo ali na novo gradijo same obnavljajoče zanke, na najvišji ravni pa zmožnost učenja, ustvarjanja in razvoja nove strukture."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#3",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "Zakaj organizacije pogosto dušijo samoorganizacijo?",
+   "a": "Samoorganizacija ustvarja raznolikost, poskuse in nepredvidljive izide. Vodje in birokracije cenijo nadzor in predvidljivost, zato standardizirajo in omejujejo."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#4",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "Kaj je po Meadows prvotni namen hierarhije?",
+   "a": "Pomagati podsistemom, da svoje delo opravljajo bolje: jih usklajevati in jim služiti, ne obratno."
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well#5",
+   "page": "chapters/03-why-systems-work-so-well",
+   "kind": "recall",
+   "q": "Naštej dva načina, kako hierarhija odpove.",
+   "a": "Suboptimizacija (podsistem zasleduje lastne cilje na račun celote) in preveč osrednjega nadzora (vrh povozi zmožnost delov, da se uravnavajo sami)."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#1",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "Na katerih treh ravneh lahko pojasnimo, kaj sistem počne?",
+   "a": "Dogodki (kaj se je zgodilo), vedenje (vzorci skozi čas) in struktura (zaloge, tokovi, povratne zanke, informacije, cilji). Le struktura pojasni, zakaj se vedenje dogaja."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#2",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "Zakaj nelinearnosti povzročajo presenečenja?",
+   "a": "Ker spreminjajo relativno moč zank, ko se sistem premika. Zanko, ki je prevladovala, lahko druga prehiti, zato se vedenje sistema preklopi brez novega zunanjega vzroka."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#3",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "Kaj je Liebigov zakon minimuma?",
+   "a": "Rast omejuje najredkejši nujni vložek, ne skupna količina vložkov. Dodajanje več obilnega vložka ne naredi ničesar."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#4",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "Zakaj Meadows pravi, da je prava meja sistema odvisna od vprašanja?",
+   "a": "Vsak sistem je povezan z drugimi. Za odgovor na vprašanje moraš vključiti dele, ki so zanj pomembni, kar lahko prečka stroke ali politične meje, in izpustiti, kar ni."
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us#5",
+   "page": "chapters/04-why-systems-surprise-us",
+   "kind": "recall",
+   "q": "Kako omejena racionalnost pojasni tragedijo skupnega?",
+   "a": "Vsak pastir se odloča racionalno glede na svoje informacije in spodbude: korist je njegova, škoda skupna. Njihove odločitve se seštejejo v prepasenost, ki si je ne želi nihče."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#1",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "Zakaj se te strukture imenujejo »pasti«?",
+   "a": "Ker problematično vedenje vztraja ne glede na akterje, dokler se struktura ne spremeni; trud znotraj strukture ga pogosto poslabša."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#2",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "Katere pasti skrivajo krepilno zanko?",
+   "a": "Stopnjevanje, uspeh uspešnim, drsenje k slabšim dosežkom in prelaganje bremena (ter spirala pravil pri izigravanju pravil)."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#3",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "Kaj ima večina izhodov skupnega?",
+   "a": "Spreminjajo cilje, informacijske tokove ali pravila, namesto da bi močneje pritiskali na parametre."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#4",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "Kako drsenje k slabšim dosežkom postane priložnost?",
+   "a": "Če standardi sledijo najboljšim dosežkom namesto najslabšim, ista krepilna zanka žene dosežke navzgor."
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities#5",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "recall",
+   "q": "Vidiš ekipo, ki je odvisna od ene osebe, ki »vse popravi«. Katera past je to in kakšen je izhod?",
+   "a": "Prelaganje bremena. To osebo uporabi za gradnjo lastne zmožnosti ekipe (poučevanje, delo v paru), nato jo postopoma umakni."
+  },
+  {
+   "id": "chapters/06-leverage-points#1",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Zakaj so parametri na dnu seznama, čeprav dobijo največ pozornosti?",
+   "a": "Redko spremenijo vzorec vedenja sistema, le njegovo velikost ali časovni potek; struktura ostane enaka."
+  },
+  {
+   "id": "chapters/06-leverage-points#2",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Zakaj je dodajanje informacijskega toka nad krepitvijo zanke?",
+   "a": "Ustvari novo povratno zanko tam, kjer je ni bilo, pogosto poceni."
+  },
+  {
+   "id": "chapters/06-leverage-points#3",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Kaj pravi Forresterjevo opažanje o točkah vzvoda?",
+   "a": "Ljudje pogosto intuitivno vedo, kje so točke vzvoda, a jih potiskajo v napačno smer."
+  },
+  {
+   "id": "chapters/06-leverage-points#4",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Zakaj so cilji nad samoorganizacijo in pravili?",
+   "a": "Cilju služijo vse nižje točke; spremeni ga in se preuredijo."
+  },
+  {
+   "id": "chapters/06-leverage-points#5",
+   "page": "chapters/06-leverage-points",
+   "kind": "recall",
+   "q": "Kakšna je razlika med #2 in #1?",
+   "a": "#2 zamenja eno paradigmo z drugo; #1 drži vsako paradigmo rahlo, vedoč, da nobena ni vsa resnica."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#1",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "Česa po Meadows sistemsko razmišljanje ne zmore in kaj zmore namesto tega?",
+   "a": "Ne more nam dati napovedovanja in nadzora kompleksnih sistemov; lahko nam pomaga, da jih zasnujemo, preoblikujemo, se učimo in z njimi »plešemo«."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#2",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "Katera modrost past »drsenje k slabšim dosežkom« uporabi za etiko?",
+   "a": "Ne dopusti, da se cilj dobrega razkraja."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#3",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "Katera modrost ustreza oblikovanju informacijskih tokov, da odločevalci čutijo posledice?",
+   "a": "Odgovornost poišči v sistemu (notranja odgovornost)."
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems#4",
+   "page": "chapters/07-living-in-a-world-of-systems",
+   "kind": "recall",
+   "q": "Zakaj je »ujemi ritem sistema« prva?",
+   "a": "Ker ukrepanje na podlagi vedenja, ki ga nisi opazoval, ali problema, opredeljenega z rešitvijo, vodi v klasične napake; opazovanje je pred posegom."
+  },
+  {
+   "id": "chapters/08-appendix#1",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "Katera enačba je pod vsakim modelom v knjigi?",
+   "a": "Zaloga v naslednjem trenutku = zaloga zdaj + (dotoki − odtoki) × časovni korak. Vse ostalo so pravila, kako so tokovi odvisni od zalog."
+  },
+  {
+   "id": "chapters/08-appendix#2",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "Brez gledanja naštej osem pasti in za vsako en izhod.",
+   "a": "Odpor proti ukrepom (popusti, poišči skupne cilje); tragedija skupnega (izobraževanje, privatizacija ali urejanje dostopa); drsenje k slabšim dosežkom (standardi naj bodo absolutni, najboljši rezultat naj jih dvigne); stopnjevanje (enostranska razorožitev ali pogajanja); uspeh uspešnim (raznolikost, izenačevanje pogojev); prelaganje bremena (pomagaj graditi lastno zmogljivost sistema, nato se umakni); izigravanje pravil (pravila preoblikuj, da služijo namenu); zasledovanje napačnega cilja (kazalniki, ki odražajo dejansko blaginjo)."
+  },
+  {
+   "id": "chapters/08-appendix#3",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "Naštej štiri skupine točk vzvoda od najšibkejše do najmočnejše.",
+   "a": "Parametri (12–10), povratne zanke (9–7), zasnova (6–4), namen (3–1), po razvrstitvi Absona in sod. (2017), ne Meadowsove same."
+  },
+  {
+   "id": "chapters/08-appendix#4",
+   "page": "chapters/08-appendix",
+   "kind": "recall",
+   "q": "Zakaj simulacije tukaj niso enake enačbam iz knjige?",
+   "a": "So naše lastne različice, narejene tako, da pokažejo isto vedenje (nihanje, preseganje, zlom) s parametri, ki jih lahko spreminjaš; enačbe v knjigi so bile napisane za namizni simulacijski program."
+  },
+  {
+   "id": "concepts/balancing-loop#1",
+   "page": "concepts/balancing-loop",
+   "kind": "recall",
+   "q": "Naštej štiri dele vsake uravnoteževalne zanke.",
+   "a": "Zaloga, cilj, zaznavanje vrzeli med njima in odziv, ki spremeni tok, da zapre vrzel."
+  },
+  {
+   "id": "concepts/balancing-loop#2",
+   "page": "concepts/balancing-loop",
+   "kind": "recall",
+   "q": "Zakaj se soba, ki jo ogreva termostat, ustali nekoliko pod nastavitvijo?",
+   "a": "Druga uravnoteževalna zanka, toplotne izgube navzven, vleče proti zunanji temperaturi. Soba se ustali tam, kjer je toplota iz peči enaka izgubam, kar je pod nastavitvijo."
+  },
+  {
+   "id": "concepts/balancing-loop#3",
+   "page": "concepts/balancing-loop",
+   "kind": "recall",
+   "q": "Zakaj se skodelica kave sprva ohlaja hitro, pozneje pa počasi?",
+   "a": "Hitrost ohlajanja je sorazmerna z razliko do sobne temperature. Ko se razlika zmanjšuje, se zmanjšuje tudi tok."
+  },
+  {
+   "id": "concepts/behavior-over-time-graph#1",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "recall",
+   "q": "Katera struktura običajno ustvari nihanje?",
+   "a": "Uravnoteževalna zanka z znatnim zamikom med zalogo in popravnim odzivom."
+  },
+  {
+   "id": "concepts/behavior-over-time-graph#2",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "recall",
+   "q": "Kaj ti S-krivulja pove o prevladi zank?",
+   "a": "Sprva prevladuje krepilna zanka (pospešena rast), nato se ob bližanju meje okrepi uravnoteževalna zanka in prevzame (rast se upočasni in izravna)."
+  },
+  {
+   "id": "concepts/behavior-over-time-graph#3",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "recall",
+   "q": "Zakaj mora biti časovno okno dovolj dolgo?",
+   "a": "Kratka okna lahko skrijejo obliko. Zgodnja eksponentna rast je videti linearna, vrh pred zlomom pa kot zdrava rast."
+  },
+  {
+   "id": "concepts/boundaries#1",
+   "page": "concepts/boundaries",
+   "kind": "recall",
+   "q": "Kaj predstavljajo oblački v diagramu zalog in tokov?",
+   "a": "Mejo modela: vire in ponore, ki jih nismo izbrali za preučevanje. Niso rob resničnega sistema."
+  },
+  {
+   "id": "concepts/boundaries#2",
+   "page": "concepts/boundaries",
+   "kind": "recall",
+   "q": "Kako izbrati mejo sistema?",
+   "a": "Po vprašanju: vključi dele, katerih povratna zveza je zanj pomembna, ne glede na stroke ali politične meje, preostalo pa namerno izpusti."
+  },
+  {
+   "id": "concepts/boundaries#3",
+   "page": "concepts/boundaries",
+   "kind": "recall",
+   "q": "Zakaj gradnja več cest pogosto ne odpravi zastojev?",
+   "a": "Meja je bila narisana okoli sedanjega prometa. Krajši časi potovanja privabijo več voženj, ki zapolnijo novo zmogljivost: povratna zveza zunaj prvotne meje."
+  },
+  {
+   "id": "concepts/bounded-rationality#1",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "Kaj pomeni »zadovoljevanje« (*satisficing*)?",
+   "a": "Izbira prve dovolj dobre možnosti med tistimi, ki jih opaziš, namesto iskanja optimuma."
+  },
+  {
+   "id": "concepts/bounded-rationality#2",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "Zakaj zamenjava osebe redko spremeni vedenje sistema?",
+   "a": "Naslednik z istega položaja dobi enake informacije in spodbude ter sprejema podobne odločitve."
+  },
+  {
+   "id": "concepts/bounded-rationality#3",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "Kaj se v modelu skupnega pašnika spremeni med scenarijema »10 pastirjev« in »1 lastnik«?",
+   "a": "Le to, kako močno odločevalec čuti skupno izgubo (informacijski tok), in že to spremeni propad v stabilno čredo."
+  },
+  {
+   "id": "concepts/bounded-rationality#4",
+   "page": "concepts/bounded-rationality",
+   "kind": "recall",
+   "q": "Na kateri dve točki vzvoda kaže omejena racionalnost?",
+   "a": "Informacijski tokovi (#6) ter pravila oziroma spodbude (#5)."
+  },
+  {
+   "id": "concepts/delays#1",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "Kakšno je značilno vedenje uravnoteževalne zanke z znatnim zamikom?",
+   "a": "Nihanje: prestrelitev in podstrelitev okoli cilja."
+  },
+  {
+   "id": "concepts/delays#2",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "Kaj se v modelu prodajalca avtomobilov zgodi, ko se prodajalec odzove hitreje?",
+   "a": "Nihanje se poveča. Počasnejši odziv ga duši."
+  },
+  {
+   "id": "concepts/delays#3",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "Naštej tri vrste zamika v značilni povratni zanki.",
+   "a": "Zaznava (informacija o zalogi), odziv (odločitev → dejanje), dobava (dejanje → učinek na zalogo)."
+  },
+  {
+   "id": "concepts/delays#4",
+   "page": "concepts/delays",
+   "kind": "recall",
+   "q": "Zakaj je dolžina zamika v praksi šibka točka vzvoda?",
+   "a": "Pogosto je fizična in je ni mogoče spremeniti, čeprav bi imela sprememba velik učinek."
+  },
+  {
+   "id": "concepts/dynamic-equilibrium#1",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "recall",
+   "q": "Ali je zaloga v dinamičnem ravnovesju znotraj nespremenljiva?",
+   "a": "Ne. Njena vsebina se nenehno zamenjuje. Konstantna je le raven, ker je dotok = odtok."
+  },
+  {
+   "id": "concepts/dynamic-equilibrium#2",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "recall",
+   "q": "Jezero drži 1.000 milijonov m³, skozenj pa jih na leto preteče 10 milijonov m³. Koliko časa v povprečju ostane voda?",
+   "a": "Približno 100 let (1.000 ÷ 10), zato bo tudi onesnaženje, ki pride vanj, dolgo ostalo."
+  },
+  {
+   "id": "concepts/dynamic-equilibrium#3",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "recall",
+   "q": "Kakšna je razlika med naključnim in vzdrževanim ravnovesjem?",
+   "a": "Naključno obstaja le zato, ker se tokova slučajno ujemata. Vzdrževano ima uravnoteževalno zanko, ki prilagodi tok, kadar zaloga zdrsne."
+  },
+  {
+   "id": "concepts/elements#1",
+   "page": "concepts/elements",
+   "kind": "recall",
+   "q": "Zakaj je menjava elementov običajno najšibkejši način spreminjanja sistema?",
+   "a": "Vedenje ustvarjajo predvsem povezave in namen. Novi elementi v stari strukturi so stisnjeni v staro vedenje."
+  },
+  {
+   "id": "concepts/elements#2",
+   "page": "concepts/elements",
+   "kind": "recall",
+   "q": "Kdaj lahko sprememba elementa spremeni celoten sistem?",
+   "a": "Ko element spremeni tudi povezave ali cilje, na primer vodja, ki prepiše spodbude, ali ključna vrsta."
+  },
+  {
+   "id": "concepts/elements#3",
+   "page": "concepts/elements",
+   "kind": "recall",
+   "q": "Navedi neoprijemljiv element univerze.",
+   "a": "Njen ugled, šolski duh ali akademski standardi."
+  },
+  {
+   "id": "concepts/events-behavior-structure#1",
+   "page": "concepts/events-behavior-structure",
+   "kind": "recall",
+   "q": "Zakaj Meadows dogodke imenuje »zapeljive«?",
+   "a": "So živi in delujejo kot razlage, a razlaganje dogodkov z drugimi dogodki ne napove prihodnosti in ne razkrije, kako jo spremeniti."
+  },
+  {
+   "id": "concepts/events-behavior-structure#2",
+   "page": "concepts/events-behavior-structure",
+   "kind": "recall",
+   "q": "Kaj zmore analiza na ravni vedenja, česar raven dogodkov ne, in kje odpove?",
+   "a": "Razkrije vzorce in lahko ekstrapolira trende. Odpove, ko se osnovna struktura spremeni, ker ne ve, zakaj vzorec obstaja."
+  },
+  {
+   "id": "concepts/events-behavior-structure#3",
+   "page": "concepts/events-behavior-structure",
+   "kind": "recall",
+   "q": "Navedi dogodek, vedenje in strukturo problema iz svojega življenja.",
+   "a": "Tvoj odgovor. Preveri, ali raven strukture poimenuje zalogo, povratno zanko ali zamik, ne le še en dogodek."
+  },
+  {
+   "id": "concepts/feedback-loop#1",
+   "page": "concepts/feedback-loop",
+   "kind": "recall",
+   "q": "Opredeli povratno zanko z izrazi zalog in tokov.",
+   "a": "Veriga od zaloge, prek nečesa, kar je odvisno od njene ravni (odločitve, pravila ali fizikalnega zakona), nazaj do toka iste zaloge."
+  },
+  {
+   "id": "concepts/feedback-loop#2",
+   "page": "concepts/feedback-loop",
+   "kind": "recall",
+   "q": "Zanka ima tri povezave: +, −, −. Je krepilna ali uravnoteževalna?",
+   "a": "Krepilna: dva minusa dasta sodo število."
+  },
+  {
+   "id": "concepts/feedback-loop#3",
+   "page": "concepts/feedback-loop",
+   "kind": "recall",
+   "q": "Zakaj povratna zanka ne more popraviti sedanjega trenutka?",
+   "a": "Njena informacija govori o zalogi, kakršna že je, zato lahko popravni tok spremeni zalogo le od zdaj naprej. Zamik vedno obstaja, pa naj bo še tako majhen."
+  },
+  {
+   "id": "concepts/flow#1",
+   "page": "concepts/flow",
+   "kind": "recall",
+   "q": "Kako ugotoviš, ali je nekaj zaloga ali tok?",
+   "a": "Po enotah. Zaloga je količina v trenutku (litri, ljudje). Tok je količina na enoto časa (L/min, ljudje/leto)."
+  },
+  {
+   "id": "concepts/flow#2",
+   "page": "concepts/flow",
+   "kind": "recall",
+   "q": "Kje v sistemu delujejo odločitve: na zalogah ali na tokovih?",
+   "a": "Na tokovih. Zaloge se spreminjajo le kot posledica tokov."
+  },
+  {
+   "id": "concepts/flow#3",
+   "page": "concepts/flow",
+   "kind": "recall",
+   "q": "Podjetje veliko vlaga v nove stranke, medtem ko jih vsako leto odide 30 %. Kateri vzvod je spregledan?",
+   "a": "Odtok, odhajanje strank. Njegovo zmanjšanje poveča zalogo strank enako učinkovito kot več pridobivanja, pogosto ceneje."
+  },
+  {
+   "id": "concepts/hierarchy#1",
+   "page": "concepts/hierarchy",
+   "kind": "recall",
+   "q": "Zakaj so kompleksni sistemi praviloma hierarhični?",
+   "a": "Veliko hitreje se razvijejo, če so zgrajeni iz stabilnih podsklopov, hierarhija pa zmanjša količino informacij, ki jih mora obdelati vsak del in celota."
+  },
+  {
+   "id": "concepts/hierarchy#2",
+   "page": "concepts/hierarchy",
+   "kind": "recall",
+   "q": "Kaj je suboptimizacija?",
+   "a": "Ko cilji podsistema prevladajo na račun ciljev celotnega sistema."
+  },
+  {
+   "id": "concepts/hierarchy#3",
+   "page": "concepts/hierarchy",
+   "kind": "recall",
+   "q": "Kaj za vodje pomeni »hierarhije se razvijajo od spodaj navzgor«?",
+   "a": "Višje ravni obstajajo, da nižjim pomagajo delovati. Vodenje, ki na to pozabi in služi sebi ali preveč nadzoruje, izniči namen hierarhije."
+  },
+  {
+   "id": "concepts/interconnections#1",
+   "page": "concepts/interconnections",
+   "kind": "recall",
+   "q": "Navedi dve široki vrsti povezav.",
+   "a": "Fizični tokovi (snov, energija, denar) in informacijski tokovi (signali, ki napajajo odločitve)."
+  },
+  {
+   "id": "concepts/interconnections#2",
+   "page": "concepts/interconnections",
+   "kind": "recall",
+   "q": "Zakaj sprememba pravil igre igro spremeni bolj kot sprememba igralcev?",
+   "a": "Pravila so povezave. Določajo, kako elementi medsebojno delujejo in k čemu stremijo, zato ustvarjajo vedenje."
+  },
+  {
+   "id": "concepts/interconnections#3",
+   "page": "concepts/interconnections",
+   "kind": "recall",
+   "q": "Mesto postavi javne zaslone, ki kažejo trenutno onesnaženost zraka. Kateri del sistema se je spremenil in kaj se lahko zgodi?",
+   "a": "Dodana je bila informacijska povezava. Lahko sklene povratno zanko: ljudje in politiki se odzovejo na viden signal in vedenje se lahko premakne."
+  },
+  {
+   "id": "concepts/layers-of-limits#1",
+   "page": "concepts/layers-of-limits",
+   "kind": "recall",
+   "q": "Kaj pravi Liebigov zakon minimuma?",
+   "a": "Rast omejuje najredkejši nujni vložek; dodajanje več obilnega nima učinka."
+  },
+  {
+   "id": "concepts/layers-of-limits#2",
+   "page": "concepts/layers-of-limits",
+   "kind": "recall",
+   "q": "Zakaj odprava ozkega grla pogosto razočara?",
+   "a": "Rast nato naleti na naslednjo mejo, pogosto prej, kot smo pričakovali, zlasti pri eksponentni rasti."
+  },
+  {
+   "id": "concepts/layers-of-limits#3",
+   "page": "concepts/layers-of-limits",
+   "kind": "recall",
+   "q": "Kakšna je alternativa mejam, ki jih vsili sistem?",
+   "a": "Namerna izbira meja, z rezervo, preden jih sistem vsili s prenihajem."
+  },
+  {
+   "id": "concepts/nonlinearity#1",
+   "page": "concepts/nonlinearity",
+   "kind": "recall",
+   "q": "Zakaj nelinearnosti naredijo sisteme presenetljive?",
+   "a": "Ko se sistem premika, spreminjajo relativno moč povratnih zank, zato lahko vedenje preklopi način brez novega zunanjega vzroka."
+  },
+  {
+   "id": "concepts/nonlinearity#2",
+   "page": "concepts/nonlinearity",
+   "kind": "recall",
+   "q": "Kaj je histereza?",
+   "a": "Ko se sistem, ki je prečkal prag, ne vrne v staro stanje zgolj z obratom vzroka; potrebuje veliko večji potisk nazaj."
+  },
+  {
+   "id": "concepts/nonlinearity#3",
+   "page": "concepts/nonlinearity",
+   "kind": "recall",
+   "q": "Navedi primer, ko več nečesa prinese manj želenega rezultata.",
+   "a": "Več avtomobilov na zamašeni cesti zmanjša pretok; več ljudi na zamujajočem projektu ga še upočasni; višji odmerki zdravila škodijo."
+  },
+  {
+   "id": "concepts/purpose#1",
+   "page": "concepts/purpose",
+   "kind": "recall",
+   "q": "Kako ugotoviš namen sistema?",
+   "a": "Opazuj njegovo vedenje skozi čas. Namen je tisto, kar zanesljivo proizvaja, ne tisto, kar trdi."
+  },
+  {
+   "id": "concepts/purpose#2",
+   "page": "concepts/purpose",
+   "kind": "recall",
+   "q": "Zakaj je namen najmočnejši od treh delov?",
+   "a": "Organizira vse drugo. Spremeni cilj in isti elementi in povezave se preuredijo, da ga zasledujejo."
+  },
+  {
+   "id": "concepts/purpose#3",
+   "page": "concepts/purpose",
+   "kind": "recall",
+   "q": "Kaj je suboptimizacija?",
+   "a": "Ko namen podsistema (cilj oddelka, osebna statistika igralca) prevlada na račun namena celotnega sistema."
+  },
+  {
+   "id": "concepts/reinforcing-loop#1",
+   "page": "concepts/reinforcing-loop",
+   "kind": "recall",
+   "q": "Kaj pravi pravilo 70?",
+   "a": "Čas podvojitve ≈ 70 ÷ stopnja rasti v odstotkih. Pri 5 % na leto približno 14 let."
+  },
+  {
+   "id": "concepts/reinforcing-loop#2",
+   "page": "concepts/reinforcing-loop",
+   "kind": "recall",
+   "q": "Zakaj je »pozitivna povratna zveza« zavajajoče ime?",
+   "a": "Namiguje na »dobro«, krepilne zanke pa ojačujejo v obe smeri, zato lahko enako zlahka poganjajo zlom kot rast."
+  },
+  {
+   "id": "concepts/reinforcing-loop#3",
+   "page": "concepts/reinforcing-loop",
+   "kind": "recall",
+   "q": "Zakaj nobena krepilna zanka ne more prevladovati večno?",
+   "a": "Rast sčasoma naleti na mejo (viri, prostor, povpraševanje), kjer se uravnoteževalna zanka okrepi in prevzame."
+  },
+  {
+   "id": "concepts/resilience#1",
+   "page": "concepts/resilience",
+   "kind": "recall",
+   "q": "Kaj sistem strukturno naredi odpornega?",
+   "a": "Številne povratne zanke, ki ga lahko obnovijo na različne načine in v različnih časovnih merilih, z odvečnostjo, pa zanke višje ravni, ki te zanke obnavljajo in sistemu omogočajo učenje."
+  },
+  {
+   "id": "concepts/resilience#2",
+   "page": "concepts/resilience",
+   "kind": "recall",
+   "q": "Zakaj odpornost tako pogosto žrtvujemo?",
+   "a": "Njene koristi so v običajnih časih nevidne, učinkovitost, pridobljena z njeno odstranitvijo, pa se takoj pokaže v proizvodnji in stroških."
+  },
+  {
+   "id": "concepts/resilience#3",
+   "page": "concepts/resilience",
+   "kind": "recall",
+   "q": "Navedi primer sistema, ki močno niha, a je zelo odporen.",
+   "a": "Naravni ekosistem s sezonskimi nihanji populacij ali človeško telo, katerega srčni utrip in temperatura se ves čas spreminjata, a se vedno vrneta v običajni razpon."
+  },
+  {
+   "id": "concepts/self-organization#1",
+   "page": "concepts/self-organization",
+   "kind": "recall",
+   "q": "Kaj samoorganizacija potrebuje, da cveti?",
+   "a": "Svobodo za raznolikost in eksperimentiranje, nekaj strpnosti do nereda in način, da tisto, kar deluje, ostane (selekcijo)."
+  },
+  {
+   "id": "concepts/self-organization#2",
+   "page": "concepts/self-organization",
+   "kind": "recall",
+   "q": "Zakaj samoorganizacijo pogosto zatiramo?",
+   "a": "Ustvarja nepredvidljive, raznolike izide, ki so v nasprotju z nadzorom, standardizacijo in kratkoročno produktivnostjo."
+  },
+  {
+   "id": "concepts/self-organization#3",
+   "page": "concepts/self-organization",
+   "kind": "recall",
+   "q": "Navedi primer preprostih pravil, ki ustvarijo kompleksno strukturo.",
+   "a": "Snežinka (fizika zmrzovanja vode), organizem (genom), mesto (pravila lastnine in trgovine), splet (odprti protokoli)."
+  },
+  {
+   "id": "concepts/stock#1",
+   "page": "concepts/stock",
+   "kind": "recall",
+   "q": "Katera sta edina dva načina za povečanje zaloge?",
+   "a": "Povečaš dotok ali zmanjšaš odtok. Na raven delujeta enako. Odtok je pogosto cenejši vzvod."
+  },
+  {
+   "id": "concepts/stock#2",
+   "page": "concepts/stock",
+   "kind": "recall",
+   "q": "Letni izpusti so že pet let enaki. Je CO₂ v ozračju stabilen?",
+   "a": "Ne. Dokler so izpusti (dotok) večji od naravne vezave (odtok), zaloga še naprej narašča, tudi pri ravnem dotoku."
+  },
+  {
+   "id": "concepts/stock#3",
+   "page": "concepts/stock",
+   "kind": "recall",
+   "q": "Zakaj zaloge sistemu dajejo vztrajnost?",
+   "a": "Zaloga se lahko spreminja le tako hitro, kot dopušča razlika med njenimi tokovi, zato ne more skočiti. Katerokoli raven doseže, se prenese naprej in sprememba traja."
+  },
+  {
+   "id": "concepts/stocks-as-buffers#1",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "recall",
+   "q": "Kaj pomeni, da zaloga »razklopi« dotok in odtok?",
+   "a": "Tokova nista nujno enaka v vsakem trenutku. Zaloga vpije razliko, zato lahko vsak nekaj časa teče v svojem tempu."
+  },
+  {
+   "id": "concepts/stocks-as-buffers#2",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "recall",
+   "q": "Zakaj je lahko zelo učinkovit sistem krhek?",
+   "a": "Učinkovitost pogosto pomeni odstranitev blažilnikov. Brez njih gre vsaka motnja v enem toku naravnost v drugega."
+  },
+  {
+   "id": "concepts/stocks-as-buffers#3",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "recall",
+   "q": "Je vztrajnost velike zaloge dobra ali slaba?",
+   "a": "Oboje. Ščiti pred šumom in pretresi, a upočasni načrtno spremembo. Presojaj po tem, ali hitrost odziva sistema ustreza njegovemu okolju."
+  },
+  {
+   "id": "concepts/system#1",
+   "page": "concepts/system",
+   "kind": "recall",
+   "q": "Katere tri vrste delov ima vsak sistem?",
+   "a": "Elemente, povezave in namen (pri človeških sistemih) ali funkcijo (pri nečloveških)."
+  },
+  {
+   "id": "concepts/system#2",
+   "page": "concepts/system",
+   "kind": "recall",
+   "q": "Kaj loči sistem od zgolj zbirke?",
+   "a": "Njegovi deli so povezani tako, da celota ustvarja značilno vedenje, ki vztraja in ga noben del ne ustvari sam."
+  },
+  {
+   "id": "concepts/system#3",
+   "page": "concepts/system",
+   "kind": "recall",
+   "q": "Zakaj je sisteme pogosto težko spremeniti, tudi ko si vsi v njih želijo spremembe?",
+   "a": "Sami se vzdržujejo. Povratne zanke obnavljajo njihovo vedenje, struktura pa ustvarja iste izide ne glede na to, kdo zaseda vloge."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/system",
+   "kind": "term",
+   "q": "Sistem (system)",
+   "a": "skupina elementov, povezanih tako, da skupaj ustvarjajo svoj vzorec vedenja skozi čas in služijo nekemu namenu."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/elements",
+   "kind": "term",
+   "q": "Element (element)",
+   "a": "del sistema, pogosto najbolj viden in običajno najmanj pomemben za njegovo vedenje."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/interconnections",
+   "kind": "term",
+   "q": "Povezava (interconnection)",
+   "a": "odnos, ki drži elemente skupaj, pogosto tok informacij ali snovi."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/purpose",
+   "kind": "term",
+   "q": "Namen, funkcija (purpose, function)",
+   "a": "kar sistem dejansko počne, razbrano iz njegovega vedenja, ne iz tega, kar kdo govori. »Funkcija« se uporablja za nečloveške sisteme."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/stock",
+   "kind": "term",
+   "q": "Zaloga (stock)",
+   "a": "kopičenje, ki ga lahko v nekem trenutku vidiš, prešteješ ali izmeriš: voda v kadi, denar na računu, zaupanje v ekipi."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/flow",
+   "kind": "term",
+   "q": "Tok (flow)",
+   "a": "hitrost spreminjanja zaloge skozi čas; dotoki jo povečujejo, odtoki jo praznijo."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/dynamic-equilibrium",
+   "kind": "term",
+   "q": "Dinamično ravnovesje (dynamic equilibrium)",
+   "a": "stanje, ko so dotoki enaki odtokom, zato zaloga ostaja enaka, čeprav snov ves čas teče skozi."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/stocks-as-buffers",
+   "kind": "term",
+   "q": "Blažilnik (buffer)",
+   "a": "zaloga, velika v primerjavi s svojimi tokovi, ki stabilizira sistem in dovoli, da se dotok in odtok nekaj časa razlikujeta."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/boundaries",
+   "kind": "term",
+   "q": "Vir in ponor (source and sink)",
+   "a": "od kod tok prihaja in kam odteka, kadar je to zunaj meje sistema; v diagramih zalog in tokov narisana kot oblaka."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/feedback-loop",
+   "kind": "term",
+   "q": "Povratna zanka (feedback loop)",
+   "a": "sklenjena veriga vzrokov, v kateri sprememba zaloge vpliva na tokove v isto zalogo ali iz nje."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/balancing-loop",
+   "kind": "term",
+   "q": "Uravnoteževalna zanka (B) (balancing loop)",
+   "a": "zanka, ki zasleduje cilj, nasprotuje spremembi in vleče zalogo proti ciljni ravni."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/reinforcing-loop",
+   "kind": "term",
+   "q": "Krepilna zanka (R) (reinforcing loop)",
+   "a": "zanka, ki spremembo ojačuje v isti smeri in povzroča eksponentno rast ali vse hitrejši upad."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/feedback-loop",
+   "kind": "term",
+   "q": "Predznak, polarnost (polarity)",
+   "a": "ali povezava premakne cilj v isto (+) ali nasprotno (−) smer; zanka s sodim številom povezav »−« je krepilna, z lihim uravnoteževalna."
+  },
+  {
+   "id": "term#14",
+   "page": "zoo/thermostat",
+   "kind": "term",
+   "q": "Cilj, nastavitev (goal, setpoint)",
+   "a": "ciljna raven, s katero uravnoteževalna zanka primerja zalogo."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/balancing-loop",
+   "kind": "term",
+   "q": "Razkorak (discrepancy)",
+   "a": "razlika med ciljem in dejansko ravnijo; poganja popravljalni tok uravnoteževalne zanke."
+  },
+  {
+   "id": "term#16",
+   "page": "zoo/shifting-dominance",
+   "kind": "term",
+   "q": "Prevlada zanke (loop dominance)",
+   "a": "katera zanka v danem trenutku najbolj določa vedenje; ko se spremeni, se spremeni tudi vedenje."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/reinforcing-loop",
+   "kind": "term",
+   "q": "Eksponentna rast (exponential growth)",
+   "a": "rast za stalen odstotek na obdobje, znamenje prevladujoče krepilne zanke."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/reinforcing-loop",
+   "kind": "term",
+   "q": "Čas podvojitve (doubling time)",
+   "a": "čas, v katerem se eksponentno rastoča zaloga podvoji; približno 70 deljeno s stopnjo rasti v odstotkih."
+  },
+  {
+   "id": "term#19",
+   "page": "zoo/inventory-with-delays",
+   "kind": "term",
+   "q": "Nihanje (oscillation)",
+   "a": "ponavljajoče se preseganje in nedoseganje cilja, običajno zaradi zamikov v uravnoteževalni zanki."
+  },
+  {
+   "id": "term#20",
+   "page": "zoo/renewable-resource",
+   "kind": "term",
+   "q": "Preseganje in zlom (overshoot and collapse)",
+   "a": "rast čez mejo, ki jo vir še zdrži, in nato upad, ki lahko poškoduje tudi vir sam."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/behavior-over-time-graph",
+   "kind": "term",
+   "q": "Graf vedenja skozi čas (behavior-over-time graph)",
+   "a": "skica, kako se zaloga ali tok spreminja skozi čas; prvo orodje za videnje vzorca sistema."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/delays",
+   "kind": "term",
+   "q": "Zamik (delay)",
+   "a": "čas med spremembo in odzivom nanjo, pri zaznavanju, odločanju ali fizičnem toku."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/stock",
+   "kind": "term",
+   "q": "Diagram zalog in tokov (stock-and-flow diagram)",
+   "a": "pravokotniki za zaloge, cevi z ventili za tokove, oblaki za vire in ponore; pokaže, kaj se kopiči."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/feedback-loop",
+   "kind": "term",
+   "q": "Diagram vzročnih zank (causal loop diagram)",
+   "a": "spremenljivke, povezane s puščicami s predznakom, zanke pa označene z R ali B; pokaže povratne zanke, skrije pa kopičenje. *(ozadje)*"
+  },
+  {
+   "id": "term#25",
+   "page": "chapters/02-systems-zoo",
+   "kind": "term",
+   "q": "Model (model)",
+   "a": "poenostavljena predstavitev sistema; »vsi modeli so napačni«, a so lahko vseeno koristni za učenje."
+  },
+  {
+   "id": "term#26",
+   "page": "wisdoms/expose-mental-models",
+   "kind": "term",
+   "q": "Miselni model (mental model)",
+   "a": "slika sistema, ki jo vsak nosi v glavi, vedno nepopolna."
+  },
+  {
+   "id": "term#27",
+   "page": "index",
+   "kind": "term",
+   "q": "Sistemska dinamika (system dynamics)",
+   "a": "metoda modeliranja, ki jo je na MIT utemeljil Jay Forrester in na kateri temelji knjiga. *(ozadje)*"
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/resilience",
+   "kind": "term",
+   "q": "Odpornost, prožnost (resilience)",
+   "a": "sposobnost preživeti motnjo in si od nje opomoči, ki izvira iz mnogih prekrivajočih se povratnih zank. Ni isto kot stabilnost."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/self-organization",
+   "kind": "term",
+   "q": "Samoorganizacija (self-organization)",
+   "a": "sposobnost sistema, da svojo strukturo naredi bolj zapleteno: da se uči, raznoliko razvija in evolvira."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/hierarchy",
+   "kind": "term",
+   "q": "Hierarhija (hierarchy)",
+   "a": "sistemi, vgnezdeni v sisteme, pri čemer višje ravni služijo namenom nižjih in jih usklajujejo."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/hierarchy",
+   "kind": "term",
+   "q": "Suboptimizacija (suboptimization)",
+   "a": "podsistem zasleduje svoj cilj na račun celote."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/events-behavior-structure",
+   "kind": "term",
+   "q": "Dogodki, vedenje, struktura (events, behavior, structure)",
+   "a": "tri ravni razlage; dogodki so površina, vedenje skozi čas pokaže vzorec, struktura ga pojasni."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/nonlinearity",
+   "kind": "term",
+   "q": "Nelinearnost (nonlinearity)",
+   "a": "odnos, v katerem vzrok in posledica nista sorazmerna, zato se prevlada zank lahko premakne."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/boundaries",
+   "kind": "term",
+   "q": "Meja sistema (boundary)",
+   "a": "črta okoli tega, kar vključimo v sistem; vedno izbira, narejena za določen namen."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/layers-of-limits",
+   "kind": "term",
+   "q": "Omejujoči dejavnik (limiting factor)",
+   "a": "vložek, ki ga je glede na potrebo najmanj in zato določa rast; rast omejitev premakne drugam."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/layers-of-limits",
+   "kind": "term",
+   "q": "Nosilnost (carrying capacity)",
+   "a": "največja zaloga, ki jo okolje lahko dolgoročno vzdržuje."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/bounded-rationality",
+   "kind": "term",
+   "q": "Omejena racionalnost (bounded rationality)",
+   "a": "ljudje se razumno odločajo z omejenimi, zakasnjenimi informacijami, ki jih imajo, kar lahko za celoto vodi v slabe izide."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/bounded-rationality",
+   "kind": "term",
+   "q": "Zadovoljevanje (satisficing)",
+   "a": "izbira prve dovolj dobre možnosti namesto najboljše; izraz Herberta Simona. *(ozadje)*"
+  },
+  {
+   "id": "term#39",
+   "page": "chapters/05-system-traps-and-opportunities",
+   "kind": "term",
+   "q": "Sistemska past, arhetip (system trap, archetype)",
+   "a": "pogosta struktura, ki povsod, kjer se pojavi, ustvari značilno problematično vedenje."
+  },
+  {
+   "id": "term#40",
+   "page": "traps/policy-resistance",
+   "kind": "term",
+   "q": "Odpor proti ukrepom (policy resistance)",
+   "a": "akterji vlečejo zalogo proti različnim ciljem, zato vsak poskus izničijo drugi."
+  },
+  {
+   "id": "term#41",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "term",
+   "q": "Tragedija skupnega (tragedy of the commons)",
+   "a": "skupni vir je prekomerno izkoriščen, ker vsak uporabnik dobi vso korist rabe, nosi pa le del stroškov."
+  },
+  {
+   "id": "term#42",
+   "page": "traps/drift-to-low-performance",
+   "kind": "term",
+   "q": "Drsenje k slabšim dosežkom (drift to low performance)",
+   "a": "cilj sledi zaznani uspešnosti navzdol, zato se standardi počasi razkrajajo."
+  },
+  {
+   "id": "term#43",
+   "page": "traps/escalation",
+   "kind": "term",
+   "q": "Stopnjevanje (escalation)",
+   "a": "dva akterja skušata ostati pred drugim in tako tvorita krepilno zanko."
+  },
+  {
+   "id": "term#44",
+   "page": "traps/success-to-the-successful",
+   "kind": "term",
+   "q": "Uspeh uspešnim (success to the successful)",
+   "a": "zmagovalci dobijo sredstva, da spet zmagajo, zato majhne prednosti postanejo monopol."
+  },
+  {
+   "id": "term#45",
+   "page": "traps/shifting-the-burden",
+   "kind": "term",
+   "q": "Prelaganje bremena (shifting the burden)",
+   "a": "rešitev, ki zdravi simptom, oslabi lastno zmožnost sistema, da problem reši, in ustvari odvisnost (zasvojenost)."
+  },
+  {
+   "id": "term#46",
+   "page": "traps/shifting-the-burden",
+   "kind": "term",
+   "q": "Posrednik (intervenor)",
+   "a": "zunanji akter, ki prevzame problem, ki ga je sistem prej reševal sam."
+  },
+  {
+   "id": "term#47",
+   "page": "traps/rule-beating",
+   "kind": "term",
+   "q": "Izigravanje pravil (rule beating)",
+   "a": "vedenje, ki spoštuje črko pravila, a izniči njegov namen."
+  },
+  {
+   "id": "term#48",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "term",
+   "q": "Zasledovanje napačnega cilja (seeking the wrong goal)",
+   "a": "sistem zvesto proizvaja to, kar meri njegov kazalnik, ne tega, kar smo dejansko želeli."
+  },
+  {
+   "id": "term#49",
+   "page": "chapters/06-leverage-points",
+   "kind": "term",
+   "q": "Točka vzvoda (leverage point)",
+   "a": "mesto v sistemu, kjer majhen premik povzroči velike spremembe vedenja."
+  },
+  {
+   "id": "term#50",
+   "page": "leverage/lp-12-numbers",
+   "kind": "term",
+   "q": "Parameter (parameter)",
+   "a": "število v sistemu (stopnja, davek, subvencija); najpogostejši in najšibkejši vzvod."
+  },
+  {
+   "id": "term#51",
+   "page": "leverage/lp-06-information-flows",
+   "kind": "term",
+   "q": "Informacijski tok (information flow)",
+   "a": "kdo kaj ve in kdaj; dodan manjkajoči tok lahko popravi pokvarjeno povratno zanko."
+  },
+  {
+   "id": "term#52",
+   "page": "leverage/lp-02-paradigms",
+   "kind": "term",
+   "q": "Paradigma (paradigm)",
+   "a": "skupne, neizrečene predpostavke, iz katerih izhajajo cilji, pravila in struktura sistema."
+  },
+  {
+   "id": "term#53",
+   "page": "wisdoms/locate-responsibility",
+   "kind": "term",
+   "q": "Notranja odgovornost (intrinsic responsibility)",
+   "a": "zasnova, v kateri odločevalci neposredno občutijo posledice svojih odločitev."
+  },
+  {
+   "id": "leverage/lp-01-transcending-paradigms#1",
+   "page": "leverage/lp-01-transcending-paradigms",
+   "kind": "recall",
+   "q": "Kaj pomeni »preseganje paradigem«?",
+   "a": "Ostati nenavezan na katerokoli paradigmo, vedoč, da nobena ni vsa resnica, da jih lahko zavestno izbiraš in spreminjaš."
+  },
+  {
+   "id": "leverage/lp-01-transcending-paradigms#2",
+   "page": "leverage/lp-01-transcending-paradigms",
+   "kind": "recall",
+   "q": "Zakaj to ni isto kot relativizem?",
+   "a": "Ne pravi, da je vsak pogled enako dober; pravi, da lahko izbereš pogled, ki najbolje služi tvojemu namenu, zavedajoč se, da je model."
+  },
+  {
+   "id": "leverage/lp-02-paradigms#1",
+   "page": "leverage/lp-02-paradigms",
+   "kind": "recall",
+   "q": "Zakaj je paradigme za družbo tako težko spremeniti, za posameznika pa včasih lahko?",
+   "a": "So skupne in nevidne, jemljejo se kot resničnost; posameznik pa lahko svet v enem samem prebisku zagleda drugače."
+  },
+  {
+   "id": "leverage/lp-02-paradigms#2",
+   "page": "leverage/lp-02-paradigms",
+   "kind": "recall",
+   "q": "Kako po Meadows (in Kuhnu) lahko spremenimo paradigme?",
+   "a": "Vztrajno opozarjaj na anomalije in neuspehe stare paradigme, govori in deluj iz nove, postavi ljudi z novo paradigmo na vidna in vplivna mesta ter delaj z odprto mislečo sredino namesto z reakcionarji."
+  },
+  {
+   "id": "leverage/lp-03-goals#1",
+   "page": "leverage/lp-03-goals",
+   "kind": "recall",
+   "q": "Zakaj so cilji večji vzvod kot pravila in samoorganizacija?",
+   "a": "Vse nižje točke se upognejo, da služijo cilju; spremeni ga in se preuredijo."
+  },
+  {
+   "id": "leverage/lp-03-goals#2",
+   "page": "leverage/lp-03-goals",
+   "kind": "recall",
+   "q": "Kako najdeš resnični cilj sistema?",
+   "a": "Iz njegovega vedenja skozi čas, ne iz izrečenega namena."
+  },
+  {
+   "id": "leverage/lp-04-self-organization#1",
+   "page": "leverage/lp-04-self-organization",
+   "kind": "recall",
+   "q": "Zakaj je samoorganizacija nad pravili?",
+   "a": "Je moč, da spremeniš pravila sama (in vse druge nižje točke)."
+  },
+  {
+   "id": "leverage/lp-04-self-organization#2",
+   "page": "leverage/lp-04-self-organization",
+   "kind": "recall",
+   "q": "Katere so sestavine samoorganizacije?",
+   "a": "Vir raznolikosti, način preizkušanja in izbora ter svoboda za poskuse in nove kombinacije."
+  },
+  {
+   "id": "leverage/lp-05-rules#1",
+   "page": "leverage/lp-05-rules",
+   "kind": "recall",
+   "q": "Kam naj po Meadows najprej pogledaš, da razumeš najgloblje napake sistema?",
+   "a": "V njegova pravila in v to, kdo ima moč nad njimi."
+  },
+  {
+   "id": "leverage/lp-05-rules#2",
+   "page": "leverage/lp-05-rules",
+   "kind": "recall",
+   "q": "Zakaj so pravila nad informacijskimi tokovi in zankami?",
+   "a": "Pravila odločijo, katere zanke in informacijski tokovi sploh obstajajo."
+  },
+  {
+   "id": "leverage/lp-06-information-flows#1",
+   "page": "leverage/lp-06-information-flows",
+   "kind": "recall",
+   "q": "Zakaj je dodajanje informacijskega toka večji vzvod kot krepitev zanke?",
+   "a": "Ustvari novo povratno zanko tam, kjer je ni bilo, običajno z nizkimi stroški."
+  },
+  {
+   "id": "leverage/lp-06-information-flows#2",
+   "page": "leverage/lp-06-information-flows",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo v nizozemskih hišah iz Meadowsine zgodbe?",
+   "a": "Hiše s števcem elektrike v vhodni veži so porabile približno tretjino manj elektrike kot enake hiše s števcem v kleti."
+  },
+  {
+   "id": "leverage/lp-07-reinforcing-loops#1",
+   "page": "leverage/lp-07-reinforcing-loops",
+   "kind": "recall",
+   "q": "Zakaj Meadows raje zmanjša ojačanje krepilne zanke, kot da bi krepila uravnoteževalne zanke proti njej?",
+   "a": "Zmanjšanje ojačanja napade vzrok in se izogne stopnjevanemu boju; uravnoteževalne zanke popravljajo za nazaj in jih je mogoče preplaviti."
+  },
+  {
+   "id": "leverage/lp-07-reinforcing-loops#2",
+   "page": "leverage/lp-07-reinforcing-loops",
+   "kind": "recall",
+   "q": "Navedi dva družbena ukrepa, ki zmanjšata ojačanje zanke »uspeh uspešnim«.",
+   "a": "Progresivni davki ali davki na dediščino, splošno javno šolstvo, protimonopolno pravo."
+  },
+  {
+   "id": "leverage/lp-08-balancing-loops#1",
+   "page": "leverage/lp-08-balancing-loops",
+   "kind": "recall",
+   "q": "Zakaj Meadows pravi »glede na vplive, ki jih poskušajo popraviti«?",
+   "a": "Uravnoteževalna zanka je ustrezna le, če je tako močna kot motnja; ko vplivi rastejo, mora rasti tudi zanka."
+  },
+  {
+   "id": "leverage/lp-08-balancing-loops#2",
+   "page": "leverage/lp-08-balancing-loops",
+   "kind": "recall",
+   "q": "Zakaj so zanke za nujne primere še posebej ogrožene?",
+   "a": "Večino časa so videti nekoristne, zato jih ukinejo, da bi prihranili, do nujnega primera."
+  },
+  {
+   "id": "leverage/lp-09-delays#1",
+   "page": "leverage/lp-09-delays",
+   "kind": "recall",
+   "q": "Zakaj Meadows zamike meri »glede na hitrost sprememb v sistemu«?",
+   "a": "Zamik je problem le, če se sistem med njim znatno spremeni; isti zamik je v počasnem sistemu neškodljiv, v hitrem pa destabilizira."
+  },
+  {
+   "id": "leverage/lp-09-delays#2",
+   "page": "leverage/lp-09-delays",
+   "kind": "recall",
+   "q": "Kaj lahko narediš, ko zamika ni mogoče skrajšati?",
+   "a": "Upočasniš hitrost sprememb v sistemu, da ima zakasnela povratna informacija čas delovati."
+  },
+  {
+   "id": "leverage/lp-10-stock-and-flow-structures#1",
+   "page": "leverage/lp-10-stock-and-flow-structures",
+   "kind": "recall",
+   "q": "Zakaj ima fizična struktura močan učinek, a je razmeroma nizko na seznamu?",
+   "a": "Določa, kaj je mogoče, a ko je zgrajena, jo je počasi in drago spreminjati."
+  },
+  {
+   "id": "leverage/lp-10-stock-and-flow-structures#2",
+   "page": "leverage/lp-10-stock-and-flow-structures",
+   "kind": "recall",
+   "q": "Kje je pravi vzvod pri strukturi zalog in tokov?",
+   "a": "V dobri začetni zasnovi ter v razumevanju meja in ozkih grl obstoječe strukture."
+  },
+  {
+   "id": "leverage/lp-11-buffers#1",
+   "page": "leverage/lp-11-buffers",
+   "kind": "recall",
+   "q": "Kaj naredi zalogo za blažilnik?",
+   "a": "Da je velika glede na svoje tokove, zato vsrka nihanja."
+  },
+  {
+   "id": "leverage/lp-11-buffers#2",
+   "page": "leverage/lp-11-buffers",
+   "kind": "recall",
+   "q": "Zakaj je sprememba blažilnikov le zmeren vzvod?",
+   "a": "Blažilniki so običajno fizični, počasni in dragi za spreminjanje, prevelik blažilnik pa sistem naredi togega."
+  },
+  {
+   "id": "leverage/lp-12-numbers#1",
+   "page": "leverage/lp-12-numbers",
+   "kind": "recall",
+   "q": "Zakaj so parametri šibka točka vzvoda?",
+   "a": "Spremenijo velikost in časovni potek vedenja, ne pa njegove vrste; zanke in cilji ostanejo isti."
+  },
+  {
+   "id": "leverage/lp-12-numbers#2",
+   "page": "leverage/lp-12-numbers",
+   "kind": "recall",
+   "q": "Kdaj lahko parameter postane močna točka vzvoda?",
+   "a": "Ko prestopi prag, ki premakne prevlado zank, ali ko spremeni zamik, blažilnik ali ojačanje zanke."
+  },
+  {
+   "id": "traps/drift-to-low-performance#1",
+   "page": "traps/drift-to-low-performance",
+   "kind": "recall",
+   "q": "Kateri dve lastnosti spremenita uravnoteževalno zanko v drsenje k slabšim dosežkom?",
+   "a": "Cilj sledi zaznanemu dosežku, zaznava pa je pristranska k negativnemu."
+  },
+  {
+   "id": "traps/drift-to-low-performance#2",
+   "page": "traps/drift-to-low-performance",
+   "kind": "recall",
+   "q": "Zakaj nihče ne opazi drsenja?",
+   "a": "Je počasno, vsaka primerjava pa je z bližnjo preteklostjo, ki je prav tako zdrsnila."
+  },
+  {
+   "id": "traps/drift-to-low-performance#3",
+   "page": "traps/drift-to-low-performance",
+   "kind": "recall",
+   "q": "Kako lahko ista struktura postane priložnost?",
+   "a": "Naj standard sledi najboljšim dosežkom namesto najslabšim: drsenje gre navzgor."
+  },
+  {
+   "id": "traps/escalation#1",
+   "page": "traps/escalation",
+   "kind": "recall",
+   "q": "Kako dve uravnoteževalni zanki tvorita krepilno zanko?",
+   "a": "Cilj vsake strani je določen z zalogo druge (plus prednost), zato vsak popravek ene strani dvigne cilj druge."
+  },
+  {
+   "id": "traps/escalation#2",
+   "page": "traps/escalation",
+   "kind": "recall",
+   "q": "Naštej Meadowsina izhoda.",
+   "a": "Enostranska razorožitev (zavrni tekmovanje) in pogajanje o sistemu z uravnoteževalnimi zankami, ki omejujejo stopnjevanje."
+  },
+  {
+   "id": "traps/escalation#3",
+   "page": "traps/escalation",
+   "kind": "recall",
+   "q": "Kaj se v modelu spremeni, ko se obe strani odzivata hitreje?",
+   "a": "Le tempo tekme; smer ostane enaka."
+  },
+  {
+   "id": "traps/policy-resistance#1",
+   "page": "traps/policy-resistance",
+   "kind": "recall",
+   "q": "Kakšna je struktura odpora proti ukrepom?",
+   "a": "Več uravnoteževalnih zank okoli iste zaloge, vsaka vleče proti drugemu cilju."
+  },
+  {
+   "id": "traps/policy-resistance#2",
+   "page": "traps/policy-resistance",
+   "kind": "recall",
+   "q": "Zakaj večji trud enega akterja redko pomaga?",
+   "a": "Vrzeli drugih se povečajo, zato močneje vlečejo nazaj; trud se stopnjuje, zaloga se komaj premakne."
+  },
+  {
+   "id": "traps/policy-resistance#3",
+   "page": "traps/policy-resistance",
+   "kind": "recall",
+   "q": "Katera sta Meadowsina izhoda?",
+   "a": "Popusti (nehaj pritiskati, da se lahko sprostijo tudi drugi) in poišči nadrejeni cilj, ki si ga delijo vsi akterji."
+  },
+  {
+   "id": "traps/rule-beating#1",
+   "page": "traps/rule-beating",
+   "kind": "recall",
+   "q": "Kaj je izigravanje pravil?",
+   "a": "Vedenje, ki spoštuje črko pravila, izniči pa njegov namen."
+  },
+  {
+   "id": "traps/rule-beating#2",
+   "page": "traps/rule-beating",
+   "kind": "recall",
+   "q": "Zakaj zaostritev pravila običajno ne deluje?",
+   "a": "Vsako novo pravilo ima svojo črko, ki jo je mogoče izpolniti brez duha; zanka izmikanja in zaostrovanja je krepilna."
+  },
+  {
+   "id": "traps/rule-beating#3",
+   "page": "traps/rule-beating",
+   "kind": "recall",
+   "q": "Kakšen je Meadowsin izhod?",
+   "a": "Izigravanje obravnavaj kot povratno informacijo in pravila preoblikuj tako, da ustvarjalnost ljudi služi namenu pravila."
+  },
+  {
+   "id": "traps/seeking-the-wrong-goal#1",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "recall",
+   "q": "Kako se zasledovanje napačnega cilja razlikuje od izigravanja pravil?",
+   "a": "Pri izigravanju se ljudje izmikajo namenu pravila; pri zasledovanju napačnega cilja sistem zvesto doseže slabo določen cilj."
+  },
+  {
+   "id": "traps/seeking-the-wrong-goal#2",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "recall",
+   "q": "Kateri je Meadowsin glavni primer?",
+   "a": "BDP kot cilj za blaginjo naroda."
+  },
+  {
+   "id": "traps/seeking-the-wrong-goal#3",
+   "page": "traps/seeking-the-wrong-goal",
+   "kind": "recall",
+   "q": "Pred katero zamenjavo Meadows posebej svari?",
+   "a": "Pred zamenjavo truda z rezultatom."
+  },
+  {
+   "id": "traps/shifting-the-burden#1",
+   "page": "traps/shifting-the-burden",
+   "kind": "recall",
+   "q": "Katere tri zanke sestavljajo past?",
+   "a": "Hitra simptomatska uravnoteževalna zanka (popravek), počasna temeljna uravnoteževalna zanka (lastna zmožnost) in krepilna zanka, ki jo ustvari stranski učinek popravka na zmožnost."
+  },
+  {
+   "id": "traps/shifting-the-burden#2",
+   "page": "traps/shifting-the-burden",
+   "kind": "recall",
+   "q": "Zakaj se simptom po odtegnitvi vrne hujši?",
+   "a": "Lastna zmožnost sistema je upadla, medtem ko je delo opravljal popravek, zato je za soočenje s problemom manj sredstev."
+  },
+  {
+   "id": "traps/shifting-the-burden#3",
+   "page": "traps/shifting-the-burden",
+   "kind": "recall",
+   "q": "Kaj loči dober poseg od pasti?",
+   "a": "Dober poseg okrepi lastno zmožnost sistema in se nato umakne; past jo nadomesti."
+  },
+  {
+   "id": "traps/success-to-the-successful#1",
+   "page": "traps/success-to-the-successful",
+   "kind": "recall",
+   "q": "Kaj naredi uspeh samookrepljujoč?",
+   "a": "Zmaga prinese vire, ki povečajo možnost ponovne zmage, viri poraženca pa se krčijo."
+  },
+  {
+   "id": "traps/success-to-the-successful#2",
+   "page": "traps/success-to-the-successful",
+   "kind": "recall",
+   "q": "Zakaj drobna začetna prednost vodi v enak izid?",
+   "a": "Struktura okrepi vsako razliko; manjša razlika le dlje raste."
+  },
+  {
+   "id": "traps/success-to-the-successful#3",
+   "page": "traps/success-to-the-successful",
+   "kind": "recall",
+   "q": "Naštej tri Meadowsine izhode.",
+   "a": "Diverzifikacija (poraženec igra drugo igro), omejitev zmagovalčevega dobitka (protimonopolno pravo) in izravnava igrišča (prerazdelitev, javno šolstvo, davki na dediščino)."
+  },
+  {
+   "id": "traps/tragedy-of-the-commons#1",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "recall",
+   "q": "Kaj naredi skupni vir za past in ne le za skupni vir?",
+   "a": "Povratna zveza od stanja vira do odločitve vsakega uporabnika je prešibka (razredčena na 1/N) ali prepočasna. Zato prevladuje rastna zanka vsakega uporabnika, dokler vir ni poškodovan."
+  },
+  {
+   "id": "traps/tragedy-of-the-commons#2",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "recall",
+   "q": "Naštej Meadowsine tri izhode.",
+   "a": "Izobraževati in spodbujati; privatizirati, da vsak uporabnik nosi lastne posledice; regulirati z »vzajemno prisilo, vzajemno dogovorjeno«."
+  },
+  {
+   "id": "traps/tragedy-of-the-commons#3",
+   "page": "traps/tragedy-of-the-commons",
+   "kind": "recall",
+   "q": "Katero točko vzvoda uporabi aplikacija, ki vsakemu gospodinjstvu pokaže porabo vode ob povprečju soseske?",
+   "a": "#6 informacijski tokovi. Manjkajočo povratno zvezo postavi pred osebo, ki odloča."
+  },
+  {
+   "id": "wisdoms/celebrate-complexity#1",
+   "page": "wisdoms/celebrate-complexity",
+   "kind": "recall",
+   "q": "Kje poskušaš poenostaviti nekaj, kar bi bilo bolj zdravo, če bi ostalo raznoliko?",
+   "a": "Kaj bi pridobil in kaj tvegal, če bi dovolil več raznolikosti?"
+  },
+  {
+   "id": "wisdoms/defy-the-disciplines#1",
+   "page": "wisdoms/defy-the-disciplines",
+   "kind": "recall",
+   "q": "Od katere stroke bi se moral učiti, da bi razumel problem, ki ti je pomemben, in kaj te ovira?",
+   "a": "Koga s tega področja bi lahko ta teden vprašal osnovno vprašanje?"
+  },
+  {
+   "id": "wisdoms/dont-erode-the-goal-of-goodness#1",
+   "page": "wisdoms/dont-erode-the-goal-of-goodness",
+   "kind": "recall",
+   "q": "Kje si znižal moralni standard, ker »so ljudje pač taki«?",
+   "a": "Kateri zgled boljšega vedenja bi lahko namesto tega imel pred očmi?"
+  },
+  {
+   "id": "wisdoms/expand-the-boundary-of-caring#1",
+   "page": "wisdoms/expand-the-boundary-of-caring",
+   "kind": "recall",
+   "q": "Kdo ali kaj je tik zunaj meje tvoje skrbi, a nanj vplivajo tvoje odločitve?",
+   "a": "Kaj bi se spremenilo, če bi ga vključil?"
+  },
+  {
+   "id": "wisdoms/expand-time-horizons#1",
+   "page": "wisdoms/expand-time-horizons",
+   "kind": "recall",
+   "q": "Katera odločitev pred teboj je v desetletnem obzorju videti drugače kot v enoletnem?",
+   "a": "V katerem obzorju se o njej dejansko odloča?"
+  },
+  {
+   "id": "wisdoms/expose-mental-models#1",
+   "page": "wisdoms/expose-mental-models",
+   "kind": "recall",
+   "q": "Katerega prepričanja o tem, kako deluje tvoje delo ali življenje, nisi še nikoli narisal, zapisal ali dovolil, da ga kdo izpodbija?",
+   "a": "Nariši ga kot majhen diagram zank. Kaj si moral odločiti, česar prej nisi opazil?"
+  },
+  {
+   "id": "wisdoms/feedback-policies#1",
+   "page": "wisdoms/feedback-policies",
+   "kind": "recall",
+   "q": "Katero fiksno pravilo, ki mu slediš (ali ga uveljavljaš), bi delovalo bolje, če bi se odzivalo na stanje sistema?",
+   "a": "Kaj bi meril in kako bi se pravilo kot odziv spremenilo?"
+  },
+  {
+   "id": "wisdoms/get-the-beat#1",
+   "page": "wisdoms/get-the-beat",
+   "kind": "recall",
+   "q": "Kateri sistem v svojem življenju poskušaš spremeniti, ne da bi prej opazoval njegovo vedenje skozi čas?",
+   "a": "Izberi enega in nekaj tednov le opazuj in beleži. Zapiši, kaj te preseneti."
+  },
+  {
+   "id": "wisdoms/go-for-the-good-of-the-whole#1",
+   "page": "wisdoms/go-for-the-good-of-the-whole",
+   "kind": "recall",
+   "q": "Kje ti (ali tvoja ekipa) optimiziraš del na račun celote?",
+   "a": "Kaj bi se spremenilo, če bi meril celoto?"
+  },
+  {
+   "id": "wisdoms/honor-information#1",
+   "page": "wisdoms/honor-information",
+   "kind": "recall",
+   "q": "Kje v sistemu, ki mu pripadaš, informacije prihajajo pozno, izkrivljene ali sploh ne, in kdo ima od tega korist?",
+   "a": "Kakšna bi bila najmanjša sprememba, ki bi pravo informacijo spravila do osebe, ki odloča?"
+  },
+  {
+   "id": "wisdoms/listen-to-the-system#1",
+   "page": "wisdoms/listen-to-the-system",
+   "kind": "recall",
+   "q": "Kaj v sistemu, ki ga želiš izboljšati, že deluje, pa tega nisi opazil ali cenil?",
+   "a": "Kako bi ga tvoj poseg lahko okrepil, namesto da ga nadomesti?"
+  },
+  {
+   "id": "wisdoms/locate-responsibility#1",
+   "page": "wisdoms/locate-responsibility",
+   "kind": "recall",
+   "q": "Kdo v sistemu, ki ga poznaš, sprejema odločitve, ne da bi čutil njihove posledice?",
+   "a": "Kakšna sprememba bi mu omogočila, da te posledice čuti neposredno?"
+  },
+  {
+   "id": "wisdoms/pay-attention-to-what-is-important#1",
+   "page": "wisdoms/pay-attention-to-what-is-important",
+   "kind": "recall",
+   "q": "Katera pomembna stvar v tvojem življenju ali delu nima pripisane številke in zato tiho izgublja proti stvarem, ki jo imajo?",
+   "a": "Kako bi ji lahko dal glas pri svojih odločitvah, ne da bi jo spremenil v še eno merilo?"
+  },
+  {
+   "id": "wisdoms/stay-humble#1",
+   "page": "wisdoms/stay-humble",
+   "kind": "recall",
+   "q": "Kdaj si nazadnje branil odločitev, za katero si že sumil, da je napačna?",
+   "a": "Kaj bi ti olajšalo, da bi rekel »motil sem se, prilagodimo«?"
+  },
+  {
+   "id": "wisdoms/use-language-with-care#1",
+   "page": "wisdoms/use-language-with-care",
+   "kind": "recall",
+   "q": "Kateri sistemski pojem iz te knjige je postal del tvojega vsakdanjega besedišča in kaj zdaj vidiš, česar prej nisi?",
+   "a": "In kateri olepševalni izraz na tvojem delovnem mestu skriva nekaj, o čemer bi morali govoriti odkrito?"
+  },
+  {
+   "id": "zoo/inventory-with-delays#1",
+   "page": "zoo/inventory-with-delays",
+   "kind": "recall",
+   "q": "Naštej tri zamike v modelu prodajalca avtomobilov.",
+   "a": "Zamik zaznave (povprečenje prodaje, preden verjameš v spremembo), zamik odziva (postopno zapiranje vrzeli) in zamik dobave (od naročila do prihoda)."
+  },
+  {
+   "id": "zoo/inventory-with-delays#2",
+   "page": "zoo/inventory-with-delays",
+   "kind": "recall",
+   "q": "Zakaj hitrejši odziv nihanje poslabša?",
+   "a": "Prodajalka naroča močneje, medtem ko so prejšnja naročila še na poti. Ko vsa pridejo, zaloga prenihá še bolj, zmanjšanje pa prenihá v drugo smer."
+  },
+  {
+   "id": "zoo/inventory-with-delays#3",
+   "page": "zoo/inventory-with-delays",
+   "kind": "recall",
+   "q": "Katera ena informacija bi prodajalkino politiko najbolj izboljšala?",
+   "a": "Koliko avtomobilov je že naročenih, a še ne dobavljenih (dobavna cev), da neha naročati za vrzeli, ki se že zapolnjujejo."
+  },
+  {
+   "id": "zoo/nonrenewable-resource#1",
+   "page": "zoo/nonrenewable-resource",
+   "kind": "recall",
+   "q": "Zakaj črpanje upada, čeprav nafta ostaja v zemlji?",
+   "a": "Vsaka vrtina da manj, ko se nahajališče prazni. Ko dobiček na vrtino ne pokrije več amortizacije, se zaloga kapitala krči, zato črpanje pade, preden vir fizično izgine."
+  },
+  {
+   "id": "zoo/nonrenewable-resource#2",
+   "page": "zoo/nonrenewable-resource",
+   "kind": "recall",
+   "q": "Za koliko podvojitev vira zamakne vrh?",
+   "a": "Za približno en čas podvojitve kapitala za črpanje: v tem modelu približno 7 let pri 10-% rasti."
+  },
+  {
+   "id": "zoo/nonrenewable-resource#3",
+   "page": "zoo/nonrenewable-resource",
+   "kind": "recall",
+   "q": "Kaj za neobnovljiv vir pomeni »omejen z zalogo«?",
+   "a": "Njegovo skupno rabo določa zaloga; mogoča je katerakoli hitrost črpanja, dokler ga ne zmanjka. Prava izbira je hitrost in s tem, kako dolgo bo trajal."
+  },
+  {
+   "id": "zoo/population-and-capital#1",
+   "page": "zoo/population-and-capital",
+   "kind": "recall",
+   "q": "Zakaj se prebivalstvo in industrijski kapital vedeta podobno?",
+   "a": "Oba sta zaloga s krepilnim dotokom, sorazmernim z zalogo (rojstva, naložbe), in uravnoteževalnim odtokom, sorazmernim z zalogo (smrti, amortizacija). Ista struktura, ista vedenja."
+  },
+  {
+   "id": "zoo/population-and-capital#2",
+   "page": "zoo/population-and-capital",
+   "kind": "recall",
+   "q": "Naštej dva načina, kako pospešiti rast kapitala.",
+   "a": "Vložiti večji delež proizvodnje ali podaljšati življenjsko dobo kapitala (nižja amortizacija)."
+  },
+  {
+   "id": "zoo/population-and-capital#3",
+   "page": "zoo/population-and-capital",
+   "kind": "recall",
+   "q": "Česa ti model prebivalstva s stalnimi stopnjami ne pove?",
+   "a": "Ali bosta stopnji rojstev in smrti res ostali stalni. Model kaže posledice predpostavk, ne tega, kaj poganja predpostavke."
+  },
+  {
+   "id": "zoo/renewable-resource#1",
+   "page": "zoo/renewable-resource",
+   "kind": "recall",
+   "q": "Kaj za obnovljiv vir pomeni »omejen s tokom«?",
+   "a": "Trajnostno ga je mogoče izkoriščati le do hitrosti njegove obnove. Mejo postavlja tok, ne zaloga."
+  },
+  {
+   "id": "zoo/renewable-resource#2",
+   "page": "zoo/renewable-resource",
+   "kind": "recall",
+   "q": "Zakaj lahko bolj učinkovita flota povzroči zlom?",
+   "a": "Učinkovitost ohranja visok ulov na ladjo tudi, ko je rib malo, zato dobiček ne pade dovolj zgodaj, da bi ustavil rast flote. Uravnoteževalni signal pride prepozno."
+  },
+  {
+   "id": "zoo/renewable-resource#3",
+   "page": "zoo/renewable-resource",
+   "kind": "recall",
+   "q": "Kaj v tem modelu odloča med ravnovesjem, nihanjem in zlomom?",
+   "a": "Kako močno in kako hitro se ulov na ladjo (in s tem naložbe) odzove na upadanje rib, skupaj s tem, kako hitro lahko flota raste."
+  },
+  {
+   "id": "zoo/shifting-dominance#1",
+   "page": "zoo/shifting-dominance",
+   "kind": "recall",
+   "q": "Kaj premakne prevlado, če se zunaj sistema nič ne spremeni?",
+   "a": "Moč zank je odvisna od zalog. Ko se zaloge spreminjajo, lahko ena zanka postane močnejša od druge."
+  },
+  {
+   "id": "zoo/shifting-dominance#2",
+   "page": "zoo/shifting-dominance",
+   "kind": "recall",
+   "q": "Kje na S-krivulji se prevlada začne premikati od R k B?",
+   "a": "V prevojni točki, kjer je rast najhitrejša. Za njo uravnoteževalna zanka pridobiva relativno moč in rast se upočasnjuje."
+  },
+  {
+   "id": "zoo/shifting-dominance#3",
+   "page": "zoo/shifting-dominance",
+   "kind": "recall",
+   "q": "Zakaj je ekstrapoliranje trenda v sistemskem smislu tvegano?",
+   "a": "Trend kaže le zanko, ki prevladuje zdaj. Ko se zaloge premaknejo, lahko prevzamejo druge zanke in vedenje obrnejo."
+  },
+  {
+   "id": "zoo/thermostat#1",
+   "page": "zoo/thermostat",
+   "kind": "recall",
+   "q": "Zakaj se soba ustali pod nastavitvijo?",
+   "a": "Toplota uhaja, medtem ko peč greje. Soba se ustali tam, kjer je dovod toplote enak izgubam, kar se zgodi, preden je nastavitev dosežena."
+  },
+  {
+   "id": "zoo/thermostat#2",
+   "page": "zoo/thermostat",
+   "kind": "recall",
+   "q": "Naštej tri načine, kako sobo približati nastavitvi.",
+   "a": "Termostat nastavi višje (cilj nadomesti izgube), izoliraj (oslabi zanko uhajanja) ali uporabi močnejše ali integralno krmiljenje peči (okrepi popravno zanko)."
+  },
+  {
+   "id": "zoo/thermostat#3",
+   "page": "zoo/thermostat",
+   "kind": "recall",
+   "q": "Kaj tu pomeni »povratna zveza lahko vpliva le na prihodnost«?",
+   "a": "Termostat se odzove na temperaturo, ki jo izmeri zdaj, ta pa je rezultat preteklih tokov. Njegov odziv spremeni le to, kar se zgodi potem."
+  }
+ ]
+}

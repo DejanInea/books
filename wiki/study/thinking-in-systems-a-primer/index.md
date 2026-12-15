@@ -6,7 +6,7 @@ chapter: null
 lang: "sl"
 confidence: "high"
 tags: ["pregled"]
-updated: "2026-12-14"
+updated: "2026-12-15"
 ---
 # Thinking in Systems: A Primer — pregled
 
@@ -49,10 +49,12 @@ Lok gre od **videnja** (prvi del) prek **razumevanja zakaj** (drugi del) do **de
 
 ## Kako uporabljati ta vodič (za drugo branje)
 
-- **Hitra osvežitev:** [[study/thinking-in-systems-a-primer/cheat-sheet|plonkec]], nato strani poglavij.
+- **Hitra osvežitev:** [[study/thinking-in-systems-a-primer/cheat-sheet|plonk listek]], nato strani poglavij.
 - **Poglobitev:** vsaka stran pojma ima razdelek *Poglobljeno*: matematiko za sliko, razprave in povezave z drugimi knjigami v tej knjižnici.
 - **Igra:** vsaka dinamična ideja ima simulacijo. Spremeni en drsnik naenkrat in napovej izid, preden pritisneš predvajaj.
-- **Preizkusi se:** vprašanja za priklic na vsaki strani se odprejo šele ob kliku.
+- **Preizkusi se:** vprašanja za priklic na vsaki strani se odprejo šele ob kliku. Na spletni strani so vsa (skupaj z izrazi iz [[study/thinking-in-systems-a-primer/glossary|slovarčka]]) tudi **kartice** s ponavljanjem po Leitnerjevem sistemu, za vsako poglavje pa je na voljo **kviz**.
+- **Poglej celoto:** **pojmovni zemljevid** na spletni strani nariše vse strani in povezave med njimi.
+- **Preveri v svojem izvodu:** spletna stran pod **Za preverjanje v knjigi** po poglavjih zbere vse postavke ⚠️, vsako s kljukico.
 - **Piši nazaj:** polje *Moji zapiski* na vsaki strani je tvoje. Izvozi ga in postane del wikija.
 
 ## V tej knjižnici

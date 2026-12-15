@@ -7,6 +7,7 @@
   "cover": "https://covers.openlibrary.org/b/isbn/9781603580557-M.jpg?default=false",
   "overview": "index",
   "glossary": "glossary",
+  "leverage": true,
   "cheatSheet": "cheat-sheet",
   "parts": [
     { "title": { "en": "Front matter", "sl": "Uvodni del" }, "chapters": ["00-introduction"] },

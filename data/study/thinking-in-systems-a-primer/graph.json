@@ -1,0 +1,2396 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/00-introduction",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Introduction: The Systems Lens",
+    "sl": "Uvod: Sistemska leča"
+   }
+  },
+  {
+   "id": "chapters/01-the-basics",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 The Basics",
+    "sl": "1. pogl. Osnove"
+   }
+  },
+  {
+   "id": "chapters/02-systems-zoo",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 A Brief Visit to the Systems Zoo",
+    "sl": "2. pogl. Kratek obisk v sistemskem živalskem vrtu"
+   }
+  },
+  {
+   "id": "chapters/03-why-systems-work-so-well",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 Why Systems Work So Well",
+    "sl": "3. pogl. Zakaj sistemi tako dobro delujejo"
+   }
+  },
+  {
+   "id": "chapters/04-why-systems-surprise-us",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 Why Systems Surprise Us",
+    "sl": "4. pogl. Zakaj nas sistemi presenečajo"
+   }
+  },
+  {
+   "id": "chapters/05-system-traps-and-opportunities",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 System Traps… and Opportunities",
+    "sl": "5. pogl. Sistemske pasti … in priložnosti"
+   }
+  },
+  {
+   "id": "chapters/06-leverage-points",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Leverage Points",
+    "sl": "6. pogl. Točke vzvoda"
+   }
+  },
+  {
+   "id": "chapters/07-living-in-a-world-of-systems",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 Living in a World of Systems",
+    "sl": "7. pogl. Življenje v svetu sistemov"
+   }
+  },
+  {
+   "id": "chapters/08-appendix",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Appendix",
+    "sl": "Dodatek"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
+   "id": "concepts/balancing-loop",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Balancing loop",
+    "sl": "Uravnoteževalna zanka"
+   }
+  },
+  {
+   "id": "concepts/behavior-over-time-graph",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Behavior-over-time graph",
+    "sl": "Graf vedenja skozi čas"
+   }
+  },
+  {
+   "id": "concepts/boundaries",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Boundaries",
+    "sl": "Meje sistema"
+   }
+  },
+  {
+   "id": "concepts/bounded-rationality",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Bounded rationality",
+    "sl": "Omejena racionalnost"
+   }
+  },
+  {
+   "id": "concepts/delays",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Delays",
+    "sl": "Zamiki"
+   }
+  },
+  {
+   "id": "concepts/dynamic-equilibrium",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Dynamic equilibrium",
+    "sl": "Dinamično ravnovesje"
+   }
+  },
+  {
+   "id": "concepts/elements",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Elements",
+    "sl": "Elementi"
+   }
+  },
+  {
+   "id": "concepts/events-behavior-structure",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Events, behavior, structure",
+    "sl": "Dogodki, vedenje, struktura"
+   }
+  },
+  {
+   "id": "concepts/feedback-loop",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Feedback loop",
+    "sl": "Povratna zanka"
+   }
+  },
+  {
+   "id": "concepts/flow",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Flow",
+    "sl": "Tok"
+   }
+  },
+  {
+   "id": "concepts/hierarchy",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Hierarchy",
+    "sl": "Hierarhija"
+   }
+  },
+  {
+   "id": "concepts/interconnections",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Interconnections",
+    "sl": "Povezave"
+   }
+  },
+  {
+   "id": "concepts/layers-of-limits",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Layers of limits",
+    "sl": "Plasti omejitev"
+   }
+  },
+  {
+   "id": "concepts/nonlinearity",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Nonlinearity",
+    "sl": "Nelinearnost"
+   }
+  },
+  {
+   "id": "concepts/purpose",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Purpose (function)",
+    "sl": "Namen (funkcija)"
+   }
+  },
+  {
+   "id": "concepts/reinforcing-loop",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Reinforcing loop",
+    "sl": "Krepilna zanka"
+   }
+  },
+  {
+   "id": "concepts/resilience",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Resilience",
+    "sl": "Odpornost (prožnost)"
+   }
+  },
+  {
+   "id": "concepts/self-organization",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Self-organization",
+    "sl": "Samoorganizacija"
+   }
+  },
+  {
+   "id": "concepts/stock",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Stock",
+    "sl": "Zaloga"
+   }
+  },
+  {
+   "id": "concepts/stocks-as-buffers",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Stocks as buffers",
+    "sl": "Zaloge kot blažilniki"
+   }
+  },
+  {
+   "id": "concepts/system",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "System",
+    "sl": "Sistem"
+   }
+  },
+  {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Thinking in Systems: overview",
+    "sl": "Thinking in Systems: pregled"
+   }
+  },
+  {
+   "id": "leverage/lp-01-transcending-paradigms",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "1. Transcending paradigms",
+    "sl": "1. Preseganje paradigem"
+   }
+  },
+  {
+   "id": "leverage/lp-02-paradigms",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "2. Paradigms",
+    "sl": "2. Paradigme"
+   }
+  },
+  {
+   "id": "leverage/lp-03-goals",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "3. Goals",
+    "sl": "3. Cilji"
+   }
+  },
+  {
+   "id": "leverage/lp-04-self-organization",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "4. Self-organization",
+    "sl": "4. Samoorganizacija"
+   }
+  },
+  {
+   "id": "leverage/lp-05-rules",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "5. Rules",
+    "sl": "5. Pravila"
+   }
+  },
+  {
+   "id": "leverage/lp-06-information-flows",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "6. Information flows",
+    "sl": "6. Informacijski tokovi"
+   }
+  },
+  {
+   "id": "leverage/lp-07-reinforcing-loops",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "7. Reinforcing feedback loops",
+    "sl": "7. Krepilne zanke"
+   }
+  },
+  {
+   "id": "leverage/lp-08-balancing-loops",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "8. Balancing feedback loops",
+    "sl": "8. Uravnoteževalne zanke"
+   }
+  },
+  {
+   "id": "leverage/lp-09-delays",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "9. Delays",
+    "sl": "9. Zamiki"
+   }
+  },
+  {
+   "id": "leverage/lp-10-stock-and-flow-structures",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "10. Stock-and-flow structures",
+    "sl": "10. Struktura zalog in tokov"
+   }
+  },
+  {
+   "id": "leverage/lp-11-buffers",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "11. Buffers",
+    "sl": "11. Blažilniki"
+   }
+  },
+  {
+   "id": "leverage/lp-12-numbers",
+   "type": "leverage-point",
+   "chapter": 6,
+   "title": {
+    "en": "12. Numbers",
+    "sl": "12. Številke"
+   }
+  },
+  {
+   "id": "traps/drift-to-low-performance",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Drift to low performance",
+    "sl": "Drsenje k slabšim dosežkom"
+   }
+  },
+  {
+   "id": "traps/escalation",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Escalation",
+    "sl": "Stopnjevanje (eskalacija)"
+   }
+  },
+  {
+   "id": "traps/policy-resistance",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Policy resistance",
+    "sl": "Odpor proti ukrepom"
+   }
+  },
+  {
+   "id": "traps/rule-beating",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Rule beating",
+    "sl": "Izigravanje pravil"
+   }
+  },
+  {
+   "id": "traps/seeking-the-wrong-goal",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Seeking the wrong goal",
+    "sl": "Zasledovanje napačnega cilja"
+   }
+  },
+  {
+   "id": "traps/shifting-the-burden",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Shifting the burden to the intervenor",
+    "sl": "Prelaganje bremena na posrednika"
+   }
+  },
+  {
+   "id": "traps/success-to-the-successful",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Success to the successful",
+    "sl": "Uspeh uspešnim"
+   }
+  },
+  {
+   "id": "traps/tragedy-of-the-commons",
+   "type": "trap",
+   "chapter": 5,
+   "title": {
+    "en": "Tragedy of the commons",
+    "sl": "Tragedija skupnega"
+   }
+  },
+  {
+   "id": "wisdoms/celebrate-complexity",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Celebrate complexity",
+    "sl": "Slavi kompleksnost"
+   }
+  },
+  {
+   "id": "wisdoms/defy-the-disciplines",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Defy the disciplines",
+    "sl": "Preseži meje strok"
+   }
+  },
+  {
+   "id": "wisdoms/dont-erode-the-goal-of-goodness",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Don't erode the goal of goodness",
+    "sl": "Ne dopusti, da se cilj dobrega razkraja"
+   }
+  },
+  {
+   "id": "wisdoms/expand-the-boundary-of-caring",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Expand the boundary of caring",
+    "sl": "Razširi meje skrbi"
+   }
+  },
+  {
+   "id": "wisdoms/expand-time-horizons",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Expand time horizons",
+    "sl": "Razširi časovna obzorja"
+   }
+  },
+  {
+   "id": "wisdoms/expose-mental-models",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Expose your mental models to the light of day",
+    "sl": "Razkrij svoje miselne modele"
+   }
+  },
+  {
+   "id": "wisdoms/feedback-policies",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Make feedback policies for feedback systems",
+    "sl": "Za povratne sisteme oblikuj povratne politike"
+   }
+  },
+  {
+   "id": "wisdoms/get-the-beat",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Get the beat of the system",
+    "sl": "Ujemi ritem sistema"
+   }
+  },
+  {
+   "id": "wisdoms/go-for-the-good-of-the-whole",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Go for the good of the whole",
+    "sl": "Prizadevaj si za dobro celote"
+   }
+  },
+  {
+   "id": "wisdoms/honor-information",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Honor, respect, and distribute information",
+    "sl": "Spoštuj in deli informacije"
+   }
+  },
+  {
+   "id": "wisdoms/listen-to-the-system",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Listen to the wisdom of the system",
+    "sl": "Prisluhni modrosti sistema"
+   }
+  },
+  {
+   "id": "wisdoms/locate-responsibility",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Locate responsibility in the system",
+    "sl": "Odgovornost poišči v sistemu"
+   }
+  },
+  {
+   "id": "wisdoms/pay-attention-to-what-is-important",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Pay attention to what is important, not just what is quantifiable",
+    "sl": "Bodi pozoren na pomembno, ne le na merljivo"
+   }
+  },
+  {
+   "id": "wisdoms/stay-humble",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Stay humble — stay a learner",
+    "sl": "Ostani skromen — ostani učenec"
+   }
+  },
+  {
+   "id": "wisdoms/use-language-with-care",
+   "type": "wisdom",
+   "chapter": 7,
+   "title": {
+    "en": "Use language with care and enrich it with systems concepts",
+    "sl": "Jezik uporabljaj skrbno in ga obogati s sistemskimi pojmi"
+   }
+  },
+  {
+   "id": "zoo/inventory-with-delays",
+   "type": "zoo",
+   "chapter": 2,
+   "title": {
+    "en": "Inventory with delays",
+    "sl": "Zaloga v trgovini z zamiki"
+   }
+  },
+  {
+   "id": "zoo/nonrenewable-resource",
+   "type": "zoo",
+   "chapter": 2,
+   "title": {
+    "en": "Non-renewable resource (capital + oil)",
+    "sl": "Neobnovljiv vir (kapital + nafta)"
+   }
+  },
+  {
+   "id": "zoo/population-and-capital",
+   "type": "zoo",
+   "chapter": 2,
+   "title": {
+    "en": "Population and capital: competing R and B loops",
+    "sl": "Prebivalstvo in kapital: tekmujoči zanki R in B"
+   }
+  },
+  {
+   "id": "zoo/renewable-resource",
+   "type": "zoo",
+   "chapter": 2,
+   "title": {
+    "en": "Renewable resource (capital + fish)",
+    "sl": "Obnovljiv vir (kapital + ribe)"
+   }
+  },
+  {
+   "id": "zoo/shifting-dominance",
+   "type": "zoo",
+   "chapter": 2,
+   "title": {
+    "en": "Shifting dominance",
+    "sl": "Premikanje prevlade zank"
+   }
+  },
+  {
+   "id": "zoo/thermostat",
+   "type": "zoo",
+   "chapter": 2,
+   "title": {
+    "en": "Thermostat: two competing balancing loops",
+    "sl": "Termostat: dve tekmujoči uravnoteževalni zanki"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/00-introduction",
+   "concepts/system"
+  ],
+  [
+   "chapters/00-introduction",
+   "concepts/events-behavior-structure"
+  ],
+  [
+   "chapters/00-introduction",
+   "concepts/purpose"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/system"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/elements"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/interconnections"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/purpose"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/stock"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/flow"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/dynamic-equilibrium"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/stocks-as-buffers"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/behavior-over-time-graph"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/feedback-loop"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/balancing-loop"
+  ],
+  [
+   "chapters/01-the-basics",
+   "concepts/reinforcing-loop"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "zoo/thermostat"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "zoo/population-and-capital"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "zoo/nonrenewable-resource"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "zoo/renewable-resource"
+  ],
+  [
+   "chapters/03-why-systems-work-so-well",
+   "concepts/resilience"
+  ],
+  [
+   "chapters/03-why-systems-work-so-well",
+   "concepts/self-organization"
+  ],
+  [
+   "chapters/03-why-systems-work-so-well",
+   "concepts/hierarchy"
+  ],
+  [
+   "chapters/03-why-systems-work-so-well",
+   "leverage/lp-11-buffers"
+  ],
+  [
+   "chapters/03-why-systems-work-so-well",
+   "leverage/lp-04-self-organization"
+  ],
+  [
+   "chapters/04-why-systems-surprise-us",
+   "concepts/events-behavior-structure"
+  ],
+  [
+   "chapters/04-why-systems-surprise-us",
+   "concepts/nonlinearity"
+  ],
+  [
+   "chapters/04-why-systems-surprise-us",
+   "concepts/boundaries"
+  ],
+  [
+   "chapters/04-why-systems-surprise-us",
+   "concepts/layers-of-limits"
+  ],
+  [
+   "chapters/04-why-systems-surprise-us",
+   "concepts/delays"
+  ],
+  [
+   "chapters/04-why-systems-surprise-us",
+   "concepts/bounded-rationality"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/policy-resistance"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/drift-to-low-performance"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/escalation"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/success-to-the-successful"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/rule-beating"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-12-numbers"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-11-buffers"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-10-stock-and-flow-structures"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-09-delays"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-08-balancing-loops"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-07-reinforcing-loops"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-06-information-flows"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-05-rules"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-04-self-organization"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-03-goals"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-02-paradigms"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "leverage/lp-01-transcending-paradigms"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/get-the-beat"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/honor-information"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/use-language-with-care"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/pay-attention-to-what-is-important"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/feedback-policies"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/go-for-the-good-of-the-whole"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/listen-to-the-system"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/locate-responsibility"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/stay-humble"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/celebrate-complexity"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/expand-time-horizons"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/defy-the-disciplines"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/expand-the-boundary-of-caring"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "wisdoms/dont-erode-the-goal-of-goodness"
+  ],
+  [
+   "chapters/08-appendix",
+   "glossary"
+  ],
+  [
+   "chapters/08-appendix",
+   "cheat-sheet"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "chapters/08-appendix"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "chapters/08-appendix"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "chapters/08-appendix"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/purpose"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/interconnections"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/stock"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/flow"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/stocks-as-buffers"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/balancing-loop"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/reinforcing-loop"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/feedback-loop"
+  ],
+  [
+   "chapters/08-appendix",
+   "zoo/thermostat"
+  ],
+  [
+   "chapters/08-appendix",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "chapters/08-appendix",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "chapters/08-appendix",
+   "zoo/nonrenewable-resource"
+  ],
+  [
+   "chapters/08-appendix",
+   "zoo/renewable-resource"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/resilience"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/self-organization"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/hierarchy"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/events-behavior-structure"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/nonlinearity"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/boundaries"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/layers-of-limits"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/delays"
+  ],
+  [
+   "chapters/08-appendix",
+   "concepts/bounded-rationality"
+  ],
+  [
+   "chapters/08-appendix",
+   "zoo/population-and-capital"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/stock"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/flow"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/balancing-loop"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/reinforcing-loop"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/delays"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/nonlinearity"
+  ],
+  [
+   "cheat-sheet",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/purpose"
+  ],
+  [
+   "cheat-sheet",
+   "traps/policy-resistance"
+  ],
+  [
+   "cheat-sheet",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "cheat-sheet",
+   "traps/drift-to-low-performance"
+  ],
+  [
+   "cheat-sheet",
+   "traps/escalation"
+  ],
+  [
+   "cheat-sheet",
+   "traps/success-to-the-successful"
+  ],
+  [
+   "cheat-sheet",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "cheat-sheet",
+   "traps/rule-beating"
+  ],
+  [
+   "cheat-sheet",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-12-numbers"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-11-buffers"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-10-stock-and-flow-structures"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-09-delays"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-08-balancing-loops"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-07-reinforcing-loops"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-06-information-flows"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-05-rules"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-04-self-organization"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-03-goals"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-02-paradigms"
+  ],
+  [
+   "cheat-sheet",
+   "leverage/lp-01-transcending-paradigms"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/get-the-beat"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/honor-information"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/use-language-with-care"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/pay-attention-to-what-is-important"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/feedback-policies"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/go-for-the-good-of-the-whole"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/listen-to-the-system"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/locate-responsibility"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/stay-humble"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/celebrate-complexity"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/expand-time-horizons"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/defy-the-disciplines"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/expand-the-boundary-of-caring"
+  ],
+  [
+   "cheat-sheet",
+   "wisdoms/dont-erode-the-goal-of-goodness"
+  ],
+  [
+   "cheat-sheet",
+   "glossary"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
+   "concepts/balancing-loop",
+   "traps/policy-resistance"
+  ],
+  [
+   "concepts/balancing-loop",
+   "leverage/lp-03-goals"
+  ],
+  [
+   "concepts/balancing-loop",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "concepts/balancing-loop",
+   "traps/drift-to-low-performance"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/feedback-loop"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/reinforcing-loop"
+  ],
+  [
+   "concepts/balancing-loop",
+   "zoo/thermostat"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/delays"
+  ],
+  [
+   "concepts/balancing-loop",
+   "leverage/lp-08-balancing-loops"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "concepts/events-behavior-structure"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "concepts/flow"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "concepts/reinforcing-loop"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/behavior-over-time-graph"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "zoo/renewable-resource"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "concepts/feedback-loop"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "wisdoms/get-the-beat"
+  ],
+  [
+   "concepts/boundaries",
+   "traps/policy-resistance"
+  ],
+  [
+   "concepts/boundaries",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "concepts/boundaries",
+   "concepts/system"
+  ],
+  [
+   "concepts/boundaries",
+   "concepts/stock"
+  ],
+  [
+   "concepts/boundaries",
+   "concepts/hierarchy"
+  ],
+  [
+   "concepts/boundaries",
+   "concepts/bounded-rationality"
+  ],
+  [
+   "concepts/boundaries",
+   "wisdoms/defy-the-disciplines"
+  ],
+  [
+   "concepts/boundaries",
+   "wisdoms/expand-the-boundary-of-caring"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "leverage/lp-06-information-flows"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "leverage/lp-05-rules"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "concepts/delays"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "concepts/events-behavior-structure"
+  ],
+  [
+   "concepts/delays",
+   "leverage/lp-09-delays"
+  ],
+  [
+   "concepts/delays",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "concepts/delays",
+   "concepts/stocks-as-buffers"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/dynamic-equilibrium"
+  ],
+  [
+   "concepts/dynamic-equilibrium",
+   "concepts/stock"
+  ],
+  [
+   "concepts/dynamic-equilibrium",
+   "concepts/flow"
+  ],
+  [
+   "concepts/dynamic-equilibrium",
+   "concepts/stocks-as-buffers"
+  ],
+  [
+   "concepts/dynamic-equilibrium",
+   "concepts/resilience"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "concepts/elements"
+  ],
+  [
+   "concepts/elements",
+   "concepts/system"
+  ],
+  [
+   "concepts/elements",
+   "concepts/interconnections"
+  ],
+  [
+   "concepts/elements",
+   "concepts/purpose"
+  ],
+  [
+   "concepts/elements",
+   "leverage/lp-12-numbers"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "concepts/system"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "leverage/lp-02-paradigms"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "wisdoms/get-the-beat"
+  ],
+  [
+   "concepts/feedback-loop",
+   "concepts/reinforcing-loop"
+  ],
+  [
+   "concepts/feedback-loop",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "concepts/delays",
+   "concepts/feedback-loop"
+  ],
+  [
+   "concepts/feedback-loop",
+   "concepts/stock"
+  ],
+  [
+   "concepts/feedback-loop",
+   "concepts/flow"
+  ],
+  [
+   "concepts/feedback-loop",
+   "leverage/lp-08-balancing-loops"
+  ],
+  [
+   "concepts/feedback-loop",
+   "leverage/lp-07-reinforcing-loops"
+  ],
+  [
+   "concepts/flow",
+   "concepts/stock"
+  ],
+  [
+   "concepts/flow",
+   "concepts/stocks-as-buffers"
+  ],
+  [
+   "concepts/flow",
+   "leverage/lp-10-stock-and-flow-structures"
+  ],
+  [
+   "concepts/hierarchy",
+   "concepts/self-organization"
+  ],
+  [
+   "concepts/hierarchy",
+   "concepts/resilience"
+  ],
+  [
+   "concepts/hierarchy",
+   "concepts/purpose"
+  ],
+  [
+   "concepts/hierarchy",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "concepts/hierarchy",
+   "wisdoms/go-for-the-good-of-the-whole"
+  ],
+  [
+   "concepts/interconnections",
+   "leverage/lp-06-information-flows"
+  ],
+  [
+   "concepts/interconnections",
+   "leverage/lp-05-rules"
+  ],
+  [
+   "concepts/interconnections",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "concepts/interconnections",
+   "concepts/system"
+  ],
+  [
+   "concepts/interconnections",
+   "concepts/purpose"
+  ],
+  [
+   "concepts/feedback-loop",
+   "concepts/interconnections"
+  ],
+  [
+   "concepts/delays",
+   "concepts/interconnections"
+  ],
+  [
+   "concepts/layers-of-limits",
+   "concepts/reinforcing-loop"
+  ],
+  [
+   "concepts/layers-of-limits",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "concepts/layers-of-limits",
+   "zoo/nonrenewable-resource"
+  ],
+  [
+   "concepts/layers-of-limits",
+   "concepts/nonlinearity"
+  ],
+  [
+   "concepts/layers-of-limits",
+   "leverage/lp-07-reinforcing-loops"
+  ],
+  [
+   "concepts/nonlinearity",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "concepts/nonlinearity",
+   "concepts/resilience"
+  ],
+  [
+   "concepts/nonlinearity",
+   "zoo/renewable-resource"
+  ],
+  [
+   "concepts/nonlinearity",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/purpose",
+   "leverage/lp-03-goals"
+  ],
+  [
+   "concepts/purpose",
+   "zoo/thermostat"
+  ],
+  [
+   "concepts/purpose",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "concepts/purpose",
+   "concepts/system"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/purpose"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "traps/escalation"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "traps/success-to-the-successful"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "leverage/lp-07-reinforcing-loops"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "zoo/population-and-capital"
+  ],
+  [
+   "concepts/resilience",
+   "concepts/self-organization"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/resilience"
+  ],
+  [
+   "concepts/resilience",
+   "concepts/stocks-as-buffers"
+  ],
+  [
+   "concepts/resilience",
+   "zoo/renewable-resource"
+  ],
+  [
+   "concepts/resilience",
+   "leverage/lp-11-buffers"
+  ],
+  [
+   "concepts/self-organization",
+   "leverage/lp-04-self-organization"
+  ],
+  [
+   "concepts/self-organization",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "concepts/self-organization",
+   "concepts/system"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "concepts/self-organization"
+  ],
+  [
+   "concepts/self-organization",
+   "wisdoms/celebrate-complexity"
+  ],
+  [
+   "concepts/stock",
+   "concepts/stocks-as-buffers"
+  ],
+  [
+   "concepts/resilience",
+   "concepts/stock"
+  ],
+  [
+   "concepts/stock",
+   "leverage/lp-11-buffers"
+  ],
+  [
+   "concepts/delays",
+   "concepts/stock"
+  ],
+  [
+   "concepts/balancing-loop",
+   "concepts/stock"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "concepts/stock"
+  ],
+  [
+   "concepts/stock",
+   "zoo/nonrenewable-resource"
+  ],
+  [
+   "concepts/stock",
+   "zoo/renewable-resource"
+  ],
+  [
+   "concepts/stock",
+   "leverage/lp-10-stock-and-flow-structures"
+  ],
+  [
+   "concepts/stocks-as-buffers",
+   "leverage/lp-11-buffers"
+  ],
+  [
+   "concepts/stocks-as-buffers",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "concepts/system"
+  ],
+  [
+   "concepts/stock",
+   "concepts/system"
+  ],
+  [
+   "concepts/flow",
+   "concepts/system"
+  ],
+  [
+   "concepts/feedback-loop",
+   "concepts/system"
+  ],
+  [
+   "concepts/resilience",
+   "concepts/system"
+  ],
+  [
+   "concepts/hierarchy",
+   "concepts/system"
+  ],
+  [
+   "concepts/system",
+   "glossary"
+  ],
+  [
+   "concepts/elements",
+   "glossary"
+  ],
+  [
+   "concepts/interconnections",
+   "glossary"
+  ],
+  [
+   "concepts/purpose",
+   "glossary"
+  ],
+  [
+   "concepts/stock",
+   "glossary"
+  ],
+  [
+   "concepts/flow",
+   "glossary"
+  ],
+  [
+   "concepts/dynamic-equilibrium",
+   "glossary"
+  ],
+  [
+   "concepts/stocks-as-buffers",
+   "glossary"
+  ],
+  [
+   "concepts/boundaries",
+   "glossary"
+  ],
+  [
+   "concepts/feedback-loop",
+   "glossary"
+  ],
+  [
+   "concepts/balancing-loop",
+   "glossary"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "zoo/thermostat"
+  ],
+  [
+   "glossary",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "glossary",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "glossary",
+   "zoo/renewable-resource"
+  ],
+  [
+   "concepts/behavior-over-time-graph",
+   "glossary"
+  ],
+  [
+   "concepts/delays",
+   "glossary"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "glossary",
+   "index"
+  ],
+  [
+   "concepts/resilience",
+   "glossary"
+  ],
+  [
+   "concepts/self-organization",
+   "glossary"
+  ],
+  [
+   "concepts/hierarchy",
+   "glossary"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "glossary"
+  ],
+  [
+   "concepts/nonlinearity",
+   "glossary"
+  ],
+  [
+   "concepts/layers-of-limits",
+   "glossary"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "glossary"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "traps/policy-resistance"
+  ],
+  [
+   "glossary",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "glossary",
+   "traps/drift-to-low-performance"
+  ],
+  [
+   "glossary",
+   "traps/escalation"
+  ],
+  [
+   "glossary",
+   "traps/success-to-the-successful"
+  ],
+  [
+   "glossary",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "glossary",
+   "traps/rule-beating"
+  ],
+  [
+   "glossary",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "leverage/lp-12-numbers"
+  ],
+  [
+   "glossary",
+   "leverage/lp-06-information-flows"
+  ],
+  [
+   "glossary",
+   "leverage/lp-02-paradigms"
+  ],
+  [
+   "glossary",
+   "wisdoms/locate-responsibility"
+  ],
+  [
+   "chapters/00-introduction",
+   "index"
+  ],
+  [
+   "chapters/01-the-basics",
+   "index"
+  ],
+  [
+   "chapters/02-systems-zoo",
+   "index"
+  ],
+  [
+   "chapters/03-why-systems-work-so-well",
+   "index"
+  ],
+  [
+   "chapters/04-why-systems-surprise-us",
+   "index"
+  ],
+  [
+   "chapters/05-system-traps-and-opportunities",
+   "index"
+  ],
+  [
+   "chapters/06-leverage-points",
+   "index"
+  ],
+  [
+   "chapters/07-living-in-a-world-of-systems",
+   "index"
+  ],
+  [
+   "chapters/08-appendix",
+   "index"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "index"
+  ],
+  [
+   "concepts/stock",
+   "index"
+  ],
+  [
+   "concepts/flow",
+   "index"
+  ],
+  [
+   "concepts/feedback-loop",
+   "index"
+  ],
+  [
+   "index",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "leverage/lp-01-transcending-paradigms",
+   "leverage/lp-02-paradigms"
+  ],
+  [
+   "leverage/lp-01-transcending-paradigms",
+   "wisdoms/stay-humble"
+  ],
+  [
+   "leverage/lp-01-transcending-paradigms",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "leverage/lp-02-paradigms",
+   "leverage/lp-03-goals"
+  ],
+  [
+   "leverage/lp-03-goals",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "leverage/lp-03-goals",
+   "traps/drift-to-low-performance"
+  ],
+  [
+   "leverage/lp-03-goals",
+   "traps/policy-resistance"
+  ],
+  [
+   "concepts/resilience",
+   "leverage/lp-04-self-organization"
+  ],
+  [
+   "leverage/lp-04-self-organization",
+   "leverage/lp-05-rules"
+  ],
+  [
+   "leverage/lp-03-goals",
+   "leverage/lp-04-self-organization"
+  ],
+  [
+   "leverage/lp-05-rules",
+   "traps/success-to-the-successful"
+  ],
+  [
+   "leverage/lp-05-rules",
+   "traps/rule-beating"
+  ],
+  [
+   "leverage/lp-05-rules",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "leverage/lp-05-rules",
+   "leverage/lp-06-information-flows"
+  ],
+  [
+   "leverage/lp-06-information-flows",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "leverage/lp-06-information-flows",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "leverage/lp-06-information-flows",
+   "leverage/lp-07-reinforcing-loops"
+  ],
+  [
+   "leverage/lp-07-reinforcing-loops",
+   "traps/policy-resistance"
+  ],
+  [
+   "leverage/lp-07-reinforcing-loops",
+   "traps/success-to-the-successful"
+  ],
+  [
+   "leverage/lp-07-reinforcing-loops",
+   "traps/escalation"
+  ],
+  [
+   "leverage/lp-07-reinforcing-loops",
+   "leverage/lp-08-balancing-loops"
+  ],
+  [
+   "leverage/lp-08-balancing-loops",
+   "zoo/thermostat"
+  ],
+  [
+   "concepts/resilience",
+   "leverage/lp-08-balancing-loops"
+  ],
+  [
+   "leverage/lp-09-delays",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "leverage/lp-09-delays",
+   "leverage/lp-10-stock-and-flow-structures"
+  ],
+  [
+   "leverage/lp-08-balancing-loops",
+   "leverage/lp-09-delays"
+  ],
+  [
+   "concepts/layers-of-limits",
+   "leverage/lp-10-stock-and-flow-structures"
+  ],
+  [
+   "leverage/lp-10-stock-and-flow-structures",
+   "leverage/lp-11-buffers"
+  ],
+  [
+   "leverage/lp-11-buffers",
+   "leverage/lp-12-numbers"
+  ],
+  [
+   "leverage/lp-12-numbers",
+   "traps/rule-beating"
+  ],
+  [
+   "concepts/nonlinearity",
+   "leverage/lp-12-numbers"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "traps/drift-to-low-performance"
+  ],
+  [
+   "traps/drift-to-low-performance",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "traps/escalation",
+   "traps/policy-resistance"
+  ],
+  [
+   "traps/escalation",
+   "traps/success-to-the-successful"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "traps/policy-resistance"
+  ],
+  [
+   "traps/policy-resistance",
+   "traps/rule-beating"
+  ],
+  [
+   "traps/rule-beating",
+   "traps/seeking-the-wrong-goal"
+  ],
+  [
+   "traps/rule-beating",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/purpose",
+   "traps/rule-beating"
+  ],
+  [
+   "concepts/balancing-loop",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "concepts/resilience",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "concepts/delays",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "traps/policy-resistance",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "leverage/lp-04-self-organization",
+   "traps/shifting-the-burden"
+  ],
+  [
+   "traps/success-to-the-successful",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/balancing-loop",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/delays",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "traps/tragedy-of-the-commons",
+   "zoo/renewable-resource"
+  ],
+  [
+   "traps/policy-resistance",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "traps/escalation",
+   "traps/tragedy-of-the-commons"
+  ],
+  [
+   "concepts/nonlinearity",
+   "wisdoms/celebrate-complexity"
+  ],
+  [
+   "concepts/resilience",
+   "wisdoms/celebrate-complexity"
+  ],
+  [
+   "leverage/lp-04-self-organization",
+   "wisdoms/celebrate-complexity"
+  ],
+  [
+   "wisdoms/defy-the-disciplines",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "wisdoms/defy-the-disciplines",
+   "wisdoms/use-language-with-care"
+  ],
+  [
+   "traps/drift-to-low-performance",
+   "wisdoms/dont-erode-the-goal-of-goodness"
+  ],
+  [
+   "leverage/lp-03-goals",
+   "wisdoms/dont-erode-the-goal-of-goodness"
+  ],
+  [
+   "wisdoms/dont-erode-the-goal-of-goodness",
+   "wisdoms/use-language-with-care"
+  ],
+  [
+   "traps/tragedy-of-the-commons",
+   "wisdoms/expand-the-boundary-of-caring"
+  ],
+  [
+   "wisdoms/expand-the-boundary-of-caring",
+   "wisdoms/go-for-the-good-of-the-whole"
+  ],
+  [
+   "wisdoms/expand-the-boundary-of-caring",
+   "wisdoms/expand-time-horizons"
+  ],
+  [
+   "concepts/delays",
+   "wisdoms/expand-time-horizons"
+  ],
+  [
+   "traps/shifting-the-burden",
+   "wisdoms/expand-time-horizons"
+  ],
+  [
+   "traps/drift-to-low-performance",
+   "wisdoms/expand-time-horizons"
+  ],
+  [
+   "wisdoms/expand-time-horizons",
+   "zoo/nonrenewable-resource"
+  ],
+  [
+   "concepts/feedback-loop",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "concepts/boundaries",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "leverage/lp-02-paradigms",
+   "wisdoms/expose-mental-models"
+  ],
+  [
+   "concepts/balancing-loop",
+   "wisdoms/feedback-policies"
+  ],
+  [
+   "leverage/lp-05-rules",
+   "wisdoms/feedback-policies"
+  ],
+  [
+   "leverage/lp-08-balancing-loops",
+   "wisdoms/feedback-policies"
+  ],
+  [
+   "wisdoms/feedback-policies",
+   "zoo/renewable-resource"
+  ],
+  [
+   "concepts/delays",
+   "wisdoms/get-the-beat"
+  ],
+  [
+   "concepts/resilience",
+   "wisdoms/go-for-the-good-of-the-whole"
+  ],
+  [
+   "traps/tragedy-of-the-commons",
+   "wisdoms/go-for-the-good-of-the-whole"
+  ],
+  [
+   "concepts/boundaries",
+   "wisdoms/go-for-the-good-of-the-whole"
+  ],
+  [
+   "leverage/lp-06-information-flows",
+   "wisdoms/honor-information"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "wisdoms/honor-information"
+  ],
+  [
+   "concepts/delays",
+   "wisdoms/honor-information"
+  ],
+  [
+   "traps/tragedy-of-the-commons",
+   "wisdoms/honor-information"
+  ],
+  [
+   "traps/shifting-the-burden",
+   "wisdoms/listen-to-the-system"
+  ],
+  [
+   "concepts/self-organization",
+   "wisdoms/listen-to-the-system"
+  ],
+  [
+   "concepts/resilience",
+   "wisdoms/listen-to-the-system"
+  ],
+  [
+   "wisdoms/get-the-beat",
+   "wisdoms/listen-to-the-system"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "wisdoms/locate-responsibility"
+  ],
+  [
+   "leverage/lp-06-information-flows",
+   "wisdoms/locate-responsibility"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "wisdoms/locate-responsibility"
+  ],
+  [
+   "traps/tragedy-of-the-commons",
+   "wisdoms/locate-responsibility"
+  ],
+  [
+   "traps/seeking-the-wrong-goal",
+   "wisdoms/pay-attention-to-what-is-important"
+  ],
+  [
+   "leverage/lp-03-goals",
+   "wisdoms/pay-attention-to-what-is-important"
+  ],
+  [
+   "concepts/purpose",
+   "wisdoms/pay-attention-to-what-is-important"
+  ],
+  [
+   "wisdoms/expose-mental-models",
+   "wisdoms/stay-humble"
+  ],
+  [
+   "concepts/nonlinearity",
+   "wisdoms/stay-humble"
+  ],
+  [
+   "wisdoms/feedback-policies",
+   "wisdoms/stay-humble"
+  ],
+  [
+   "wisdoms/honor-information",
+   "wisdoms/use-language-with-care"
+  ],
+  [
+   "concepts/events-behavior-structure",
+   "wisdoms/use-language-with-care"
+  ],
+  [
+   "leverage/lp-02-paradigms",
+   "wisdoms/use-language-with-care"
+  ],
+  [
+   "leverage/lp-06-information-flows",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "zoo/inventory-with-delays",
+   "zoo/thermostat"
+  ],
+  [
+   "concepts/bounded-rationality",
+   "zoo/inventory-with-delays"
+  ],
+  [
+   "zoo/nonrenewable-resource",
+   "zoo/renewable-resource"
+  ],
+  [
+   "zoo/nonrenewable-resource",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "zoo/nonrenewable-resource",
+   "zoo/population-and-capital"
+  ],
+  [
+   "concepts/reinforcing-loop",
+   "zoo/nonrenewable-resource"
+  ],
+  [
+   "concepts/balancing-loop",
+   "zoo/population-and-capital"
+  ],
+  [
+   "concepts/dynamic-equilibrium",
+   "zoo/population-and-capital"
+  ],
+  [
+   "zoo/population-and-capital",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "leverage/lp-07-reinforcing-loops",
+   "zoo/population-and-capital"
+  ],
+  [
+   "zoo/inventory-with-delays",
+   "zoo/renewable-resource"
+  ],
+  [
+   "leverage/lp-06-information-flows",
+   "zoo/renewable-resource"
+  ],
+  [
+   "leverage/lp-05-rules",
+   "zoo/renewable-resource"
+  ],
+  [
+   "leverage/lp-08-balancing-loops",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "leverage/lp-07-reinforcing-loops",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "concepts/balancing-loop",
+   "zoo/shifting-dominance"
+  ],
+  [
+   "zoo/shifting-dominance",
+   "zoo/thermostat"
+  ],
+  [
+   "concepts/delays",
+   "zoo/thermostat"
+  ]
+ ]
+}

@@ -113,6 +113,34 @@
     "confidence": "high"
    }
   },
+  "chapters/08-appendix": {
+   "en": {
+    "title": "Appendix",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Dodatek",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "high"
+   }
+  },
   "concepts/balancing-loop": {
    "en": {
     "title": "Balancing loop",
@@ -404,6 +432,20 @@
     "title": "Sistem",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
     "confidence": "high"
    }
   },

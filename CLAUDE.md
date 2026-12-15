@@ -43,7 +43,17 @@ Poglobljeni vodiči po posameznih knjigah (prvi: *Thinking in Systems*). Spletna
 - **Globina:** uporabnik je knjigo že prebral — piši poglobljeno (matematika modela, kritike in razprave, povezave z drugimi knjigami v knjižnici, označene kot *(Claude's connection)*), ne uvodno.
 - **Grafi vedenja skozi čas:** bloka `<!-- auto:bot:MODEL:SCENARIJ -->` ne piši ročno — `node tools/study/build.mjs` ga napolni iz `app/public/study/models.js` (isti modeli kot simulacije) in osveži `data/study/<id>/manifest.json`. Simulacijo vstaviš s `> [!sim] model`.
 - **Zapiski s spletne strani:** izvoz JSON → `node tools/study/ingest-notes.mjs <datoteka>`.
-- Po vsaki spremembi strani: `node tools/study/build.mjs`.
+- **Orodja na spletni strani** (`study.html#/b/<id>/…`): `cards` (kartice, Leitner), `quiz`, `map` (pojmovni zemljevid), `checks` (seznam ⚠️), `leverage` (le če ima `book.json` `"leverage": true`). `build.mjs` iz strani sam ustvari `cards.json` (vsi `> [!question]-` z odgovorom + vnosi slovarčka `- **Izraz** (*drugi jezik*): definicija → [[…]]`), `graph.json` (povezave) in `checks.json` (⚠️). `quiz.json` napiše Claude (izbirna vprašanja, oba jezika, `a` = indeks pravilnega).
+- Po vsaki spremembi strani: `node tools/study/build.mjs [id-knjige]`.
+
+### Postopek za novo knjigo (Book ingest workflow)
+
+1. **Načrt:** poglavja, vrste strani, interaktivni modeli/orodja, povezave s knjižnico; uporabnika vprašaj za slovensko kazalo, obseg in vrstni red. Nova veja `book/<kratko-ime>`.
+2. **Ogrodje:** `data/study/<id>/book.json` (`id` = id iz `data/books.json`; `parts`, `chapters` s `pages: [pot, EN, SL, model?]`, `sims`, `overview`/`glossary`/`cheatSheet`), stran `index.md` + `index.en.md`. Nove vrste strani dodaj v `I18N` (`type_…`) in `TYPE_COLORS` v `study.js`.
+3. **Po fazah (eno ali nekaj poglavij naenkrat):** strani poglavij in pojmov v obeh jezikih, modeli v `models.js` (preveri številke s skripto, preden jih napišeš v besedilo), `> [!sim]` in `<!-- auto:bot:… -->` bloki, vprašanja za priklic z odgovori (postanejo kartice).
+4. **Preverjanje vsake faze:** `node tools/study/build.mjs <id>` brez napak; strani in simulacije v brskalniku na testnem strežniku (`PORT=5179 node app/server.js`, nikoli ne ustavljaj uporabnikovega na 5178); diagrami Mermaid se izrišejo.
+5. **Zaključek:** slovarček (s tabelo izrazov EN↔SL), plonk listek, `quiz.json`; poročilo s seznamom ⚠️ po poglavjih (stran `checks`).
+6. **Objava vsake faze:** commit na vejo, push, fast-forward v `main`, push; vnos `enrich` v `wiki/log.md`.
 
 ## Operacije
 

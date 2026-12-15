@@ -2,7 +2,8 @@
 // with diagrams (Mermaid), behavior-over-time charts and simulations (models.js), reading progress and
 // personal notes in localStorage (export/import JSON + Markdown).   Routes:
 //   #/b/<book>                landing      #/b/<book>/p/<path>   page      #/b/<book>/sim/<id>   simulation
-//   #/b/<book>/leverage       leverage points explorer (data/study/<book>/leverage.json)
+//   #/b/<book>/leverage       leverage points explorer (data/study/<book>/leverage.json, if book.json has "leverage": true)
+//   #/b/<book>/cards  flashcards (Leitner)   #/b/<book>/quiz  quiz   #/b/<book>/map  concept map   #/b/<book>/checks  ⚠️ list
 import { marked } from "../vendor/marked.esm.js";
 import { MODELS } from "./models.js";
 import { mountSim, mountBot } from "./sim.js";
@@ -26,6 +27,13 @@ const I18N = {
     leverage: "Raziskovalec točk vzvoda", levIntro: "Dvanajst mest za poseg v sistem, od najšibkejšega (12) do najmočnejšega (1). Klikni točko za razlago in primere.",
     levDomain: "Primeri iz področja", levWhat: "Kaj je", levWhy: "Zakaj je na tem mestu", levOpen: "Odpri stran", levQuiz: "Vaja: katera točka vzvoda je to?",
     levQuizIntro: "Za vsak poseg izberi številko točke vzvoda. Nekateri imajo več dobrih odgovorov.", levRight: "Pravilno", levAlso: "Pravilno; dober odgovor je tudi", levWrong: "Ne čisto. Najboljši odgovor:", levOk: "Tudi pravilno. Najboljši odgovor:", levNext: "Naslednje", levScore: "Rezultat", levAgain: "Še enkrat", levWeak: "šibkejši vzvod", levStrong: "močnejši vzvod",
+    type_glossary: "slovarček", "type_cheat-sheet": "plonk listek",
+    cards: "Kartice", cardsIntro: "Ponavljanje po Leitnerjevem sistemu: kartica, ki jo znaš, gre v višji predal in pride nazaj kasneje; ko je ne znaš, gre nazaj v prvi predal.",
+    deck: "Kup", deckAll: "vse", deckRecall: "vprašanja za priklic", deckTerms: "izrazi iz slovarčka", due: "za danes", boxes: "Predali", box: "predal",
+    showAnswer: "Pokaži odgovor", knew: "Znal sem", didnt: "Nisem znal", noneDue: "Za danes ni več kartic v tem kupu. Pridi jutri ali izberi drug kup.", practiceAll: "Vadi vse vseeno", resetCards: "Ponastavi napredek kartic", resetAsk: "Ponastavim napredek vseh kartic te knjige?", fromPage: "S strani",
+    quiz: "Kviz", quizIntro: "Vprašanja z izbirnimi odgovori po poglavjih.", allChapters: "vsa poglavja", right: "Pravilno.", wrong: "Ni pravilno. Pravilen odgovor:",
+    map: "Pojmovni zemljevid", mapIntro: "Vsaka pika je stran vodiča, vsaka črta povezava med stranema. Večja pika ima več povezav. Postoj nad piko za sosede, klikni za stran; kolesce povečuje, vleka premika.", mapFilter: "Pokaži",
+    checks: "Za preverjanje v knjigi", checksIntro: "Vse, kar je v vodiču označeno z ⚠️: podrobnosti, ki jih nisem mogel preveriti in jih je vredno preveriti v svojem izvodu. Odkljukaj, kar si preveril (shrani se v tem brskalniku).", checked: "preverjeno", inline: "v besedilu", noChapter: "Splošno",
   },
   en: {
     study: "Study", library: "← Library", overview: "Overview", glossary: "Glossary", cheatSheet: "Cheat sheet", conceptMap: "Concept map",
@@ -41,6 +49,13 @@ const I18N = {
     leverage: "Leverage points explorer", levIntro: "Twelve places to intervene in a system, from the weakest (12) to the strongest (1). Click a point for an explanation and examples.",
     levDomain: "Examples from", levWhat: "What it is", levWhy: "Why it sits here", levOpen: "Open page", levQuiz: "Exercise: which leverage point is this?",
     levQuizIntro: "For each intervention, pick the number of the leverage point. Some have more than one good answer.", levRight: "Right", levAlso: "Right; also a good answer:", levWrong: "Not quite. Best answer:", levOk: "Also right. Best answer:", levNext: "Next", levScore: "Score", levAgain: "Try again", levWeak: "weaker leverage", levStrong: "stronger leverage",
+    type_glossary: "glossary", "type_cheat-sheet": "cheat sheet",
+    cards: "Flashcards", cardsIntro: "Leitner-box review: a card you know moves up a box and comes back later; a card you miss goes back to box 1.",
+    deck: "Deck", deckAll: "all", deckRecall: "recall questions", deckTerms: "glossary terms", due: "due today", boxes: "Boxes", box: "box",
+    showAnswer: "Show answer", knew: "I knew it", didnt: "I didn't", noneDue: "No more cards due today in this deck. Come back tomorrow or pick another deck.", practiceAll: "Practise all anyway", resetCards: "Reset flashcard progress", resetAsk: "Reset progress for all flashcards of this book?", fromPage: "From page",
+    quiz: "Quiz", quizIntro: "Multiple-choice questions by chapter.", allChapters: "all chapters", right: "Right.", wrong: "Not right. The answer:",
+    map: "Concept map", mapIntro: "Each dot is a page of the guide, each line a link between two pages. Bigger dots have more links. Hover a dot to see its neighbours, click to open it; wheel zooms, drag pans.", mapFilter: "Show",
+    checks: "To check against the book", checksIntro: "Everything marked ⚠️ in the guide: details I couldn't verify and that are worth checking in your copy. Tick what you've checked (saved in this browser).", checked: "checked", inline: "in the text", noChapter: "General",
   },
 };
 let lang = localStorage.getItem("lang") || "sl";
@@ -117,7 +132,7 @@ async function enhance(root) {
   const codes = [...root.querySelectorAll("pre > code.language-mermaid")];
   if (!codes.length) return;
   const nodes = codes.map((c) => { const d = document.createElement("div"); d.className = "mermaid"; d.textContent = c.textContent; c.parentElement.replaceWith(d); return d; });
-  try { await (await loadMermaid()).run({ nodes }); } catch (e) { console.error("mermaid", e); }
+  try { await (await loadMermaid()).run({ nodes }); } catch (e) { if (nodes.some((n) => n.isConnected)) console.error("mermaid", e); } // else: page left before drawing finished
 }
 
 // ---------- views ----------
@@ -144,8 +159,9 @@ async function renderLanding(id) {
           <div class="muted">${esc(book.author)}${book.editor ? ` · ed. ${esc(book.editor)}` : ""} · ${book.year}</div>
           <div class="quick">
             ${link(book.overview, t("overview"))} · ${link(book.glossary, t("glossary"))} · ${link(book.cheatSheet, t("cheatSheet"))} ·
-            <a href="#/b/${id}/leverage">${t("leverage")}</a> ·
-            <span class="todo">${t("conceptMap")} <small>· ${t("soon")}</small></span>
+            ${book.leverage ? `<a href="#/b/${id}/leverage">${t("leverage")}</a> ·` : ""}
+            <a href="#/b/${id}/map">${t("map")}</a> · <a href="#/b/${id}/cards">${t("cards")}</a> ·
+            <a href="#/b/${id}/quiz">${t("quiz")}</a> · <a href="#/b/${id}/checks">${t("checks")}</a>
           </div>
           <div class="prog"><div class="bar"><i style="width:${(100 * chRead) / chIds.length}%"></i></div>
             <span>${chRead}/${chIds.length} ${t("chaptersRead")} · ${pgRead}/${existing.length} ${t("pagesRead")}</span></div>
@@ -288,6 +304,178 @@ async function renderLeverage(id) {
   const ag = view().querySelector("[data-again]"); if (ag) ag.onclick = () => { S.qi = 0; S.score = 0; S.answered = null; again(); };
 }
 
+// ---------- flashcards (Leitner boxes) ----------
+// data/study/<book>/cards.json is generated by build.mjs; progress per card id (shared by both languages).
+const BOX_DAYS = [0, 1, 3, 7, 14, 30]; // box 1..5 → days until the card is due again (index = box)
+const CKEY = (id) => `study.cards.v1.${id}`;
+const today = () => new Date().toISOString().slice(0, 10);
+const addDays = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+let cardState = { deck: "all", ch: "", cur: null, shown: false, all: false };
+async function renderCards(id) {
+  const { book } = await bookData(id);
+  const data = await getJSON(`data/study/${id}/cards.json`);
+  if (!data) return (view().innerHTML = `<p>${t("notFound")}</p>`);
+  const S = cardState, prog = JSON.parse(localStorage.getItem(CKEY(id)) || "{}");
+  const cards = data[lang] || data.sl;
+  const chOf = (c) => { const ch = Object.entries(book.chapters).find(([k, v]) => c.page === "chapters/" + k || v.pages.some((p) => p[0] === c.page)); return ch ? String(ch[1].n) : ""; };
+  const inDeck = cards.filter((c) => (S.deck === "all" || c.kind === S.deck) && (!S.ch || chOf(c) === S.ch));
+  const isDue = (c) => !prog[c.id] || prog[c.id].due <= today();
+  const due = inDeck.filter(isDue);
+  const pool = S.all ? inDeck : due;
+  if (!S.cur || !pool.some((c) => c.id === S.cur)) { S.cur = pool.length ? pool[Math.floor(Math.random() * pool.length)].id : null; S.shown = false; }
+  const card = cards.find((c) => c.id === S.cur);
+  const counts = [1, 2, 3, 4, 5].map((b) => inDeck.filter((c) => (prog[c.id]?.box || 0) === b).length);
+  const fresh = inDeck.filter((c) => !prog[c.id]).length;
+  const { manifest: man } = await bookData(id);
+  view().innerHTML = `<nav class="crumbs"><a href="#/b/${id}">${esc(L(book.title))}</a> › ${t("cards")}</nav>
+    <section class="tool">
+      <h2>${t("cards")}</h2><p class="muted">${t("cardsIntro")}</p>
+      <div class="tool-bar">${t("deck")}:
+        ${[["all", "deckAll"], ["recall", "deckRecall"], ["term", "deckTerms"]].map(([d, k]) => `<button class="small ${S.deck === d ? "on" : "ghost"}" data-deck="${d}">${t(k)}</button>`).join(" ")}
+        <select data-ch><option value="">${t("allChapters")}</option>${Object.values(book.chapters).map((c) => `<option value="${c.n}" ${S.ch === String(c.n) ? "selected" : ""}>${c.n}. ${esc(L(c.title))}</option>`).join("")}</select>
+      </div>
+      <div class="boxes"><span>${t("boxes")}:</span> <span class="bx">0 · ${fresh}</span>${counts.map((n, i) => `<span class="bx b${i + 1}">${i + 1} · ${n}</span>`).join("")}
+        <span class="muted small">${due.length} ${t("due")} / ${inDeck.length}</span></div>
+      ${card ? `<div class="card ${S.shown ? "shown" : ""}">
+          <div class="card-q">${esc(card.q)}</div>
+          ${S.shown ? `<div class="card-a">${esc(card.a)}</div>
+            <div class="card-src muted small">${t("fromPage")}: <a href="#/b/${id}/p/${card.page}">${esc(pageTitle(man, book, card.page))}</a> · ${t("box")} ${prog[card.id]?.box || 0}</div>
+            <div class="actions"><button data-k="1">✓ ${t("knew")}</button><button class="ghost" data-k="0">✗ ${t("didnt")}</button></div>`
+          : `<div class="actions"><button data-show>${t("showAnswer")}</button></div>`}
+        </div>`
+      : `<div class="callout c-note">${t("noneDue")}</div><button data-all>${t("practiceAll")}</button>`}
+      <p><button class="ghost small" data-reset>${t("resetCards")}</button></p>
+    </section>`;
+  const again = () => renderCards(id);
+  view().querySelectorAll("[data-deck]").forEach((b) => (b.onclick = () => { S.deck = b.dataset.deck; S.cur = null; S.all = false; again(); }));
+  view().querySelector("[data-ch]").onchange = (e) => { S.ch = e.target.value; S.cur = null; S.all = false; again(); };
+  const sh = view().querySelector("[data-show]"); if (sh) sh.onclick = () => { S.shown = true; again(); };
+  view().querySelectorAll("[data-k]").forEach((b) => (b.onclick = () => {
+    const box = b.dataset.k === "1" ? Math.min(5, (prog[card.id]?.box || 0) + 1) : 1;
+    prog[card.id] = { box, due: addDays(BOX_DAYS[box]), seen: today() };
+    localStorage.setItem(CKEY(id), JSON.stringify(prog));
+    S.cur = null; again();
+  }));
+  const al = view().querySelector("[data-all]"); if (al) al.onclick = () => { S.all = true; S.cur = null; again(); };
+  view().querySelector("[data-reset]").onclick = () => { if (confirm(t("resetAsk"))) { localStorage.removeItem(CKEY(id)); S.cur = null; again(); } };
+}
+
+// ---------- quiz (data/study/<book>/quiz.json) ----------
+let quizState = { ch: "", qi: 0, score: 0, answered: null };
+async function renderQuiz(id) {
+  const { book, manifest: man } = await bookData(id);
+  const data = await getJSON(`data/study/${id}/quiz.json`);
+  if (!data) return (view().innerHTML = `<p>${t("notFound")}</p>`);
+  const S = quizState;
+  const items = data.items.filter((q) => !S.ch || String(q.chapter) === S.ch);
+  const q = items[S.qi];
+  let body;
+  if (!q) body = `<p><b>${t("levScore")}: ${S.score}/${items.length}</b></p><button data-again>${t("levAgain")}</button>`;
+  else {
+    const fb = S.answered == null ? "" : `<div class="callout ${S.answered === q.a ? "c-note" : "c-warning"}"><b>${S.answered === q.a ? t("right") : `${t("wrong")} ${esc(L(q.o[q.a]))}`}</b><br>${esc(L(q.why))}
+        ${q.page ? `<br><a href="#/b/${id}/p/${q.page}">${esc(pageTitle(man, book, q.page))} →</a>` : ""}</div><button data-next>${t("levNext")} →</button>`;
+    body = `<p class="muted small">${S.qi + 1}/${items.length} · ${t("levScore")}: ${S.score}</p>
+      <p class="lp-q">${esc(L(q.q))}</p>
+      <div class="opts">${q.o.map((o, i) => `<button class="${S.answered == null ? "ghost" : i === q.a ? "right" : i === S.answered ? "wrong" : "ghost"}" data-o="${i}" ${S.answered != null ? "disabled" : ""}>${esc(L(o))}</button>`).join("")}</div>${fb}`;
+  }
+  view().innerHTML = `<nav class="crumbs"><a href="#/b/${id}">${esc(L(book.title))}</a> › ${t("quiz")}</nav>
+    <section class="tool"><h2>${t("quiz")}</h2><p class="muted">${t("quizIntro")}</p>
+      <div class="tool-bar"><select data-ch><option value="">${t("allChapters")}</option>${Object.values(book.chapters).filter((c) => data.items.some((x) => x.chapter === c.n)).map((c) => `<option value="${c.n}" ${S.ch === String(c.n) ? "selected" : ""}>${c.n}. ${esc(L(c.title))}</option>`).join("")}</select></div>
+      <div class="lp-quiz">${body}</div></section>`;
+  const again = () => renderQuiz(id);
+  view().querySelector("[data-ch]").onchange = (e) => { Object.assign(S, { ch: e.target.value, qi: 0, score: 0, answered: null }); again(); };
+  view().querySelectorAll("[data-o]").forEach((b) => (b.onclick = () => { S.answered = +b.dataset.o; if (S.answered === q.a) S.score++; again(); }));
+  const nx = view().querySelector("[data-next]"); if (nx) nx.onclick = () => { S.qi++; S.answered = null; again(); };
+  const ag = view().querySelector("[data-again]"); if (ag) ag.onclick = () => { Object.assign(S, { qi: 0, score: 0, answered: null }); again(); };
+}
+
+// ---------- concept map (data/study/<book>/graph.json): force layout in SVG, no library ----------
+const TYPE_COLORS = { chapter: "#555e66", concept: "#2f6f8f", zoo: "#3d7a4a", trap: "#c0632d", "leverage-point": "#7a5c99", wisdom: "#8a6d1f", overview: "#333", glossary: "#888", "cheat-sheet": "#888", bias: "#b03a48", tool: "#3d7a4a" };
+const mapLayouts = {};
+function layoutGraph(g) {
+  const N = g.nodes.length, idx = Object.fromEntries(g.nodes.map((n, i) => [n.id, i]));
+  let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const P = g.nodes.map((n) => { const a = (((n.chapter ?? 0) + rnd()) / 9) * 2 * Math.PI, r = 200 + rnd() * 150; return { x: Math.cos(a) * r, y: Math.sin(a) * r, vx: 0, vy: 0 }; });
+  const E = g.links.map(([a, b]) => [idx[a], idx[b]]);
+  for (let it = 0; it < 400; it++) {
+    const cool = 1 - it / 400;
+    for (let i = 0; i < N; i++) for (let j = i + 1; j < N; j++) {
+      const dx = P[i].x - P[j].x, dy = P[i].y - P[j].y, d2 = dx * dx + dy * dy + 0.01, f = 800 / d2;
+      P[i].vx += dx * f; P[i].vy += dy * f; P[j].vx -= dx * f; P[j].vy -= dy * f;
+    }
+    for (const [a, b] of E) { // springs pull linked pages toward ~60 units apart
+      const dx = P[b].x - P[a].x, dy = P[b].y - P[a].y, d = Math.hypot(dx, dy) || 1, f = (d - 60) * 0.05;
+      P[a].vx += (dx / d) * f; P[a].vy += (dy / d) * f; P[b].vx -= (dx / d) * f; P[b].vy -= (dy / d) * f;
+    }
+    for (const p of P) { p.vx -= p.x * 0.02; p.vy -= p.y * 0.02; const v = Math.hypot(p.vx, p.vy), m = 20 * cool + 1; if (v > m) { p.vx *= m / v; p.vy *= m / v; } p.x += p.vx; p.y += p.vy; p.vx *= 0.5; p.vy *= 0.5; }
+  }
+  return P.map((p) => ({ x: p.x / 2, y: p.y / 2 })); // half scale: labels and dots readable at full view
+}
+let mapHidden = new Set(["glossary", "cheat-sheet"]); // hubs linked to almost everything: hidden by default
+async function renderMap(id) {
+  const { book } = await bookData(id);
+  const g = await getJSON(`data/study/${id}/graph.json`);
+  if (!g) return (view().innerHTML = `<p>${t("notFound")}</p>`);
+  const P = (mapLayouts[id] ||= layoutGraph(g));
+  const deg = {}; g.links.forEach(([a, b]) => { deg[a] = (deg[a] || 0) + 1; deg[b] = (deg[b] || 0) + 1; });
+  const types = [...new Set(g.nodes.map((n) => n.type))];
+  const vis = (n) => !mapHidden.has(n.type);
+  const pos = Object.fromEntries(g.nodes.map((n, i) => [n.id, P[i]]));
+  const xs = P.map((p) => p.x), ys = P.map((p) => p.y), pad = 40;
+  let vb = [Math.min(...xs) - pad, Math.min(...ys) - pad, Math.max(...xs) - Math.min(...xs) + 2 * pad, Math.max(...ys) - Math.min(...ys) + 2 * pad];
+  const r = (n) => 4 + Math.sqrt(deg[n.id] || 0) * 1.6;
+  const title = (n) => n.title[lang] || n.title.en || n.title.sl || n.id;
+  view().innerHTML = `<nav class="crumbs"><a href="#/b/${id}">${esc(L(book.title))}</a> › ${t("map")}</nav>
+    <section class="tool"><h2>${t("map")}</h2><p class="muted">${t("mapIntro")}</p>
+      <div class="tool-bar">${t("mapFilter")}: ${types.map((ty) => `<label class="chk"><input type="checkbox" data-ty="${ty}" ${mapHidden.has(ty) ? "" : "checked"}><i style="background:${TYPE_COLORS[ty] || "#999"}"></i>${t("type_" + ty)}</label>`).join(" ")}</div>
+      <svg class="cmap" viewBox="${vb.join(" ")}">
+        <g class="links">${g.links.filter(([a, b]) => vis(g.nodes.find((n) => n.id === a)) && vis(g.nodes.find((n) => n.id === b))).map(([a, b]) => `<line data-a="${a}" data-b="${b}" x1="${pos[a].x.toFixed(1)}" y1="${pos[a].y.toFixed(1)}" x2="${pos[b].x.toFixed(1)}" y2="${pos[b].y.toFixed(1)}"/>`).join("")}</g>
+        <g class="nodes">${g.nodes.filter(vis).map((n) => `<g class="nd ${(deg[n.id] || 0) >= 14 ? "big" : ""}" data-id="${n.id}" transform="translate(${pos[n.id].x.toFixed(1)},${pos[n.id].y.toFixed(1)})">
+          <circle r="${r(n).toFixed(1)}" fill="${TYPE_COLORS[n.type] || "#999"}"><title>${esc(title(n))}</title></circle><text x="${(r(n) + 3).toFixed(1)}" y="4">${esc(title(n))}</text></g>`).join("")}</g>
+      </svg></section>`;
+  const svg = view().querySelector("svg.cmap");
+  const nbr = {}; g.links.forEach(([a, b]) => { (nbr[a] ||= new Set()).add(b); (nbr[b] ||= new Set()).add(a); });
+  svg.querySelectorAll(".nd").forEach((el) => {
+    const nid = el.dataset.id;
+    el.onmouseenter = () => { svg.classList.add("focus"); el.classList.add("on"); nbr[nid]?.forEach((x) => svg.querySelector(`.nd[data-id="${x}"]`)?.classList.add("on")); svg.querySelectorAll(`line[data-a="${nid}"],line[data-b="${nid}"]`).forEach((l) => l.classList.add("on")); };
+    el.onmouseleave = () => { svg.classList.remove("focus"); svg.querySelectorAll(".on").forEach((x) => x.classList.remove("on")); };
+    el.onclick = () => { if (!drag.moved) location.hash = `#/b/${id}/p/${nid}`; };
+  });
+  const drag = { on: false, moved: false };
+  const setVB = () => svg.setAttribute("viewBox", vb.map((v) => v.toFixed(1)).join(" "));
+  svg.onwheel = (e) => { e.preventDefault(); const k = e.deltaY > 0 ? 1.15 : 1 / 1.15, b = svg.getBoundingClientRect();
+    const mx = vb[0] + ((e.clientX - b.left) / b.width) * vb[2], my = vb[1] + ((e.clientY - b.top) / b.height) * vb[3];
+    vb = [mx - (mx - vb[0]) * k, my - (my - vb[1]) * k, vb[2] * k, vb[3] * k]; setVB(); };
+  svg.onpointerdown = (e) => Object.assign(drag, { on: true, moved: false, x: e.clientX, y: e.clientY });
+  svg.onpointermove = (e) => { if (!drag.on) return; const b = svg.getBoundingClientRect(), dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true; vb[0] -= (dx / b.width) * vb[2]; vb[1] -= (dy / b.height) * vb[3]; drag.x = e.clientX; drag.y = e.clientY; setVB(); };
+  svg.onpointerup = svg.onpointerleave = () => { drag.on = false; setTimeout(() => (drag.moved = false), 0); };
+  view().querySelectorAll("[data-ty]").forEach((c) => (c.onchange = () => { c.checked ? mapHidden.delete(c.dataset.ty) : mapHidden.add(c.dataset.ty); renderMap(id); }));
+}
+
+// ---------- things to check against the book (data/study/<book>/checks.json) ----------
+async function renderChecks(id) {
+  const { book, manifest: man } = await bookData(id);
+  const data = await getJSON(`data/study/${id}/checks.json`);
+  if (!data) return (view().innerHTML = `<p>${t("notFound")}</p>`);
+  const items = data[lang] || data.sl, st = load(id); st.checked ||= {};
+  const keyOf = (x, i) => `${x.page}#${items.filter((y, j) => j < i && y.page === x.page).length}`;
+  const groups = {};
+  items.forEach((x, i) => (groups[x.chapter ?? "—"] ||= []).push([x, keyOf(x, i)]));
+  const order = Object.keys(groups).sort((a, b) => (a === "—") - (b === "—") || a - b);
+  const done = items.filter((x, i) => st.checked[keyOf(x, i)]).length;
+  const chName = (c) => { const ch = Object.values(book.chapters).find((v) => String(v.n) === c); return ch ? `${c}. ${L(ch.title)}` : t("noChapter"); };
+  view().innerHTML = `<nav class="crumbs"><a href="#/b/${id}">${esc(L(book.title))}</a> › ${t("checks")}</nav>
+    <section class="tool"><h2>${t("checks")}</h2><p class="muted">${t("checksIntro")}</p>
+      <div class="prog"><div class="bar"><i style="width:${(100 * done) / (items.length || 1)}%"></i></div><span>${done}/${items.length} ${t("checked")}</span></div>
+      ${order.map((c) => `<h3 class="part">${esc(chName(c))} <small class="muted">(${groups[c].length})</small></h3><ul class="checks">${groups[c].map(([x, k]) =>
+        `<li class="${st.checked[k] ? "done" : ""}"><label><input type="checkbox" data-k="${esc(k)}" ${st.checked[k] ? "checked" : ""}> ${esc(x.text)}</label>
+          <span class="muted small">— <a href="#/b/${id}/p/${x.page}">${esc(pageTitle(man, book, x.page))}</a>${x.inline ? ` · ${t("inline")}` : ""}</span></li>`).join("")}</ul>`).join("")}
+    </section>`;
+  view().querySelectorAll("[data-k]").forEach((c) => (c.onchange = () => { const s = load(id); s.checked ||= {}; if (c.checked) s.checked[c.dataset.k] = today(); else delete s.checked[c.dataset.k]; save(id, s); c.closest("li").classList.toggle("done", c.checked);
+    const n = view().querySelectorAll("ul.checks input:checked").length; view().querySelector(".prog span").textContent = `${n}/${items.length} ${t("checked")}`; view().querySelector(".prog .bar i").style.width = `${(100 * n) / items.length}%`; }));
+}
+
 // ---------- notes export / import ----------
 function download(name, text, type) {
   const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([text], { type })), download: name });
@@ -331,6 +519,10 @@ async function route() {
   if (parts[2] === "p") return renderPage(id, parts.slice(3).join("/"));
   if (parts[2] === "sim") return renderSim(id, parts[3]);
   if (parts[2] === "leverage") return renderLeverage(id);
+  if (parts[2] === "cards") return renderCards(id);
+  if (parts[2] === "quiz") return renderQuiz(id);
+  if (parts[2] === "map") return renderMap(id);
+  if (parts[2] === "checks") return renderChecks(id);
   return renderLanding(id);
 }
 $("#langBtn").onclick = () => { lang = lang === "sl" ? "en" : "sl"; localStorage.setItem("lang", lang); route(); };
