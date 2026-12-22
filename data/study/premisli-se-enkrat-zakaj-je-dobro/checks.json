@@ -168,6 +168,36 @@
    "inline": true
   },
   {
+   "page": "chapters/11-tunnel-vision",
+   "chapter": 11,
+   "text": "⚠️ check the names and details of the cases in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-tunnel-vision",
+   "chapter": 11,
+   "text": "⚠️ check how Grant develops this and which examples he gives",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-tunnel-vision",
+   "chapter": 11,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/12-epilogue",
+   "chapter": 12,
+   "text": "⚠️ check the exact wording and placement of the quote in the book; the available sources attribute it to the epilogue",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "Coleman, ⚠️ check",
+   "inline": true
+  },
+  {
    "page": "concepts/dumbstruck-effect",
    "chapter": 9,
    "text": "⚠️ check exactly which studies he cites",
@@ -198,6 +228,12 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ the UMco Slovenian translation may use different terms; check your edition",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "The Slovenian chapter titles in this guide are my own translations of the English originals; the UMco edition may word them differently. Page numbers are omitted because editions differ."
@@ -207,6 +243,11 @@
    "chapter": null,
    "text": "⚠️ check in the book whether this episode really is in the epilogue",
    "inline": true
+  },
+  {
+   "page": "practices/actions-for-impact",
+   "chapter": 12,
+   "text": "This list is reconstructed from public summaries and reviews of the book and isn't a verbatim copy. Check the number of actions (about 30), their order and exact wording in your edition (UMco 2022, last pages)."
   },
   {
    "page": "practices/challenge-network",
@@ -407,6 +448,36 @@
    "inline": true
   },
   {
+   "page": "chapters/11-tunnel-vision",
+   "chapter": 11,
+   "text": "⚠️ preveri imena in podrobnosti primerov v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-tunnel-vision",
+   "chapter": 11,
+   "text": "⚠️ preveri, kako Grant to razvije in katere primere navaja",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-tunnel-vision",
+   "chapter": 11,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/12-epilogue",
+   "chapter": 12,
+   "text": "⚠️ preveri natančno besedilo in mesto citata v knjigi; razpoložljivi viri ga pripisujejo epilogu",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "Coleman, ⚠️ preveri",
+   "inline": true
+  },
+  {
    "page": "concepts/dumbstruck-effect",
    "chapter": 9,
    "text": "⚠️ preveri, katere raziskave natančno navaja",
@@ -437,6 +508,12 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ slovenski prevod knjige pri UMco lahko uporablja druge izraze; preveri v svoji izdaji",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Slovenski naslovi poglavij v tem vodiču so lastni prevodi angleških izvirnikov; naslovi v izdaji UMco so lahko drugačni. Številke strani niso navedene, ker se izdaje razlikujejo."
@@ -446,6 +523,11 @@
    "chapter": null,
    "text": "⚠️ preveri v knjigi, ali je ta epizoda res v epilogu",
    "inline": true
+  },
+  {
+   "page": "practices/actions-for-impact",
+   "chapter": 12,
+   "text": "Seznam je rekonstruiran iz javnih povzetkov in pregledov knjige ter ni dobeseden prepis. Število korakov (okoli 30), njihov vrstni red in natančne formulacije preveri v svoji izdaji (UMco 2022, zadnje strani)."
   },
   {
    "page": "practices/challenge-network",

@@ -100,6 +100,33 @@
    }
   },
   {
+   "id": "chapters/11-tunnel-vision",
+   "type": "chapter",
+   "chapter": 11,
+   "title": {
+    "en": "Ch. 11 Escaping Tunnel Vision",
+    "sl": "11. pogl. Pobeg iz tunelskega vida"
+   }
+  },
+  {
+   "id": "chapters/12-epilogue",
+   "type": "chapter",
+   "chapter": 12,
+   "title": {
+    "en": "Epilogue and Actions for Impact",
+    "sl": "Epilog in koraki za učinek"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/argument-dilution",
    "type": "concept",
    "chapter": 5,
@@ -169,6 +196,15 @@
    "title": {
     "en": "Preacher, prosecutor, politician, scientist",
     "sl": "Pridigar, tožilec, politik, znanstvenik"
+   }
+  },
+  {
+   "id": "concepts/identity-foreclosure",
+   "type": "concept",
+   "chapter": 11,
+   "title": {
+    "en": "Identity foreclosure",
+    "sl": "Prezgodnja zapora identitete"
    }
   },
   {
@@ -244,6 +280,15 @@
    }
   },
   {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
@@ -253,12 +298,30 @@
    }
   },
   {
+   "id": "practices/actions-for-impact",
+   "type": "practice",
+   "chapter": 12,
+   "title": {
+    "en": "Actions for Impact",
+    "sl": "Koraki za učinek"
+   }
+  },
+  {
    "id": "practices/challenge-network",
    "type": "practice",
    "chapter": 4,
    "title": {
     "en": "A challenge network",
     "sl": "Izzivalna mreža"
+   }
+  },
+  {
+   "id": "practices/life-checkup",
+   "type": "practice",
+   "chapter": 11,
+   "title": {
+    "en": "Career and life checkups",
+    "sl": "Karierni in življenjski pregledi"
    }
   },
   {
@@ -452,6 +515,174 @@
    "concepts/rethinking-cycle"
   ],
   [
+   "chapters/11-tunnel-vision",
+   "concepts/identity-foreclosure"
+  ],
+  [
+   "chapters/11-tunnel-vision",
+   "practices/life-checkup"
+  ],
+  [
+   "chapters/11-tunnel-vision",
+   "concepts/detachment"
+  ],
+  [
+   "chapters/12-epilogue",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/12-epilogue",
+   "practices/rethinking-log"
+  ],
+  [
+   "chapters/12-epilogue",
+   "concepts/motivational-interviewing"
+  ],
+  [
+   "chapters/12-epilogue",
+   "practices/life-checkup"
+  ],
+  [
+   "chapters/12-epilogue",
+   "index"
+  ],
+  [
+   "chapters/12-epilogue",
+   "cheat-sheet"
+  ],
+  [
+   "chapters/01-four-modes",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/rethinking-cycle"
+  ],
+  [
+   "chapters/02-confidence",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/mount-stupid"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/confident-humility"
+  ],
+  [
+   "chapters/03-joy-wrong",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/detachment"
+  ],
+  [
+   "cheat-sheet",
+   "studies/superforecasters"
+  ],
+  [
+   "chapters/04-good-fight",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/task-vs-relationship-conflict"
+  ],
+  [
+   "cheat-sheet",
+   "practices/challenge-network"
+  ],
+  [
+   "chapters/05-dances-foes",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/argument-dilution"
+  ],
+  [
+   "chapters/06-bad-blood",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/destabilizing-stereotypes"
+  ],
+  [
+   "chapters/07-listening",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/motivational-interviewing"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/quality-listening"
+  ],
+  [
+   "chapters/08-charged",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/binary-bias"
+  ],
+  [
+   "chapters/09-textbook",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/dumbstruck-effect"
+  ],
+  [
+   "cheat-sheet",
+   "practices/multiple-drafts"
+  ],
+  [
+   "chapters/10-culture",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/psychological-safety"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/process-accountability"
+  ],
+  [
+   "chapters/11-tunnel-vision",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/identity-foreclosure"
+  ],
+  [
+   "cheat-sheet",
+   "practices/life-checkup"
+  ],
+  [
+   "cheat-sheet",
+   "practices/rethinking-log"
+  ],
+  [
+   "cheat-sheet",
+   "glossary"
+  ],
+  [
+   "cheat-sheet",
+   "practices/actions-for-impact"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
    "concepts/argument-dilution",
    "concepts/debate-as-dance"
   ],
@@ -528,6 +759,10 @@
    "concepts/four-modes"
   ],
   [
+   "concepts/detachment",
+   "concepts/identity-foreclosure"
+  ],
+  [
    "concepts/dumbstruck-effect",
    "practices/multiple-drafts"
   ],
@@ -558,6 +793,14 @@
   [
    "concepts/confident-humility",
    "concepts/four-modes"
+  ],
+  [
+   "concepts/identity-foreclosure",
+   "practices/life-checkup"
+  ],
+  [
+   "concepts/identity-foreclosure",
+   "concepts/rethinking"
   ],
   [
    "concepts/motivational-interviewing",
@@ -640,6 +883,126 @@
    "concepts/task-vs-relationship-conflict"
   ],
   [
+   "concepts/rethinking",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/first-instinct-fallacy"
+  ],
+  [
+   "chapters/00-prologue",
+   "glossary"
+  ],
+  [
+   "concepts/four-modes",
+   "glossary"
+  ],
+  [
+   "concepts/rethinking-cycle",
+   "glossary"
+  ],
+  [
+   "chapters/02-confidence",
+   "glossary"
+  ],
+  [
+   "concepts/mount-stupid",
+   "glossary"
+  ],
+  [
+   "concepts/confident-humility",
+   "glossary"
+  ],
+  [
+   "concepts/detachment",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/superforecasters"
+  ],
+  [
+   "concepts/task-vs-relationship-conflict",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/challenge-network"
+  ],
+  [
+   "chapters/04-good-fight",
+   "glossary"
+  ],
+  [
+   "concepts/debate-as-dance",
+   "glossary"
+  ],
+  [
+   "concepts/argument-dilution",
+   "glossary"
+  ],
+  [
+   "chapters/05-dances-foes",
+   "glossary"
+  ],
+  [
+   "concepts/destabilizing-stereotypes",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/rivalry-fans"
+  ],
+  [
+   "concepts/motivational-interviewing",
+   "glossary"
+  ],
+  [
+   "chapters/07-listening",
+   "glossary"
+  ],
+  [
+   "concepts/quality-listening",
+   "glossary"
+  ],
+  [
+   "concepts/binary-bias",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/difficult-conversations-lab"
+  ],
+  [
+   "concepts/dumbstruck-effect",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/multiple-drafts"
+  ],
+  [
+   "concepts/psychological-safety",
+   "glossary"
+  ],
+  [
+   "concepts/process-accountability",
+   "glossary"
+  ],
+  [
+   "chapters/11-tunnel-vision",
+   "glossary"
+  ],
+  [
+   "concepts/identity-foreclosure",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/life-checkup"
+  ],
+  [
    "chapters/00-prologue",
    "index"
   ],
@@ -681,6 +1044,10 @@
   ],
   [
    "chapters/10-culture",
+   "index"
+  ],
+  [
+   "chapters/11-tunnel-vision",
    "index"
   ],
   [
@@ -726,6 +1093,142 @@
   [
    "concepts/psychological-safety",
    "index"
+  ],
+  [
+   "concepts/four-modes",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "studies/italian-startups"
+  ],
+  [
+   "concepts/detachment",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/rethinking-cycle",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/mount-stupid",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/confident-humility",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/03-joy-wrong",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/rethinking-log"
+  ],
+  [
+   "practices/actions-for-impact",
+   "studies/superforecasters"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/challenge-network"
+  ],
+  [
+   "concepts/task-vs-relationship-conflict",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/05-dances-foes",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/debate-as-dance",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "studies/expert-negotiators"
+  ],
+  [
+   "concepts/argument-dilution",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/07-listening",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/destabilizing-stereotypes",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "studies/rivalry-fans"
+  ],
+  [
+   "concepts/motivational-interviewing",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/quality-listening",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/binary-bias",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "studies/difficult-conversations-lab"
+  ],
+  [
+   "chapters/08-charged",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/09-textbook",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/dumbstruck-effect",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/multiple-drafts"
+  ],
+  [
+   "concepts/identity-foreclosure",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/10-culture",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/psychological-safety",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/process-accountability",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/11-tunnel-vision",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/life-checkup"
+  ],
+  [
+   "practices/challenge-network",
+   "practices/life-checkup"
+  ],
+  [
+   "practices/life-checkup",
+   "practices/rethinking-log"
   ],
   [
    "practices/challenge-network",

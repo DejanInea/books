@@ -273,3 +273,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 8–10 (SL + EN): Nabiti pogovori, Na novo napisan učbenik, Tako pa še nikoli nismo delali; pojmi črno-bela pristranost in zapletanje (s simulacijo `polarize` in dvema grafoma), učinek osuplosti, psihološka varnost in odgovornost, odgovornost za proces; raziskava laboratorij za težke pogovore (Coleman); praksa več osnutkov (Austinov metulj).
 - Model `polarize` popravljen na lestvico 0–100 (tabora pri 50 ± G/2), ker grafi negativnih vrednosti ne prikažejo; dinamika je enaka, razdalje so polovične; številke v besedilu ponovno preverjene.
 - Kviz: 52 vprašanj; 131 kartic; 40 točk za preverjanje (⚠️).
+
+## [2026-12-22] enrich | Premisli še enkrat: faza 5, IV. del in zaključek
+- 11. pogl. Pobeg iz tunelskega vida in epilog (SL + EN); pojem prezgodnja zapora identitete (Marciev model); praksa karierni in življenjski pregledi z orodjem `checkup` (7 razsežnosti, primerjava s prejšnjim pregledom, naslednji rok čez 6 mesecev).
+- Koraki za učinek (32 korakov po ravneh, rekonstruirani, ⚠️), slovarček (40 izrazov + tabela EN↔SL), plonk listek.
+- Kviz: 60 vprašanj; 184 kartic; 47 točk za preverjanje (⚠️). Vodič je dokončan: 44 strani v obeh jezikih, 2 simulaciji, 5 orodij.

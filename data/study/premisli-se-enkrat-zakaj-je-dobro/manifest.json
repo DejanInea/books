@@ -155,6 +155,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/11-tunnel-vision": {
+   "en": {
+    "title": "Ch. 11 Escaping Tunnel Vision",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "11. pogl. Pobeg iz tunelskega vida",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "chapters/12-epilogue": {
+   "en": {
+    "title": "Epilogue and Actions for Impact",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Epilog in koraki za učinek",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "low"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "concepts/argument-dilution": {
    "en": {
     "title": "Argument dilution",
@@ -264,6 +306,20 @@
     "title": "Pridigar, tožilec, politik, znanstvenik",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/identity-foreclosure": {
+   "en": {
+    "title": "Identity foreclosure",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prezgodnja zapora identitete",
+    "type": "concept",
+    "chapter": 11,
     "confidence": "high"
    }
   },
@@ -379,6 +435,20 @@
     "confidence": "medium"
    }
   },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "Think Again: overview",
@@ -393,6 +463,20 @@
     "confidence": "high"
    }
   },
+  "practices/actions-for-impact": {
+   "en": {
+    "title": "Actions for Impact",
+    "type": "practice",
+    "chapter": 12,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Koraki za učinek",
+    "type": "practice",
+    "chapter": 12,
+    "confidence": "low"
+   }
+  },
   "practices/challenge-network": {
    "en": {
     "title": "A challenge network",
@@ -404,6 +488,20 @@
     "title": "Izzivalna mreža",
     "type": "practice",
     "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "practices/life-checkup": {
+   "en": {
+    "title": "Career and life checkups",
+    "type": "practice",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Karierni in življenjski pregledi",
+    "type": "practice",
+    "chapter": 11,
     "confidence": "medium"
    }
   },

@@ -1,1409 +1,1625 @@
 {
- "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
- "items": [
-  {
-   "chapter": 0,
-   "page": "chapters/00-prologue",
-   "q": {
-    "en": "What did Wagner Dodge do to survive the Mann Gulch fire?",
-    "sl": "Kaj je naredil Wagner Dodge, da je preživel požar v Mann Gulchu?"
-   },
-   "o": [
+  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
+  "items": [
     {
-     "en": "Outran the fire uphill",
-     "sl": "Ognju je ubežal navzgor po pobočju"
+      "chapter": 0,
+      "page": "chapters/00-prologue",
+      "q": {
+        "en": "What did Wagner Dodge do to survive the Mann Gulch fire?",
+        "sl": "Kaj je naredil Wagner Dodge, da je preživel požar v Mann Gulchu?"
+      },
+      "o": [
+        {
+          "en": "Outran the fire uphill",
+          "sl": "Ognju je ubežal navzgor po pobočju"
+        },
+        {
+          "en": "Lit an escape fire and lay down in the ashes",
+          "sl": "Prižgal je ogenj za pobeg in se ulegel na pogorišče"
+        },
+        {
+          "en": "Jumped into the river",
+          "sl": "Skočil je v reko"
+        },
+        {
+          "en": "Dug a trench with his shovel",
+          "sl": "Z lopato je izkopal jarek"
+        }
+      ],
+      "a": 1
     },
     {
-     "en": "Lit an escape fire and lay down in the ashes",
-     "sl": "Prižgal je ogenj za pobeg in se ulegel na pogorišče"
+      "chapter": 0,
+      "page": "chapters/00-prologue",
+      "q": {
+        "en": "Why, according to Karl Weick, did firefighters keep their heavy tools while fleeing?",
+        "sl": "Zakaj so gasilci po Karlu Weicku med begom obdržali težko orodje?"
+      },
+      "o": [
+        {
+          "en": "They were ordered to",
+          "sl": "Tako jim je bilo ukazano"
+        },
+        {
+          "en": "The tools were expensive",
+          "sl": "Orodje je bilo drago"
+        },
+        {
+          "en": "The tools were part of their identity",
+          "sl": "Orodje je bilo del njihove identitete"
+        },
+        {
+          "en": "They planned to fight the fire later",
+          "sl": "Nameravali so požar gasiti pozneje"
+        }
+      ],
+      "a": 2
     },
     {
-     "en": "Jumped into the river",
-     "sl": "Skočil je v reko"
+      "chapter": 0,
+      "page": "studies/first-instinct-fallacy",
+      "q": {
+        "en": "In the Illinois study of erased answers, what happened most often when students changed an answer?",
+        "sl": "Kaj se je v študiji izbrisanih odgovorov iz Illinoisa najpogosteje zgodilo, ko so študenti spremenili odgovor?"
+      },
+      "o": [
+        {
+          "en": "Right went to wrong",
+          "sl": "Pravilni je postal napačen"
+        },
+        {
+          "en": "Wrong went to right",
+          "sl": "Napačni je postal pravilen"
+        },
+        {
+          "en": "Wrong went to another wrong",
+          "sl": "Napačni je postal drug napačen"
+        },
+        {
+          "en": "All three were equally common",
+          "sl": "Vse tri možnosti so bile enako pogoste"
+        }
+      ],
+      "a": 1
     },
     {
-     "en": "Dug a trench with his shovel",
-     "sl": "Z lopato je izkopal jarek"
+      "chapter": 0,
+      "page": "studies/first-instinct-fallacy",
+      "q": {
+        "en": "What happened after students were taught about the first-instinct fallacy?",
+        "sl": "Kaj se je zgodilo, ko so študente poučili o zmoti prvega vtisa?"
+      },
+      "o": [
+        {
+          "en": "They changed answers far more often",
+          "sl": "Odgovore so spreminjali precej pogosteje"
+        },
+        {
+          "en": "Their scores dropped",
+          "sl": "Njihovi rezultati so se poslabšali"
+        },
+        {
+          "en": "Their behaviour didn't change",
+          "sl": "Njihovo vedenje se ni spremenilo"
+        },
+        {
+          "en": "They stopped erasing altogether",
+          "sl": "Povsem so nehali radirati"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 0,
+      "page": "concepts/rethinking",
+      "q": {
+        "en": "Which kind of barrier to rethinking is cognitive entrenchment in experts?",
+        "sl": "Kakšna vrsta ovire za premislek je kognitivna zasidranost strokovnjakov?"
+      },
+      "o": [
+        {
+          "en": "Cognitive",
+          "sl": "Kognitivna"
+        },
+        {
+          "en": "Social",
+          "sl": "Socialna"
+        },
+        {
+          "en": "Financial",
+          "sl": "Finančna"
+        },
+        {
+          "en": "Legal",
+          "sl": "Pravna"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/four-modes",
+      "q": {
+        "en": "Which mode do we slip into when we seek an audience's approval?",
+        "sl": "V kateri način zdrsnemo, ko iščemo odobravanje občinstva?"
+      },
+      "o": [
+        {
+          "en": "Preacher",
+          "sl": "Pridigar"
+        },
+        {
+          "en": "Prosecutor",
+          "sl": "Tožilec"
+        },
+        {
+          "en": "Politician",
+          "sl": "Politik"
+        },
+        {
+          "en": "Scientist",
+          "sl": "Znanstvenik"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/four-modes",
+      "q": {
+        "en": "When does someone in scientist mode change their mind?",
+        "sl": "Kdaj spremeni mnenje nekdo v načinu znanstvenika?"
+      },
+      "o": [
+        {
+          "en": "When the audience changes",
+          "sl": "Ko se spremeni občinstvo"
+        },
+        {
+          "en": "When the evidence changes",
+          "sl": "Ko se spremenijo dokazi"
+        },
+        {
+          "en": "When they lose an argument",
+          "sl": "Ko izgubi razpravo"
+        },
+        {
+          "en": "Never",
+          "sl": "Nikoli"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-four-modes",
+      "q": {
+        "en": "What is the main lesson of Mike Lazaridis and BlackBerry?",
+        "sl": "Kaj je glavni nauk zgodbe Mika Lazaridisa in BlackBerryja?"
+      },
+      "o": [
+        {
+          "en": "Engineers make poor CEOs",
+          "sl": "Inženirji so slabi direktorji"
+        },
+        {
+          "en": "You can be a scientist in one domain and a preacher in another",
+          "sl": "Lahko si znanstvenik na enem področju in pridigar na drugem"
+        },
+        {
+          "en": "Keyboards beat touchscreens",
+          "sl": "Tipkovnice so boljše od zaslonov na dotik"
+        },
+        {
+          "en": "Markets are unpredictable",
+          "sl": "Trgi so nepredvidljivi"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/rethinking-cycle",
+      "q": {
+        "en": "Which sequence is Grant's rethinking cycle?",
+        "sl": "Katero zaporedje je Grantov krog ponovnega premisleka?"
+      },
+      "o": [
+        {
+          "en": "Pride → conviction → confirmation → validation",
+          "sl": "Ponos → prepričanje → potrditev → odobravanje"
+        },
+        {
+          "en": "Humility → doubt → curiosity → discovery",
+          "sl": "Ponižnost → dvom → radovednost → odkritje"
+        },
+        {
+          "en": "Doubt → fear → avoidance → regret",
+          "sl": "Dvom → strah → izogibanje → obžalovanje"
+        },
+        {
+          "en": "Curiosity → confidence → mastery → pride",
+          "sl": "Radovednost → samozavest → mojstrstvo → ponos"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/rethinking-cycle",
+      "q": {
+        "en": "In the 'cycles' simulation, what does the preacher's high conviction do once reality changes?",
+        "sl": "Kaj v simulaciji »cycles« pridigarjeva visoka prepričanost povzroči, ko se resničnost spremeni?"
+      },
+      "o": [
+        {
+          "en": "Nothing; conviction doesn't affect updating",
+          "sl": "Nič; prepričanost ne vpliva na posodabljanje"
+        },
+        {
+          "en": "Makes the view overshoot reality",
+          "sl": "Pogled preskoči resničnost"
+        },
+        {
+          "en": "Slows updating, so the view lags reality for years",
+          "sl": "Upočasni posodabljanje, zato pogled leta zaostaja za resničnostjo"
+        },
+        {
+          "en": "Reverses the view",
+          "sl": "Pogled obrne v nasprotno smer"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "studies/italian-startups",
+      "q": {
+        "en": "How did the 'scientist' founders in the Italian experiment differ from the control group?",
+        "sl": "Po čem so se »znanstveniški« ustanovitelji v italijanskem poskusu razlikovali od kontrolne skupine?"
+      },
+      "o": [
+        {
+          "en": "They got more funding",
+          "sl": "Dobili so več financiranja"
+        },
+        {
+          "en": "They earned far more and pivoted more often",
+          "sl": "Zaslužili so precej več in pogosteje spremenili smer"
+        },
+        {
+          "en": "They stuck to their original plans",
+          "sl": "Vztrajali so pri prvotnih načrtih"
+        },
+        {
+          "en": "They worked longer hours",
+          "sl": "Delali so dlje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-four-modes",
+      "q": {
+        "en": "Why can intelligence make rethinking harder?",
+        "sl": "Zakaj lahko inteligenca premislek otežuje?"
+      },
+      "o": [
+        {
+          "en": "Smart people get bored",
+          "sl": "Pametni ljudje se dolgočasijo"
+        },
+        {
+          "en": "Smart people are better at rationalizing what they already believe",
+          "sl": "Pametni ljudje bolje racionalizirajo, kar že verjamejo"
+        },
+        {
+          "en": "Smart people avoid data",
+          "sl": "Pametni ljudje se izogibajo podatkom"
+        },
+        {
+          "en": "It doesn't; intelligence always helps",
+          "sl": "Ne otežuje; inteligenca vedno pomaga"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-confidence",
+      "q": {
+        "en": "What is armchair quarterback syndrome?",
+        "sl": "Kaj je sindrom kavčnega strokovnjaka?"
+      },
+      "o": [
+        {
+          "en": "Competence exceeds confidence",
+          "sl": "Kompetenca je večja od samozavesti"
+        },
+        {
+          "en": "Confidence exceeds competence",
+          "sl": "Samozavest je večja od kompetence"
+        },
+        {
+          "en": "Fear of public speaking",
+          "sl": "Strah pred javnim nastopanjem"
+        },
+        {
+          "en": "Refusing to watch sports",
+          "sl": "Zavračanje gledanja športa"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/mount-stupid",
+      "q": {
+        "en": "In Dunning and Kruger's study, where did the bottom performers rate themselves on average?",
+        "sl": "Kje so se v raziskavi Dunninga in Krugerja v povprečju ocenili najslabši?"
+      },
+      "o": [
+        {
+          "en": "12th percentile",
+          "sl": "Pri 12. percentilu"
+        },
+        {
+          "en": "35th percentile",
+          "sl": "Pri 35. percentilu"
+        },
+        {
+          "en": "62nd percentile",
+          "sl": "Pri 62. percentilu"
+        },
+        {
+          "en": "90th percentile",
+          "sl": "Pri 90. percentilu"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/mount-stupid",
+      "q": {
+        "en": "Where does overconfidence peak, according to the 'Mount Stupid' idea?",
+        "sl": "Kje je po zamisli »gore neumnosti« pretirana samozavest največja?"
+      },
+      "o": [
+        {
+          "en": "Among complete beginners",
+          "sl": "Pri popolnih začetnikih"
+        },
+        {
+          "en": "Among those who have learned a little",
+          "sl": "Pri tistih, ki so se malo naučili"
+        },
+        {
+          "en": "Among world experts",
+          "sl": "Pri svetovnih strokovnjakih"
+        },
+        {
+          "en": "It's the same at every level",
+          "sl": "Na vseh ravneh enaka"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/confident-humility",
+      "q": {
+        "en": "What does confident humility combine?",
+        "sl": "Kaj združuje samozavestna ponižnost?"
+      },
+      "o": [
+        {
+          "en": "Confidence in your ability to learn with humility about your current knowledge",
+          "sl": "Samozavest v sposobnost učenja s ponižnostjo glede trenutnega znanja"
+        },
+        {
+          "en": "Moderate confidence with moderate humility",
+          "sl": "Zmerno samozavest z zmerno ponižnostjo"
+        },
+        {
+          "en": "Public confidence with private doubt",
+          "sl": "Javno samozavest z zasebnim dvomom"
+        },
+        {
+          "en": "Humility about your abilities with confidence in your opinions",
+          "sl": "Ponižnost glede sposobnosti s samozavestjo glede mnenj"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-confidence",
+      "q": {
+        "en": "According to Tewfik's research, how were employees with more frequent impostor thoughts rated?",
+        "sl": "Kako so bili po raziskavi Tewfikove ocenjeni zaposleni s pogostejšimi sleparskimi mislimi?"
+      },
+      "o": [
+        {
+          "en": "Less competent",
+          "sl": "Kot manj kompetentni"
+        },
+        {
+          "en": "More interpersonally effective",
+          "sl": "Kot medosebno učinkovitejši"
+        },
+        {
+          "en": "More arrogant",
+          "sl": "Kot bolj arogantni"
+        },
+        {
+          "en": "No differently",
+          "sl": "Nič drugače"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "chapters/03-joy-wrong",
+      "q": {
+        "en": "How did Daniel Kahneman react on learning he was wrong?",
+        "sl": "Kako se je Daniel Kahneman odzval, ko je izvedel, da se je motil?"
+      },
+      "o": [
+        {
+          "en": "He questioned the data",
+          "sl": "Podvomil je o podatkih"
+        },
+        {
+          "en": "He was delighted: being wrong meant he'd learned something",
+          "sl": "Navdušen je bil: zmota pomeni, da se je nekaj naučil"
+        },
+        {
+          "en": "He changed the subject",
+          "sl": "Zamenjal je temo"
+        },
+        {
+          "en": "He asked for a replication first",
+          "sl": "Najprej je zahteval ponovitev"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/detachment",
+      "q": {
+        "en": "Where does Grant suggest anchoring your identity?",
+        "sl": "Na kaj naj po Grantu veže identiteto?"
+      },
+      "o": [
+        {
+          "en": "Your opinions",
+          "sl": "Na svoja mnenja"
+        },
+        {
+          "en": "Your profession",
+          "sl": "Na svoj poklic"
+        },
+        {
+          "en": "Your values",
+          "sl": "Na svoje vrednote"
+        },
+        {
+          "en": "Your group",
+          "sl": "Na svojo skupino"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/detachment",
+      "q": {
+        "en": "What does Greenwald's 'totalitarian ego' do?",
+        "sl": "Kaj počne Greenwaldov »totalitarni ego«?"
+      },
+      "o": [
+        {
+          "en": "Controls information and rejects threatening evidence",
+          "sl": "Nadzoruje informacije in zavrača ogrožajoče dokaze"
+        },
+        {
+          "en": "Seeks out criticism",
+          "sl": "Išče kritiko"
+        },
+        {
+          "en": "Makes us overly modest",
+          "sl": "Nas naredi pretirano skromne"
+        },
+        {
+          "en": "Helps us update quickly",
+          "sl": "Pomaga nam hitro posodabljati"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "studies/superforecasters",
+      "q": {
+        "en": "What best predicted superforecasters' accuracy?",
+        "sl": "Kaj je najbolje napovedovalo točnost supernapovedovalcev?"
+      },
+      "o": [
+        {
+          "en": "IQ",
+          "sl": "Inteligenčni količnik"
+        },
+        {
+          "en": "Access to classified data",
+          "sl": "Dostop do tajnih podatkov"
+        },
+        {
+          "en": "How often they updated their beliefs",
+          "sl": "Kako pogosto so posodabljali prepričanja"
+        },
+        {
+          "en": "Years of political experience",
+          "sl": "Leta politične izkušnje"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "practices/rethinking-log",
+      "q": {
+        "en": "In a rethinking log, when should you write down what would change your mind?",
+        "sl": "Kdaj naj v dnevnik premisleka zapišeš, kaj bi te prepričalo v nasprotno?"
+      },
+      "o": [
+        {
+          "en": "After you find evidence",
+          "sl": "Ko najdeš dokaze"
+        },
+        {
+          "en": "Before you look for evidence",
+          "sl": "Preden začneš iskati dokaze"
+        },
+        {
+          "en": "Only if you change your mind",
+          "sl": "Le če spremeniš mnenje"
+        },
+        {
+          "en": "At the yearly review",
+          "sl": "Ob letnem pregledu"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/task-vs-relationship-conflict",
+      "q": {
+        "en": "Which kind of conflict does the meta-analysis find consistently harmful to team performance?",
+        "sl": "Katera vrsta konflikta po metaanalizi uspešnosti ekip dosledno škodi?"
+      },
+      "o": [
+        {
+          "en": "Task conflict",
+          "sl": "Konflikt o nalogi"
+        },
+        {
+          "en": "Relationship conflict",
+          "sl": "Konflikt v odnosu"
+        },
+        {
+          "en": "Both equally",
+          "sl": "Obe enako"
+        },
+        {
+          "en": "Neither",
+          "sl": "Nobena"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "chapters/04-good-fight",
+      "q": {
+        "en": "What did the Wright brothers sometimes do in their arguments?",
+        "sl": "Kaj sta brata Wright včasih naredila med prepirom?"
+      },
+      "o": [
+        {
+          "en": "Stopped speaking for weeks",
+          "sl": "Tedne nista govorila"
+        },
+        {
+          "en": "Switched sides to test the argument",
+          "sl": "Zamenjala strani, da bi preizkusila argument"
+        },
+        {
+          "en": "Asked their sister to decide",
+          "sl": "Prosila sestro, naj odloči"
+        },
+        {
+          "en": "Agreed to disagree",
+          "sl": "Dogovorila sta se, da se ne strinjata"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "practices/challenge-network",
+      "q": {
+        "en": "What is a challenge network for?",
+        "sl": "Čemu služi izzivalna mreža?"
+      },
+      "o": [
+        {
+          "en": "Emotional support in hard times",
+          "sl": "Čustveni podpori v težkih časih"
+        },
+        {
+          "en": "Pointing out your blind spots and errors",
+          "sl": "Opozarjanju na slepe pege in napake"
+        },
+        {
+          "en": "Finding new clients",
+          "sl": "Iskanju novih strank"
+        },
+        {
+          "en": "Winning debates",
+          "sl": "Zmagovanju v razpravah"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "chapters/04-good-fight",
+      "q": {
+        "en": "Who are 'disagreeable givers'?",
+        "sl": "Kdo so »neprijetni dajalci«?"
+      },
+      "o": [
+        {
+          "en": "People who are rough on the outside but care about others",
+          "sl": "Ljudje, ki so na zunaj hrapavi, a jim je mar za druge"
+        },
+        {
+          "en": "Generous people who never disagree",
+          "sl": "Radodarni ljudje, ki se nikoli ne strinjajo"
+        },
+        {
+          "en": "Takers who pretend to give",
+          "sl": "Jemalci, ki se pretvarjajo, da dajejo"
+        },
+        {
+          "en": "People pleasers",
+          "sl": "Ugajalci"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-dances-foes",
+      "q": {
+        "en": "How did Harish Natarajan beat IBM's Project Debater?",
+        "sl": "Kako je Harish Natarajan premagal IBM-ov Project Debater?"
+      },
+      "o": [
+        {
+          "en": "With more data and statistics",
+          "sl": "Z več podatki in statistiko"
+        },
+        {
+          "en": "Common ground, fewer arguments and steelmanning",
+          "sl": "S skupnimi točkami, manj argumenti in steelmanom"
+        },
+        {
+          "en": "By speaking faster",
+          "sl": "S hitrejšim govorjenjem"
+        },
+        {
+          "en": "By attacking the machine's errors",
+          "sl": "Z napadanjem napak stroja"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/debate-as-dance",
+      "q": {
+        "en": "What is a steelman?",
+        "sl": "Kaj je steelman?"
+      },
+      "o": [
+        {
+          "en": "The weakest version of the opposing view",
+          "sl": "Najšibkejša različica nasprotnega stališča"
+        },
+        {
+          "en": "The strongest version of the opposing view",
+          "sl": "Najmočnejša različica nasprotnega stališča"
+        },
+        {
+          "en": "A personal attack",
+          "sl": "Osebni napad"
+        },
+        {
+          "en": "A compromise proposal",
+          "sl": "Predlog kompromisa"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/argument-dilution",
+      "q": {
+        "en": "Why can adding a weak reason make you less persuasive?",
+        "sl": "Zakaj te lahko dodaten šibek razlog naredi manj prepričljivega?"
+      },
+      "o": [
+        {
+          "en": "Listeners average arguments, so it lowers the overall impression",
+          "sl": "Poslušalci argumente povprečijo, zato zniža skupni vtis"
+        },
+        {
+          "en": "It makes the talk too long",
+          "sl": "Govor postane predolg"
+        },
+        {
+          "en": "Listeners only remember the last reason",
+          "sl": "Poslušalci si zapomnijo le zadnji razlog"
+        },
+        {
+          "en": "It can't; more reasons always help",
+          "sl": "Ne more; več razlogov vedno pomaga"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "studies/expert-negotiators",
+      "q": {
+        "en": "According to Rackham, what did skilled negotiators do compared with average ones?",
+        "sl": "Kaj so po Rackhamu izkušeni pogajalci počeli v primerjavi s povprečnimi?"
+      },
+      "o": [
+        {
+          "en": "Offered more reasons per argument",
+          "sl": "Ponudili več razlogov na argument"
+        },
+        {
+          "en": "Made more counter-proposals",
+          "sl": "Dali več protipredlogov"
+        },
+        {
+          "en": "Asked more questions and sought common ground",
+          "sl": "Postavili več vprašanj in iskali skupne točke"
+        },
+        {
+          "en": "Attacked more often",
+          "sl": "Pogosteje napadali"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/debate-as-dance",
+      "q": {
+        "en": "What is reactance?",
+        "sl": "Kaj je reaktanca?"
+      },
+      "o": [
+        {
+          "en": "Resistance when we feel our freedom is threatened",
+          "sl": "Odpor, ko čutimo, da je ogrožena naša svoboda"
+        },
+        {
+          "en": "Quick agreement under pressure",
+          "sl": "Hitro strinjanje pod pritiskom"
+        },
+        {
+          "en": "A type of memory bias",
+          "sl": "Vrsta pristranosti spomina"
+        },
+        {
+          "en": "Mirroring the other person's posture",
+          "sl": "Posnemanje drže sogovornika"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 6,
+      "page": "chapters/06-bad-blood",
+      "q": {
+        "en": "Which technique helps destabilize a stereotype, according to Grant?",
+        "sl": "Katera tehnika po Grantu pomaga omajati stereotip?"
+      },
+      "o": [
+        {
+          "en": "Lecturing about bias",
+          "sl": "Predavanje o pristranosti"
+        },
+        {
+          "en": "Counterfactual thinking about how arbitrary your allegiance is",
+          "sl": "Protidejstveno razmišljanje o naključnosti lastne pripadnosti"
+        },
+        {
+          "en": "Avoiding the other group",
+          "sl": "Izogibanje drugi skupini"
+        },
+        {
+          "en": "Stressing only the similarities",
+          "sl": "Poudarjanje le podobnosti"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "chapters/06-bad-blood",
+      "q": {
+        "en": "What did Daryl Davis do with Klan members?",
+        "sl": "Kaj je Daryl Davis počel s pripadniki Klana?"
+      },
+      "o": [
+        {
+          "en": "Publicly exposed them",
+          "sl": "Javno jih je razkrinkal"
+        },
+        {
+          "en": "Asked questions and listened",
+          "sl": "Spraševal je in poslušal"
+        },
+        {
+          "en": "Sued them",
+          "sl": "Tožil jih je"
+        },
+        {
+          "en": "Avoided them",
+          "sl": "Izogibal se jim je"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/destabilizing-stereotypes",
+      "q": {
+        "en": "What is outgroup homogeneity?",
+        "sl": "Kaj je homogenost tuje skupine?"
+      },
+      "o": [
+        {
+          "en": "Seeing the other group as all the same",
+          "sl": "Prepričanje, da so pripadniki druge skupine vsi enaki"
+        },
+        {
+          "en": "Wanting to join the other group",
+          "sl": "Želja, da bi se pridružil drugi skupini"
+        },
+        {
+          "en": "A group's shared values",
+          "sl": "Skupne vrednote skupine"
+        },
+        {
+          "en": "Agreement within your own group",
+          "sl": "Strinjanje v lastni skupini"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/motivational-interviewing",
+      "q": {
+        "en": "What is the 'righting reflex' in motivational interviewing?",
+        "sl": "Kaj je »popravljalni refleks« v motivacijskem intervjuju?"
+      },
+      "o": [
+        {
+          "en": "The urge to fix things or tell people what to do",
+          "sl": "Želja, da bi stvar popravil ali drugemu povedal, kaj naj naredi"
+        },
+        {
+          "en": "Repeating back what someone said",
+          "sl": "Ponavljanje tega, kar je nekdo rekel"
+        },
+        {
+          "en": "Changing your own mind quickly",
+          "sl": "Hitro spreminjanje lastnega mnenja"
+        },
+        {
+          "en": "Praising effort",
+          "sl": "Hvaljenje truda"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/motivational-interviewing",
+      "q": {
+        "en": "In motivational interviewing, what happens when you argue for change with an ambivalent person?",
+        "sl": "Kaj se v motivacijskem intervjuju zgodi, ko ambivalentnega človeka prepričuješ v spremembo?"
+      },
+      "o": [
+        {
+          "en": "They usually agree",
+          "sl": "Običajno se strinja"
+        },
+        {
+          "en": "They tend to argue for the status quo",
+          "sl": "Začne zagovarjati obstoječe stanje"
+        },
+        {
+          "en": "Nothing changes",
+          "sl": "Nič se ne spremeni"
+        },
+        {
+          "en": "They ask for more information",
+          "sl": "Prosi za več informacij"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/motivational-interviewing",
+      "q": {
+        "en": "Which of these is a reflection?",
+        "sl": "Kateri od teh odzivov je odsev?"
+      },
+      "o": [
+        {
+          "en": "\"You should really quit.\"",
+          "sl": "»Res bi moral nehati.«"
+        },
+        {
+          "en": "\"Have you tried patches?\"",
+          "sl": "»Si poskusil z obliži?«"
+        },
+        {
+          "en": "\"Part of you wants to quit, and part of you enjoys it.\"",
+          "sl": "»Del tebe bi rad nehal, drugi del pa v tem uživa.«"
+        },
+        {
+          "en": "\"Five a day is still harmful.\"",
+          "sl": "»Pet na dan je še vedno škodljivo.«"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/quality-listening",
+      "q": {
+        "en": "How does high-quality listening change the speaker's attitudes?",
+        "sl": "Kako kakovostno poslušanje spremeni govorčeva stališča?"
+      },
+      "o": [
+        {
+          "en": "More extreme",
+          "sl": "Postanejo bolj skrajna"
+        },
+        {
+          "en": "Closer to the listener's",
+          "sl": "Bližje poslušalčevim"
+        },
+        {
+          "en": "More complex and less extreme",
+          "sl": "Bolj kompleksna in manj skrajna"
+        },
+        {
+          "en": "Unchanged",
+          "sl": "Ostanejo nespremenjena"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 7,
+      "page": "chapters/07-listening",
+      "q": {
+        "en": "Why did Arnaud Gagneur switch to motivational interviewing with parents?",
+        "sl": "Zakaj je Arnaud Gagneur pri starših prešel na motivacijski intervju?"
+      },
+      "o": [
+        {
+          "en": "Lectures and data often hardened their resistance",
+          "sl": "Predavanja in podatki so pogosto okrepili odpor"
+        },
+        {
+          "en": "It was required by law",
+          "sl": "Tako je zahteval zakon"
+        },
+        {
+          "en": "Parents asked for it",
+          "sl": "Starši so to zahtevali"
+        },
+        {
+          "en": "It takes less time than a lecture",
+          "sl": "Vzame manj časa kot predavanje"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 8,
+      "page": "studies/difficult-conversations-lab",
+      "q": {
+        "en": "In Coleman's Difficult Conversations Lab, which pairs more often wrote a joint statement?",
+        "sl": "Kateri pari so v Colemanovem laboratoriju za težke pogovore pogosteje napisali skupno izjavo?"
+      },
+      "o": [
+        {
+          "en": "Those who read a two-sided article",
+          "sl": "Tisti, ki so prebrali dvostranski članek"
+        },
+        {
+          "en": "Those who read a complex, multi-perspective article",
+          "sl": "Tisti, ki so prebrali kompleksen članek z več pogledi"
+        },
+        {
+          "en": "Those who read nothing",
+          "sl": "Tisti, ki niso prebrali ničesar"
+        },
+        {
+          "en": "There was no difference",
+          "sl": "Razlike ni bilo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/binary-bias",
+      "q": {
+        "en": "What is binary bias?",
+        "sl": "Kaj je črno-bela pristranost?"
+      },
+      "o": [
+        {
+          "en": "Preferring computer data",
+          "sl": "Dajanje prednosti računalniškim podatkom"
+        },
+        {
+          "en": "Compressing a spectrum of views into two categories",
+          "sl": "Stiskanje razpona pogledov v dve kategoriji"
+        },
+        {
+          "en": "Always taking the middle position",
+          "sl": "Vedno zavzemanje srednjega stališča"
+        },
+        {
+          "en": "Favoring your own group",
+          "sl": "Dajanje prednosti lastni skupini"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-charged",
+      "q": {
+        "en": "What distinguishes a skeptic from a denier, according to Grant?",
+        "sl": "Po čem se po Grantu skeptik razlikuje od zanikovalca?"
+      },
+      "o": [
+        {
+          "en": "The skeptic weighs evidence; the denier rejects it in advance",
+          "sl": "Skeptik pretehta dokaze, zanikovalec jih zavrne vnaprej"
+        },
+        {
+          "en": "The denier is better informed",
+          "sl": "Zanikovalec je bolje obveščen"
+        },
+        {
+          "en": "Nothing; they're synonyms",
+          "sl": "Nič, sta sopomenki"
+        },
+        {
+          "en": "The skeptic never changes their mind",
+          "sl": "Skeptik nikoli ne spremeni mnenja"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-charged",
+      "q": {
+        "en": "How do people tend to react when scientists add caveats and contingencies?",
+        "sl": "Kako se ljudje običajno odzovejo, ko znanstveniki dodajo pridržke in pogoje?"
+      },
+      "o": [
+        {
+          "en": "They trust them much less",
+          "sl": "Precej manj jim zaupajo"
+        },
+        {
+          "en": "They stop reading",
+          "sl": "Nehajo brati"
+        },
+        {
+          "en": "They don't trust them less, often more",
+          "sl": "Ne zaupajo jim manj, pogosto celo bolj"
+        },
+        {
+          "en": "They become more polarized",
+          "sl": "Postanejo bolj polarizirani"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/binary-bias",
+      "q": {
+        "en": "In the 'polarize' simulation, what happens when you add listening but keep a strongly binary frame?",
+        "sl": "Kaj se v simulaciji »polarize« zgodi, ko dodaš poslušanje, a ohraniš močno črno-bel okvir?"
+      },
+      "o": [
+        {
+          "en": "The camps converge",
+          "sl": "Tabora se zbližata"
+        },
+        {
+          "en": "The gap still grows, only more slowly",
+          "sl": "Razdalja še vedno raste, le počasneje"
+        },
+        {
+          "en": "Nothing changes",
+          "sl": "Nič se ne spremeni"
+        },
+        {
+          "en": "The camps swap sides",
+          "sl": "Tabora zamenjata strani"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/dumbstruck-effect",
+      "q": {
+        "en": "What is the dumbstruck effect?",
+        "sl": "Kaj je učinek osuplosti?"
+      },
+      "o": [
+        {
+          "en": "Students learn more from charismatic lecturers",
+          "sl": "Študenti se več naučijo od karizmatičnih predavateljev"
+        },
+        {
+          "en": "Awe of a lecturer makes us stop thinking for ourselves, so we learn less than we feel",
+          "sl": "Strahospoštovanje do predavatelja nas ustavi, da ne mislimo sami, zato se naučimo manj, kot se nam zdi"
+        },
+        {
+          "en": "Students forget lectures overnight",
+          "sl": "Študenti predavanja pozabijo čez noč"
+        },
+        {
+          "en": "Silence in class",
+          "sl": "Tišina v razredu"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/dumbstruck-effect",
+      "q": {
+        "en": "In the Harvard physics study (Deslauriers et al.), how did active-learning students feel about their learning?",
+        "sl": "Kako so študenti pri aktivnem učenju v raziskavi fizike na Harvardu (Deslauriers idr.) ocenili svoje učenje?"
+      },
+      "o": [
+        {
+          "en": "They felt they learned more and did",
+          "sl": "Menili so, da so se naučili več, in so se"
+        },
+        {
+          "en": "They felt they learned less, but actually learned more",
+          "sl": "Menili so, da so se naučili manj, v resnici pa več"
+        },
+        {
+          "en": "They felt they learned less and did",
+          "sl": "Menili so, da so se naučili manj, in so se"
+        },
+        {
+          "en": "They couldn't tell",
+          "sl": "Niso znali oceniti"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "practices/multiple-drafts",
+      "q": {
+        "en": "What does Austin's butterfly illustrate?",
+        "sl": "Kaj ponazarja Austinov metulj?"
+      },
+      "o": [
+        {
+          "en": "Natural talent in art",
+          "sl": "Prirojen talent za umetnost"
+        },
+        {
+          "en": "Quality emerges through drafts and peer feedback",
+          "sl": "Kakovost nastane z osnutki in povratno informacijo vrstnikov"
+        },
+        {
+          "en": "Children should copy photos",
+          "sl": "Otroci naj precrtavajo fotografije"
+        },
+        {
+          "en": "Teachers should grade harshly",
+          "sl": "Učitelji naj strogo ocenjujejo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "chapters/09-textbook",
+      "q": {
+        "en": "What does Erin McCarthy have her students do with old textbooks?",
+        "sl": "Kaj Erin McCarthy počne s starimi učbeniki?"
+      },
+      "o": [
+        {
+          "en": "Memorize them",
+          "sl": "Učenci se jih naučijo na pamet"
+        },
+        {
+          "en": "Compare them with current ones and rewrite chapters",
+          "sl": "Primerjajo jih z novimi in na novo napišejo poglavja"
+        },
+        {
+          "en": "Throw them away",
+          "sl": "Zavržejo jih"
+        },
+        {
+          "en": "Sell them",
+          "sl": "Prodajo jih"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/psychological-safety",
+      "q": {
+        "en": "What did Amy Edmondson find about better hospital teams?",
+        "sl": "Kaj je Amy Edmondson ugotovila o boljših bolnišničnih ekipah?"
+      },
+      "o": [
+        {
+          "en": "They made no errors",
+          "sl": "Niso delale napak"
+        },
+        {
+          "en": "They reported more errors",
+          "sl": "Poročale so več napak"
+        },
+        {
+          "en": "They hid their errors",
+          "sl": "Skrivale so napake"
+        },
+        {
+          "en": "They had more conflict",
+          "sl": "Imele so več konfliktov"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/psychological-safety",
+      "q": {
+        "en": "Which zone combines high psychological safety with high accountability?",
+        "sl": "Katera cona združuje visoko psihološko varnost in visoko odgovornost?"
+      },
+      "o": [
+        {
+          "en": "Comfort zone",
+          "sl": "Cona udobja"
+        },
+        {
+          "en": "Anxiety zone",
+          "sl": "Cona tesnobe"
+        },
+        {
+          "en": "Learning zone",
+          "sl": "Cona učenja"
+        },
+        {
+          "en": "Apathy zone",
+          "sl": "Cona apatije"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/process-accountability",
+      "q": {
+        "en": "Under process accountability, how should a bad outcome after a well-reasoned decision be treated?",
+        "sl": "Kako naj se pri odgovornosti za proces obravnava slab izid po dobro premišljeni odločitvi?"
+      },
+      "o": [
+        {
+          "en": "As a failure to punish",
+          "sl": "Kot neuspeh, ki ga je treba kaznovati"
+        },
+        {
+          "en": "As an experiment to learn from",
+          "sl": "Kot poskus, iz katerega se učiš"
+        },
+        {
+          "en": "As proof the process was wrong",
+          "sl": "Kot dokaz, da je bil proces napačen"
+        },
+        {
+          "en": "It should be hidden",
+          "sl": "Treba ga je skriti"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 10,
+      "page": "chapters/10-culture",
+      "q": {
+        "en": "What was NASA's cultural problem before Columbia, according to Grant?",
+        "sl": "Kaj je bila po Grantu kulturna težava NASE pred nesrečo Columbie?"
+      },
+      "o": [
+        {
+          "en": "Engineers had to prove something was dangerous rather than safe",
+          "sl": "Inženirji so morali dokazati, da je nekaj nevarno, namesto da je varno"
+        },
+        {
+          "en": "There were too many meetings",
+          "sl": "Sestankov je bilo preveč"
+        },
+        {
+          "en": "The budget was too small",
+          "sl": "Proračun je bil premajhen"
+        },
+        {
+          "en": "Astronauts weren't trained",
+          "sl": "Astronavti niso bili usposobljeni"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-tunnel-vision",
+      "q": {
+        "en": "What does Grant suggest asking children instead of 'What do you want to be when you grow up?'",
+        "sl": "Kaj Grant predlaga, da otroke vprašamo namesto »Kaj boš, ko boš velik?«"
+      },
+      "o": [
+        {
+          "en": "Which university they'll attend",
+          "sl": "Na katero univerzo bodo šli"
+        },
+        {
+          "en": "What kind of people they want to be and what they want to do",
+          "sl": "Kakšni ljudje želijo biti in kaj želijo početi"
+        },
+        {
+          "en": "How much they want to earn",
+          "sl": "Koliko želijo zaslužiti"
+        },
+        {
+          "en": "Nothing; children shouldn't think about careers",
+          "sl": "Nič, otroci naj ne razmišljajo o karieri"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 11,
+      "page": "concepts/identity-foreclosure",
+      "q": {
+        "en": "What is identity foreclosure (Marcia)?",
+        "sl": "Kaj je prezgodnja zapora identitete (Marcia)?"
+      },
+      "o": [
+        {
+          "en": "Exploring many options without committing",
+          "sl": "Raziskovanje mnogih možnosti brez odločitve"
+        },
+        {
+          "en": "Committing to an identity without exploring the options",
+          "sl": "Odločitev za identiteto brez raziskovanja možnosti"
+        },
+        {
+          "en": "Losing your identity after a crisis",
+          "sl": "Izguba identitete po krizi"
+        },
+        {
+          "en": "Changing careers too often",
+          "sl": "Prepogosto menjavanje poklica"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 11,
+      "page": "concepts/identity-foreclosure",
+      "q": {
+        "en": "Which of Marcia's statuses combines exploration with commitment?",
+        "sl": "Kateri Marciev status združuje raziskovanje in zavezo?"
+      },
+      "o": [
+        {
+          "en": "Diffusion",
+          "sl": "Razpršenost"
+        },
+        {
+          "en": "Foreclosure",
+          "sl": "Prezgodnja zapora"
+        },
+        {
+          "en": "Moratorium",
+          "sl": "Moratorij"
+        },
+        {
+          "en": "Achievement",
+          "sl": "Dosežena identiteta"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 11,
+      "page": "practices/life-checkup",
+      "q": {
+        "en": "How often does Grant recommend a career and life checkup?",
+        "sl": "Kako pogosto Grant priporoča karierni in življenjski pregled?"
+      },
+      "o": [
+        {
+          "en": "Every week",
+          "sl": "Vsak teden"
+        },
+        {
+          "en": "Twice a year",
+          "sl": "Dvakrat na leto"
+        },
+        {
+          "en": "Every ten years",
+          "sl": "Vsakih deset let"
+        },
+        {
+          "en": "Only in a crisis",
+          "sl": "Le ob krizi"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-tunnel-vision",
+      "q": {
+        "en": "Why can explicitly chasing happiness backfire?",
+        "sl": "Zakaj se lahko izrecno lovljenje sreče izjalovi?"
+      },
+      "o": [
+        {
+          "en": "Happiness is genetically fixed",
+          "sl": "Sreča je genetsko določena"
+        },
+        {
+          "en": "We keep measuring it and are disappointed; meaning and contribution work better",
+          "sl": "Nenehno jo merimo in smo razočarani; bolje delujeta smisel in prispevek"
+        },
+        {
+          "en": "It makes people lazy",
+          "sl": "Ljudje postanejo leni"
+        },
+        {
+          "en": "It doesn't; it always works",
+          "sl": "Ne izjalovi se, vedno deluje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-tunnel-vision",
+      "q": {
+        "en": "What is the dark side of grit that Grant points to?",
+        "sl": "Na katero temno plat vztrajnosti opozori Grant?"
+      },
+      "o": [
+        {
+          "en": "It's always genetic",
+          "sl": "Vedno je prirojena"
+        },
+        {
+          "en": "Persisting with the wrong goal (escalation of commitment)",
+          "sl": "Vztrajanje pri napačnem cilju (stopnjevanje zaveze)"
+        },
+        {
+          "en": "It makes you give up too early",
+          "sl": "Prehitro obupaš"
+        },
+        {
+          "en": "It causes relationship conflict",
+          "sl": "Povzroča konflikte v odnosih"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 12,
+      "page": "chapters/12-epilogue",
+      "q": {
+        "en": "How does the closing quote of the book relate knowledge and wisdom?",
+        "sl": "Kako sklepni citat knjige poveže znanje in modrost?"
+      },
+      "o": [
+        {
+          "en": "Knowledge is wisdom",
+          "sl": "Znanje je modrost"
+        },
+        {
+          "en": "If knowledge is power, knowing what we don't know is wisdom",
+          "sl": "Če je znanje moč, je vedeti, česa ne vemo, modrost"
+        },
+        {
+          "en": "Wisdom comes only with age",
+          "sl": "Modrost pride le s starostjo"
+        },
+        {
+          "en": "Power matters more than wisdom",
+          "sl": "Moč je pomembnejša od modrosti"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 12,
+      "page": "practices/actions-for-impact",
+      "q": {
+        "en": "Which action for impact belongs to the interpersonal level?",
+        "sl": "Kateri korak za učinek spada na medosebno raven?"
+      },
+      "o": [
+        {
+          "en": "Build a challenge network",
+          "sl": "Zgradi izzivalno mrežo"
+        },
+        {
+          "en": "Ask how the other person formed their opinion",
+          "sl": "Vprašaj, kako je sogovornik prišel do svojega mnenja"
+        },
+        {
+          "en": "Abandon best practices",
+          "sl": "Opusti najboljše prakse"
+        },
+        {
+          "en": "Throw out the ten-year plan",
+          "sl": "Zavrzi desetletni načrt"
+        }
+      ],
+      "a": 1
     }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 0,
-   "page": "chapters/00-prologue",
-   "q": {
-    "en": "Why, according to Karl Weick, did firefighters keep their heavy tools while fleeing?",
-    "sl": "Zakaj so gasilci po Karlu Weicku med begom obdržali težko orodje?"
-   },
-   "o": [
-    {
-     "en": "They were ordered to",
-     "sl": "Tako jim je bilo ukazano"
-    },
-    {
-     "en": "The tools were expensive",
-     "sl": "Orodje je bilo drago"
-    },
-    {
-     "en": "The tools were part of their identity",
-     "sl": "Orodje je bilo del njihove identitete"
-    },
-    {
-     "en": "They planned to fight the fire later",
-     "sl": "Nameravali so požar gasiti pozneje"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 0,
-   "page": "studies/first-instinct-fallacy",
-   "q": {
-    "en": "In the Illinois study of erased answers, what happened most often when students changed an answer?",
-    "sl": "Kaj se je v študiji izbrisanih odgovorov iz Illinoisa najpogosteje zgodilo, ko so študenti spremenili odgovor?"
-   },
-   "o": [
-    {
-     "en": "Right went to wrong",
-     "sl": "Pravilni je postal napačen"
-    },
-    {
-     "en": "Wrong went to right",
-     "sl": "Napačni je postal pravilen"
-    },
-    {
-     "en": "Wrong went to another wrong",
-     "sl": "Napačni je postal drug napačen"
-    },
-    {
-     "en": "All three were equally common",
-     "sl": "Vse tri možnosti so bile enako pogoste"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 0,
-   "page": "studies/first-instinct-fallacy",
-   "q": {
-    "en": "What happened after students were taught about the first-instinct fallacy?",
-    "sl": "Kaj se je zgodilo, ko so študente poučili o zmoti prvega vtisa?"
-   },
-   "o": [
-    {
-     "en": "They changed answers far more often",
-     "sl": "Odgovore so spreminjali precej pogosteje"
-    },
-    {
-     "en": "Their scores dropped",
-     "sl": "Njihovi rezultati so se poslabšali"
-    },
-    {
-     "en": "Their behaviour didn't change",
-     "sl": "Njihovo vedenje se ni spremenilo"
-    },
-    {
-     "en": "They stopped erasing altogether",
-     "sl": "Povsem so nehali radirati"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 0,
-   "page": "concepts/rethinking",
-   "q": {
-    "en": "Which kind of barrier to rethinking is cognitive entrenchment in experts?",
-    "sl": "Kakšna vrsta ovire za premislek je kognitivna zasidranost strokovnjakov?"
-   },
-   "o": [
-    {
-     "en": "Cognitive",
-     "sl": "Kognitivna"
-    },
-    {
-     "en": "Social",
-     "sl": "Socialna"
-    },
-    {
-     "en": "Financial",
-     "sl": "Finančna"
-    },
-    {
-     "en": "Legal",
-     "sl": "Pravna"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/four-modes",
-   "q": {
-    "en": "Which mode do we slip into when we seek an audience's approval?",
-    "sl": "V kateri način zdrsnemo, ko iščemo odobravanje občinstva?"
-   },
-   "o": [
-    {
-     "en": "Preacher",
-     "sl": "Pridigar"
-    },
-    {
-     "en": "Prosecutor",
-     "sl": "Tožilec"
-    },
-    {
-     "en": "Politician",
-     "sl": "Politik"
-    },
-    {
-     "en": "Scientist",
-     "sl": "Znanstvenik"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/four-modes",
-   "q": {
-    "en": "When does someone in scientist mode change their mind?",
-    "sl": "Kdaj spremeni mnenje nekdo v načinu znanstvenika?"
-   },
-   "o": [
-    {
-     "en": "When the audience changes",
-     "sl": "Ko se spremeni občinstvo"
-    },
-    {
-     "en": "When the evidence changes",
-     "sl": "Ko se spremenijo dokazi"
-    },
-    {
-     "en": "When they lose an argument",
-     "sl": "Ko izgubi razpravo"
-    },
-    {
-     "en": "Never",
-     "sl": "Nikoli"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "chapters/01-four-modes",
-   "q": {
-    "en": "What is the main lesson of Mike Lazaridis and BlackBerry?",
-    "sl": "Kaj je glavni nauk zgodbe Mika Lazaridisa in BlackBerryja?"
-   },
-   "o": [
-    {
-     "en": "Engineers make poor CEOs",
-     "sl": "Inženirji so slabi direktorji"
-    },
-    {
-     "en": "You can be a scientist in one domain and a preacher in another",
-     "sl": "Lahko si znanstvenik na enem področju in pridigar na drugem"
-    },
-    {
-     "en": "Keyboards beat touchscreens",
-     "sl": "Tipkovnice so boljše od zaslonov na dotik"
-    },
-    {
-     "en": "Markets are unpredictable",
-     "sl": "Trgi so nepredvidljivi"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/rethinking-cycle",
-   "q": {
-    "en": "Which sequence is Grant's rethinking cycle?",
-    "sl": "Katero zaporedje je Grantov krog ponovnega premisleka?"
-   },
-   "o": [
-    {
-     "en": "Pride → conviction → confirmation → validation",
-     "sl": "Ponos → prepričanje → potrditev → odobravanje"
-    },
-    {
-     "en": "Humility → doubt → curiosity → discovery",
-     "sl": "Ponižnost → dvom → radovednost → odkritje"
-    },
-    {
-     "en": "Doubt → fear → avoidance → regret",
-     "sl": "Dvom → strah → izogibanje → obžalovanje"
-    },
-    {
-     "en": "Curiosity → confidence → mastery → pride",
-     "sl": "Radovednost → samozavest → mojstrstvo → ponos"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/rethinking-cycle",
-   "q": {
-    "en": "In the 'cycles' simulation, what does the preacher's high conviction do once reality changes?",
-    "sl": "Kaj v simulaciji »cycles« pridigarjeva visoka prepričanost povzroči, ko se resničnost spremeni?"
-   },
-   "o": [
-    {
-     "en": "Nothing; conviction doesn't affect updating",
-     "sl": "Nič; prepričanost ne vpliva na posodabljanje"
-    },
-    {
-     "en": "Makes the view overshoot reality",
-     "sl": "Pogled preskoči resničnost"
-    },
-    {
-     "en": "Slows updating, so the view lags reality for years",
-     "sl": "Upočasni posodabljanje, zato pogled leta zaostaja za resničnostjo"
-    },
-    {
-     "en": "Reverses the view",
-     "sl": "Pogled obrne v nasprotno smer"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 1,
-   "page": "studies/italian-startups",
-   "q": {
-    "en": "How did the 'scientist' founders in the Italian experiment differ from the control group?",
-    "sl": "Po čem so se »znanstveniški« ustanovitelji v italijanskem poskusu razlikovali od kontrolne skupine?"
-   },
-   "o": [
-    {
-     "en": "They got more funding",
-     "sl": "Dobili so več financiranja"
-    },
-    {
-     "en": "They earned far more and pivoted more often",
-     "sl": "Zaslužili so precej več in pogosteje spremenili smer"
-    },
-    {
-     "en": "They stuck to their original plans",
-     "sl": "Vztrajali so pri prvotnih načrtih"
-    },
-    {
-     "en": "They worked longer hours",
-     "sl": "Delali so dlje"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "chapters/01-four-modes",
-   "q": {
-    "en": "Why can intelligence make rethinking harder?",
-    "sl": "Zakaj lahko inteligenca premislek otežuje?"
-   },
-   "o": [
-    {
-     "en": "Smart people get bored",
-     "sl": "Pametni ljudje se dolgočasijo"
-    },
-    {
-     "en": "Smart people are better at rationalizing what they already believe",
-     "sl": "Pametni ljudje bolje racionalizirajo, kar že verjamejo"
-    },
-    {
-     "en": "Smart people avoid data",
-     "sl": "Pametni ljudje se izogibajo podatkom"
-    },
-    {
-     "en": "It doesn't; intelligence always helps",
-     "sl": "Ne otežuje; inteligenca vedno pomaga"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 2,
-   "page": "chapters/02-confidence",
-   "q": {
-    "en": "What is armchair quarterback syndrome?",
-    "sl": "Kaj je sindrom kavčnega strokovnjaka?"
-   },
-   "o": [
-    {
-     "en": "Competence exceeds confidence",
-     "sl": "Kompetenca je večja od samozavesti"
-    },
-    {
-     "en": "Confidence exceeds competence",
-     "sl": "Samozavest je večja od kompetence"
-    },
-    {
-     "en": "Fear of public speaking",
-     "sl": "Strah pred javnim nastopanjem"
-    },
-    {
-     "en": "Refusing to watch sports",
-     "sl": "Zavračanje gledanja športa"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 2,
-   "page": "concepts/mount-stupid",
-   "q": {
-    "en": "In Dunning and Kruger's study, where did the bottom performers rate themselves on average?",
-    "sl": "Kje so se v raziskavi Dunninga in Krugerja v povprečju ocenili najslabši?"
-   },
-   "o": [
-    {
-     "en": "12th percentile",
-     "sl": "Pri 12. percentilu"
-    },
-    {
-     "en": "35th percentile",
-     "sl": "Pri 35. percentilu"
-    },
-    {
-     "en": "62nd percentile",
-     "sl": "Pri 62. percentilu"
-    },
-    {
-     "en": "90th percentile",
-     "sl": "Pri 90. percentilu"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 2,
-   "page": "concepts/mount-stupid",
-   "q": {
-    "en": "Where does overconfidence peak, according to the 'Mount Stupid' idea?",
-    "sl": "Kje je po zamisli »gore neumnosti« pretirana samozavest največja?"
-   },
-   "o": [
-    {
-     "en": "Among complete beginners",
-     "sl": "Pri popolnih začetnikih"
-    },
-    {
-     "en": "Among those who have learned a little",
-     "sl": "Pri tistih, ki so se malo naučili"
-    },
-    {
-     "en": "Among world experts",
-     "sl": "Pri svetovnih strokovnjakih"
-    },
-    {
-     "en": "It's the same at every level",
-     "sl": "Na vseh ravneh enaka"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 2,
-   "page": "concepts/confident-humility",
-   "q": {
-    "en": "What does confident humility combine?",
-    "sl": "Kaj združuje samozavestna ponižnost?"
-   },
-   "o": [
-    {
-     "en": "Confidence in your ability to learn with humility about your current knowledge",
-     "sl": "Samozavest v sposobnost učenja s ponižnostjo glede trenutnega znanja"
-    },
-    {
-     "en": "Moderate confidence with moderate humility",
-     "sl": "Zmerno samozavest z zmerno ponižnostjo"
-    },
-    {
-     "en": "Public confidence with private doubt",
-     "sl": "Javno samozavest z zasebnim dvomom"
-    },
-    {
-     "en": "Humility about your abilities with confidence in your opinions",
-     "sl": "Ponižnost glede sposobnosti s samozavestjo glede mnenj"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 2,
-   "page": "chapters/02-confidence",
-   "q": {
-    "en": "According to Tewfik's research, how were employees with more frequent impostor thoughts rated?",
-    "sl": "Kako so bili po raziskavi Tewfikove ocenjeni zaposleni s pogostejšimi sleparskimi mislimi?"
-   },
-   "o": [
-    {
-     "en": "Less competent",
-     "sl": "Kot manj kompetentni"
-    },
-    {
-     "en": "More interpersonally effective",
-     "sl": "Kot medosebno učinkovitejši"
-    },
-    {
-     "en": "More arrogant",
-     "sl": "Kot bolj arogantni"
-    },
-    {
-     "en": "No differently",
-     "sl": "Nič drugače"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 3,
-   "page": "chapters/03-joy-wrong",
-   "q": {
-    "en": "How did Daniel Kahneman react on learning he was wrong?",
-    "sl": "Kako se je Daniel Kahneman odzval, ko je izvedel, da se je motil?"
-   },
-   "o": [
-    {
-     "en": "He questioned the data",
-     "sl": "Podvomil je o podatkih"
-    },
-    {
-     "en": "He was delighted: being wrong meant he'd learned something",
-     "sl": "Navdušen je bil: zmota pomeni, da se je nekaj naučil"
-    },
-    {
-     "en": "He changed the subject",
-     "sl": "Zamenjal je temo"
-    },
-    {
-     "en": "He asked for a replication first",
-     "sl": "Najprej je zahteval ponovitev"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 3,
-   "page": "concepts/detachment",
-   "q": {
-    "en": "Where does Grant suggest anchoring your identity?",
-    "sl": "Na kaj naj po Grantu veže identiteto?"
-   },
-   "o": [
-    {
-     "en": "Your opinions",
-     "sl": "Na svoja mnenja"
-    },
-    {
-     "en": "Your profession",
-     "sl": "Na svoj poklic"
-    },
-    {
-     "en": "Your values",
-     "sl": "Na svoje vrednote"
-    },
-    {
-     "en": "Your group",
-     "sl": "Na svojo skupino"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 3,
-   "page": "concepts/detachment",
-   "q": {
-    "en": "What does Greenwald's 'totalitarian ego' do?",
-    "sl": "Kaj počne Greenwaldov »totalitarni ego«?"
-   },
-   "o": [
-    {
-     "en": "Controls information and rejects threatening evidence",
-     "sl": "Nadzoruje informacije in zavrača ogrožajoče dokaze"
-    },
-    {
-     "en": "Seeks out criticism",
-     "sl": "Išče kritiko"
-    },
-    {
-     "en": "Makes us overly modest",
-     "sl": "Nas naredi pretirano skromne"
-    },
-    {
-     "en": "Helps us update quickly",
-     "sl": "Pomaga nam hitro posodabljati"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 3,
-   "page": "studies/superforecasters",
-   "q": {
-    "en": "What best predicted superforecasters' accuracy?",
-    "sl": "Kaj je najbolje napovedovalo točnost supernapovedovalcev?"
-   },
-   "o": [
-    {
-     "en": "IQ",
-     "sl": "Inteligenčni količnik"
-    },
-    {
-     "en": "Access to classified data",
-     "sl": "Dostop do tajnih podatkov"
-    },
-    {
-     "en": "How often they updated their beliefs",
-     "sl": "Kako pogosto so posodabljali prepričanja"
-    },
-    {
-     "en": "Years of political experience",
-     "sl": "Leta politične izkušnje"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 3,
-   "page": "practices/rethinking-log",
-   "q": {
-    "en": "In a rethinking log, when should you write down what would change your mind?",
-    "sl": "Kdaj naj v dnevnik premisleka zapišeš, kaj bi te prepričalo v nasprotno?"
-   },
-   "o": [
-    {
-     "en": "After you find evidence",
-     "sl": "Ko najdeš dokaze"
-    },
-    {
-     "en": "Before you look for evidence",
-     "sl": "Preden začneš iskati dokaze"
-    },
-    {
-     "en": "Only if you change your mind",
-     "sl": "Le če spremeniš mnenje"
-    },
-    {
-     "en": "At the yearly review",
-     "sl": "Ob letnem pregledu"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 4,
-   "page": "concepts/task-vs-relationship-conflict",
-   "q": {
-    "en": "Which kind of conflict does the meta-analysis find consistently harmful to team performance?",
-    "sl": "Katera vrsta konflikta po metaanalizi uspešnosti ekip dosledno škodi?"
-   },
-   "o": [
-    {
-     "en": "Task conflict",
-     "sl": "Konflikt o nalogi"
-    },
-    {
-     "en": "Relationship conflict",
-     "sl": "Konflikt v odnosu"
-    },
-    {
-     "en": "Both equally",
-     "sl": "Obe enako"
-    },
-    {
-     "en": "Neither",
-     "sl": "Nobena"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 4,
-   "page": "chapters/04-good-fight",
-   "q": {
-    "en": "What did the Wright brothers sometimes do in their arguments?",
-    "sl": "Kaj sta brata Wright včasih naredila med prepirom?"
-   },
-   "o": [
-    {
-     "en": "Stopped speaking for weeks",
-     "sl": "Tedne nista govorila"
-    },
-    {
-     "en": "Switched sides to test the argument",
-     "sl": "Zamenjala strani, da bi preizkusila argument"
-    },
-    {
-     "en": "Asked their sister to decide",
-     "sl": "Prosila sestro, naj odloči"
-    },
-    {
-     "en": "Agreed to disagree",
-     "sl": "Dogovorila sta se, da se ne strinjata"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 4,
-   "page": "practices/challenge-network",
-   "q": {
-    "en": "What is a challenge network for?",
-    "sl": "Čemu služi izzivalna mreža?"
-   },
-   "o": [
-    {
-     "en": "Emotional support in hard times",
-     "sl": "Čustveni podpori v težkih časih"
-    },
-    {
-     "en": "Pointing out your blind spots and errors",
-     "sl": "Opozarjanju na slepe pege in napake"
-    },
-    {
-     "en": "Finding new clients",
-     "sl": "Iskanju novih strank"
-    },
-    {
-     "en": "Winning debates",
-     "sl": "Zmagovanju v razpravah"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 4,
-   "page": "chapters/04-good-fight",
-   "q": {
-    "en": "Who are 'disagreeable givers'?",
-    "sl": "Kdo so »neprijetni dajalci«?"
-   },
-   "o": [
-    {
-     "en": "People who are rough on the outside but care about others",
-     "sl": "Ljudje, ki so na zunaj hrapavi, a jim je mar za druge"
-    },
-    {
-     "en": "Generous people who never disagree",
-     "sl": "Radodarni ljudje, ki se nikoli ne strinjajo"
-    },
-    {
-     "en": "Takers who pretend to give",
-     "sl": "Jemalci, ki se pretvarjajo, da dajejo"
-    },
-    {
-     "en": "People pleasers",
-     "sl": "Ugajalci"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 5,
-   "page": "chapters/05-dances-foes",
-   "q": {
-    "en": "How did Harish Natarajan beat IBM's Project Debater?",
-    "sl": "Kako je Harish Natarajan premagal IBM-ov Project Debater?"
-   },
-   "o": [
-    {
-     "en": "With more data and statistics",
-     "sl": "Z več podatki in statistiko"
-    },
-    {
-     "en": "Common ground, fewer arguments and steelmanning",
-     "sl": "S skupnimi točkami, manj argumenti in steelmanom"
-    },
-    {
-     "en": "By speaking faster",
-     "sl": "S hitrejšim govorjenjem"
-    },
-    {
-     "en": "By attacking the machine's errors",
-     "sl": "Z napadanjem napak stroja"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 5,
-   "page": "concepts/debate-as-dance",
-   "q": {
-    "en": "What is a steelman?",
-    "sl": "Kaj je steelman?"
-   },
-   "o": [
-    {
-     "en": "The weakest version of the opposing view",
-     "sl": "Najšibkejša različica nasprotnega stališča"
-    },
-    {
-     "en": "The strongest version of the opposing view",
-     "sl": "Najmočnejša različica nasprotnega stališča"
-    },
-    {
-     "en": "A personal attack",
-     "sl": "Osebni napad"
-    },
-    {
-     "en": "A compromise proposal",
-     "sl": "Predlog kompromisa"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 5,
-   "page": "concepts/argument-dilution",
-   "q": {
-    "en": "Why can adding a weak reason make you less persuasive?",
-    "sl": "Zakaj te lahko dodaten šibek razlog naredi manj prepričljivega?"
-   },
-   "o": [
-    {
-     "en": "Listeners average arguments, so it lowers the overall impression",
-     "sl": "Poslušalci argumente povprečijo, zato zniža skupni vtis"
-    },
-    {
-     "en": "It makes the talk too long",
-     "sl": "Govor postane predolg"
-    },
-    {
-     "en": "Listeners only remember the last reason",
-     "sl": "Poslušalci si zapomnijo le zadnji razlog"
-    },
-    {
-     "en": "It can't; more reasons always help",
-     "sl": "Ne more; več razlogov vedno pomaga"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 5,
-   "page": "studies/expert-negotiators",
-   "q": {
-    "en": "According to Rackham, what did skilled negotiators do compared with average ones?",
-    "sl": "Kaj so po Rackhamu izkušeni pogajalci počeli v primerjavi s povprečnimi?"
-   },
-   "o": [
-    {
-     "en": "Offered more reasons per argument",
-     "sl": "Ponudili več razlogov na argument"
-    },
-    {
-     "en": "Made more counter-proposals",
-     "sl": "Dali več protipredlogov"
-    },
-    {
-     "en": "Asked more questions and sought common ground",
-     "sl": "Postavili več vprašanj in iskali skupne točke"
-    },
-    {
-     "en": "Attacked more often",
-     "sl": "Pogosteje napadali"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 5,
-   "page": "concepts/debate-as-dance",
-   "q": {
-    "en": "What is reactance?",
-    "sl": "Kaj je reaktanca?"
-   },
-   "o": [
-    {
-     "en": "Resistance when we feel our freedom is threatened",
-     "sl": "Odpor, ko čutimo, da je ogrožena naša svoboda"
-    },
-    {
-     "en": "Quick agreement under pressure",
-     "sl": "Hitro strinjanje pod pritiskom"
-    },
-    {
-     "en": "A type of memory bias",
-     "sl": "Vrsta pristranosti spomina"
-    },
-    {
-     "en": "Mirroring the other person's posture",
-     "sl": "Posnemanje drže sogovornika"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 6,
-   "page": "chapters/06-bad-blood",
-   "q": {
-    "en": "Which technique helps destabilize a stereotype, according to Grant?",
-    "sl": "Katera tehnika po Grantu pomaga omajati stereotip?"
-   },
-   "o": [
-    {
-     "en": "Lecturing about bias",
-     "sl": "Predavanje o pristranosti"
-    },
-    {
-     "en": "Counterfactual thinking about how arbitrary your allegiance is",
-     "sl": "Protidejstveno razmišljanje o naključnosti lastne pripadnosti"
-    },
-    {
-     "en": "Avoiding the other group",
-     "sl": "Izogibanje drugi skupini"
-    },
-    {
-     "en": "Stressing only the similarities",
-     "sl": "Poudarjanje le podobnosti"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 6,
-   "page": "chapters/06-bad-blood",
-   "q": {
-    "en": "What did Daryl Davis do with Klan members?",
-    "sl": "Kaj je Daryl Davis počel s pripadniki Klana?"
-   },
-   "o": [
-    {
-     "en": "Publicly exposed them",
-     "sl": "Javno jih je razkrinkal"
-    },
-    {
-     "en": "Asked questions and listened",
-     "sl": "Spraševal je in poslušal"
-    },
-    {
-     "en": "Sued them",
-     "sl": "Tožil jih je"
-    },
-    {
-     "en": "Avoided them",
-     "sl": "Izogibal se jim je"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 6,
-   "page": "concepts/destabilizing-stereotypes",
-   "q": {
-    "en": "What is outgroup homogeneity?",
-    "sl": "Kaj je homogenost tuje skupine?"
-   },
-   "o": [
-    {
-     "en": "Seeing the other group as all the same",
-     "sl": "Prepričanje, da so pripadniki druge skupine vsi enaki"
-    },
-    {
-     "en": "Wanting to join the other group",
-     "sl": "Želja, da bi se pridružil drugi skupini"
-    },
-    {
-     "en": "A group's shared values",
-     "sl": "Skupne vrednote skupine"
-    },
-    {
-     "en": "Agreement within your own group",
-     "sl": "Strinjanje v lastni skupini"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 7,
-   "page": "concepts/motivational-interviewing",
-   "q": {
-    "en": "What is the 'righting reflex' in motivational interviewing?",
-    "sl": "Kaj je »popravljalni refleks« v motivacijskem intervjuju?"
-   },
-   "o": [
-    {
-     "en": "The urge to fix things or tell people what to do",
-     "sl": "Želja, da bi stvar popravil ali drugemu povedal, kaj naj naredi"
-    },
-    {
-     "en": "Repeating back what someone said",
-     "sl": "Ponavljanje tega, kar je nekdo rekel"
-    },
-    {
-     "en": "Changing your own mind quickly",
-     "sl": "Hitro spreminjanje lastnega mnenja"
-    },
-    {
-     "en": "Praising effort",
-     "sl": "Hvaljenje truda"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 7,
-   "page": "concepts/motivational-interviewing",
-   "q": {
-    "en": "In motivational interviewing, what happens when you argue for change with an ambivalent person?",
-    "sl": "Kaj se v motivacijskem intervjuju zgodi, ko ambivalentnega človeka prepričuješ v spremembo?"
-   },
-   "o": [
-    {
-     "en": "They usually agree",
-     "sl": "Običajno se strinja"
-    },
-    {
-     "en": "They tend to argue for the status quo",
-     "sl": "Začne zagovarjati obstoječe stanje"
-    },
-    {
-     "en": "Nothing changes",
-     "sl": "Nič se ne spremeni"
-    },
-    {
-     "en": "They ask for more information",
-     "sl": "Prosi za več informacij"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 7,
-   "page": "concepts/motivational-interviewing",
-   "q": {
-    "en": "Which of these is a reflection?",
-    "sl": "Kateri od teh odzivov je odsev?"
-   },
-   "o": [
-    {
-     "en": "\"You should really quit.\"",
-     "sl": "»Res bi moral nehati.«"
-    },
-    {
-     "en": "\"Have you tried patches?\"",
-     "sl": "»Si poskusil z obliži?«"
-    },
-    {
-     "en": "\"Part of you wants to quit, and part of you enjoys it.\"",
-     "sl": "»Del tebe bi rad nehal, drugi del pa v tem uživa.«"
-    },
-    {
-     "en": "\"Five a day is still harmful.\"",
-     "sl": "»Pet na dan je še vedno škodljivo.«"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 7,
-   "page": "concepts/quality-listening",
-   "q": {
-    "en": "How does high-quality listening change the speaker's attitudes?",
-    "sl": "Kako kakovostno poslušanje spremeni govorčeva stališča?"
-   },
-   "o": [
-    {
-     "en": "More extreme",
-     "sl": "Postanejo bolj skrajna"
-    },
-    {
-     "en": "Closer to the listener's",
-     "sl": "Bližje poslušalčevim"
-    },
-    {
-     "en": "More complex and less extreme",
-     "sl": "Bolj kompleksna in manj skrajna"
-    },
-    {
-     "en": "Unchanged",
-     "sl": "Ostanejo nespremenjena"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 7,
-   "page": "chapters/07-listening",
-   "q": {
-    "en": "Why did Arnaud Gagneur switch to motivational interviewing with parents?",
-    "sl": "Zakaj je Arnaud Gagneur pri starših prešel na motivacijski intervju?"
-   },
-   "o": [
-    {
-     "en": "Lectures and data often hardened their resistance",
-     "sl": "Predavanja in podatki so pogosto okrepili odpor"
-    },
-    {
-     "en": "It was required by law",
-     "sl": "Tako je zahteval zakon"
-    },
-    {
-     "en": "Parents asked for it",
-     "sl": "Starši so to zahtevali"
-    },
-    {
-     "en": "It takes less time than a lecture",
-     "sl": "Vzame manj časa kot predavanje"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 8,
-   "page": "studies/difficult-conversations-lab",
-   "q": {
-    "en": "In Coleman's Difficult Conversations Lab, which pairs more often wrote a joint statement?",
-    "sl": "Kateri pari so v Colemanovem laboratoriju za težke pogovore pogosteje napisali skupno izjavo?"
-   },
-   "o": [
-    {
-     "en": "Those who read a two-sided article",
-     "sl": "Tisti, ki so prebrali dvostranski članek"
-    },
-    {
-     "en": "Those who read a complex, multi-perspective article",
-     "sl": "Tisti, ki so prebrali kompleksen članek z več pogledi"
-    },
-    {
-     "en": "Those who read nothing",
-     "sl": "Tisti, ki niso prebrali ničesar"
-    },
-    {
-     "en": "There was no difference",
-     "sl": "Razlike ni bilo"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 8,
-   "page": "concepts/binary-bias",
-   "q": {
-    "en": "What is binary bias?",
-    "sl": "Kaj je črno-bela pristranost?"
-   },
-   "o": [
-    {
-     "en": "Preferring computer data",
-     "sl": "Dajanje prednosti računalniškim podatkom"
-    },
-    {
-     "en": "Compressing a spectrum of views into two categories",
-     "sl": "Stiskanje razpona pogledov v dve kategoriji"
-    },
-    {
-     "en": "Always taking the middle position",
-     "sl": "Vedno zavzemanje srednjega stališča"
-    },
-    {
-     "en": "Favoring your own group",
-     "sl": "Dajanje prednosti lastni skupini"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 8,
-   "page": "chapters/08-charged",
-   "q": {
-    "en": "What distinguishes a skeptic from a denier, according to Grant?",
-    "sl": "Po čem se po Grantu skeptik razlikuje od zanikovalca?"
-   },
-   "o": [
-    {
-     "en": "The skeptic weighs evidence; the denier rejects it in advance",
-     "sl": "Skeptik pretehta dokaze, zanikovalec jih zavrne vnaprej"
-    },
-    {
-     "en": "The denier is better informed",
-     "sl": "Zanikovalec je bolje obveščen"
-    },
-    {
-     "en": "Nothing; they're synonyms",
-     "sl": "Nič, sta sopomenki"
-    },
-    {
-     "en": "The skeptic never changes their mind",
-     "sl": "Skeptik nikoli ne spremeni mnenja"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 8,
-   "page": "chapters/08-charged",
-   "q": {
-    "en": "How do people tend to react when scientists add caveats and contingencies?",
-    "sl": "Kako se ljudje običajno odzovejo, ko znanstveniki dodajo pridržke in pogoje?"
-   },
-   "o": [
-    {
-     "en": "They trust them much less",
-     "sl": "Precej manj jim zaupajo"
-    },
-    {
-     "en": "They stop reading",
-     "sl": "Nehajo brati"
-    },
-    {
-     "en": "They don't trust them less, often more",
-     "sl": "Ne zaupajo jim manj, pogosto celo bolj"
-    },
-    {
-     "en": "They become more polarized",
-     "sl": "Postanejo bolj polarizirani"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 8,
-   "page": "concepts/binary-bias",
-   "q": {
-    "en": "In the 'polarize' simulation, what happens when you add listening but keep a strongly binary frame?",
-    "sl": "Kaj se v simulaciji »polarize« zgodi, ko dodaš poslušanje, a ohraniš močno črno-bel okvir?"
-   },
-   "o": [
-    {
-     "en": "The camps converge",
-     "sl": "Tabora se zbližata"
-    },
-    {
-     "en": "The gap still grows, only more slowly",
-     "sl": "Razdalja še vedno raste, le počasneje"
-    },
-    {
-     "en": "Nothing changes",
-     "sl": "Nič se ne spremeni"
-    },
-    {
-     "en": "The camps swap sides",
-     "sl": "Tabora zamenjata strani"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 9,
-   "page": "concepts/dumbstruck-effect",
-   "q": {
-    "en": "What is the dumbstruck effect?",
-    "sl": "Kaj je učinek osuplosti?"
-   },
-   "o": [
-    {
-     "en": "Students learn more from charismatic lecturers",
-     "sl": "Študenti se več naučijo od karizmatičnih predavateljev"
-    },
-    {
-     "en": "Awe of a lecturer makes us stop thinking for ourselves, so we learn less than we feel",
-     "sl": "Strahospoštovanje do predavatelja nas ustavi, da ne mislimo sami, zato se naučimo manj, kot se nam zdi"
-    },
-    {
-     "en": "Students forget lectures overnight",
-     "sl": "Študenti predavanja pozabijo čez noč"
-    },
-    {
-     "en": "Silence in class",
-     "sl": "Tišina v razredu"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 9,
-   "page": "concepts/dumbstruck-effect",
-   "q": {
-    "en": "In the Harvard physics study (Deslauriers et al.), how did active-learning students feel about their learning?",
-    "sl": "Kako so študenti pri aktivnem učenju v raziskavi fizike na Harvardu (Deslauriers idr.) ocenili svoje učenje?"
-   },
-   "o": [
-    {
-     "en": "They felt they learned more and did",
-     "sl": "Menili so, da so se naučili več, in so se"
-    },
-    {
-     "en": "They felt they learned less, but actually learned more",
-     "sl": "Menili so, da so se naučili manj, v resnici pa več"
-    },
-    {
-     "en": "They felt they learned less and did",
-     "sl": "Menili so, da so se naučili manj, in so se"
-    },
-    {
-     "en": "They couldn't tell",
-     "sl": "Niso znali oceniti"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 9,
-   "page": "practices/multiple-drafts",
-   "q": {
-    "en": "What does Austin's butterfly illustrate?",
-    "sl": "Kaj ponazarja Austinov metulj?"
-   },
-   "o": [
-    {
-     "en": "Natural talent in art",
-     "sl": "Prirojen talent za umetnost"
-    },
-    {
-     "en": "Quality emerges through drafts and peer feedback",
-     "sl": "Kakovost nastane z osnutki in povratno informacijo vrstnikov"
-    },
-    {
-     "en": "Children should copy photos",
-     "sl": "Otroci naj precrtavajo fotografije"
-    },
-    {
-     "en": "Teachers should grade harshly",
-     "sl": "Učitelji naj strogo ocenjujejo"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 9,
-   "page": "chapters/09-textbook",
-   "q": {
-    "en": "What does Erin McCarthy have her students do with old textbooks?",
-    "sl": "Kaj Erin McCarthy počne s starimi učbeniki?"
-   },
-   "o": [
-    {
-     "en": "Memorize them",
-     "sl": "Učenci se jih naučijo na pamet"
-    },
-    {
-     "en": "Compare them with current ones and rewrite chapters",
-     "sl": "Primerjajo jih z novimi in na novo napišejo poglavja"
-    },
-    {
-     "en": "Throw them away",
-     "sl": "Zavržejo jih"
-    },
-    {
-     "en": "Sell them",
-     "sl": "Prodajo jih"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 10,
-   "page": "concepts/psychological-safety",
-   "q": {
-    "en": "What did Amy Edmondson find about better hospital teams?",
-    "sl": "Kaj je Amy Edmondson ugotovila o boljših bolnišničnih ekipah?"
-   },
-   "o": [
-    {
-     "en": "They made no errors",
-     "sl": "Niso delale napak"
-    },
-    {
-     "en": "They reported more errors",
-     "sl": "Poročale so več napak"
-    },
-    {
-     "en": "They hid their errors",
-     "sl": "Skrivale so napake"
-    },
-    {
-     "en": "They had more conflict",
-     "sl": "Imele so več konfliktov"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 10,
-   "page": "concepts/psychological-safety",
-   "q": {
-    "en": "Which zone combines high psychological safety with high accountability?",
-    "sl": "Katera cona združuje visoko psihološko varnost in visoko odgovornost?"
-   },
-   "o": [
-    {
-     "en": "Comfort zone",
-     "sl": "Cona udobja"
-    },
-    {
-     "en": "Anxiety zone",
-     "sl": "Cona tesnobe"
-    },
-    {
-     "en": "Learning zone",
-     "sl": "Cona učenja"
-    },
-    {
-     "en": "Apathy zone",
-     "sl": "Cona apatije"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 10,
-   "page": "concepts/process-accountability",
-   "q": {
-    "en": "Under process accountability, how should a bad outcome after a well-reasoned decision be treated?",
-    "sl": "Kako naj se pri odgovornosti za proces obravnava slab izid po dobro premišljeni odločitvi?"
-   },
-   "o": [
-    {
-     "en": "As a failure to punish",
-     "sl": "Kot neuspeh, ki ga je treba kaznovati"
-    },
-    {
-     "en": "As an experiment to learn from",
-     "sl": "Kot poskus, iz katerega se učiš"
-    },
-    {
-     "en": "As proof the process was wrong",
-     "sl": "Kot dokaz, da je bil proces napačen"
-    },
-    {
-     "en": "It should be hidden",
-     "sl": "Treba ga je skriti"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 10,
-   "page": "chapters/10-culture",
-   "q": {
-    "en": "What was NASA's cultural problem before Columbia, according to Grant?",
-    "sl": "Kaj je bila po Grantu kulturna težava NASE pred nesrečo Columbie?"
-   },
-   "o": [
-    {
-     "en": "Engineers had to prove something was dangerous rather than safe",
-     "sl": "Inženirji so morali dokazati, da je nekaj nevarno, namesto da je varno"
-    },
-    {
-     "en": "There were too many meetings",
-     "sl": "Sestankov je bilo preveč"
-    },
-    {
-     "en": "The budget was too small",
-     "sl": "Proračun je bil premajhen"
-    },
-    {
-     "en": "Astronauts weren't trained",
-     "sl": "Astronavti niso bili usposobljeni"
-    }
-   ],
-   "a": 0
-  }
- ]
+  ]
 }

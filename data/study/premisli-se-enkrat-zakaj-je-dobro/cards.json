@@ -400,6 +400,48 @@
    "a": "On video they read employees' critical comments about themselves and responded with humour and self-reflection, which encouraged employees to speak up."
   },
   {
+   "id": "chapters/11-tunnel-vision#1",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "Why does Grant criticize \"What do you want to be when you grow up?\"",
+   "a": "Because it pushes children to tie their identity to one job before they know the world; it's better to ask what kind of people they want to be and what they want to do."
+  },
+  {
+   "id": "chapters/11-tunnel-vision#2",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "What is identity foreclosure?",
+   "a": "Committing to an identity (e.g. a profession) without exploring other options."
+  },
+  {
+   "id": "chapters/11-tunnel-vision#3",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "How often does Grant recommend a career and life checkup?",
+   "a": "Twice a year, scheduled in the calendar like a visit to the doctor."
+  },
+  {
+   "id": "chapters/11-tunnel-vision#4",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "Why can explicitly chasing happiness lower happiness?",
+   "a": "Because people keep measuring it and are disappointed when it's missing; it's better to pursue meaning and contribution, and happiness follows as a by-product."
+  },
+  {
+   "id": "chapters/12-epilogue#1",
+   "page": "chapters/12-epilogue",
+   "kind": "recall",
+   "q": "How are the actions for impact at the end of the book organized?",
+   "a": "By the book's three levels: individual rethinking, interpersonal rethinking and collective rethinking (with career actions at the end)."
+  },
+  {
+   "id": "chapters/12-epilogue#2",
+   "page": "chapters/12-epilogue",
+   "kind": "recall",
+   "q": "What's the relationship between knowledge and wisdom in Grant's closing quote?",
+   "a": "Knowledge is power, and knowing what we don't know is wisdom."
+  },
+  {
    "id": "concepts/argument-dilution#1",
    "page": "concepts/argument-dilution",
    "kind": "recall",
@@ -596,6 +638,27 @@
    "a": "When one person acts as prosecutor, the other defends by preaching, and vice versa; the spiral makes it less likely that anyone rethinks."
   },
   {
+   "id": "concepts/identity-foreclosure#1",
+   "page": "concepts/identity-foreclosure",
+   "kind": "recall",
+   "q": "Which four identity statuses did James Marcia describe?",
+   "a": "Diffusion (no exploration, no commitment), foreclosure (commitment without exploration), moratorium (exploration without commitment) and achievement (exploration, then commitment)."
+  },
+  {
+   "id": "concepts/identity-foreclosure#2",
+   "page": "concepts/identity-foreclosure",
+   "kind": "recall",
+   "q": "Why is identity foreclosure brittle?",
+   "a": "Because it was never tested through exploration, so when the world or you change there are no mental tools for rethinking, and doubt feels like a threat."
+  },
+  {
+   "id": "concepts/identity-foreclosure#3",
+   "page": "concepts/identity-foreclosure",
+   "kind": "recall",
+   "q": "How does Grant suggest asking children about their future?",
+   "a": "What kind of people they want to be and what they want to do, rather than which job they'll have."
+  },
+  {
    "id": "concepts/motivational-interviewing#1",
    "page": "concepts/motivational-interviewing",
    "kind": "recall",
@@ -778,6 +841,300 @@
    "a": "Ask whether it would disappear if someone else had proposed the same idea; if so, it's probably relationship or status conflict."
   },
   {
+   "id": "term#1",
+   "page": "concepts/rethinking",
+   "kind": "term",
+   "q": "Rethinking (ponovni premislek)",
+   "a": "the ability to doubt your own opinions and change them when the evidence or circumstances change."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/rethinking",
+   "kind": "term",
+   "q": "Unlearning (odučenje)",
+   "a": "letting go of knowledge or habits that no longer hold, to make room for new ones."
+  },
+  {
+   "id": "term#3",
+   "page": "studies/first-instinct-fallacy",
+   "kind": "term",
+   "q": "First-instinct fallacy (zmota prvega vtisa)",
+   "a": "the belief that on a test it's better to stick with your first answer; studies show that changes mostly improve the score."
+  },
+  {
+   "id": "term#4",
+   "page": "chapters/00-prologue",
+   "kind": "term",
+   "q": "Escape fire (ogenj za pobeg)",
+   "a": "Dodge's solution at Mann Gulch: he burned the grass ahead of him to create a safe burnt patch; an example of dropping your tools and rethinking under pressure."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/four-modes",
+   "kind": "term",
+   "q": "Preacher, prosecutor, politician (pridigar, tožilec, politik)",
+   "a": "three mindsets that defend your own views (preacher), attack others' (prosecutor) or seek approval (politician)."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/four-modes",
+   "kind": "term",
+   "q": "Scientist mode (znanstveniški način)",
+   "a": "you treat opinions as hypotheses and test them with experiments; you change them when the evidence says otherwise."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/rethinking-cycle",
+   "kind": "term",
+   "q": "Rethinking cycle (krog ponovnega premisleka)",
+   "a": "humility → doubt → curiosity → discovery, which leads back to humility."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/rethinking-cycle",
+   "kind": "term",
+   "q": "Overconfidence cycle (krog pretirane samozavesti)",
+   "a": "pride → conviction → confirmation and desirability bias → validation, which further feeds pride."
+  },
+  {
+   "id": "term#9",
+   "page": "chapters/02-confidence",
+   "kind": "term",
+   "q": "Armchair quarterback syndrome (sindrom kavčnega strokovnjaka)",
+   "a": "confidence exceeds actual competence."
+  },
+  {
+   "id": "term#10",
+   "page": "chapters/02-confidence",
+   "kind": "term",
+   "q": "Impostor syndrome (sindrom sleparja)",
+   "a": "competence exceeds confidence."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/mount-stupid",
+   "kind": "term",
+   "q": "Mount Stupid (gora neumnosti)",
+   "a": "the peak of confidence at little knowledge, as described by the Dunning-Kruger effect."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/mount-stupid",
+   "kind": "term",
+   "q": "Calibration (umerjenost)",
+   "a": "the match between how sure you are and how often you're right."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/confident-humility",
+   "kind": "term",
+   "q": "Confident humility (samozavestna ponižnost)",
+   "a": "faith in your ability to learn combined with awareness that you may not have the right answers."
+  },
+  {
+   "id": "term#14",
+   "page": "concepts/detachment",
+   "kind": "term",
+   "q": "Detachment (odmik)",
+   "a": "separating your present self from your past self and your opinions from your identity; identity rests on values."
+  },
+  {
+   "id": "term#15",
+   "page": "studies/superforecasters",
+   "kind": "term",
+   "q": "Perpetual beta (trajna beta)",
+   "a": "the attitude that your opinions are always a working version that can be improved; the strongest predictor of superforecasters."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "term",
+   "q": "Task conflict (konflikt o nalogi)",
+   "a": "disagreement about ideas and decisions; helpful under the right conditions."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "term",
+   "q": "Relationship conflict (konflikt v odnosu)",
+   "a": "a personal feud or emotional tension; almost always harmful."
+  },
+  {
+   "id": "term#18",
+   "page": "practices/challenge-network",
+   "kind": "term",
+   "q": "Challenge network (izzivalna mreža)",
+   "a": "people you trust to point out your blind spots and push back on you."
+  },
+  {
+   "id": "term#19",
+   "page": "chapters/04-good-fight",
+   "kind": "term",
+   "q": "Disagreeable givers (neprijetni dajalci)",
+   "a": "people who seem gruff but care about your success, so they tell you uncomfortable truths."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/debate-as-dance",
+   "kind": "term",
+   "q": "Debate as a dance (razprava kot ples)",
+   "a": "a conversation in which the sides adjust to each other instead of fighting."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/argument-dilution",
+   "kind": "term",
+   "q": "Argument dilution (razredčenje argumentov)",
+   "a": "weak reasons weaken strong ones, because the listener forms an averaged impression."
+  },
+  {
+   "id": "term#22",
+   "page": "chapters/05-dances-foes",
+   "kind": "term",
+   "q": "Steelman (najmočnejša oblika nasprotnega stališča)",
+   "a": "presenting your opponent's argument in its best light before you challenge it."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "term",
+   "q": "Destabilizing stereotypes (omajanje stereotipov)",
+   "a": "using questions and counterfactual thinking to show that the boundaries between groups are arbitrary."
+  },
+  {
+   "id": "term#24",
+   "page": "studies/rivalry-fans",
+   "kind": "term",
+   "q": "Counterfactual thinking (protidejstveno razmišljanje)",
+   "a": "\"What if you'd been born in another city or family?\"; softens beliefs about groups."
+  },
+  {
+   "id": "term#25",
+   "page": "concepts/motivational-interviewing",
+   "kind": "term",
+   "q": "Motivational interviewing (motivacijski intervju)",
+   "a": "a conversation that helps a person find their own motivation to change, using open questions, reflections and affirmations."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/motivational-interviewing",
+   "kind": "term",
+   "q": "Righting reflex (popravljalni refleks)",
+   "a": "the urge to correct or advise the other person; it triggers resistance."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/motivational-interviewing",
+   "kind": "term",
+   "q": "Change talk (govor o spremembi)",
+   "a": "the other person's words in favour of change; MI reinforces them."
+  },
+  {
+   "id": "term#28",
+   "page": "chapters/07-listening",
+   "kind": "term",
+   "q": "Reactance (reaktanca)",
+   "a": "resistance when a person feels their freedom of choice is being taken away."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/quality-listening",
+   "kind": "term",
+   "q": "High-quality listening (kakovostno poslušanje)",
+   "a": "attentive, non-judgemental listening that makes the speaker less defensive and more open to their own ambivalence."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/binary-bias",
+   "kind": "term",
+   "q": "Binary bias (črno-bela pristranost)",
+   "a": "the tendency to reduce a complex issue to two opposing sides."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/binary-bias",
+   "kind": "term",
+   "q": "Complexifying (zapletanje)",
+   "a": "presenting many sides, shades of grey, caveats and contingencies; it makes agreement easier."
+  },
+  {
+   "id": "term#32",
+   "page": "studies/difficult-conversations-lab",
+   "kind": "term",
+   "q": "Caveats and contingencies (pridržki in pogoji)",
+   "a": "the limits of a claim (when and for whom it holds); they increase credibility."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "term",
+   "q": "Dumbstruck effect (učinek osuplosti)",
+   "a": "an inspiring lecture creates a feeling of learning but less actual learning than active work."
+  },
+  {
+   "id": "term#34",
+   "page": "practices/multiple-drafts",
+   "kind": "term",
+   "q": "Multiple drafts (več osnutkov)",
+   "a": "valuing work as a sequence of revised versions (Austin's butterfly)."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/psychological-safety",
+   "kind": "term",
+   "q": "Psychological safety (psihološka varnost)",
+   "a": "a shared belief that you can ask a question, admit a mistake or disagree without punishment."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/process-accountability",
+   "kind": "term",
+   "q": "Process accountability (odgovornost za proces)",
+   "a": "judging how carefully a decision was made, not only how it turned out."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/process-accountability",
+   "kind": "term",
+   "q": "Outcome bias (pristranost izida)",
+   "a": "judging a decision solely by its outcome."
+  },
+  {
+   "id": "term#38",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "term",
+   "q": "Tunnel vision (tunelski vid)",
+   "a": "rigidly sticking to one plan or identity in a way that hides other options."
+  },
+  {
+   "id": "term#39",
+   "page": "concepts/identity-foreclosure",
+   "kind": "term",
+   "q": "Identity foreclosure (prezgodnja zapora identitete)",
+   "a": "settling on an identity or career before exploring the options (Marcia)."
+  },
+  {
+   "id": "term#40",
+   "page": "practices/life-checkup",
+   "kind": "term",
+   "q": "Rethinking checkup (pregled premisleka)",
+   "a": "a regular, for example twice-yearly, review of whether your career and life still fit your values."
+  },
+  {
+   "id": "practices/actions-for-impact#1",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Which two actions in Part II open a conversation with a question rather than an argument?",
+   "a": "\"What would convince you that you're wrong?\" and \"How did you arrive at that opinion?\""
+  },
+  {
+   "id": "practices/actions-for-impact#2",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Besides active learning, what's the main action for schools?",
+   "a": "Rewarding multiple drafts and fact-checking textbooks, so children practise rethinking."
+  },
+  {
    "id": "practices/challenge-network#1",
    "page": "practices/challenge-network",
    "kind": "recall",
@@ -790,6 +1147,20 @@
    "kind": "recall",
    "q": "What's a simple test of whether your challenge network works?",
    "a": "Whether anyone in it has convinced you to change your mind in the past year."
+  },
+  {
+   "id": "practices/life-checkup#1",
+   "page": "practices/life-checkup",
+   "kind": "recall",
+   "q": "Why is it better to do a checkup on a schedule than in a crisis?",
+   "a": "Because in a crisis we rethink when options are fewest; a regular checkup catches silent symptoms (less learning, less meaning) while there's still time for small experiments."
+  },
+  {
+   "id": "practices/life-checkup#2",
+   "page": "practices/life-checkup",
+   "kind": "recall",
+   "q": "What should the outcome of a checkup be if an area scores low?",
+   "a": "A small experiment for the next six months, not an immediate big decision."
   },
   {
    "id": "practices/multiple-drafts#1",
@@ -1319,6 +1690,48 @@
    "a": "Na posnetku so brali kritične pripombe zaposlenih o sebi in se nanje odzvali s humorjem in samorefleksijo, kar je spodbudilo zaposlene, da spregovorijo."
   },
   {
+   "id": "chapters/11-tunnel-vision#1",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "Zakaj Grant kritizira vprašanje »Kaj boš, ko boš velik?«",
+   "a": "Ker otroke sili, da identiteto vežejo na en poklic, preden svet poznajo; bolje je vprašati, kakšni ljudje želijo biti in kaj želijo početi."
+  },
+  {
+   "id": "chapters/11-tunnel-vision#2",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "Kaj je prezgodnja zapora identitete?",
+   "a": "Zaveza identiteti (npr. poklicu), ne da bi raziskali druge možnosti."
+  },
+  {
+   "id": "chapters/11-tunnel-vision#3",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "Kako pogosto Grant priporoča karierni in življenjski pregled?",
+   "a": "Dvakrat na leto, zapisan v koledar kot obisk pri zdravniku."
+  },
+  {
+   "id": "chapters/11-tunnel-vision#4",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "recall",
+   "q": "Zakaj izrecno lovljenje sreče lahko zniža srečo?",
+   "a": "Ker jo ljudje nenehno merijo in so razočarani, ko je ni; bolje je iskati smisel in prispevek, sreča pa pride kot stranski učinek."
+  },
+  {
+   "id": "chapters/12-epilogue#1",
+   "page": "chapters/12-epilogue",
+   "kind": "recall",
+   "q": "Po kateri zgradbi so razdeljeni koraki za učinek na koncu knjige?",
+   "a": "Po treh ravneh knjige: posameznikov premislek, medosebni premislek in skupni premislek (s kariernimi koraki na koncu)."
+  },
+  {
+   "id": "chapters/12-epilogue#2",
+   "page": "chapters/12-epilogue",
+   "kind": "recall",
+   "q": "Kakšen je odnos med znanjem in modrostjo v Grantovem sklepnem citatu?",
+   "a": "Znanje je moč, vedeti, česa ne vemo, pa je modrost."
+  },
+  {
    "id": "concepts/argument-dilution#1",
    "page": "concepts/argument-dilution",
    "kind": "recall",
@@ -1515,6 +1928,27 @@
    "a": "Ko nekdo nastopi kot tožilec, se drugi brani s pridiganjem, in obratno; spirala zmanjša možnost, da bi kdor koli premislil."
   },
   {
+   "id": "concepts/identity-foreclosure#1",
+   "page": "concepts/identity-foreclosure",
+   "kind": "recall",
+   "q": "Katere štiri statuse identitete je opisal James Marcia?",
+   "a": "Razpršenost (ni raziskovanja, ni zaveze), prezgodnja zapora (zaveza brez raziskovanja), moratorij (raziskovanje brez zaveze) in dosežena identiteta (raziskovanje, nato zaveza)."
+  },
+  {
+   "id": "concepts/identity-foreclosure#2",
+   "page": "concepts/identity-foreclosure",
+   "kind": "recall",
+   "q": "Zakaj je prezgodnja zapora identitete krhka?",
+   "a": "Ker ni bila preizkušena z raziskovanjem, zato ob spremembi sveta ali sebe ni miselnih orodij za premislek in dvom deluje kot grožnja."
+  },
+  {
+   "id": "concepts/identity-foreclosure#3",
+   "page": "concepts/identity-foreclosure",
+   "kind": "recall",
+   "q": "Kako Grant predlaga, da otroke vprašamo o prihodnosti?",
+   "a": "Kakšni ljudje želijo biti in kaj želijo početi, namesto kateri poklic bodo imeli."
+  },
+  {
    "id": "concepts/motivational-interviewing#1",
    "page": "concepts/motivational-interviewing",
    "kind": "recall",
@@ -1697,6 +2131,300 @@
    "a": "Vprašaš, ali bi spor izginil, če bi isto idejo predlagal kdo drug; če bi, gre verjetno za konflikt v odnosu ali o statusu."
   },
   {
+   "id": "term#1",
+   "page": "concepts/rethinking",
+   "kind": "term",
+   "q": "Ponovni premislek (rethinking)",
+   "a": "zmožnost dvomiti o lastnih mnenjih in jih spremeniti, ko se spremenijo dokazi ali okoliščine."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/rethinking",
+   "kind": "term",
+   "q": "Odučenje (unlearning)",
+   "a": "opustitev znanja ali navade, ki ne velja več, da naredimo prostor novemu."
+  },
+  {
+   "id": "term#3",
+   "page": "studies/first-instinct-fallacy",
+   "kind": "term",
+   "q": "Zmota prvega vtisa (first-instinct fallacy)",
+   "a": "prepričanje, da je pri testu bolje ostati pri prvem odgovoru; študije kažejo, da popravki večinoma izboljšajo rezultat."
+  },
+  {
+   "id": "term#4",
+   "page": "chapters/00-prologue",
+   "kind": "term",
+   "q": "Ogenj za pobeg (escape fire)",
+   "a": "Dodgeova rešitev v Mann Gulchu: požgal je travo pred sabo, da je nastalo varno pogorišče; primer odvrženega orodja in premisleka pod pritiskom."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/four-modes",
+   "kind": "term",
+   "q": "Pridigar, tožilec, politik (preacher, prosecutor, politician)",
+   "a": "trije miselni načini, ki branijo lastne poglede (pridigar), napadajo tuje (tožilec) ali iščejo odobravanje (politik)."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/four-modes",
+   "kind": "term",
+   "q": "Znanstveniški način (scientist mode)",
+   "a": "mnenja obravnavaš kot domneve in jih preverjaš s poskusi; spremeniš jih, ko dokazi pokažejo drugače."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/rethinking-cycle",
+   "kind": "term",
+   "q": "Krog ponovnega premisleka (rethinking cycle)",
+   "a": "ponižnost → dvom → radovednost → odkritje, ki znova vodi v ponižnost."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/rethinking-cycle",
+   "kind": "term",
+   "q": "Krog pretirane samozavesti (overconfidence cycle)",
+   "a": "ponos → prepričanost → potrditvena in željna pristranost → potrditev, ki še okrepi ponos."
+  },
+  {
+   "id": "term#9",
+   "page": "chapters/02-confidence",
+   "kind": "term",
+   "q": "Sindrom kavčnega strokovnjaka (armchair quarterback syndrome)",
+   "a": "samozavest je višja od dejanske kompetence."
+  },
+  {
+   "id": "term#10",
+   "page": "chapters/02-confidence",
+   "kind": "term",
+   "q": "Sindrom sleparja (impostor syndrome)",
+   "a": "kompetenca je višja od samozavesti."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/mount-stupid",
+   "kind": "term",
+   "q": "Gora neumnosti (Mount Stupid)",
+   "a": "vrh samozavesti pri malo znanja, kot ga opisuje Dunning-Krugerjev učinek."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/mount-stupid",
+   "kind": "term",
+   "q": "Umerjenost (calibration)",
+   "a": "ujemanje med tem, kako prepričan si, in tem, kako pogosto imaš prav."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/confident-humility",
+   "kind": "term",
+   "q": "Samozavestna ponižnost (confident humility)",
+   "a": "zaupanje v svojo zmožnost učenja skupaj z zavedanjem, da morda nimaš pravih odgovorov."
+  },
+  {
+   "id": "term#14",
+   "page": "concepts/detachment",
+   "kind": "term",
+   "q": "Odmik (detachment)",
+   "a": "ločitev sedanjega jaza od preteklega in mnenj od identitete; identiteta temelji na vrednotah."
+  },
+  {
+   "id": "term#15",
+   "page": "studies/superforecasters",
+   "kind": "term",
+   "q": "Trajna beta (perpetual beta)",
+   "a": "drža, da so tvoja mnenja vedno delovna različica, ki jo je mogoče izboljšati; najmočnejši napovednik supernapovedovalcev."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "term",
+   "q": "Konflikt o nalogi (task conflict)",
+   "a": "nesoglasje o idejah in odločitvah; v pravih pogojih koristen."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "term",
+   "q": "Konflikt v odnosu (relationship conflict)",
+   "a": "osebni spor, čustvena napetost; skoraj vedno škodljiv."
+  },
+  {
+   "id": "term#18",
+   "page": "practices/challenge-network",
+   "kind": "term",
+   "q": "Izzivalna mreža (challenge network)",
+   "a": "ljudje, ki jim zaupaš, da bodo opozorili na slepe pege in ti oporekali."
+  },
+  {
+   "id": "term#19",
+   "page": "chapters/04-good-fight",
+   "kind": "term",
+   "q": "Neprijetni dajalci (disagreeable givers)",
+   "a": "ljudje, ki so na videz osorni, a jim je mar za tvoj uspeh in zato povedo neprijetne resnice."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/debate-as-dance",
+   "kind": "term",
+   "q": "Razprava kot ples (debate as a dance)",
+   "a": "pogovor, v katerem se strani prilagajata druga drugi, namesto da se bojujeta."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/argument-dilution",
+   "kind": "term",
+   "q": "Razredčenje argumentov (argument dilution)",
+   "a": "šibki razlogi oslabijo močne, ker si poslušalec ustvari povprečen vtis."
+  },
+  {
+   "id": "term#22",
+   "page": "chapters/05-dances-foes",
+   "kind": "term",
+   "q": "Najmočnejša oblika nasprotnega stališča (steelman)",
+   "a": "nasprotnikov argument predstaviš v najboljši luči, preden mu oporekaš."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "term",
+   "q": "Omajanje stereotipov (destabilizing stereotypes)",
+   "a": "z vprašanji in protidejstvenim razmišljanjem pokažeš, da so meje med skupinami naključne."
+  },
+  {
+   "id": "term#24",
+   "page": "studies/rivalry-fans",
+   "kind": "term",
+   "q": "Protidejstveno razmišljanje (counterfactual thinking)",
+   "a": "»Kaj, če bi se rodil v drugem mestu ali družini?«; zmehča prepričanja o skupinah."
+  },
+  {
+   "id": "term#25",
+   "page": "concepts/motivational-interviewing",
+   "kind": "term",
+   "q": "Motivacijski intervju (motivational interviewing)",
+   "a": "pogovor, ki človeku pomaga najti lastno motivacijo za spremembo z odprtimi vprašanji, odsevi in potrditvami."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/motivational-interviewing",
+   "kind": "term",
+   "q": "Popravljalni refleks (righting reflex)",
+   "a": "želja, da drugega popraviš ali mu svetuješ; sproži odpor."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/motivational-interviewing",
+   "kind": "term",
+   "q": "Govor o spremembi (change talk)",
+   "a": "sogovornikove besede v prid spremembi; v MI jih krepimo."
+  },
+  {
+   "id": "term#28",
+   "page": "chapters/07-listening",
+   "kind": "term",
+   "q": "Reaktanca (reactance)",
+   "a": "odpor, ko človek čuti, da mu nekdo jemlje svobodo izbire."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/quality-listening",
+   "kind": "term",
+   "q": "Kakovostno poslušanje (high-quality listening)",
+   "a": "pozorno, nepresojajoče poslušanje, ki sogovornika naredi manj obrambnega in bolj odprtega za lastno ambivalenco."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/binary-bias",
+   "kind": "term",
+   "q": "Črno-bela pristranost (binary bias)",
+   "a": "težnja, da zapleteno vprašanje skrčimo na dve nasprotni strani."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/binary-bias",
+   "kind": "term",
+   "q": "Zapletanje (complexifying)",
+   "a": "predstavitev več plati, sivih odtenkov, pridržkov in pogojev; olajša dogovor."
+  },
+  {
+   "id": "term#32",
+   "page": "studies/difficult-conversations-lab",
+   "kind": "term",
+   "q": "Pridržki in pogoji (caveats and contingencies)",
+   "a": "omejitve trditve (kdaj in za koga velja); povečajo verodostojnost."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "term",
+   "q": "Učinek osuplosti (dumbstruck effect)",
+   "a": "navdušujoče predavanje ustvari občutek učenja, a manj dejanskega učenja kot aktivno delo."
+  },
+  {
+   "id": "term#34",
+   "page": "practices/multiple-drafts",
+   "kind": "term",
+   "q": "Več osnutkov (multiple drafts)",
+   "a": "vrednotenje dela kot zaporedja popravljenih različic (Austinov metulj)."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/psychological-safety",
+   "kind": "term",
+   "q": "Psihološka varnost (psychological safety)",
+   "a": "skupno prepričanje, da lahko brez kazni postaviš vprašanje, priznaš napako ali oporekaš."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/process-accountability",
+   "kind": "term",
+   "q": "Odgovornost za proces (process accountability)",
+   "a": "ocenjevanje, kako skrbno je bila odločitev sprejeta, ne le, kako se je izšla."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/process-accountability",
+   "kind": "term",
+   "q": "Pristranost izida (outcome bias)",
+   "a": "sodba o odločitvi zgolj po izidu."
+  },
+  {
+   "id": "term#38",
+   "page": "chapters/11-tunnel-vision",
+   "kind": "term",
+   "q": "Tunelski vid (tunnel vision)",
+   "a": "togo vztrajanje pri enem načrtu ali identiteti, ki zakrije druge možnosti."
+  },
+  {
+   "id": "term#39",
+   "page": "concepts/identity-foreclosure",
+   "kind": "term",
+   "q": "Prezgodnja zapora identitete (identity foreclosure)",
+   "a": "prevzem identitete ali poklica, preden raziščeš možnosti (Marcia)."
+  },
+  {
+   "id": "term#40",
+   "page": "practices/life-checkup",
+   "kind": "term",
+   "q": "Pregled premisleka (rethinking checkup)",
+   "a": "reden, npr. polletni pregled, ali kariera in življenje še ustrezata tvojim vrednotam."
+  },
+  {
+   "id": "practices/actions-for-impact#1",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Katera dva koraka iz II. dela začneta pogovor z vprašanjem, ne z argumentom?",
+   "a": "»Kaj bi te prepričalo, da se motiš?« in »Kako si prišel do tega mnenja?«"
+  },
+  {
+   "id": "practices/actions-for-impact#2",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Kaj je glavni korak za šole poleg aktivnega učenja?",
+   "a": "Nagrajevanje več osnutkov in preverjanje učbenikov, da otroci vadijo premislek."
+  },
+  {
    "id": "practices/challenge-network#1",
    "page": "practices/challenge-network",
    "kind": "recall",
@@ -1709,6 +2437,20 @@
    "kind": "recall",
    "q": "Kakšen je preprost test, ali tvoja izzivalna mreža deluje?",
    "a": "Ali te je kdo iz nje v zadnjem letu prepričal, da spremeniš mnenje."
+  },
+  {
+   "id": "practices/life-checkup#1",
+   "page": "practices/life-checkup",
+   "kind": "recall",
+   "q": "Zakaj je pregled bolje opraviti po urniku kot ob krizi?",
+   "a": "Ker v krizi premislimo, ko so možnosti najmanjše; redni pregled ujame tihe simptome (manj učenja, manj smisla), dokler je še čas za majhne poskuse."
+  },
+  {
+   "id": "practices/life-checkup#2",
+   "page": "practices/life-checkup",
+   "kind": "recall",
+   "q": "Kaj naj bo izid pregleda, če je kakšno področje nizko?",
+   "a": "Majhen poskus za naslednjih šest mesecev, ne takojšnja velika odločitev."
   },
   {
    "id": "practices/multiple-drafts#1",

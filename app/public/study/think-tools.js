@@ -337,9 +337,81 @@ function mountMi(el, lang) {
   ask();
 }
 
+// ---------- 5. Career and life checkup (chapter 11) ----------
+// A dated checkup: ratings 1–5 on a few dimensions plus three open prompts. Compared with the previous checkup.
+export const CHECK_DIMS = ["learning", "meaning", "people", "autonomy", "enjoyment", "values", "energy"];
+export function checkupSummary(cur, prev) {
+  const dims = CHECK_DIMS.filter((d) => Number.isFinite(cur?.r?.[d]));
+  if (!dims.length) return { n: 0 };
+  const avg = dims.reduce((s, d) => s + cur.r[d], 0) / dims.length;
+  const low = Math.min(...dims.map((d) => cur.r[d]));
+  const lowest = dims.filter((d) => cur.r[d] === low);
+  const deltas = prev ? Object.fromEntries(dims.filter((d) => Number.isFinite(prev.r?.[d])).map((d) => [d, cur.r[d] - prev.r[d]])) : {};
+  const dropped = Object.entries(deltas).filter(([, v]) => v <= -1).map(([d]) => d);
+  return { n: dims.length, avg, lowest, low, deltas, dropped };
+}
+export function nextCheckup(date, months = 6) {
+  const d = new Date(date + "T12:00:00"), day = d.getDate(); d.setDate(1); d.setMonth(d.getMonth() + months);
+  d.setDate(Math.min(day, new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate())); return today(d);
+}
+const CHK_T = {
+  en: { title: "Career and life checkup", intro: "Grant suggests putting a checkup in your calendar twice a year, like a visit to the doctor, to ask whether your plans still fit who you are becoming.",
+    dims: { learning: "I'm still learning and growing", meaning: "My work feels meaningful; I contribute", people: "I'm with people I admire and enjoy", autonomy: "I have a say in what I do and how", enjoyment: "I enjoy most days", values: "What I do matches my values", energy: "I have energy left for life outside work" },
+    prompts: ["Is this plan still mine, or one I inherited (from parents, peers, my past self)?", "If I were choosing today from scratch, would I choose this again?", "What's one thing I've been avoiding rethinking?", "One small experiment for the next six months:"],
+    save: "Save checkup", saved: "Saved.", avg: "Average", lowest: "Lowest", since: "Change since last checkup", dropped: "Dropped by a point or more:", due: "Next checkup", overdue: "A checkup is due.", history: "Past checkups", none: "No checkup yet.", del: "delete",
+    lowMsg: "Low areas are where to look for an experiment, not proof you chose wrong.", foreclose: "If the first two answers are 'inherited' and 'no', you may be in identity foreclosure: committed without having explored.",
+    tryThis: ["Rate each statement honestly for the past month, not for your best or worst week.", "Answer the four questions in a sentence each. The last one matters most: rethinking happens through small experiments, not big leaps.", "Come back in six months and compare. A one-point drop is a signal to look closer.", "Grant's advice: aim for meaning and contribution rather than chasing happiness directly; happiness tends to follow."] },
+  sl: { title: "Karierni in življenjski pregled", intro: "Grant predlaga, da si pregled dvakrat na leto zapišeš v koledar, kot obisk pri zdravniku, in se vprašaš, ali se tvoji načrti še ujemajo s tem, kdo postajaš.",
+    dims: { learning: "Še se učim in rastem", meaning: "Moje delo ima smisel; prispevam", people: "Sem z ljudmi, ki jih cenim in v katerih družbi uživam", autonomy: "Imam besedo pri tem, kaj in kako delam", enjoyment: "V večini dni uživam", values: "To, kar počnem, se ujema z mojimi vrednotami", energy: "Ostane mi energija za življenje zunaj dela" },
+    prompts: ["Je ta načrt še moj ali sem ga podedoval (od staršev, vrstnikov, preteklega sebe)?", "Če bi danes izbiral od začetka, bi to spet izbral?", "Kaj se izogibam premisliti?", "En majhen poskus za naslednjih šest mesecev:"],
+    save: "Shrani pregled", saved: "Shranjeno.", avg: "Povprečje", lowest: "Najnižje", since: "Sprememba od zadnjega pregleda", dropped: "Padlo za točko ali več:", due: "Naslednji pregled", overdue: "Čas je za pregled.", history: "Pretekli pregledi", none: "Še ni pregleda.", del: "izbriši",
+    lowMsg: "Nizka področja so mesto, kjer iščeš poskus, ne dokaz, da si izbral narobe.", foreclose: "Če sta prva dva odgovora »podedoval« in »ne«, si morda v prezgodnji zapori identitete: zavezal si se, ne da bi raziskal.",
+    tryThis: ["Vsako trditev pošteno oceni za zadnji mesec, ne za najboljši ali najslabši teden.", "Na štiri vprašanja odgovori z enim stavkom. Zadnje je najpomembnejše: premislek se zgodi z majhnimi poskusi, ne z velikimi skoki.", "Čez šest mesecev se vrni in primerjaj. Padec za točko je znak, da pogledaš natančneje.", "Grantov nasvet: ciljaj na smisel in prispevek, ne lovi neposredno sreče; ta običajno sledi."] },
+};
+function mountCheckup(el, lang) {
+  const tx = CHK_T[lang] || CHK_T.en;
+  const hist = store.get("checkup", []);
+  const draft = { r: {}, a: ["", "", "", ""] };
+  el.classList.add("simw", "toolw", "ta-chk");
+  const $ = (s) => el.querySelector(s);
+  el.innerHTML = `<div class="sim-head"><b>${esc(tx.title)}</b><span class="muted small" data-due></span></div>
+    <p class="small">${esc(tx.intro)}</p>
+    <table class="small ta-dims">${CHECK_DIMS.map((d) => `<tr><td>${esc(tx.dims[d])}</td><td>${[1, 2, 3, 4, 5].map((v) => `<label><input type="radio" name="ck-${d}" value="${v}"> ${v}</label>`).join(" ")}</td></tr>`).join("")}</table>
+    ${tx.prompts.map((p, i) => `<label class="small">${esc(p)} <input data-a="${i}" maxlength="200" style="width:100%"></label>`).join("")}
+    <p><button class="small" data-save>${tx.save}</button> <span class="small muted" data-msg></span></p>
+    <div data-out></div><div data-hist></div>${tryBox(lang, tx.tryThis)}`;
+  el.querySelectorAll(".ta-dims input").forEach((r) => (r.onchange = () => { draft.r[r.name.slice(3)] = Number(r.value); out(); }));
+  el.querySelectorAll("[data-a]").forEach((inp) => (inp.oninput = () => { draft.a[Number(inp.dataset.a)] = inp.value; }));
+  const label = (d) => tx.dims[d];
+  const out = () => {
+    const prev = hist[hist.length - 1], s = checkupSummary(draft, prev);
+    if (!s.n) { $("[data-out]").innerHTML = ""; return; }
+    const fmt = (x) => (lang === "sl" ? x.toFixed(1).replace(".", ",") : x.toFixed(1));
+    $("[data-out]").innerHTML = `<p class="small">${tx.avg}: <b>${fmt(s.avg)}</b> · ${tx.lowest} (${s.low}): ${s.lowest.map(label).map(esc).join("; ")}</p>
+      ${prev ? `<p class="small">${tx.since} (${prev.date}): ${Object.entries(s.deltas).map(([d, v]) => `${esc(label(d)).split(" ").slice(0, 3).join(" ")}… <b>${v > 0 ? "+" : ""}${v}</b>`).join(" · ")}</p>${s.dropped.length ? `<p class="hp-msg">${tx.dropped} ${s.dropped.map(label).map(esc).join("; ")}</p>` : ""}` : ""}
+      <p class="small muted">${esc(tx.lowMsg)}</p>`;
+  };
+  const drawHist = () => {
+    const last = hist[hist.length - 1];
+    $("[data-due]").textContent = last ? (nextCheckup(last.date) <= today() ? tx.overdue : `${tx.due}: ${nextCheckup(last.date)}`) : tx.none;
+    $("[data-hist]").innerHTML = !hist.length ? "" : `<h4 class="small">${tx.history}</h4>` + hist.slice().reverse().map((h, j) => {
+      const s = checkupSummary(h); const i = hist.length - 1 - j;
+      return `<details class="small"><summary>${h.date} · ${tx.avg} ${s.n ? s.avg.toFixed(1) : "–"}</summary><ul>${CHECK_DIMS.filter((d) => h.r[d]).map((d) => `<li>${esc(label(d))}: ${h.r[d]}</li>`).join("")}${h.a.map((a, k) => (a ? `<li><i>${esc(tx.prompts[k])}</i> ${esc(a)}</li>` : "")).join("")}</ul><button class="small ghost" data-del="${i}">${tx.del}</button></details>`;
+    }).join("") + `<p class="small muted">${esc(tx.foreclose)}</p>`;
+    el.querySelectorAll("[data-del]").forEach((b) => (b.onclick = () => { hist.splice(Number(b.dataset.del), 1); store.set("checkup", hist); drawHist(); out(); }));
+  };
+  $("[data-save]").onclick = () => {
+    if (!Object.keys(draft.r).length) return;
+    hist.push({ date: today(), r: { ...draft.r }, a: [...draft.a] }); store.set("checkup", hist.slice(-20));
+    $("[data-msg]").textContent = tx.saved; drawHist();
+  };
+  drawHist();
+}
+
 export const THINK_TOOLS = {
   calibrate: { title: { en: "Confidence calibrator", sl: "Umerjanje samozavesti" }, mount: mountCalibrate },
   rethink: { title: { en: "Rethinking log", sl: "Dnevnik ponovnega premisleka" }, mount: mountRethink },
   dilution: { title: { en: "Argument dilution", sl: "Razredčenje argumentov" }, mount: mountDilution },
   mi: { title: { en: "Motivational interviewing trainer", sl: "Vadnica motivacijskega intervjuja" }, mount: mountMi },
+  checkup: { title: { en: "Career and life checkup", sl: "Karierni in življenjski pregled" }, mount: mountCheckup },
 };

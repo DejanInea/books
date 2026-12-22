@@ -296,3 +296,6 @@ svg.dag .dag-a.cut { stroke: var(--muted); stroke-dasharray: 3 3; }
 .ta-re .ta-entry.due { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
 .ta-re .ta-entry p { margin: .2em 0; }
 .ta-re .ta-entry input[data-f] { margin-top: .3em; }
+.ta-chk .ta-dims td { padding: .2em .8em .2em 0; vertical-align: middle; }
+.ta-chk .ta-dims label { margin-right: .35em; white-space: nowrap; }
+.ta-chk label.small { display: block; margin: .4em 0; }
