@@ -29,6 +29,48 @@
     "confidence": "high"
    }
   },
+  "chapters/02-unlock": {
+   "en": {
+    "title": "Ch. 2 Unlock: Maximize Mediocrity",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "2. pogl. Odkleni: maksimiraj povprečnost",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "chapters/03-redefine": {
+   "en": {
+    "title": "Ch. 3 Redefine: Mind Your Mindset",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Preokviri: pazi na miselnost",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "chapters/04-listen": {
+   "en": {
+    "title": "Ch. 4 Listen: Don't Just Do Something … Stand There!",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "4. pogl. Poslušaj: ne naredi kar nekaj … obstani!",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
   "concepts/abcs-of-anxiety": {
    "en": {
     "title": "The ABCs of speaking anxiety",
@@ -71,6 +113,34 @@
     "confidence": "high"
    }
   },
+  "concepts/dare-to-be-dull": {
+   "en": {
+    "title": "Dare to be dull",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Drzni si biti dolgočasen",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "concepts/deep-listening": {
+   "en": {
+    "title": "Deep listening: what, how, why",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Globoko poslušanje: kaj, kako, zakaj",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
   "concepts/filler-words": {
    "en": {
     "title": "Filler words and the breath",
@@ -83,6 +153,62 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   }
+  },
+  "concepts/maximize-mediocrity": {
+   "en": {
+    "title": "Maximize mediocrity",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Maksimiraj povprečnost",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "concepts/missed-takes": {
+   "en": {
+    "title": "Mistakes as missed takes",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Napake kot zgrešeni posnetki",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/pace-space-grace": {
+   "en": {
+    "title": "Pace, space, grace",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Tempo, prostor, milost",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/paraphrasing": {
+   "en": {
+    "title": "Paraphrasing",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Parafraziranje",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
    }
   },
   "concepts/spontaneous-speaking": {
@@ -111,6 +237,34 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   }
+  },
+  "concepts/threat-vs-opportunity": {
+   "en": {
+    "title": "Threat or opportunity",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Grožnja ali priložnost",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/yes-and": {
+   "en": {
+    "title": "Yes, and…",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Da, in …",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
    }
   },
   "index": {

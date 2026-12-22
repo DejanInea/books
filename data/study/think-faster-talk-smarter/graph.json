@@ -19,6 +19,33 @@
    }
   },
   {
+   "id": "chapters/02-unlock",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 Unlock: Maximize Mediocrity",
+    "sl": "2. pogl. Odkleni: maksimiraj povprečnost"
+   }
+  },
+  {
+   "id": "chapters/03-redefine",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 Redefine: Mind Your Mindset",
+    "sl": "3. pogl. Preokviri: pazi na miselnost"
+   }
+  },
+  {
+   "id": "chapters/04-listen",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 Listen: Don't Just Do Something … Stand There!",
+    "sl": "4. pogl. Poslušaj: ne naredi kar nekaj … obstani!"
+   }
+  },
+  {
    "id": "concepts/abcs-of-anxiety",
    "type": "concept",
    "chapter": 1,
@@ -46,12 +73,66 @@
    }
   },
   {
+   "id": "concepts/dare-to-be-dull",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Dare to be dull",
+    "sl": "Drzni si biti dolgočasen"
+   }
+  },
+  {
+   "id": "concepts/deep-listening",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Deep listening: what, how, why",
+    "sl": "Globoko poslušanje: kaj, kako, zakaj"
+   }
+  },
+  {
    "id": "concepts/filler-words",
    "type": "concept",
    "chapter": 1,
    "title": {
     "en": "Filler words and the breath",
     "sl": "Mašila in dih"
+   }
+  },
+  {
+   "id": "concepts/maximize-mediocrity",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Maximize mediocrity",
+    "sl": "Maksimiraj povprečnost"
+   }
+  },
+  {
+   "id": "concepts/missed-takes",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Mistakes as missed takes",
+    "sl": "Napake kot zgrešeni posnetki"
+   }
+  },
+  {
+   "id": "concepts/pace-space-grace",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Pace, space, grace",
+    "sl": "Tempo, prostor, milost"
+   }
+  },
+  {
+   "id": "concepts/paraphrasing",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Paraphrasing",
+    "sl": "Parafraziranje"
    }
   },
   {
@@ -73,6 +154,24 @@
    }
   },
   {
+   "id": "concepts/threat-vs-opportunity",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Threat or opportunity",
+    "sl": "Grožnja ali priložnost"
+   }
+  },
+  {
+   "id": "concepts/yes-and",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Yes, and…",
+    "sl": "Da, in …"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
@@ -86,6 +185,18 @@
   [
    "chapters/00-introduction",
    "chapters/01-calm"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/02-unlock"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/03-redefine"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/04-listen"
   ],
   [
    "chapters/00-introduction",
@@ -112,6 +223,58 @@
    "concepts/anxiety-management-plan"
   ],
   [
+   "chapters/01-calm",
+   "chapters/02-unlock"
+  ],
+  [
+   "chapters/01-calm",
+   "chapters/03-redefine"
+  ],
+  [
+   "chapters/02-unlock",
+   "concepts/maximize-mediocrity"
+  ],
+  [
+   "chapters/02-unlock",
+   "concepts/dare-to-be-dull"
+  ],
+  [
+   "chapters/02-unlock",
+   "chapters/03-redefine"
+  ],
+  [
+   "chapters/03-redefine",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
+   "chapters/03-redefine",
+   "concepts/missed-takes"
+  ],
+  [
+   "chapters/03-redefine",
+   "concepts/yes-and"
+  ],
+  [
+   "chapters/03-redefine",
+   "chapters/04-listen"
+  ],
+  [
+   "chapters/04-listen",
+   "concepts/pace-space-grace"
+  ],
+  [
+   "chapters/04-listen",
+   "concepts/deep-listening"
+  ],
+  [
+   "chapters/04-listen",
+   "concepts/paraphrasing"
+  ],
+  [
+   "chapters/04-listen",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
    "concepts/abcs-of-anxiety",
    "concepts/anxiety-management-plan"
   ],
@@ -128,8 +291,68 @@
    "concepts/filler-words"
   ],
   [
+   "concepts/anxiety-reappraisal",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
+   "concepts/dare-to-be-dull",
+   "concepts/maximize-mediocrity"
+  ],
+  [
+   "concepts/dare-to-be-dull",
+   "concepts/yes-and"
+  ],
+  [
+   "chapters/00-introduction",
+   "concepts/deep-listening"
+  ],
+  [
+   "concepts/deep-listening",
+   "concepts/pace-space-grace"
+  ],
+  [
+   "concepts/deep-listening",
+   "concepts/paraphrasing"
+  ],
+  [
+   "concepts/deep-listening",
+   "concepts/yes-and"
+  ],
+  [
+   "concepts/maximize-mediocrity",
+   "concepts/missed-takes"
+  ],
+  [
+   "chapters/00-introduction",
+   "concepts/missed-takes"
+  ],
+  [
+   "chapters/01-calm",
+   "concepts/missed-takes"
+  ],
+  [
+   "concepts/missed-takes",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
+   "concepts/pace-space-grace",
+   "concepts/paraphrasing"
+  ],
+  [
    "concepts/abcs-of-anxiety",
    "concepts/spontaneous-speaking"
+  ],
+  [
+   "concepts/maximize-mediocrity",
+   "concepts/spontaneous-speaking"
+  ],
+  [
+   "concepts/spontaneous-speaking",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
+   "chapters/04-listen",
+   "concepts/yes-and"
   ],
   [
    "chapters/00-introduction",
@@ -140,11 +363,31 @@
    "index"
   ],
   [
+   "chapters/02-unlock",
+   "index"
+  ],
+  [
+   "chapters/03-redefine",
+   "index"
+  ],
+  [
+   "chapters/04-listen",
+   "index"
+  ],
+  [
    "concepts/spontaneous-speaking",
    "index"
   ],
   [
    "concepts/abcs-of-anxiety",
+   "index"
+  ],
+  [
+   "concepts/maximize-mediocrity",
+   "index"
+  ],
+  [
+   "concepts/threat-vs-opportunity",
    "index"
   ],
   [

@@ -106,6 +106,111 @@
    "a": "BOOM: be present-oriented, observe your movements, oxygenate (long exhale), mantra. ARC: acknowledge anxiety is normal, rationalize, cool yourself down."
   },
   {
+   "id": "chapters/02-unlock#1",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "Which source of anxiety does chapter 2 address?",
+   "a": "Perfectionism and harsh judgment of oneself (and others), which consumes mental bandwidth."
+  },
+  {
+   "id": "chapters/02-unlock#2",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "Why \"strive for mediocrity\"?",
+   "a": "Because judging whether your answer is good enough uses the bandwidth you need for listening and responding; a lower bar frees you up and often leads to a better result."
+  },
+  {
+   "id": "chapters/02-unlock#3",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "What does the \"Shout the Wrong Name\" drill train?",
+   "a": "Switching off autopilot: the brain automatically pushes for the right name, and the drill teaches you to interrupt that automatic response."
+  },
+  {
+   "id": "chapters/02-unlock#4",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "What does the cathedral-and-bricks image mean?",
+   "a": "Great things are made of simple contributions; in conversation you add bricks rather than hunt for a genius cathedral in one sentence."
+  },
+  {
+   "id": "chapters/02-unlock#5",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "What is the lesson of the \"$5 challenge\"?",
+   "a": "To question your assumptions about the task; the best teams realised the $5 wasn't the point."
+  },
+  {
+   "id": "chapters/03-redefine#1",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "Which source of anxiety does chapter 3 address?",
+   "a": "Mindset: experiencing spontaneous speaking as a threat or test instead of an opportunity."
+  },
+  {
+   "id": "chapters/03-redefine#2",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "What does it mean to see a mistake as a \"missed take\"?",
+   "a": "As on a film shoot: a mistake isn't a disaster but a take you redo; in conversation you say \"Let me try that again\" and carry on."
+  },
+  {
+   "id": "chapters/03-redefine#3",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "What is coach Krzyzewski's \"next play\"?",
+   "a": "After any mistake or success, immediately think of the next play instead of dwelling on the last."
+  },
+  {
+   "id": "chapters/03-redefine#4",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "What does the improv game \"New Choice\" train?",
+   "a": "That the first idea isn't the only one and that quickly switching responses is normal; it loosens attachment to your first answer."
+  },
+  {
+   "id": "chapters/03-redefine#5",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "What's the difference between \"yes, but\" and \"yes, and\"?",
+   "a": "\"Yes, but\" formally accepts an offer and then rejects it; \"yes, and\" accepts it and builds on it."
+  },
+  {
+   "id": "chapters/04-listen#1",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "What does \"Don't just do something, stand there!\" mean?",
+   "a": "Stop before answering and listen to what was asked, who's asking and why; don't respond on reflex."
+  },
+  {
+   "id": "chapters/04-listen#2",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "What are pace, space and grace?",
+   "a": "Collins Dobbs's listening framework: slow down, make physical and mental room, and give yourself permission to listen to others and yourself without instant judgment."
+  },
+  {
+   "id": "chapters/04-listen#3",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "Which three levels of a message should we listen to?",
+   "a": "What is said (content), how it's said (tone, body) and why (purpose, need); and also what isn't said."
+  },
+  {
+   "id": "chapters/04-listen#4",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "Why isn't paraphrasing agreeing?",
+   "a": "Because it only confirms you heard and understood; you haven't yet stated your own position."
+  },
+  {
+   "id": "chapters/04-listen#5",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "What three benefits does paraphrasing bring?",
+   "a": "Time to think, a check on understanding, and the other person's sense of being heard."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -148,6 +253,34 @@
    "a": "Because anxiety and excitement are both high-arousal states; only the label (valence) has to change, not the level of arousal."
   },
   {
+   "id": "concepts/dare-to-be-dull#1",
+   "page": "concepts/dare-to-be-dull",
+   "kind": "recall",
+   "q": "What does \"dare to be dull\" mean?",
+   "a": "Instead of hunting for a witty or original response, say the obvious, simple thing others can build on."
+  },
+  {
+   "id": "concepts/dare-to-be-dull#2",
+   "page": "concepts/dare-to-be-dull",
+   "kind": "recall",
+   "q": "Why is the obvious answer often better than an original one?",
+   "a": "Because it's instantly available, doesn't trigger self-evaluation, is often clear to the listener, and leaves room for others."
+  },
+  {
+   "id": "concepts/deep-listening#1",
+   "page": "concepts/deep-listening",
+   "kind": "recall",
+   "q": "Why does listening for \"how\" and \"why\" matter for a spontaneous answer?",
+   "a": "Because it reveals the need behind the question; without it you answer correctly on content but miss what the person needs."
+  },
+  {
+   "id": "concepts/deep-listening#2",
+   "page": "concepts/deep-listening",
+   "kind": "recall",
+   "q": "What does it mean to listen to yourself?",
+   "a": "To tune in to your own intuition and feelings during the conversation; they often sense what's going on before you can put it into words."
+  },
+  {
    "id": "concepts/filler-words#1",
    "page": "concepts/filler-words",
    "kind": "recall",
@@ -160,6 +293,62 @@
    "kind": "recall",
    "q": "What is the technique's side effect?",
    "a": "It builds a short pause into your speech that lets listeners catch up and reflect."
+  },
+  {
+   "id": "concepts/maximize-mediocrity#1",
+   "page": "concepts/maximize-mediocrity",
+   "kind": "recall",
+   "q": "Why does perfectionism hurt spontaneous speaking?",
+   "a": "Because judging yourself in real time uses mental bandwidth you need for listening and responding, and it raises anxiety."
+  },
+  {
+   "id": "concepts/maximize-mediocrity#2",
+   "page": "concepts/maximize-mediocrity",
+   "kind": "recall",
+   "q": "Does \"maximize mediocrity\" mean you needn't prepare?",
+   "a": "No. It applies to judgment in the moment of speaking; preparation through practice and structures remains."
+  },
+  {
+   "id": "concepts/missed-takes#1",
+   "page": "concepts/missed-takes",
+   "kind": "recall",
+   "q": "What is a \"missed take\" and why is it a better frame than \"mistake\"?",
+   "a": "A take on a shoot that you simply redo; the frame separates act from identity and keeps one mistake from starting a spiral of self-blame."
+  },
+  {
+   "id": "concepts/missed-takes#2",
+   "page": "concepts/missed-takes",
+   "kind": "recall",
+   "q": "How do you use a \"missed take\" in conversation?",
+   "a": "Say, for example, \"Let me put that differently\" and carry on, instead of apologising at length or freezing."
+  },
+  {
+   "id": "concepts/pace-space-grace#1",
+   "page": "concepts/pace-space-grace",
+   "kind": "recall",
+   "q": "What does \"space\" mean in pace, space, grace?",
+   "a": "Making physical and mental room to listen: removing distractions and quieting your inner commentary and answer-drafting."
+  },
+  {
+   "id": "concepts/pace-space-grace#2",
+   "page": "concepts/pace-space-grace",
+   "kind": "recall",
+   "q": "Who created the framework and from what experience?",
+   "a": "Collins Dobbs, a Stanford lecturer, from his college basketball experience."
+  },
+  {
+   "id": "concepts/paraphrasing#1",
+   "page": "concepts/paraphrasing",
+   "kind": "recall",
+   "q": "Does paraphrasing mean you agree?",
+   "a": "No. It only confirms you heard and understood; your position comes afterwards."
+  },
+  {
+   "id": "concepts/paraphrasing#2",
+   "page": "concepts/paraphrasing",
+   "kind": "recall",
+   "q": "How does paraphrasing help with a hostile question?",
+   "a": "It lets you restate the question's core without the hostile tone, lowering tension and giving you a neutral question to answer."
   },
   {
    "id": "concepts/spontaneous-speaking#1",
@@ -188,6 +377,34 @@
    "kind": "recall",
    "q": "Which two questions make up getting rational?",
    "a": "What are the odds I'll fail (and so that I won't), and what's the worst that can happen."
+  },
+  {
+   "id": "concepts/threat-vs-opportunity#1",
+   "page": "concepts/threat-vs-opportunity",
+   "kind": "recall",
+   "q": "How does attention differ between the threat and opportunity frames?",
+   "a": "Under threat it's on yourself (how will I come across); under opportunity it's on the listener (what do they need)."
+  },
+  {
+   "id": "concepts/threat-vs-opportunity#2",
+   "page": "concepts/threat-vs-opportunity",
+   "kind": "recall",
+   "q": "What decides whether the body responds with a challenge or a threat pattern?",
+   "a": "The appraisal of whether our resources exceed or fall short of the situation's demands."
+  },
+  {
+   "id": "concepts/yes-and#1",
+   "page": "concepts/yes-and",
+   "kind": "recall",
+   "q": "Why is \"yes, but\" often worse than \"no\"?",
+   "a": "Because it seemingly accepts the offer and then rejects it, which the other person experiences as insincere; the conversation stops just as with \"no\"."
+  },
+  {
+   "id": "concepts/yes-and#2",
+   "page": "concepts/yes-and",
+   "kind": "recall",
+   "q": "Does \"yes, and\" mean you have to agree?",
+   "a": "No. \"Yes\" acknowledges the offer; you can build disagreement forward (\"I understand the concern, and I suggest…\")."
   }
  ],
  "sl": [
@@ -297,6 +514,111 @@
    "a": "BOOM: bodi v sedanjosti, opazuj gibe, oksigeniraj (dolg izdih), mantra. ARC: priznaj, da je tesnoba normalna, razumsko presodi, ohladi se."
   },
   {
+   "id": "chapters/02-unlock#1",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "Kateri vir tesnobe obravnava 2. poglavje?",
+   "a": "Perfekcionizem in strogo ocenjevanje sebe (in drugih), ki porablja miselne zmogljivosti."
+  },
+  {
+   "id": "chapters/02-unlock#2",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "Zakaj »prizadevaj si za povprečnost«?",
+   "a": "Ker ocenjevanje, ali je odgovor dovolj dober, porablja miselne zmogljivosti, ki jih potrebuješ za poslušanje in odziv; nižja letvica te sprosti in pogosto vodi v boljši nastop."
+  },
+  {
+   "id": "chapters/02-unlock#3",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "Kaj trenira vaja »Zavpij napačno ime«?",
+   "a": "Preklop z avtopilota: možgani samodejno silijo v pravilno ime, vaja pa uči, da prekineš samodejni odziv."
+  },
+  {
+   "id": "chapters/02-unlock#4",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "Kaj pomeni podoba katedrale in opek?",
+   "a": "Velike stvari nastanejo iz preprostih prispevkov; v pogovoru dodajaš opeke, ne iščeš genialne katedrale v enem stavku."
+  },
+  {
+   "id": "chapters/02-unlock#5",
+   "page": "chapters/02-unlock",
+   "kind": "recall",
+   "q": "Kaj je nauk »izziva 5 dolarjev«?",
+   "a": "Da preveriš predpostavke o nalogi; najboljše ekipe so ugotovile, da 5 dolarjev ni bistvo."
+  },
+  {
+   "id": "chapters/03-redefine#1",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "Kateri vir tesnobe obravnava 3. poglavje?",
+   "a": "Miselnost: spontan govor doživljamo kot grožnjo ali preizkus namesto kot priložnost."
+  },
+  {
+   "id": "chapters/03-redefine#2",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "Kaj pomeni napako videti kot »zgrešen posnetek«?",
+   "a": "Kot na filmskem snemanju: napaka ni katastrofa, ampak posnetek, ki ga ponoviš; v pogovoru rečeš »Naj poskusim še enkrat« in nadaljuješ."
+  },
+  {
+   "id": "chapters/03-redefine#3",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "Kaj je »naslednja poteza« trenerja Krzyzewskega?",
+   "a": "Po vsaki napaki ali uspehu takoj misliti na naslednjo potezo, ne premlevati prejšnje."
+  },
+  {
+   "id": "chapters/03-redefine#4",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "Kaj trenira improvizacijska igra »Nova izbira«?",
+   "a": "Da prva ideja ni edina in da je hitra menjava odziva normalna; zmanjša navezanost na prvi odgovor."
+  },
+  {
+   "id": "chapters/03-redefine#5",
+   "page": "chapters/03-redefine",
+   "kind": "recall",
+   "q": "V čem je razlika med »da, ampak« in »da, in«?",
+   "a": "»Da, ampak« ponudbo formalno sprejme in jo nato zavrne; »da, in« jo sprejme in nadgradi."
+  },
+  {
+   "id": "chapters/04-listen#1",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "Kaj pomeni »Ne naredi kar nekaj, obstani!«?",
+   "a": "Pred odgovorom se ustavi in poslušaj, kaj je bilo vprašano, kdo sprašuje in zakaj; ne odgovarjaj refleksno."
+  },
+  {
+   "id": "chapters/04-listen#2",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "Kaj so tempo, prostor in milost?",
+   "a": "Okvir Collinsa Dobbsa za poslušanje: upočasni se, ustvari si fizični in miselni prostor ter si dovoli poslušati druge in sebe brez takojšnje sodbe."
+  },
+  {
+   "id": "chapters/04-listen#3",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "Katere tri ravni sporočila naj poslušamo?",
+   "a": "Kaj je rečeno (vsebina), kako je rečeno (ton, telo) in zakaj (namen, potreba); pa tudi, česa ni rečenega."
+  },
+  {
+   "id": "chapters/04-listen#4",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "Zakaj parafraziranje ni strinjanje?",
+   "a": "Ker z njim potrdiš le, da si slišal in razumel; o svojem stališču se še nisi izrekel."
+  },
+  {
+   "id": "chapters/04-listen#5",
+   "page": "chapters/04-listen",
+   "kind": "recall",
+   "q": "Katere tri koristi prinese parafraziranje?",
+   "a": "Čas za razmislek, preverjanje razumevanja in občutek sogovornika, da je slišan."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -339,6 +661,34 @@
    "a": "Ker sta tesnoba in vznemirjenje obe stanji visokega vzburjenja; spremeniti je treba le oznako (valenco), ne pa ravni vzburjenja."
   },
   {
+   "id": "concepts/dare-to-be-dull#1",
+   "page": "concepts/dare-to-be-dull",
+   "kind": "recall",
+   "q": "Kaj pomeni »drzni si biti dolgočasen«?",
+   "a": "Namesto iskanja duhovitega ali izvirnega odziva povej očitno, preprosto stvar, ki jo drugi lahko nadgradijo."
+  },
+  {
+   "id": "concepts/dare-to-be-dull#2",
+   "page": "concepts/dare-to-be-dull",
+   "kind": "recall",
+   "q": "Zakaj je očiten odgovor pogosto boljši od izvirnega?",
+   "a": "Ker je takoj na voljo, ne sproži samoocenjevanja, je poslušalcu pogosto jasen in pusti prostor drugim."
+  },
+  {
+   "id": "concepts/deep-listening#1",
+   "page": "concepts/deep-listening",
+   "kind": "recall",
+   "q": "Zakaj je poslušanje »kako« in »zakaj« pomembno za spontan odgovor?",
+   "a": "Ker razkrije potrebo za vprašanjem; brez nje odgovoriš vsebinsko pravilno, a mimo tega, kar sogovornik potrebuje."
+  },
+  {
+   "id": "concepts/deep-listening#2",
+   "page": "concepts/deep-listening",
+   "kind": "recall",
+   "q": "Kaj pomeni poslušati sebe?",
+   "a": "Prisluhniti lastni intuiciji in občutkom med pogovorom; pogosto zaznajo, kaj je v ozadju, preden to znaš ubesediti."
+  },
+  {
    "id": "concepts/filler-words#1",
    "page": "concepts/filler-words",
    "kind": "recall",
@@ -351,6 +701,62 @@
    "kind": "recall",
    "q": "Kakšen je stranski učinek tehnike?",
    "a": "V govor se vgradi kratek premor, ki poslušalcem da čas, da dohitijo in premislijo."
+  },
+  {
+   "id": "concepts/maximize-mediocrity#1",
+   "page": "concepts/maximize-mediocrity",
+   "kind": "recall",
+   "q": "Zakaj perfekcionizem škoduje spontanemu govoru?",
+   "a": "Ker sprotno ocenjevanje sebe porablja miselne zmogljivosti, ki jih potrebuješ za poslušanje in odziv, in povečuje tesnobo."
+  },
+  {
+   "id": "concepts/maximize-mediocrity#2",
+   "page": "concepts/maximize-mediocrity",
+   "kind": "recall",
+   "q": "Ali »maksimiraj povprečnost« pomeni, da se ni treba pripravljati?",
+   "a": "Ne. Nanaša se na sodbo v trenutku govora; priprava z vajo in strukturami ostane."
+  },
+  {
+   "id": "concepts/missed-takes#1",
+   "page": "concepts/missed-takes",
+   "kind": "recall",
+   "q": "Kaj je »zgrešen posnetek« in zakaj je boljši okvir od »napake«?",
+   "a": "Posnetek na snemanju, ki ga preprosto ponoviš; okvir ločuje dejanje od identitete in prepreči, da bi ena napaka sprožila spiralo samoobtoževanja."
+  },
+  {
+   "id": "concepts/missed-takes#2",
+   "page": "concepts/missed-takes",
+   "kind": "recall",
+   "q": "Kako v pogovoru uporabiš »zgrešen posnetek«?",
+   "a": "Rečeš na primer »Naj to povem drugače« in nadaljuješ, namesto da se opravičuješ ali zmrzneš."
+  },
+  {
+   "id": "concepts/pace-space-grace#1",
+   "page": "concepts/pace-space-grace",
+   "kind": "recall",
+   "q": "Kaj pomeni »prostor« v okviru tempo, prostor, milost?",
+   "a": "Ustvariti si fizični in miselni prostor za poslušanje: odstraniti motnje in utišati notranji komentar ter pripravljanje odgovora."
+  },
+  {
+   "id": "concepts/pace-space-grace#2",
+   "page": "concepts/pace-space-grace",
+   "kind": "recall",
+   "q": "Kdo je avtor okvira in iz katere izkušnje izhaja?",
+   "a": "Collins Dobbs, predavatelj na Stanfordu, iz izkušenj z univerzitetno košarko."
+  },
+  {
+   "id": "concepts/paraphrasing#1",
+   "page": "concepts/paraphrasing",
+   "kind": "recall",
+   "q": "Ali parafraziranje pomeni, da se strinjaš?",
+   "a": "Ne. Potrdi le, da si slišal in razumel; tvoje stališče pride potem."
+  },
+  {
+   "id": "concepts/paraphrasing#2",
+   "page": "concepts/paraphrasing",
+   "kind": "recall",
+   "q": "Kako parafraziranje pomaga pri napadalnem vprašanju?",
+   "a": "Omogoči ti, da povzameš jedro vprašanja brez napadalnega tona, kar zniža napetost in ti da nevtralno vprašanje, na katerega odgovoriš."
   },
   {
    "id": "concepts/spontaneous-speaking#1",
@@ -379,6 +785,34 @@
    "kind": "recall",
    "q": "Kateri dve vprašanji postavi razumska presoja?",
    "a": "Kakšna je verjetnost, da mi spodleti (in torej, da mi ne), ter kaj je najhujše, kar se lahko zgodi."
+  },
+  {
+   "id": "concepts/threat-vs-opportunity#1",
+   "page": "concepts/threat-vs-opportunity",
+   "kind": "recall",
+   "q": "Kako se razlikuje pozornost v okviru grožnje in priložnosti?",
+   "a": "Pri grožnji je usmerjena nase (kako bom izpadel), pri priložnosti na poslušalca (kaj potrebuje)."
+  },
+  {
+   "id": "concepts/threat-vs-opportunity#2",
+   "page": "concepts/threat-vs-opportunity",
+   "kind": "recall",
+   "q": "Kaj določa, ali telo odgovori z vzorcem izziva ali grožnje?",
+   "a": "Ocena, ali so naši viri večji ali manjši od zahtev situacije."
+  },
+  {
+   "id": "concepts/yes-and#1",
+   "page": "concepts/yes-and",
+   "kind": "recall",
+   "q": "Zakaj je »da, ampak« pogosto slabše od »ne«?",
+   "a": "Ker ponudbo navidezno sprejme in jo nato zavrne, kar sogovornik doživi kot neiskreno; pogovor se ustavi enako kot pri »ne«."
+  },
+  {
+   "id": "concepts/yes-and#2",
+   "page": "concepts/yes-and",
+   "kind": "recall",
+   "q": "Ali »da, in« pomeni, da se moraš strinjati?",
+   "a": "Ne. »Da« pomeni priznanje ponudbe; nestrinjanje lahko gradiš naprej (»Razumem skrb, in predlagam …«)."
   }
  ]
 }

@@ -202,3 +202,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Nove strani (SL + EN): pregled, uvod, 1. pogl. (Umiri se), pojmi spontano govorjenje, tesnoba po ABC, tesnoba kot vznemirjenje, učinek žarometa, mašila in dih, načrt AMP.
 - Spletna stran: 5 orodij za vajo v `app/public/study/speak-tools.js` (načrt AMP z ritmom dihanja 3 : 6, števec mašil z mikrofonom, vaja govorjenja na mestu, sestavljalnik strukture, vaja jedrnatosti); vrsta strani »struktura«; vodič brez simulacij jih imenuje »Orodja za vajo«. Kviz: 10 vprašanj.
 - Odprto (⚠️): odgovor na vprašanje o čebuli, Stephaniin AMP, katera izdaja je v rokah uporabnika.
+
+## [2026-12-22] enrich | Think Faster, Talk Smarter: faza 2, pogl. 2–4 (miselnost in poslušanje)
+- Nove strani (SL + EN): pogl. 2 (Odkleni: maksimiraj povprečnost), 3 (Preokviri: pazi na miselnost), 4 (Poslušaj); pojmi maksimiraj povprečnost, drzni si biti dolgočasen, grožnja ali priložnost, napake kot zgrešeni posnetki, »da, in …«, tempo-prostor-milost (Collins Dobbs), globoko poslušanje, parafraziranje.
+- Popravek načrta: »zgrešeni posnetki« premaknjeni v 3. pogl., ker jih uvod (vir) postavi v 3. korak; povzetki drugih avtorjev jih dajejo v 2. (⚠️).
+- Kviz: 19 vprašanj; 58 kartic. Analiza navaja trdnost podlage (izziv vs. grožnja: trdno; miselnost rasti: majhni učinki v meta-analizah).
+- Odprto (⚠️): primeri avtopilota (Stroop, Langer), »izziv 5 dolarjev«, Dweck in »še«, vaje za poslušanje.

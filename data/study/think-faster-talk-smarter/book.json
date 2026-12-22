@@ -26,11 +26,11 @@
     ]},
     "02-unlock": { "n": 2, "title": { "en": "Unlock: Maximize Mediocrity", "sl": "Odkleni: maksimiraj povprečnost" }, "pages": [
       ["concepts/maximize-mediocrity", "Maximize mediocrity", "Maksimiraj povprečnost"],
-      ["concepts/dare-to-be-dull", "Dare to be dull", "Drzni si biti dolgočasen"],
-      ["concepts/missed-takes", "Mistakes as missed takes", "Napake kot zgrešeni posnetki"]
+      ["concepts/dare-to-be-dull", "Dare to be dull", "Drzni si biti dolgočasen"]
     ]},
     "03-redefine": { "n": 3, "title": { "en": "Redefine: Mind Your Mindset", "sl": "Preokviri: pazi na miselnost" }, "pages": [
       ["concepts/threat-vs-opportunity", "Threat or opportunity", "Grožnja ali priložnost"],
+      ["concepts/missed-takes", "Mistakes as missed takes", "Napake kot zgrešeni posnetki"],
       ["concepts/yes-and", "Yes, and …", "Da, in …"]
     ]},
     "04-listen": { "n": 4, "title": { "en": "Listen: Don't Just Do Something … Stand There!", "sl": "Poslušaj: ne naredi kar nekaj … obstani!" }, "pages": [
