@@ -1,0 +1,77 @@
+{
+  "id": "premisli-se-enkrat-zakaj-je-dobro",
+  "title": { "en": "Think Again: The Power of Knowing What You Don't Know", "sl": "Premisli še enkrat: zakaj je dobro vedeti, česar ne vemo" },
+  "author": "Adam Grant",
+  "year": 2021,
+  "cover": "https://covers.openlibrary.org/b/isbn/9781984878106-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    { "title": { "en": "Prologue", "sl": "Prolog" }, "chapters": ["00-prologue"] },
+    { "title": { "en": "Part I: Individual Rethinking (Updating Our Own Views)", "sl": "I. del: Posameznikov premislek (posodabljanje lastnih pogledov)" }, "chapters": ["01-four-modes", "02-confidence", "03-joy-wrong", "04-good-fight"] },
+    { "title": { "en": "Part II: Interpersonal Rethinking (Opening Other People's Minds)", "sl": "II. del: Medosebni premislek (odpiranje umov drugih)" }, "chapters": ["05-dances-foes", "06-bad-blood", "07-listening"] },
+    { "title": { "en": "Part III: Collective Rethinking (Creating Communities of Lifelong Learners)", "sl": "III. del: Skupni premislek (skupnosti vseživljenjskih učencev)" }, "chapters": ["08-charged", "09-textbook", "10-culture"] },
+    { "title": { "en": "Part IV: Conclusion", "sl": "IV. del: Sklep" }, "chapters": ["11-tunnel-vision", "12-epilogue"] }
+  ],
+  "chapters": {
+    "00-prologue": { "n": 0, "title": { "en": "Prologue", "sl": "Prolog" }, "pages": [
+      ["concepts/rethinking", "Rethinking and unlearning", "Ponovni premislek in odučenje"],
+      ["studies/first-instinct-fallacy", "The first-instinct fallacy", "Zmota prvega vtisa"]
+    ]},
+    "01-four-modes": { "n": 1, "title": { "en": "A Preacher, a Prosecutor, a Politician, and a Scientist Walk into Your Mind", "sl": "Pridigar, tožilec, politik in znanstvenik vstopijo v tvoj um" }, "pages": [
+      ["concepts/four-modes", "Preacher, prosecutor, politician, scientist", "Pridigar, tožilec, politik, znanstvenik"],
+      ["concepts/rethinking-cycle", "The rethinking cycle and the overconfidence cycle", "Krog ponovnega premisleka in krog pretirane samozavesti", "cycles"],
+      ["studies/italian-startups", "Startups that think like scientists (Italy)", "Zagonska podjetja, ki razmišljajo kot znanstveniki (Italija)"]
+    ]},
+    "02-confidence": { "n": 2, "title": { "en": "The Armchair Quarterback and the Impostor: Finding the Sweet Spot of Confidence", "sl": "Kavčni strokovnjak in slepar: prava mera samozavesti" }, "pages": [
+      ["concepts/confident-humility", "Confident humility", "Samozavestna ponižnost"],
+      ["concepts/mount-stupid", "Mount Stupid and calibration", "Gora neumnosti in umerjenost", "calibrate"]
+    ]},
+    "03-joy-wrong": { "n": 3, "title": { "en": "The Joy of Being Wrong: The Thrill of Not Believing Everything You Think", "sl": "Veselje ob zmoti: vznemirjenje, ko ne verjameš vsemu, kar misliš" }, "pages": [
+      ["concepts/detachment", "Detachment: values, not opinions", "Odmik: vrednote, ne mnenja"],
+      ["practices/rethinking-log", "A rethinking log", "Dnevnik ponovnega premisleka", "rethink"],
+      ["studies/superforecasters", "Superforecasters", "Supernapovedovalci"]
+    ]},
+    "04-good-fight": { "n": 4, "title": { "en": "The Good Fight Club: The Psychology of Constructive Conflict", "sl": "Klub dobrega spopada: psihologija konstruktivnega konflikta" }, "pages": [
+      ["concepts/task-vs-relationship-conflict", "Task conflict and relationship conflict", "Konflikt o nalogi in konflikt v odnosu"],
+      ["practices/challenge-network", "A challenge network", "Izzivalna mreža"]
+    ]},
+    "05-dances-foes": { "n": 5, "title": { "en": "Dances with Foes: How to Win Debates and Influence People", "sl": "Ples z nasprotniki: kako zmagati v razpravi in vplivati na ljudi" }, "pages": [
+      ["concepts/debate-as-dance", "Debate as a dance", "Razprava kot ples"],
+      ["concepts/argument-dilution", "Argument dilution", "Razredčenje argumentov", "dilution"],
+      ["studies/expert-negotiators", "What expert negotiators do (Rackham)", "Kaj počnejo izkušeni pogajalci (Rackham)"]
+    ]},
+    "06-bad-blood": { "n": 6, "title": { "en": "Bad Blood on the Diamond: Diminishing Prejudice by Destabilizing Stereotypes", "sl": "Slaba kri na igrišču: manj predsodkov z omajanjem stereotipov" }, "pages": [
+      ["concepts/destabilizing-stereotypes", "Destabilizing stereotypes", "Omajanje stereotipov"],
+      ["studies/rivalry-fans", "Red Sox and Yankees fans", "Navijači Red Soxov in Yankeejev"]
+    ]},
+    "07-listening": { "n": 7, "title": { "en": "Vaccine Whisperers and Mild-Mannered Interrogators: How the Right Kind of Listening Motivates People to Change", "sl": "Šepetalci o cepivih in blagi zasliševalci: kako prava vrsta poslušanja spodbudi spremembo" }, "pages": [
+      ["concepts/motivational-interviewing", "Motivational interviewing", "Motivacijski intervju", "mi"],
+      ["concepts/quality-listening", "High-quality listening", "Kakovostno poslušanje"]
+    ]},
+    "08-charged": { "n": 8, "title": { "en": "Charged Conversations: Depolarizing Divisive Discussions", "sl": "Nabiti pogovori: depolarizacija spornih razprav" }, "pages": [
+      ["concepts/binary-bias", "Binary bias and complexifying", "Črno-bela pristranost in zapletanje", "polarize"],
+      ["studies/difficult-conversations-lab", "The Difficult Conversations Lab (Coleman)", "Laboratorij za težke pogovore (Coleman)"]
+    ]},
+    "09-textbook": { "n": 9, "title": { "en": "Rewriting the Textbook: Teaching Students to Question Knowledge", "sl": "Na novo napisan učbenik: kako učence naučiti dvomiti o znanju" }, "pages": [
+      ["concepts/dumbstruck-effect", "The dumbstruck effect", "Učinek osuplosti"],
+      ["practices/multiple-drafts", "Multiple drafts (Austin's butterfly)", "Več osnutkov (Austinov metulj)"]
+    ]},
+    "10-culture": { "n": 10, "title": { "en": "That's Not the Way We've Always Done It: Building Cultures of Learning at Work", "sl": "Tako pa še nikoli nismo delali: kultura učenja na delovnem mestu" }, "pages": [
+      ["concepts/psychological-safety", "Psychological safety and accountability", "Psihološka varnost in odgovornost"],
+      ["concepts/process-accountability", "Process accountability", "Odgovornost za proces"]
+    ]},
+    "11-tunnel-vision": { "n": 11, "title": { "en": "Escaping Tunnel Vision: Reconsidering Our Best-Laid Career and Life Plans", "sl": "Pobeg iz tunelskega vida: ponovni premislek o kariernih in življenjskih načrtih" }, "pages": [
+      ["concepts/identity-foreclosure", "Identity foreclosure", "Prezgodnja zapora identitete"],
+      ["practices/life-checkup", "Career and life checkups", "Karierni in življenjski pregledi", "checkup"]
+    ]},
+    "12-epilogue": { "n": 12, "title": { "en": "Epilogue and Actions for Impact", "sl": "Epilog in koraki za učinek" }, "pages": [
+      ["practices/actions-for-impact", "Actions for impact", "Koraki za učinek"]
+    ]}
+  },
+  "sims": [
+    ["cycles", "concepts/rethinking-cycle"],
+    ["polarize", "concepts/binary-bias"]
+  ]
+}

@@ -1,0 +1,98 @@
+{
+ "en": [
+  {
+   "page": "chapters/00-prologue",
+   "chapter": 0,
+   "text": "Grant speaks of 15 smokejumpers, 12 of whom died. Historical sources *(background)* add a thirteenth victim, fire guard Jim Harrison, who had joined them on the ground, making 13 dead in total. Check how the Slovenian edition counts them."
+  },
+  {
+   "page": "chapters/00-prologue",
+   "chapter": 0,
+   "text": "⚠️ the extract mentions advice from Kaplan; check exactly what advice is quoted",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-four-modes",
+   "chapter": 1,
+   "text": "⚠️ check how exactly Grant describes this study by Kahan et al.",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-four-modes",
+   "chapter": 1,
+   "text": "⚠️ check whether the story is in this chapter and how it is told",
+   "inline": true
+  },
+  {
+   "page": "concepts/rethinking",
+   "chapter": 0,
+   "text": "⚠️ check where in the book the term appears",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "The Slovenian chapter titles in this guide are my own translations of the English originals; the UMco edition may word them differently. Page numbers are omitted because editions differ."
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "⚠️ check in the book whether this episode really is in the epilogue",
+   "inline": true
+  },
+  {
+   "page": "studies/italian-startups",
+   "chapter": 1,
+   "text": "⚠️ check the literature; this is not a claim of the book",
+   "inline": true
+  }
+ ],
+ "sl": [
+  {
+   "page": "chapters/00-prologue",
+   "chapter": 0,
+   "text": "Grant govori o 15 padalcih, od katerih jih je umrlo 12. Iz zgodovinskih virov *(ozadje)* je znano, da je umrl tudi trinajsti, gozdni čuvaj Jim Harrison, ki se jim je pridružil na tleh; skupaj torej 13 mrtvih. Preveri, kako šteje slovenska izdaja."
+  },
+  {
+   "page": "chapters/00-prologue",
+   "chapter": 0,
+   "text": "⚠️ odlomek omenja nasvet podjetja Kaplan; preveri, kakšen nasvet je natanko naveden",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-four-modes",
+   "chapter": 1,
+   "text": "⚠️ preveri, kako natančno Grant opiše to študijo Kahana in sodelavcev",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-four-modes",
+   "chapter": 1,
+   "text": "⚠️ preveri, ali je zgodba v tem poglavju in kako je opisana",
+   "inline": true
+  },
+  {
+   "page": "concepts/rethinking",
+   "chapter": 0,
+   "text": "⚠️ preveri, kje v knjigi se izraz pojavi",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "Slovenski naslovi poglavij v tem vodiču so lastni prevodi angleških izvirnikov; naslovi v izdaji UMco so lahko drugačni. Številke strani niso navedene, ker se izdaje razlikujejo."
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "⚠️ preveri v knjigi, ali je ta epizoda res v epilogu",
+   "inline": true
+  },
+  {
+   "page": "studies/italian-startups",
+   "chapter": 1,
+   "text": "⚠️ preveri v literaturi; to ni trditev knjige",
+   "inline": true
+  }
+ ]
+}

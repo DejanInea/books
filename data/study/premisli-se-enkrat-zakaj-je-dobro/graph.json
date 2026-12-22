@@ -1,0 +1,142 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/00-prologue",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Prologue",
+    "sl": "Prolog"
+   }
+  },
+  {
+   "id": "chapters/01-four-modes",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 Preacher, Prosecutor, Politician, Scientist",
+    "sl": "1. pogl. Pridigar, tožilec, politik in znanstvenik"
+   }
+  },
+  {
+   "id": "concepts/four-modes",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Preacher, prosecutor, politician, scientist",
+    "sl": "Pridigar, tožilec, politik, znanstvenik"
+   }
+  },
+  {
+   "id": "concepts/rethinking-cycle",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "The rethinking cycle and the overconfidence cycle",
+    "sl": "Krog ponovnega premisleka in krog pretirane samozavesti"
+   }
+  },
+  {
+   "id": "concepts/rethinking",
+   "type": "concept",
+   "chapter": 0,
+   "title": {
+    "en": "Rethinking and unlearning",
+    "sl": "Ponovni premislek in odučenje"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Think Again: overview",
+    "sl": "Premisli še enkrat: pregled"
+   }
+  },
+  {
+   "id": "studies/first-instinct-fallacy",
+   "type": "study",
+   "chapter": 0,
+   "title": {
+    "en": "The first-instinct fallacy",
+    "sl": "Zmota prvega vtisa"
+   }
+  },
+  {
+   "id": "studies/italian-startups",
+   "type": "study",
+   "chapter": 1,
+   "title": {
+    "en": "Startups that think like scientists (Italy)",
+    "sl": "Zagonska podjetja, ki razmišljajo kot znanstveniki (Italija)"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/00-prologue",
+   "studies/first-instinct-fallacy"
+  ],
+  [
+   "chapters/00-prologue",
+   "concepts/rethinking"
+  ],
+  [
+   "chapters/01-four-modes",
+   "concepts/four-modes"
+  ],
+  [
+   "chapters/01-four-modes",
+   "studies/italian-startups"
+  ],
+  [
+   "chapters/01-four-modes",
+   "concepts/rethinking-cycle"
+  ],
+  [
+   "concepts/four-modes",
+   "studies/italian-startups"
+  ],
+  [
+   "concepts/four-modes",
+   "concepts/rethinking-cycle"
+  ],
+  [
+   "concepts/four-modes",
+   "concepts/rethinking"
+  ],
+  [
+   "concepts/rethinking",
+   "concepts/rethinking-cycle"
+  ],
+  [
+   "chapters/00-prologue",
+   "index"
+  ],
+  [
+   "chapters/01-four-modes",
+   "index"
+  ],
+  [
+   "concepts/rethinking",
+   "index"
+  ],
+  [
+   "index",
+   "studies/first-instinct-fallacy"
+  ],
+  [
+   "concepts/four-modes",
+   "index"
+  ],
+  [
+   "concepts/rethinking-cycle",
+   "index"
+  ],
+  [
+   "concepts/rethinking",
+   "studies/first-instinct-fallacy"
+  ]
+ ]
+}

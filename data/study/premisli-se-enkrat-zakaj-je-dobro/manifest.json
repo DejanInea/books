@@ -1,0 +1,117 @@
+{
+ "book": "premisli-se-enkrat-zakaj-je-dobro",
+ "pages": {
+  "chapters/00-prologue": {
+   "en": {
+    "title": "Prologue",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prolog",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "chapters/01-four-modes": {
+   "en": {
+    "title": "Ch. 1 Preacher, Prosecutor, Politician, Scientist",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "1. pogl. Pridigar, tožilec, politik in znanstvenik",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/four-modes": {
+   "en": {
+    "title": "Preacher, prosecutor, politician, scientist",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pridigar, tožilec, politik, znanstvenik",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/rethinking-cycle": {
+   "en": {
+    "title": "The rethinking cycle and the overconfidence cycle",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Krog ponovnega premisleka in krog pretirane samozavesti",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/rethinking": {
+   "en": {
+    "title": "Rethinking and unlearning",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Ponovni premislek in odučenje",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "Think Again: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Premisli še enkrat: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   }
+  },
+  "studies/first-instinct-fallacy": {
+   "en": {
+    "title": "The first-instinct fallacy",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zmota prvega vtisa",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "studies/italian-startups": {
+   "en": {
+    "title": "Startups that think like scientists (Italy)",
+    "type": "study",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zagonska podjetja, ki razmišljajo kot znanstveniki (Italija)",
+    "type": "study",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  }
+ }
+}

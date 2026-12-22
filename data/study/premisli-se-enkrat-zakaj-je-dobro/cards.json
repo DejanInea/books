@@ -1,0 +1,412 @@
+{
+ "en": [
+  {
+   "id": "chapters/00-prologue#1",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "What did Wagner Dodge do at Mann Gulch, and why did he survive?",
+   "a": "He lit a fire in the grass ahead of him and lay down in the ashes (an escape fire); the main blaze passed around him because the burned patch had no fuel left."
+  },
+  {
+   "id": "chapters/00-prologue#2",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Why, according to Weick, didn't the firefighters drop their tools?",
+   "a": "Because the tools were part of their identity: \"Without my tools, who am I?\" Dropping them meant dropping part of themselves."
+  },
+  {
+   "id": "chapters/00-prologue#3",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "What did the University of Illinois study of erased answers show?",
+   "a": "Roughly half of the changes went from wrong to right and only a quarter from right to wrong; changing answers mostly pays off."
+  },
+  {
+   "id": "chapters/00-prologue#4",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "What does \"seizing and freezing\" mean?",
+   "a": "Latching onto the first plausible explanation and no longer looking for others, because we economize on mental effort (mental misers)."
+  },
+  {
+   "id": "chapters/00-prologue#5",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Which rule did the US Forest Service only drop in 1978?",
+   "a": "The rule that every fire must be put out by 10 a.m. the next morning."
+  },
+  {
+   "id": "chapters/00-prologue#6",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "What do we favor over the discomfort of doubt, according to Grant?",
+   "a": "The comfort of conviction."
+  },
+  {
+   "id": "chapters/01-four-modes#1",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Which three mental modes did Philip Tetlock describe?",
+   "a": "The preacher (defends sacred beliefs), the prosecutor (attacks others' flaws) and the politician (seeks the audience's approval)."
+  },
+  {
+   "id": "chapters/01-four-modes#2",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "How does the scientist differ from the preacher, prosecutor and politician?",
+   "a": "For the scientist truth comes first: opinions are hypotheses, and they look for evidence that could disprove them; for the others winning, preserving or pleasing matters more."
+  },
+  {
+   "id": "chapters/01-four-modes#3",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "What happened to BlackBerry between 2009 and 2014?",
+   "a": "Its US market share fell from about half the smartphone market to under 1 %, because Lazaridis didn't rethink his idea of what people wanted from a phone."
+  },
+  {
+   "id": "chapters/01-four-modes#4",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Why is Stephen Greenspan's case ironic?",
+   "a": "He was an expert on gullibility and wrote a book about scams, yet lost his savings in Madoff's scheme."
+  },
+  {
+   "id": "chapters/01-four-modes#5",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "What are the four stations of the rethinking cycle?",
+   "a": "Humility → doubt → curiosity → discovery (and back to humility)."
+  },
+  {
+   "id": "chapters/01-four-modes#6",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "What are the four stations of the overconfidence cycle?",
+   "a": "Pride → conviction → confirmation and desirability biases → validation (and back to pride)."
+  },
+  {
+   "id": "chapters/01-four-modes#7",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Why doesn't intelligence protect against faulty reasoning?",
+   "a": "Because smarter people are better at finding reasons for what they already believe (rationalizing); with politically charged data they can even be more biased."
+  },
+  {
+   "id": "concepts/four-modes#1",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "What does the preacher do when their beliefs are threatened?",
+   "a": "Preaches to protect and promote their ideal; treats other views as heresy."
+  },
+  {
+   "id": "concepts/four-modes#2",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "When does the politician change their mind?",
+   "a": "When the audience or its mood changes; they adapt to approval, not evidence."
+  },
+  {
+   "id": "concepts/four-modes#3",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "Both the prosecutor and the scientist look for flaws. What's the key difference?",
+   "a": "The prosecutor looks for flaws in others to win; the scientist also (mainly) looks for them in themselves to find the truth."
+  },
+  {
+   "id": "concepts/four-modes#4",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "What do superforecasters write down in advance, according to Grant?",
+   "a": "The conditions under which they would change their mind (what would convince them they're wrong)."
+  },
+  {
+   "id": "concepts/four-modes#5",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "How do the preacher and prosecutor reinforce each other in conversation?",
+   "a": "When one person acts as prosecutor, the other defends by preaching, and vice versa; the spiral makes it less likely that anyone rethinks."
+  },
+  {
+   "id": "concepts/rethinking-cycle#1",
+   "page": "concepts/rethinking-cycle",
+   "kind": "recall",
+   "q": "Why are both of Grant's cycles reinforcing loops?",
+   "a": "Because each turn strengthens the next: validation feeds pride, which leads to more seeking of validation; discovery shows how much we don't know, strengthening humility and fresh doubt."
+  },
+  {
+   "id": "concepts/rethinking-cycle#2",
+   "page": "concepts/rethinking-cycle",
+   "kind": "recall",
+   "q": "In the \"cycles\" simulation, what is the preacher's real mistake?",
+   "a": "Not being wrong in a stable world (then they're right), but that conviction built in the stable period slows updating once the world changes."
+  },
+  {
+   "id": "concepts/rethinking-cycle#3",
+   "page": "concepts/rethinking-cycle",
+   "kind": "recall",
+   "q": "Which two levers in the model speed up updating your view?",
+   "a": "More habit of doubt and less validation from the echo chamber; both lower conviction."
+  },
+  {
+   "id": "concepts/rethinking#1",
+   "page": "concepts/rethinking",
+   "kind": "recall",
+   "q": "Which two abilities does Grant set beside the classic thinking and learning?",
+   "a": "Rethinking and unlearning."
+  },
+  {
+   "id": "concepts/rethinking#2",
+   "page": "concepts/rethinking",
+   "kind": "recall",
+   "q": "What are Grant's three barriers to rethinking?",
+   "a": "Cognitive (we don't notice we should rethink), motivational (we don't want to, because it threatens us) and social (our surroundings punish change)."
+  },
+  {
+   "id": "concepts/rethinking#3",
+   "page": "concepts/rethinking",
+   "kind": "recall",
+   "q": "What is cognitive entrenchment, and what example does Grant give?",
+   "a": "Experts are so anchored in existing rules that they adapt worse to change; experienced bridge players adapted to changed rules worse than novices."
+  },
+  {
+   "id": "studies/first-instinct-fallacy#1",
+   "page": "studies/first-instinct-fallacy",
+   "kind": "recall",
+   "q": "Why do people remember more vividly the cases where changing an answer hurt them?",
+   "a": "Because an error of commission (I changed the right answer) hurts more than the gain from changing a wrong answer pleases; regret is asymmetric."
+  },
+  {
+   "id": "studies/first-instinct-fallacy#2",
+   "page": "studies/first-instinct-fallacy",
+   "kind": "recall",
+   "q": "What is the ratio of \"wrong → right\" to \"right → wrong\" changes in the Illinois study?",
+   "a": "Roughly 2 : 1 (half versus a quarter)."
+  },
+  {
+   "id": "studies/italian-startups#1",
+   "page": "studies/italian-startups",
+   "kind": "recall",
+   "q": "How did the training of the two groups differ in the Italian experiment?",
+   "a": "The content was the same; the scientist group also learned to treat strategy as a theory and test it with hypotheses and experiments."
+  },
+  {
+   "id": "studies/italian-startups#2",
+   "page": "studies/italian-startups",
+   "kind": "recall",
+   "q": "Which two outcomes separated the scientist group from the control group?",
+   "a": "Much higher revenue (over $12,000 vs under $300) and a greater willingness to change the business model (pivot)."
+  },
+  {
+   "id": "studies/italian-startups#3",
+   "page": "studies/italian-startups",
+   "kind": "recall",
+   "q": "Why can comparing mean revenue in this study be misleading?",
+   "a": "Because startup revenue is highly skewed; a few successful firms can greatly raise the mean of a small group."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/00-prologue#1",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kaj je naredil Wagner Dodge v Mann Gulchu in zakaj je preživel?",
+   "a": "Prižgal je ogenj v travi pred seboj in se ulegel na pogorišče (ogenj za pobeg); glavni požar ga je obšel, ker na požganem ni bilo več goriva."
+  },
+  {
+   "id": "chapters/00-prologue#2",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Zakaj gasilci po Weicku niso odvrgli orodja?",
+   "a": "Ker je bilo orodje del njihove identitete: »Brez svojega orodja, kdo sem?« Odvreči ga je pomenilo odvreči del sebe."
+  },
+  {
+   "id": "chapters/00-prologue#3",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kaj pokaže študija izbrisanih odgovorov na Univerzi v Illinoisu?",
+   "a": "Približno polovica sprememb je bila z napačnega na pravilni odgovor, le četrtina s pravilnega na napačnega; spreminjanje odgovorov se večinoma splača."
+  },
+  {
+   "id": "chapters/00-prologue#4",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kaj pomeni »zgrabiti in zamrzniti« (seizing and freezing)?",
+   "a": "Ko se oprimemo prve verjetne razlage in nehamo iskati druge, ker varčujemo z miselnim naporom (miselni skopuhi)."
+  },
+  {
+   "id": "chapters/00-prologue#5",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Katero pravilo je ameriška gozdna služba opustila šele leta 1978?",
+   "a": "Pravilo, da mora biti vsak požar pogašen do 10. ure naslednjega jutra."
+  },
+  {
+   "id": "chapters/00-prologue#6",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kaj imamo po Grantu raje kot nelagodje dvoma?",
+   "a": "Udobje prepričanja."
+  },
+  {
+   "id": "chapters/01-four-modes#1",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Katere tri miselne vloge je opisal Philip Tetlock?",
+   "a": "Pridigarja (brani svoja sveta prepričanja), tožilca (napada napake drugih) in politika (išče odobravanje občinstva)."
+  },
+  {
+   "id": "chapters/01-four-modes#2",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "V čem se znanstvenik razlikuje od pridigarja, tožilca in politika?",
+   "a": "Znanstveniku je resnica na prvem mestu: mnenja obravnava kot hipoteze in išče dokaze, ki bi jih lahko ovrgli; ostalim je pomembnejše zmagati, ohraniti ali ugajati."
+  },
+  {
+   "id": "chapters/01-four-modes#3",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo z BlackBerryjem med letoma 2009 in 2014?",
+   "a": "Tržni delež v ZDA je padel s približno polovice trga pametnih telefonov na manj kot 1 %, ker Lazaridis ni premislil svoje predstave o tem, kaj ljudje želijo od telefona."
+  },
+  {
+   "id": "chapters/01-four-modes#4",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Zakaj je primer Stephena Greenspana ironičen?",
+   "a": "Bil je strokovnjak za lahkovernost in je napisal knjigo o prevarah, a je sam izgubil prihranke v Madoffovi shemi."
+  },
+  {
+   "id": "chapters/01-four-modes#5",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Katere štiri postaje ima krog ponovnega premisleka?",
+   "a": "Ponižnost → dvom → radovednost → odkritje (in nazaj v ponižnost)."
+  },
+  {
+   "id": "chapters/01-four-modes#6",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Katere štiri postaje ima krog pretirane samozavesti?",
+   "a": "Ponos → prepričanje → potrditvena pristranost in pristranost želja → potrditev (in nazaj v ponos)."
+  },
+  {
+   "id": "chapters/01-four-modes#7",
+   "page": "chapters/01-four-modes",
+   "kind": "recall",
+   "q": "Zakaj pamet ne zaščiti pred napakami v sklepanju?",
+   "a": "Ker pametnejši ljudje bolje najdejo razloge za to, kar že verjamejo (racionalizirajo); pri politično nabitih podatkih so zato lahko celo bolj pristranski."
+  },
+  {
+   "id": "concepts/four-modes#1",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "Kaj počne pridigar, ko so ogrožena njegova prepričanja?",
+   "a": "Pridiga, da bi zaščitil in razširil svoj ideal; tuje mnenje obravnava kot herezijo."
+  },
+  {
+   "id": "concepts/four-modes#2",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "Kdaj politik spremeni mnenje?",
+   "a": "Ko se spremeni občinstvo ali njegovo razpoloženje; prilagaja se odobravanju, ne dokazom."
+  },
+  {
+   "id": "concepts/four-modes#3",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "Kaj je ključna razlika med tožilcem in znanstvenikom, saj oba iščeta napake?",
+   "a": "Tožilec išče napake pri drugih, da bi zmagal; znanstvenik jih išče tudi (predvsem) pri sebi, da bi našel resnico."
+  },
+  {
+   "id": "concepts/four-modes#4",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "Kaj po Grantu vnaprej zapišejo supernapovedovalci?",
+   "a": "Pogoje, ob katerih bi spremenili mnenje (kaj bi jih prepričalo, da se motijo)."
+  },
+  {
+   "id": "concepts/four-modes#5",
+   "page": "concepts/four-modes",
+   "kind": "recall",
+   "q": "Kako se pridigar in tožilec v pogovoru okrepita?",
+   "a": "Ko nekdo nastopi kot tožilec, se drugi brani s pridiganjem, in obratno; spirala zmanjša možnost, da bi kdor koli premislil."
+  },
+  {
+   "id": "concepts/rethinking-cycle#1",
+   "page": "concepts/rethinking-cycle",
+   "kind": "recall",
+   "q": "Zakaj sta oba Grantova kroga krepilni zanki?",
+   "a": "Ker vsak obrat okrepi naslednjega: potrditev hrani ponos, ta vodi v še več iskanja potrditve; odkritje pokaže, koliko ne vemo, kar okrepi ponižnost in nov dvom."
+  },
+  {
+   "id": "concepts/rethinking-cycle#2",
+   "page": "concepts/rethinking-cycle",
+   "kind": "recall",
+   "q": "Kaj je v simulaciji »cycles« prava napaka pridigarja?",
+   "a": "Ne to, da se moti v stabilnem svetu (takrat ima prav), ampak da prepričanost, zgrajena v stabilnem obdobju, upočasni posodabljanje, ko se svet spremeni."
+  },
+  {
+   "id": "concepts/rethinking-cycle#3",
+   "page": "concepts/rethinking-cycle",
+   "kind": "recall",
+   "q": "Kateri dve vzvodi v modelu pospešita posodabljanje pogleda?",
+   "a": "Več navade dvoma in manj potrjevanja iz odmevne komore; oba znižata prepričanost."
+  },
+  {
+   "id": "concepts/rethinking#1",
+   "page": "concepts/rethinking",
+   "kind": "recall",
+   "q": "Kateri dve sposobnosti Grant postavi ob bok klasičnemu razmišljanju in učenju?",
+   "a": "Ponovni premislek in odučenje."
+  },
+  {
+   "id": "concepts/rethinking#2",
+   "page": "concepts/rethinking",
+   "kind": "recall",
+   "q": "Katere so tri ovire za premislek po Grantu?",
+   "a": "Kognitivna (ne opazimo, da bi morali premisliti), motivacijska (nočemo, ker nas ogroža) in socialna (okolje spremembo kaznuje)."
+  },
+  {
+   "id": "concepts/rethinking#3",
+   "page": "concepts/rethinking",
+   "kind": "recall",
+   "q": "Kaj je kognitivna zasidranost in kakšen primer navaja Grant?",
+   "a": "Strokovnjaki so tako zasidrani v obstoječa pravila, da se slabše prilagodijo spremembi; izkušeni igralci bridža so se slabše prilagodili spremenjenim pravilom kot začetniki."
+  },
+  {
+   "id": "studies/first-instinct-fallacy#1",
+   "page": "studies/first-instinct-fallacy",
+   "kind": "recall",
+   "q": "Zakaj si ljudje bolj zapomnijo primere, ko jim je sprememba odgovora škodila?",
+   "a": "Ker napaka zaradi dejanja (spremenil sem pravilni odgovor) boli bolj kot korist, ki jo prinese sprememba napačnega odgovora; obžalovanje je asimetrično."
+  },
+  {
+   "id": "studies/first-instinct-fallacy#2",
+   "page": "studies/first-instinct-fallacy",
+   "kind": "recall",
+   "q": "Kakšno je razmerje med spremembami »napačno → pravilno« in »pravilno → napačno« v študiji iz Illinoisa?",
+   "a": "Približno 2 : 1 (polovica proti četrtini)."
+  },
+  {
+   "id": "studies/italian-startups#1",
+   "page": "studies/italian-startups",
+   "kind": "recall",
+   "q": "V čem se je razlikovalo usposabljanje obeh skupin v italijanskem poskusu?",
+   "a": "Vsebina je bila enaka; znanstveniška skupina se je dodatno učila strategijo obravnavati kot teorijo in jo preverjati s hipotezami in poskusi."
+  },
+  {
+   "id": "studies/italian-startups#2",
+   "page": "studies/italian-startups",
+   "kind": "recall",
+   "q": "Katera dva izida sta ločila znanstveniško skupino od kontrolne?",
+   "a": "Mnogo višji prihodki (več kot 12.000 $ proti manj kot 300 $) in večja pripravljenost spremeniti poslovni model (pivot)."
+  },
+  {
+   "id": "studies/italian-startups#3",
+   "page": "studies/italian-startups",
+   "kind": "recall",
+   "q": "Zakaj je primerjava povprečnih prihodkov v tej študiji lahko zavajajoča?",
+   "a": "Ker so prihodki zagonskih podjetij zelo nesimetrično porazdeljeni; nekaj uspešnih podjetij lahko močno dvigne povprečje majhne skupine."
+  }
+ ]
+}

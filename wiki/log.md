@@ -252,3 +252,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Slovarček (38 izrazov po delih knjige + tabela EN↔SL), plonk listek (tri plasti v devetih vrsticah, »ko se zatakne«, številke, trije pomisleki).
 - Končno stanje: 45 strani (SL + EN), 3 simulacije (`headstart`, `dip`, `passion`) z 12 grafi, 5 orodij (`discomfort`, `committee`, `play`, `brainwriting`, `slope`), 185 kartic, 52 vprašanj v kvizu, 83 točk za preverjanje (⚠️), 0 načrtovanih strani.
 - Preverjanje: build brez napak; 36 izrisov strani in orodij (SL + EN) v jsdom proti testnemu strežniku brez napak. Headless Edge se še vedno ne odziva, zato vizualni pregled v brskalniku ni bil narejen.
+
+## [2026-12-22] enrich | Premisli še enkrat: faza 1, ogrodje, prolog, 1. poglavje
+- Nov študijski vodič `study/premisli-se-enkrat-zakaj-je-dobro` (Adam Grant, *Think Again*): `book.json` s petimi deli in 13 poglavji (lastni prevodi naslovov, ⚠️ naslovi izdaje UMco niso preverjeni), pregled (SL + EN).
+- Prolog (Mann Gulch, Storm King, zmota prvega vtisa) s pojmom ponovni premislek in odučenje ter raziskavo zmota prvega vtisa; 1. poglavje s pojmoma štirje načini in krog ponovnega premisleka ter raziskavo italijanskih podjetnikov.
+- Nova modela v `models.js`: `cycles` (prepričanost upočasni posodabljanje pogleda, ko se svet spremeni) in `polarize` (črno-belo okvirjanje in poslušanje; za 8. pogl.); številke v besedilu preverjene s skripto.
+- Viri: uradni odlomek prologa (Penguin AU), intervju Greater Good (2021), neodvisni povzetki; ozadje označeno. Kviz: 12 vprašanj; 29 kartic; 8 točk za preverjanje (⚠️).

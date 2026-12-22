@@ -571,6 +571,80 @@ export const MODELS = {
     },
   },
 
+  // ---------- Think Again (Adam Grant): illustrative models ----------
+  cycles: {
+    title: L("Overconfidence cycle or rethinking cycle: does your view keep up with the world?", "Krog pretirane samozavesti ali krog ponovnega premisleka: ali tvoj pogled sledi svetu?"),
+    time: L("months", "meseci"), duration: 60, dt: 0.05,
+    params: [
+      { id: "doubt", label: L("Habit of doubt (scientist mode)", "Navada dvoma (način znanstvenika)"), min: 0, max: 1, step: 0.05, value: 0.1 },
+      { id: "validation", label: L("Validation from your echo chamber", "Potrjevanje iz odmevne komore"), min: 0, max: 1, step: 0.05, value: 0.8 },
+      { id: "changeAt", label: L("Month the world changes", "Mesec, ko se svet spremeni"), min: 0, max: 50, step: 1, value: 24 },
+    ],
+    // Conviction C (0–1) is raised by validation and worn down by doubt; it settles at v/(v+d).
+    // The view moves toward reality at a rate 0.3·(1 − C) per month. Reality jumps from 20 to 80 at changeAt
+    // (think BlackBerry when the iPhone arrived). Numbers are illustrative.
+    init: () => ({ view: 20, conviction: 0.5 }),
+    step(s, p, t, dt) {
+      const truth = t >= p.changeAt ? 80 : 20;
+      s.conviction += (0.1 * p.validation * (1 - s.conviction) - 0.1 * p.doubt * s.conviction) * dt;
+      const u = 0.3 * (1 - s.conviction);
+      s.view += u * (truth - s.view) * dt;
+      return { truth, u };
+    },
+    series: [
+      { id: "truth", label: L("Reality", "Resničnost"), get: (s, f) => f.truth, wiki: true },
+      { id: "view", label: L("Your view", "Tvoj pogled"), get: (s) => s.view, wiki: true },
+      { id: "conv", label: L("Conviction (%)", "Prepričanost (%)"), get: (s) => 100 * s.conviction, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (preacher: little doubt, strong validation): by month 24 conviction is at 84 %. When reality jumps, the view crawls: halfway (50) only at month 41, and still at 64 after five years.", "Privzeto (pridigar: malo dvoma, močno potrjevanje): do 24. meseca je prepričanost 84 %. Ko se resničnost spremeni, se pogled plazi: do polovice (50) šele v 41. mesecu, po petih letih pa je še pri 64."),
+      L("Scientist mode (doubt 0.8, validation 0.3): conviction stays near 29 %. The view reaches 50 three months after the change and 70 about eight months after it.", "Način znanstvenika (dvom 0,8, potrjevanje 0,3): prepričanost ostane okoli 29 %. Pogled doseže 50 tri mesece po spremembi in 70 približno osem mesecev po njej."),
+      L("Keep doubt at 0.1 and set validation to 0: leaving the echo chamber alone helps almost as much as doubting more. Who you listen to is a lever.", "Dvom pusti pri 0,1, potrjevanje nastavi na 0: že izhod iz odmevne komore pomaga skoraj toliko kot več dvoma. Koga poslušaš, je vzvod."),
+      L("Before the change, both modes look equally right: being right in a stable world is what builds the conviction that later blinds you.", "Pred spremembo sta oba načina videti enako pravilna: prav v stabilnem svetu se gradi prepričanost, ki te pozneje zaslepi."),
+    ],
+    scenarios: { baseline: {}, scientist: { doubt: 0.8, validation: 0.3 } },
+    dominance(s, f) {
+      const gap = Math.abs(f.truth - s.view);
+      if (gap < 5) return L("Your view matches reality.", "Tvoj pogled se ujema z resničnostjo.");
+      if (s.conviction > 0.6) return L("Overconfidence cycle: conviction slows updating, so the view lags reality.", "Krog pretirane samozavesti: prepričanost upočasni posodabljanje, zato pogled zaostaja za resničnostjo.");
+      return L("Rethinking cycle: doubt keeps the view moving toward the evidence.", "Krog ponovnega premisleka: dvom ohranja pogled v gibanju proti dokazom.");
+    },
+  },
+
+  polarize: {
+    title: L("Binary or complex: how two camps drift apart or together", "Črno-belo ali kompleksno: kako se dva tabora razhajata ali zbližujeta"),
+    time: L("weeks", "tedni"), duration: 52, dt: 0.1,
+    params: [
+      { id: "binary", label: L("Binary framing (0 = many sides, 1 = two sides)", "Črno-belo okvirjanje (0 = več plati, 1 = dve plati)"), min: 0, max: 1, step: 0.05, value: 0.8 },
+      { id: "listen", label: L("Listening and perspective-seeking", "Poslušanje in spraševanje za poglede"), min: 0, max: 1, step: 0.05, value: 0 },
+    ],
+    // Gap G between two camps (positions −G/2 and +G/2 on a −100…100 scale).
+    // dG/dt = G·(0.06·b·(1 − G/200) − 0.04·(1 − b) − 0.04·listen). Binary framing pushes apart (up to the extremes);
+    // complexity and listening pull together. Illustrative only.
+    init: () => ({ gap: 20 }),
+    step(s, p, t, dt) {
+      const push = 0.06 * p.binary * (1 - s.gap / 200), pull = 0.04 * (1 - p.binary) + 0.04 * p.listen;
+      s.gap += s.gap * (push - pull) * dt;
+      return { push, pull };
+    },
+    series: [
+      { id: "a", label: L("Camp A", "Tabor A"), get: (s) => -s.gap / 2, wiki: true },
+      { id: "b", label: L("Camp B", "Tabor B"), get: (s) => s.gap / 2, wiki: true },
+      { id: "gap", label: L("Distance between camps", "Razdalja med taboroma"), get: (s) => s.gap, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (strongly binary, no listening): the gap grows from 20 to 47 in half a year and 87 in a year. Nobody has to change their mind about facts; the two-sided frame does the work.", "Privzeto (močno črno-belo, brez poslušanja): razdalja zraste z 20 na 47 v pol leta in na 87 v letu. Nihče ne spremeni mnenja o dejstvih; delo opravi dvostranski okvir."),
+      L("Complexify (binary 0.3) and add listening 0.5: the gap shrinks to 4 within the year.", "Zapleti (črno-belo 0,3) in dodaj poslušanje 0,5: razdalja se v letu skrči na 4."),
+      L("Keep the binary frame at 0.8 but add listening 0.5: the gap still grows, only more slowly (39 after a year). Listening helps, but the frame matters as much.", "Črno-belo pusti pri 0,8, dodaj poslušanje 0,5: razdalja še vedno raste, le počasneje (39 po letu). Poslušanje pomaga, a okvir je enako pomemben."),
+      L("Find the tipping point: around binary 0.4 (with no listening) the push and the pull balance. Below it, camps converge.", "Poišči prelomno točko: okoli 0,4 črno-belega (brez poslušanja) se potisk in privlak izravnata. Pod njo se tabora zbližujeta."),
+    ],
+    scenarios: { baseline: {}, complex: { binary: 0.3, listen: 0.5 } },
+    dominance(s, f) {
+      if (f.push > f.pull) return L("Polarizing: the two-sided frame pushes the camps apart faster than listening pulls them together.", "Polarizacija: dvostranski okvir tabora razmika hitreje, kot ju poslušanje zbližuje.");
+      return L("Depolarizing: complexity and listening pull the camps together.", "Depolarizacija: kompleksnost in poslušanje tabora zbližujeta.");
+    },
+  },
+
 };
 
 export function defaults(model) {

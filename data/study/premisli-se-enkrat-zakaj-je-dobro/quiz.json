@@ -1,0 +1,329 @@
+{
+ "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
+ "items": [
+  {
+   "chapter": 0,
+   "page": "chapters/00-prologue",
+   "q": {
+    "en": "What did Wagner Dodge do to survive the Mann Gulch fire?",
+    "sl": "Kaj je naredil Wagner Dodge, da je preživel požar v Mann Gulchu?"
+   },
+   "o": [
+    {
+     "en": "Outran the fire uphill",
+     "sl": "Ognju je ubežal navzgor po pobočju"
+    },
+    {
+     "en": "Lit an escape fire and lay down in the ashes",
+     "sl": "Prižgal je ogenj za pobeg in se ulegel na pogorišče"
+    },
+    {
+     "en": "Jumped into the river",
+     "sl": "Skočil je v reko"
+    },
+    {
+     "en": "Dug a trench with his shovel",
+     "sl": "Z lopato je izkopal jarek"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 0,
+   "page": "chapters/00-prologue",
+   "q": {
+    "en": "Why, according to Karl Weick, did firefighters keep their heavy tools while fleeing?",
+    "sl": "Zakaj so gasilci po Karlu Weicku med begom obdržali težko orodje?"
+   },
+   "o": [
+    {
+     "en": "They were ordered to",
+     "sl": "Tako jim je bilo ukazano"
+    },
+    {
+     "en": "The tools were expensive",
+     "sl": "Orodje je bilo drago"
+    },
+    {
+     "en": "The tools were part of their identity",
+     "sl": "Orodje je bilo del njihove identitete"
+    },
+    {
+     "en": "They planned to fight the fire later",
+     "sl": "Nameravali so požar gasiti pozneje"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 0,
+   "page": "studies/first-instinct-fallacy",
+   "q": {
+    "en": "In the Illinois study of erased answers, what happened most often when students changed an answer?",
+    "sl": "Kaj se je v študiji izbrisanih odgovorov iz Illinoisa najpogosteje zgodilo, ko so študenti spremenili odgovor?"
+   },
+   "o": [
+    {
+     "en": "Right went to wrong",
+     "sl": "Pravilni je postal napačen"
+    },
+    {
+     "en": "Wrong went to right",
+     "sl": "Napačni je postal pravilen"
+    },
+    {
+     "en": "Wrong went to another wrong",
+     "sl": "Napačni je postal drug napačen"
+    },
+    {
+     "en": "All three were equally common",
+     "sl": "Vse tri možnosti so bile enako pogoste"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 0,
+   "page": "studies/first-instinct-fallacy",
+   "q": {
+    "en": "What happened after students were taught about the first-instinct fallacy?",
+    "sl": "Kaj se je zgodilo, ko so študente poučili o zmoti prvega vtisa?"
+   },
+   "o": [
+    {
+     "en": "They changed answers far more often",
+     "sl": "Odgovore so spreminjali precej pogosteje"
+    },
+    {
+     "en": "Their scores dropped",
+     "sl": "Njihovi rezultati so se poslabšali"
+    },
+    {
+     "en": "Their behaviour didn't change",
+     "sl": "Njihovo vedenje se ni spremenilo"
+    },
+    {
+     "en": "They stopped erasing altogether",
+     "sl": "Povsem so nehali radirati"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 0,
+   "page": "concepts/rethinking",
+   "q": {
+    "en": "Which kind of barrier to rethinking is cognitive entrenchment in experts?",
+    "sl": "Kakšna vrsta ovire za premislek je kognitivna zasidranost strokovnjakov?"
+   },
+   "o": [
+    {
+     "en": "Cognitive",
+     "sl": "Kognitivna"
+    },
+    {
+     "en": "Social",
+     "sl": "Socialna"
+    },
+    {
+     "en": "Financial",
+     "sl": "Finančna"
+    },
+    {
+     "en": "Legal",
+     "sl": "Pravna"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/four-modes",
+   "q": {
+    "en": "Which mode do we slip into when we seek an audience's approval?",
+    "sl": "V kateri način zdrsnemo, ko iščemo odobravanje občinstva?"
+   },
+   "o": [
+    {
+     "en": "Preacher",
+     "sl": "Pridigar"
+    },
+    {
+     "en": "Prosecutor",
+     "sl": "Tožilec"
+    },
+    {
+     "en": "Politician",
+     "sl": "Politik"
+    },
+    {
+     "en": "Scientist",
+     "sl": "Znanstvenik"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/four-modes",
+   "q": {
+    "en": "When does someone in scientist mode change their mind?",
+    "sl": "Kdaj spremeni mnenje nekdo v načinu znanstvenika?"
+   },
+   "o": [
+    {
+     "en": "When the audience changes",
+     "sl": "Ko se spremeni občinstvo"
+    },
+    {
+     "en": "When the evidence changes",
+     "sl": "Ko se spremenijo dokazi"
+    },
+    {
+     "en": "When they lose an argument",
+     "sl": "Ko izgubi razpravo"
+    },
+    {
+     "en": "Never",
+     "sl": "Nikoli"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 1,
+   "page": "chapters/01-four-modes",
+   "q": {
+    "en": "What is the main lesson of Mike Lazaridis and BlackBerry?",
+    "sl": "Kaj je glavni nauk zgodbe Mika Lazaridisa in BlackBerryja?"
+   },
+   "o": [
+    {
+     "en": "Engineers make poor CEOs",
+     "sl": "Inženirji so slabi direktorji"
+    },
+    {
+     "en": "You can be a scientist in one domain and a preacher in another",
+     "sl": "Lahko si znanstvenik na enem področju in pridigar na drugem"
+    },
+    {
+     "en": "Keyboards beat touchscreens",
+     "sl": "Tipkovnice so boljše od zaslonov na dotik"
+    },
+    {
+     "en": "Markets are unpredictable",
+     "sl": "Trgi so nepredvidljivi"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/rethinking-cycle",
+   "q": {
+    "en": "Which sequence is Grant's rethinking cycle?",
+    "sl": "Katero zaporedje je Grantov krog ponovnega premisleka?"
+   },
+   "o": [
+    {
+     "en": "Pride → conviction → confirmation → validation",
+     "sl": "Ponos → prepričanje → potrditev → odobravanje"
+    },
+    {
+     "en": "Humility → doubt → curiosity → discovery",
+     "sl": "Ponižnost → dvom → radovednost → odkritje"
+    },
+    {
+     "en": "Doubt → fear → avoidance → regret",
+     "sl": "Dvom → strah → izogibanje → obžalovanje"
+    },
+    {
+     "en": "Curiosity → confidence → mastery → pride",
+     "sl": "Radovednost → samozavest → mojstrstvo → ponos"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/rethinking-cycle",
+   "q": {
+    "en": "In the 'cycles' simulation, what does the preacher's high conviction do once reality changes?",
+    "sl": "Kaj v simulaciji »cycles« pridigarjeva visoka prepričanost povzroči, ko se resničnost spremeni?"
+   },
+   "o": [
+    {
+     "en": "Nothing; conviction doesn't affect updating",
+     "sl": "Nič; prepričanost ne vpliva na posodabljanje"
+    },
+    {
+     "en": "Makes the view overshoot reality",
+     "sl": "Pogled preskoči resničnost"
+    },
+    {
+     "en": "Slows updating, so the view lags reality for years",
+     "sl": "Upočasni posodabljanje, zato pogled leta zaostaja za resničnostjo"
+    },
+    {
+     "en": "Reverses the view",
+     "sl": "Pogled obrne v nasprotno smer"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 1,
+   "page": "studies/italian-startups",
+   "q": {
+    "en": "How did the 'scientist' founders in the Italian experiment differ from the control group?",
+    "sl": "Po čem so se »znanstveniški« ustanovitelji v italijanskem poskusu razlikovali od kontrolne skupine?"
+   },
+   "o": [
+    {
+     "en": "They got more funding",
+     "sl": "Dobili so več financiranja"
+    },
+    {
+     "en": "They earned far more and pivoted more often",
+     "sl": "Zaslužili so precej več in pogosteje spremenili smer"
+    },
+    {
+     "en": "They stuck to their original plans",
+     "sl": "Vztrajali so pri prvotnih načrtih"
+    },
+    {
+     "en": "They worked longer hours",
+     "sl": "Delali so dlje"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 1,
+   "page": "chapters/01-four-modes",
+   "q": {
+    "en": "Why can intelligence make rethinking harder?",
+    "sl": "Zakaj lahko inteligenca premislek otežuje?"
+   },
+   "o": [
+    {
+     "en": "Smart people get bored",
+     "sl": "Pametni ljudje se dolgočasijo"
+    },
+    {
+     "en": "Smart people are better at rationalizing what they already believe",
+     "sl": "Pametni ljudje bolje racionalizirajo, kar že verjamejo"
+    },
+    {
+     "en": "Smart people avoid data",
+     "sl": "Pametni ljudje se izogibajo podatkom"
+    },
+    {
+     "en": "It doesn't; intelligence always helps",
+     "sl": "Ne otežuje; inteligenca vedno pomaga"
+    }
+   ],
+   "a": 1
+  }
+ ]
+}
