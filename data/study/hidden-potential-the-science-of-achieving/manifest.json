@@ -15,6 +15,48 @@
     "confidence": "high"
    }
   },
+  "chapters/01-discomfort": {
+   "en": {
+    "title": "Ch. 1 Creatures of Discomfort",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "1. pogl. Bitja nelagodja",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "chapters/02-sponges": {
+   "en": {
+    "title": "Ch. 2 Human Sponges",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "2. pogl. Človeške gobe",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "chapters/03-imperfectionists": {
+   "en": {
+    "title": "Ch. 3 The Imperfectionists",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Neperfekcionisti",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
   "concepts/character-skills": {
    "en": {
     "title": "Character skills",
@@ -29,6 +71,20 @@
     "confidence": "high"
    }
   },
+  "concepts/discomfort": {
+   "en": {
+    "title": "Embrace, seek and amplify discomfort",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Sprejmi, išči in okrepi nelagodje",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
   "concepts/distance-traveled": {
    "en": {
     "title": "Distance traveled",
@@ -41,6 +97,34 @@
     "type": "concept",
     "chapter": 0,
     "confidence": "high"
+   }
+  },
+  "concepts/human-sponge": {
+   "en": {
+    "title": "The human sponge",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Človeška goba",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "concepts/imperfectionism": {
+   "en": {
+    "title": "Imperfectionism",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Neperfekcionizem",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
    }
   },
   "concepts/scaffolding": {
@@ -71,6 +155,48 @@
     "confidence": "high"
    }
   },
+  "practices/advice-not-feedback": {
+   "en": {
+    "title": "Ask for advice, not feedback",
+    "type": "practice",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Prosi za nasvet, ne za povratno informacijo",
+    "type": "practice",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "practices/judging-committee": {
+   "en": {
+    "title": "Judging committee",
+    "type": "practice",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Ocenjevalna komisija",
+    "type": "practice",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "practices/mistake-quota": {
+   "en": {
+    "title": "A mistake quota",
+    "type": "practice",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kvota napak",
+    "type": "practice",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
   "studies/bloom-talent": {
    "en": {
     "title": "Where exceptional talent comes from (Bloom's 120)",
@@ -82,6 +208,20 @@
     "title": "Od kod izjemni talent (Bloomovih 120)",
     "type": "study",
     "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "studies/learning-styles": {
+   "en": {
+    "title": "The learning-styles myth",
+    "type": "study",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Mit o učnih stilih",
+    "type": "study",
+    "chapter": 1,
     "confidence": "high"
    }
   },

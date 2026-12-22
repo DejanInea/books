@@ -231,3 +231,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Viri: predogled založbe Viking (kazalo in celoten prolog), odlomek PRH, intervjuji (Wharton Magazine, Greater Good), povzetek TIME Charter s številkami strani, zapiski bralcev.
 - Novi modeli v `models.js`: `headstart` (prednost na startu ali hitrost učenja), `dip` (boljša metoda: najprej slabše), `passion` (obsesivna ali harmonična vadba); številke preverjene s skripto. Nove vrste strani: `practice` (praksa), `study` (raziskava); oznaka »Simulacije in orodja za vajo« za mešane vodiče.
 - Kviz: 6 vprašanj; 25 kartic. Preverjanje v brskalniku odloženo (headless Edge se po posodobitvi ne odziva).
+
+## [2026-12-22] enrich | Hidden Potential: faza 2, I. del (pogl. 1–3)
+- Poglavja 1–3 (SL + EN): Bitja nelagodja, Človeške gobe, Neperfekcionisti; pojmi nelagodje, človeška goba, neperfekcionizem; prakse kvota napak, prosi za nasvet (ne za povratno informacijo), ocenjevalna komisija; raziskava učni stili (Pashler 2008 in nasl.).
+- Novi orodji v `potential-tools.js`: `discomfort` (dnevna kvota nerodnih poskusov in napak, niz dni, 14-dnevni prikaz) in `committee` (ocenjevalna komisija 0–10, ciljna in sprejemljiva ocena, nasveti po najnižji oceni, besedilo prošnje); preverjeni v jsdom (headless Edge še vedno visi).
+- Kviz: 18 vprašanj; 62 kartic; 20 točk za preverjanje (⚠️).

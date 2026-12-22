@@ -264,3 +264,27 @@ svg.dag .dag-a.cut { stroke: var(--muted); stroke-dasharray: 3 3; }
 .spot-timer .bar { height: 6px; background: var(--line); border-radius: 6px; overflow: hidden; margin-top: .3rem; }
 .spot-timer .bar i { display: block; height: 100%; background: var(--accent); transition: width 1s linear; }
 .spot-checks { margin: .6rem 0; font-size: .9rem; }
+
+/* ---- Hidden Potential practice tools ---- */
+.hp-row { display: flex; gap: 1em; flex-wrap: wrap; align-items: center; margin: .5em 0; }
+.hp-kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(14em, 1fr)); gap: .5em; margin: .6em 0; }
+.hp-big { text-align: left; padding: .7em .8em; }
+.hp-big b { float: right; font-size: 1.2em; }
+.hp-meter { height: .6em; background: rgba(127,127,127,.2); border-radius: 1em; overflow: hidden; }
+.hp-meter .bar { height: 100%; background: #3d7a4a; transition: width .3s; }
+.hp-quote { font-style: italic; opacity: .85; }
+.hp-bars { display: flex; gap: 3px; align-items: flex-end; height: 6em; }
+.hp-col { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; text-align: center; font-size: .7em; opacity: .9; }
+.hp-col i { display: block; background: rgba(127,127,127,.45); border-radius: 2px 2px 0 0; min-height: 1px; }
+.hp-col.ok i { background: #3d7a4a; }
+.hp-member { display: grid; grid-template-columns: 8em 7em 4.5em 1fr auto; gap: .4em; margin: .3em 0; }
+@media (max-width: 640px) { .hp-member { grid-template-columns: 1fr 1fr; } }
+.hp-msg { padding: .6em .8em; border-left: 3px solid #7a5c99; background: rgba(127,127,127,.08); }
+.hp-plan { width: 100%; border-collapse: collapse; margin: .5em 0; }
+.hp-plan td, .hp-plan th { padding: .3em .5em; border-bottom: 1px solid rgba(127,127,127,.25); text-align: left; }
+.hp-plan tr.now { background: rgba(61,122,74,.18); }
+.hp-plan tr.brk td { opacity: .75; font-style: italic; }
+.hp-idea { padding: .4em .6em; margin: .3em 0; border: 1px solid rgba(127,127,127,.3); border-radius: 6px; display: flex; gap: .6em; align-items: center; }
+.hp-idea span { flex: 1; }
+.hp-svg { width: 100%; height: auto; max-height: 320px; }
+.hp-svg text { font-size: 11px; fill: currentColor; }

@@ -10,6 +10,33 @@
    }
   },
   {
+   "id": "chapters/01-discomfort",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 Creatures of Discomfort",
+    "sl": "1. pogl. Bitja nelagodja"
+   }
+  },
+  {
+   "id": "chapters/02-sponges",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 Human Sponges",
+    "sl": "2. pogl. Človeške gobe"
+   }
+  },
+  {
+   "id": "chapters/03-imperfectionists",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 The Imperfectionists",
+    "sl": "3. pogl. Neperfekcionisti"
+   }
+  },
+  {
    "id": "concepts/character-skills",
    "type": "concept",
    "chapter": 0,
@@ -19,12 +46,39 @@
    }
   },
   {
+   "id": "concepts/discomfort",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Embrace, seek and amplify discomfort",
+    "sl": "Sprejmi, išči in okrepi nelagodje"
+   }
+  },
+  {
    "id": "concepts/distance-traveled",
    "type": "concept",
    "chapter": 0,
    "title": {
     "en": "Distance traveled",
     "sl": "Prepotovana razdalja"
+   }
+  },
+  {
+   "id": "concepts/human-sponge",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "The human sponge",
+    "sl": "Človeška goba"
+   }
+  },
+  {
+   "id": "concepts/imperfectionism",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Imperfectionism",
+    "sl": "Neperfekcionizem"
    }
   },
   {
@@ -46,12 +100,48 @@
    }
   },
   {
+   "id": "practices/advice-not-feedback",
+   "type": "practice",
+   "chapter": 2,
+   "title": {
+    "en": "Ask for advice, not feedback",
+    "sl": "Prosi za nasvet, ne za povratno informacijo"
+   }
+  },
+  {
+   "id": "practices/judging-committee",
+   "type": "practice",
+   "chapter": 3,
+   "title": {
+    "en": "Judging committee",
+    "sl": "Ocenjevalna komisija"
+   }
+  },
+  {
+   "id": "practices/mistake-quota",
+   "type": "practice",
+   "chapter": 1,
+   "title": {
+    "en": "A mistake quota",
+    "sl": "Kvota napak"
+   }
+  },
+  {
    "id": "studies/bloom-talent",
    "type": "study",
    "chapter": 0,
    "title": {
     "en": "Where exceptional talent comes from (Bloom's 120)",
     "sl": "Od kod izjemni talent (Bloomovih 120)"
+   }
+  },
+  {
+   "id": "studies/learning-styles",
+   "type": "study",
+   "chapter": 1,
+   "title": {
+    "en": "The learning-styles myth",
+    "sl": "Mit o učnih stilih"
    }
   },
   {
@@ -86,8 +176,64 @@
    "concepts/scaffolding"
   ],
   [
+   "chapters/01-discomfort",
+   "concepts/discomfort"
+  ],
+  [
+   "chapters/01-discomfort",
+   "studies/learning-styles"
+  ],
+  [
+   "chapters/01-discomfort",
+   "practices/mistake-quota"
+  ],
+  [
+   "chapters/02-sponges",
+   "practices/advice-not-feedback"
+  ],
+  [
+   "chapters/02-sponges",
+   "concepts/human-sponge"
+  ],
+  [
+   "chapters/03-imperfectionists",
+   "practices/judging-committee"
+  ],
+  [
+   "chapters/03-imperfectionists",
+   "concepts/imperfectionism"
+  ],
+  [
    "concepts/character-skills",
    "studies/tennessee-star"
+  ],
+  [
+   "chapters/01-discomfort",
+   "concepts/character-skills"
+  ],
+  [
+   "chapters/02-sponges",
+   "concepts/character-skills"
+  ],
+  [
+   "chapters/03-imperfectionists",
+   "concepts/character-skills"
+  ],
+  [
+   "concepts/character-skills",
+   "concepts/discomfort"
+  ],
+  [
+   "concepts/character-skills",
+   "concepts/human-sponge"
+  ],
+  [
+   "concepts/discomfort",
+   "practices/mistake-quota"
+  ],
+  [
+   "concepts/discomfort",
+   "studies/learning-styles"
   ],
   [
    "concepts/distance-traveled",
@@ -96,12 +242,44 @@
   [
    "concepts/distance-traveled",
    "studies/tennessee-star"
+  ],
+  [
+   "concepts/human-sponge",
+   "practices/advice-not-feedback"
+  ],
+  [
+   "concepts/human-sponge",
+   "studies/bloom-talent"
+  ],
+  [
+   "concepts/imperfectionism",
+   "practices/mistake-quota"
+  ],
+  [
+   "concepts/imperfectionism",
+   "practices/judging-committee"
+  ],
+  [
+   "concepts/discomfort",
+   "concepts/imperfectionism"
   ],
   [
    "chapters/00-prologue",
    "index"
   ],
   [
+   "chapters/01-discomfort",
+   "index"
+  ],
+  [
+   "chapters/02-sponges",
+   "index"
+  ],
+  [
+   "chapters/03-imperfectionists",
+   "index"
+  ],
+  [
    "concepts/distance-traveled",
    "index"
   ],
@@ -118,8 +296,32 @@
    "studies/tennessee-star"
   ],
   [
+   "concepts/discomfort",
+   "index"
+  ],
+  [
+   "concepts/human-sponge",
+   "index"
+  ],
+  [
+   "concepts/imperfectionism",
+   "index"
+  ],
+  [
    "concepts/scaffolding",
    "index"
+  ],
+  [
+   "practices/advice-not-feedback",
+   "practices/judging-committee"
+  ],
+  [
+   "concepts/human-sponge",
+   "practices/judging-committee"
+  ],
+  [
+   "index",
+   "studies/learning-styles"
   ]
  ]
 }

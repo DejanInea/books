@@ -1,23 +1,491 @@
 {
-  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
-  "items": [
-    { "chapter": 0, "page": "concepts/distance-traveled",
-      "q": { "en": "According to Grant, what is the true measure of potential?", "sl": "Kaj je po Grantu prava mera potenciala?" },
-      "o": [ { "en": "The height of the peak you reach", "sl": "Višina vrha, ki ga dosežeš" }, { "en": "How far you've climbed to get there", "sl": "Kako daleč si se povzpel, da si prišel tja" }, { "en": "Your score on day one", "sl": "Rezultat prvi dan" }, { "en": "How hard you work", "sl": "Kako trdo delaš" } ], "a": 1 },
-    { "chapter": 0, "page": "studies/bloom-talent",
-      "q": { "en": "Why did some students master a new concept in fewer practice sessions?", "sl": "Zakaj so nekateri učenci nov pojem obvladali po manj vajah?" },
-      "o": [ { "en": "They were faster learners", "sl": "Hitreje so se učili" }, { "en": "They had higher IQs", "sl": "Imeli so višji IQ" }, { "en": "They started with more prior knowledge", "sl": "Začeli so z več predznanja" }, { "en": "They practised longer each time", "sl": "Vsakič so vadili dlje" } ], "a": 2 },
-    { "chapter": 0, "page": "studies/tennessee-star",
-      "q": { "en": "In Chetty's Tennessee data, what happened to the test-score advantage from an experienced kindergarten teacher?", "sl": "Kaj se je v Chettyjevih podatkih zgodilo s prednostjo na testih, ki jo je dala izkušena vzgojiteljica?" },
-      "o": [ { "en": "It grew every year", "sl": "Vsako leto je rasla" }, { "en": "It faded as peers caught up, but income effects appeared in adulthood", "sl": "Zbledela je, ko so vrstniki ujeli, učinek na dohodek pa se je pokazal v odrasli dobi" }, { "en": "It stayed constant until college", "sl": "Do fakultete je ostala enaka" }, { "en": "There was none", "sl": "Prednosti ni bilo" } ], "a": 1 },
-    { "chapter": 0, "page": "concepts/character-skills",
-      "q": { "en": "Which set lists the four character skills rated in Chetty's study?", "sl": "Kateri nabor navaja štiri veščine značaja iz Chettyjeve raziskave?" },
-      "o": [ { "en": "Smart, fast, creative, curious", "sl": "Pameten, hiter, ustvarjalen, radoveden" }, { "en": "Proactive, prosocial, disciplined, determined", "sl": "Proaktiven, prosocialen, discipliniran, odločen" }, { "en": "Open, conscientious, extraverted, agreeable", "sl": "Odprt, vesten, ekstravertiran, prijazen" }, { "en": "Gritty, humble, honest, kind", "sl": "Vztrajen, skromen, pošten, prijazen" } ], "a": 1 },
-    { "chapter": 0, "page": "concepts/scaffolding",
-      "q": { "en": "What makes scaffolding different from ordinary support?", "sl": "V čem se opora (scaffolding) razlikuje od običajne podpore?" },
-      "o": [ { "en": "It is permanent", "sl": "Je trajna" }, { "en": "It comes only from parents", "sl": "Prihaja le od staršev" }, { "en": "It is temporary and withdrawn once the learner can direct their own learning", "sl": "Je začasna in se umakne, ko učenec zmore voditi lastno učenje" }, { "en": "It replaces practice", "sl": "Nadomesti vadbo" } ], "a": 2 },
-    { "chapter": 0, "page": "chapters/00-prologue",
-      "q": { "en": "How did Maurice Ashley start teaching chess?", "sl": "Kako je Maurice Ashley začel učiti šah?" },
-      "o": [ { "en": "With the standard openings", "sl": "S standardnimi otvoritvami" }, { "en": "With the endgame: ways to checkmate", "sl": "S koncem partije: načini matiranja" }, { "en": "With a test to pick the most talented", "sl": "S testom za izbiro najbolj nadarjenih" }, { "en": "With famous grandmaster games", "sl": "S slavnimi partijami velemojstrov" } ], "a": 1 }
-  ]
+ "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
+ "items": [
+  {
+   "chapter": 0,
+   "page": "concepts/distance-traveled",
+   "q": {
+    "en": "According to Grant, what is the true measure of potential?",
+    "sl": "Kaj je po Grantu prava mera potenciala?"
+   },
+   "o": [
+    {
+     "en": "The height of the peak you reach",
+     "sl": "Višina vrha, ki ga dosežeš"
+    },
+    {
+     "en": "How far you've climbed to get there",
+     "sl": "Kako daleč si se povzpel, da si prišel tja"
+    },
+    {
+     "en": "Your score on day one",
+     "sl": "Rezultat prvi dan"
+    },
+    {
+     "en": "How hard you work",
+     "sl": "Kako trdo delaš"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 0,
+   "page": "studies/bloom-talent",
+   "q": {
+    "en": "Why did some students master a new concept in fewer practice sessions?",
+    "sl": "Zakaj so nekateri učenci nov pojem obvladali po manj vajah?"
+   },
+   "o": [
+    {
+     "en": "They were faster learners",
+     "sl": "Hitreje so se učili"
+    },
+    {
+     "en": "They had higher IQs",
+     "sl": "Imeli so višji IQ"
+    },
+    {
+     "en": "They started with more prior knowledge",
+     "sl": "Začeli so z več predznanja"
+    },
+    {
+     "en": "They practised longer each time",
+     "sl": "Vsakič so vadili dlje"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 0,
+   "page": "studies/tennessee-star",
+   "q": {
+    "en": "In Chetty's Tennessee data, what happened to the test-score advantage from an experienced kindergarten teacher?",
+    "sl": "Kaj se je v Chettyjevih podatkih zgodilo s prednostjo na testih, ki jo je dala izkušena vzgojiteljica?"
+   },
+   "o": [
+    {
+     "en": "It grew every year",
+     "sl": "Vsako leto je rasla"
+    },
+    {
+     "en": "It faded as peers caught up, but income effects appeared in adulthood",
+     "sl": "Zbledela je, ko so vrstniki ujeli, učinek na dohodek pa se je pokazal v odrasli dobi"
+    },
+    {
+     "en": "It stayed constant until college",
+     "sl": "Do fakultete je ostala enaka"
+    },
+    {
+     "en": "There was none",
+     "sl": "Prednosti ni bilo"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 0,
+   "page": "concepts/character-skills",
+   "q": {
+    "en": "Which set lists the four character skills rated in Chetty's study?",
+    "sl": "Kateri nabor navaja štiri veščine značaja iz Chettyjeve raziskave?"
+   },
+   "o": [
+    {
+     "en": "Smart, fast, creative, curious",
+     "sl": "Pameten, hiter, ustvarjalen, radoveden"
+    },
+    {
+     "en": "Proactive, prosocial, disciplined, determined",
+     "sl": "Proaktiven, prosocialen, discipliniran, odločen"
+    },
+    {
+     "en": "Open, conscientious, extraverted, agreeable",
+     "sl": "Odprt, vesten, ekstravertiran, prijazen"
+    },
+    {
+     "en": "Gritty, humble, honest, kind",
+     "sl": "Vztrajen, skromen, pošten, prijazen"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 0,
+   "page": "concepts/scaffolding",
+   "q": {
+    "en": "What makes scaffolding different from ordinary support?",
+    "sl": "V čem se opora (scaffolding) razlikuje od običajne podpore?"
+   },
+   "o": [
+    {
+     "en": "It is permanent",
+     "sl": "Je trajna"
+    },
+    {
+     "en": "It comes only from parents",
+     "sl": "Prihaja le od staršev"
+    },
+    {
+     "en": "It is temporary and withdrawn once the learner can direct their own learning",
+     "sl": "Je začasna in se umakne, ko učenec zmore voditi lastno učenje"
+    },
+    {
+     "en": "It replaces practice",
+     "sl": "Nadomesti vadbo"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 0,
+   "page": "chapters/00-prologue",
+   "q": {
+    "en": "How did Maurice Ashley start teaching chess?",
+    "sl": "Kako je Maurice Ashley začel učiti šah?"
+   },
+   "o": [
+    {
+     "en": "With the standard openings",
+     "sl": "S standardnimi otvoritvami"
+    },
+    {
+     "en": "With the endgame: ways to checkmate",
+     "sl": "S koncem partije: načini matiranja"
+    },
+    {
+     "en": "With a test to pick the most talented",
+     "sl": "S testom za izbiro najbolj nadarjenih"
+    },
+    {
+     "en": "With famous grandmaster games",
+     "sl": "S slavnimi partijami velemojstrov"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 1,
+   "page": "concepts/discomfort",
+   "q": {
+    "en": "Which three forms of discomfort does Grant recommend?",
+    "sl": "Katere tri oblike nelagodja priporoča Grant?"
+   },
+   "o": [
+    {
+     "en": "Avoid, delay, delegate",
+     "sl": "Izogibaj se, odlagaj, prenesi na druge"
+    },
+    {
+     "en": "Embrace, seek, amplify",
+     "sl": "Sprejmi, išči, okrepi"
+    },
+    {
+     "en": "Measure, report, reward",
+     "sl": "Meri, poročaj, nagradi"
+    },
+    {
+     "en": "Rest, reflect, repeat",
+     "sl": "Počivaj, premisli, ponovi"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 1,
+   "page": "studies/learning-styles",
+   "q": {
+    "en": "What does research say about matching teaching to 'learning styles'?",
+    "sl": "Kaj pravijo raziskave o prilagajanju pouka »učnim stilom«?"
+   },
+   "o": [
+    {
+     "en": "It strongly improves results",
+     "sl": "Močno izboljša rezultate"
+    },
+    {
+     "en": "It works only for visual learners",
+     "sl": "Deluje le za vizualne učence"
+    },
+    {
+     "en": "There is no good evidence that it improves learning",
+     "sl": "Ni dobrih dokazov, da izboljša učenje"
+    },
+    {
+     "en": "It works only for adults",
+     "sl": "Deluje le pri odraslih"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 1,
+   "page": "practices/mistake-quota",
+   "q": {
+    "en": "What is the point of a daily mistake quota?",
+    "sl": "Kaj je smisel dnevne kvote napak?"
+   },
+   "o": [
+    {
+     "en": "To punish yourself for errors",
+     "sl": "Da se kaznuješ za napake"
+    },
+    {
+     "en": "To turn awkward attempts into a goal so you stop avoiding them",
+     "sl": "Da nerodne poskuse spremeniš v cilj in se jim nehaš izogibati"
+    },
+    {
+     "en": "To track productivity",
+     "sl": "Da spremljaš produktivnost"
+    },
+    {
+     "en": "To compare yourself with others",
+     "sl": "Da se primerjaš z drugimi"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 1,
+   "page": "chapters/01-discomfort",
+   "q": {
+    "en": "According to Grant, when should you start using a new language or skill?",
+    "sl": "Kdaj naj bi po Grantu začel uporabljati nov jezik ali veščino?"
+   },
+   "o": [
+    {
+     "en": "Once you have mastered the basics",
+     "sl": "Ko obvladaš osnove"
+    },
+    {
+     "en": "Before you feel ready",
+     "sl": "Preden se počutiš pripravljenega"
+    },
+    {
+     "en": "Only after formal training",
+     "sl": "Šele po formalnem tečaju"
+    },
+    {
+     "en": "When a teacher allows it",
+     "sl": "Ko ti učitelj dovoli"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 2,
+   "page": "practices/advice-not-feedback",
+   "q": {
+    "en": "What question does Grant use instead of asking for feedback?",
+    "sl": "Katero vprašanje Grant uporablja namesto prošnje za povratno informacijo?"
+   },
+   "o": [
+    {
+     "en": "How did I do?",
+     "sl": "Kako sem se odrezal?"
+    },
+    {
+     "en": "What's one thing I can do better?",
+     "sl": "Kaj je ena stvar, ki jo lahko naredim bolje?"
+    },
+    {
+     "en": "Did you like it?",
+     "sl": "Ti je bilo všeč?"
+    },
+    {
+     "en": "Any feedback?",
+     "sl": "Imaš kakšno povratno informacijo?"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 2,
+   "page": "chapters/02-sponges",
+   "q": {
+    "en": "What did Becker and Woessmann find about the Protestant advantage?",
+    "sl": "Kaj sta Becker in Woessmann ugotovila o prednosti protestantskih območij?"
+   },
+   "o": [
+    {
+     "en": "It came from the work ethic",
+     "sl": "Izvirala je iz delovne etike"
+    },
+    {
+     "en": "It came mainly from literacy",
+     "sl": "Izvirala je predvsem iz pismenosti"
+    },
+    {
+     "en": "It came from natural resources",
+     "sl": "Izvirala je iz naravnih virov"
+    },
+    {
+     "en": "It did not exist",
+     "sl": "Ni obstajala"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 2,
+   "page": "chapters/02-sponges",
+   "q": {
+    "en": "Which three criteria does Grant suggest for choosing whom to ask for advice?",
+    "sl": "Katera tri merila predlaga Grant za izbiro, koga vprašati za nasvet?"
+   },
+   "o": [
+    {
+     "en": "Age, rank, salary",
+     "sl": "Starost, položaj, plača"
+    },
+    {
+     "en": "Care, credibility, familiarity",
+     "sl": "Skrb, verodostojnost, poznavanje"
+    },
+    {
+     "en": "Fame, wealth, charm",
+     "sl": "Slava, bogastvo, šarm"
+    },
+    {
+     "en": "Proximity, frequency, mood",
+     "sl": "Bližina, pogostost, razpoloženje"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 2,
+   "page": "concepts/human-sponge",
+   "q": {
+    "en": "How do champions respond to criticism?",
+    "sl": "Kako se prvaki odzovejo na kritiko?"
+   },
+   "o": [
+    {
+     "en": "They ignore it",
+     "sl": "Prezrejo jo"
+    },
+    {
+     "en": "They change everything they're told",
+     "sl": "Spremenijo vse, kar jim rečejo"
+    },
+    {
+     "en": "They adapt: neither overreact nor undercorrect",
+     "sl": "Prilagodijo se: ne pretiravajo in ne podcenijo"
+    },
+    {
+     "en": "They argue until the critic backs down",
+     "sl": "Prepirajo se, dokler kritik ne popusti"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 3,
+   "page": "chapters/03-imperfectionists",
+   "q": {
+    "en": "Which is NOT one of the three perfectionist mistakes Grant describes?",
+    "sl": "Katera NI ena od treh perfekcionističnih napak, ki jih opiše Grant?"
+   },
+   "o": [
+    {
+     "en": "Obsessing over trivial details",
+     "sl": "Obsedenost z nepomembnimi podrobnostmi"
+    },
+    {
+     "en": "Avoiding difficult, unfamiliar tasks",
+     "sl": "Izogibanje težkim, neznanim nalogam"
+    },
+    {
+     "en": "Berating yourself after mistakes",
+     "sl": "Samobičanje po napakah"
+    },
+    {
+     "en": "Setting specific, difficult goals",
+     "sl": "Postavljanje konkretnih, zahtevnih ciljev"
+    }
+   ],
+   "a": 3
+  },
+  {
+   "chapter": 3,
+   "page": "practices/judging-committee",
+   "q": {
+    "en": "What does each member of Grant's judging committee give you?",
+    "sl": "Kaj ti da vsak član Grantove ocenjevalne komisije?"
+   },
+   "o": [
+    {
+     "en": "A pass/fail verdict",
+     "sl": "Oceno uspel/ni uspel"
+    },
+    {
+     "en": "A 0–10 score and how to bring it closer to 10",
+     "sl": "Oceno 0–10 in kako delo približati desetki"
+    },
+    {
+     "en": "A detailed line edit",
+     "sl": "Podroben popravek vsake vrstice"
+    },
+    {
+     "en": "A ranking against others",
+     "sl": "Uvrstitev v primerjavi z drugimi"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 3,
+   "page": "concepts/imperfectionism",
+   "q": {
+    "en": "Which face of perfectionism is most clearly harmful?",
+    "sl": "Kateri obraz perfekcionizma je najbolj očitno škodljiv?"
+   },
+   "o": [
+    {
+     "en": "Perfectionistic strivings (high standards)",
+     "sl": "Perfekcionistična stremljenja (visoki standardi)"
+    },
+    {
+     "en": "Perfectionistic concerns (fear of mistakes, self-criticism)",
+     "sl": "Perfekcionistične skrbi (strah pred napako, samokritika)"
+    },
+    {
+     "en": "Neither",
+     "sl": "Nobeden"
+    },
+    {
+     "en": "Both equally",
+     "sl": "Oba enako"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 3,
+   "page": "chapters/03-imperfectionists",
+   "q": {
+    "en": "Compared with 'do your best', specific difficult goals usually…",
+    "sl": "V primerjavi z »naredi, kar najbolje znaš« konkretni zahtevni cilji navadno…"
+   },
+   "o": [
+    {
+     "en": "…lead to better performance",
+     "sl": "…vodijo do boljše izvedbe"
+    },
+    {
+     "en": "…lead to worse performance",
+     "sl": "…vodijo do slabše izvedbe"
+    },
+    {
+     "en": "…make no difference",
+     "sl": "…ne naredijo razlike"
+    },
+    {
+     "en": "…only help experts",
+     "sl": "…pomagajo le strokovnjakom"
+    }
+   ],
+   "a": 0
+  }
+ ]
 }

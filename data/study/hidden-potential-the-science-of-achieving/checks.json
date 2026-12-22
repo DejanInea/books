@@ -1,6 +1,65 @@
 {
  "en": [
   {
+   "page": "chapters/01-discomfort",
+   "chapter": 1,
+   "text": "The figures on how fast Benny Lewis and Sara Maria Hasbun learned languages."
+  },
+  {
+   "page": "chapters/01-discomfort",
+   "chapter": 1,
+   "text": "Whether the Steve Martin story is in this chapter (the excerpt has no chapter label)."
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "source: summaries; ⚠️ check the details",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "source: a reader's notes, ⚠️ exact wording",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "The details of Mellody Hobson's story and what exactly makes her a \"human sponge\"."
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "The exact wording on politeness and kindness."
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "source: summaries; ⚠️ check the details of the story",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "source: summaries, ⚠️ exact wording",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "The details of Tadao Ando's story."
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "The exact wording of the pride test."
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "Whether the committee size and the scores (9 and 8) are Grant's recommendation or just an example."
+  },
+  {
    "page": "concepts/character-skills",
    "chapter": 0,
    "text": "source: a reader's notes; ⚠️ check the details",
@@ -10,6 +69,35 @@
    "page": "index",
    "chapter": null,
    "text": "Whether a Slovenian translation exists and how it renders the chapter titles."
+  },
+  {
+   "page": "practices/advice-not-feedback",
+   "chapter": 2,
+   "text": "⚠️ check the exact percentages",
+   "inline": true
+  },
+  {
+   "page": "practices/advice-not-feedback",
+   "chapter": 2,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "practices/judging-committee",
+   "chapter": 3,
+   "text": "Whether Grant recommends exactly 5–7 members and scores of 9 and 8, or whether these are just examples."
+  },
+  {
+   "page": "practices/mistake-quota",
+   "chapter": 1,
+   "text": "source: a reader's summary, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "practices/mistake-quota",
+   "chapter": 1,
+   "text": "⚠️",
+   "inline": true
   },
   {
    "page": "studies/bloom-talent",
@@ -26,6 +114,65 @@
  ],
  "sl": [
   {
+   "page": "chapters/01-discomfort",
+   "chapter": 1,
+   "text": "Podatki o hitrosti učenja jezikov Bennyja Lewisa in Sare Marie Hasbun."
+  },
+  {
+   "page": "chapters/01-discomfort",
+   "chapter": 1,
+   "text": "Ali je zgodba Steva Martina v tem poglavju (odlomek nima oznake poglavja)."
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "vir: povzetki; ⚠️ podrobnosti preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "vir: zapiski bralca, ⚠️ dobesedno besedilo",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "Podrobnosti zgodbe Mellody Hobson in kaj natančno jo naredi »človeško gobo«."
+  },
+  {
+   "page": "chapters/02-sponges",
+   "chapter": 2,
+   "text": "Dobesedno besedilo o vljudnosti in prijaznosti."
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "vir: povzetki; ⚠️ podrobnosti zgodbe preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "vir: povzetki, ⚠️ dobesedna formulacija",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "Podrobnosti zgodbe Tadaa Anda."
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "Dobesedna formulacija testa ponosa."
+  },
+  {
+   "page": "chapters/03-imperfectionists",
+   "chapter": 3,
+   "text": "Natančna velikost komisije in ocene (9 in 8) kot Grantov predlog ali le primer."
+  },
+  {
    "page": "concepts/character-skills",
    "chapter": 0,
    "text": "vir: zapiski bralca; ⚠️ preveri podrobnosti",
@@ -35,6 +182,35 @@
    "page": "index",
    "chapter": null,
    "text": "Ali obstaja slovenski prevod knjige in kako so v njem prevedeni naslovi poglavij."
+  },
+  {
+   "page": "practices/advice-not-feedback",
+   "chapter": 2,
+   "text": "⚠️ točne odstotke preveri",
+   "inline": true
+  },
+  {
+   "page": "practices/advice-not-feedback",
+   "chapter": 2,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "practices/judging-committee",
+   "chapter": 3,
+   "text": "Ali Grant priporoča natanko 5–7 članov in ocene 9 in 8, ali sta to le primera."
+  },
+  {
+   "page": "practices/mistake-quota",
+   "chapter": 1,
+   "text": "vir: povzetek bralca, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "practices/mistake-quota",
+   "chapter": 1,
+   "text": "⚠️",
+   "inline": true
   },
   {
    "page": "studies/bloom-talent",

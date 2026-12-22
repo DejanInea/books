@@ -36,6 +36,104 @@
    "a": "Discipline, a skill they had practised for two years; he didn't talk strategy."
   },
   {
+   "id": "chapters/01-discomfort#1",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "What are the three forms of courage for facing discomfort?",
+   "a": "Embrace discomfort (abandon comfortable methods), seek it (start before you feel ready) and amplify it (make more mistakes than others even attempt)."
+  },
+  {
+   "id": "chapters/01-discomfort#2",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "Why are learning styles misleading, according to Grant?",
+   "a": "Research doesn't support matching instruction to styles; the style we like is the comfortable one, not necessarily the one we learn most from."
+  },
+  {
+   "id": "chapters/01-discomfort#3",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "What kind of problem is procrastination?",
+   "a": "An emotion-management problem, not a time-management one: we avoid the unpleasant feelings a task stirs up."
+  },
+  {
+   "id": "chapters/01-discomfort#4",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "What did Woolley and Fishbach's improv experiment show?",
+   "a": "Participants told that awkwardness was a sign the exercise was working persisted longer and took more risks."
+  },
+  {
+   "id": "chapters/01-discomfort#5",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "How many mistakes a day did Benny Lewis aim for?",
+   "a": "At least 200; he measured progress by the number of mistakes."
+  },
+  {
+   "id": "chapters/02-sponges#1",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "What separates feedback from advice?",
+   "a": "Feedback assesses how you did last time (backward); advice says how to do better next time (forward)."
+  },
+  {
+   "id": "chapters/02-sponges#2",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "What question does Grant use instead of asking for feedback?",
+   "a": "\"What's one thing I can do better?\""
+  },
+  {
+   "id": "chapters/02-sponges#3",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "What did Becker and Woessmann find about the Protestant work ethic?",
+   "a": "That the advantage of Protestant regions came mainly from literacy, not the work ethic."
+  },
+  {
+   "id": "chapters/02-sponges#4",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "By which three criteria do you choose whom to ask for advice?",
+   "a": "Care (they care about you), credibility (they know the field) and familiarity (they know you and the task)."
+  },
+  {
+   "id": "chapters/02-sponges#5",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "How does Grant distinguish politeness from kindness?",
+   "a": "Politeness withholds feedback to make you feel good today; kindness offers candid advice for tomorrow."
+  },
+  {
+   "id": "chapters/03-imperfectionists#1",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "What are the three perfectionist mistakes according to Grant?",
+   "a": "Obsessing over trivial details, avoiding difficult unfamiliar tasks, and berating yourself after mistakes."
+  },
+  {
+   "id": "chapters/03-imperfectionists#2",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "Why does \"do your best\" work worse than a specific difficult goal?",
+   "a": "It gives no clear bar: a specific difficult goal directs attention, raises effort and persistence, and prompts a search for strategies."
+  },
+  {
+   "id": "chapters/03-imperfectionists#3",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "How does Grant's judging committee work?",
+   "a": "5–7 insiders and outsiders rate the work from 0 to 10 and say how to bring it closer to a 10; you stop when you reach the aspirational (e.g. 9) or acceptable score (e.g. 8)."
+  },
+  {
+   "id": "chapters/03-imperfectionists#4",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "What is reviewing mistakes for, according to Grant?",
+   "a": "To educate your future self, not to shame your past self."
+  },
+  {
    "id": "concepts/character-skills#1",
    "page": "concepts/character-skills",
    "kind": "recall",
@@ -62,6 +160,34 @@
    "kind": "recall",
    "q": "What did the entrepreneur experiment in the Part I introduction show?",
    "a": "Five days of personal-initiative training raised profits by 30 % over two years, nearly three times the effect of classic business training."
+  },
+  {
+   "id": "concepts/discomfort#1",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "According to Grant, what is the best way to accelerate growth?",
+   "a": "To embrace, seek and amplify discomfort."
+  },
+  {
+   "id": "concepts/discomfort#2",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "What are \"desirable difficulties\" (Bjork)?",
+   "a": "Learning conditions that slow progress during practice but improve lasting knowledge, e.g. retrieval, spaced and interleaved practice."
+  },
+  {
+   "id": "concepts/discomfort#3",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "Why do learners often choose worse study methods?",
+   "a": "Because they mistake fluency for learning: when it goes smoothly it feels like learning, even though they learn less."
+  },
+  {
+   "id": "concepts/discomfort#4",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "Which kind of discomfort doesn't help learning?",
+   "a": "Discomfort from overload, fear or shame that goes beyond the edge of your ability."
   },
   {
    "id": "concepts/distance-traveled#1",
@@ -92,6 +218,48 @@
    "a": "That people who make major strides are mostly the product of opportunity, motivation and learning, not innate exceptional ability."
   },
   {
+   "id": "concepts/human-sponge#1",
+   "page": "concepts/human-sponge",
+   "kind": "recall",
+   "q": "What three things does a \"human sponge\" do?",
+   "a": "Proactively absorbs information, filters it (chooses quality sources) and adapts."
+  },
+  {
+   "id": "concepts/human-sponge#2",
+   "page": "concepts/human-sponge",
+   "kind": "recall",
+   "q": "What is absorptive capacity and what does it depend on?",
+   "a": "The ability to recognise, integrate and apply new knowledge; it depends on existing knowledge."
+  },
+  {
+   "id": "concepts/human-sponge#3",
+   "page": "concepts/human-sponge",
+   "kind": "recall",
+   "q": "Which two mistakes do we make with criticism instead of adapting?",
+   "a": "Overreacting (changing everything) and undercorrecting (rejecting it or taking it only symbolically)."
+  },
+  {
+   "id": "concepts/imperfectionism#1",
+   "page": "concepts/imperfectionism",
+   "kind": "recall",
+   "q": "Which face of perfectionism is harmful: strivings or concerns?",
+   "a": "Concerns (fear of mistakes, self-criticism); strivings (high standards) can even be somewhat beneficial."
+  },
+  {
+   "id": "concepts/imperfectionism#2",
+   "page": "concepts/imperfectionism",
+   "kind": "recall",
+   "q": "For which tasks does flawlessness make sense?",
+   "a": "Narrow, predictable tasks with a clear standard, such as diving, gymnastics or safety procedures."
+  },
+  {
+   "id": "concepts/imperfectionism#3",
+   "page": "concepts/imperfectionism",
+   "kind": "recall",
+   "q": "What is satisficing?",
+   "a": "Choosing the first option that's good enough rather than searching for the best (Herbert Simon)."
+  },
+  {
    "id": "concepts/scaffolding#1",
    "page": "concepts/scaffolding",
    "kind": "recall",
@@ -120,6 +288,69 @@
    "a": "When people can't see a path, they stop dreaming of the destination; we ignite the will by showing the way."
   },
   {
+   "id": "practices/advice-not-feedback#1",
+   "page": "practices/advice-not-feedback",
+   "kind": "recall",
+   "q": "Why does asking for advice yield more useful suggestions than asking for feedback?",
+   "a": "Because \"feedback\" triggers evaluation and politeness, while \"advice\" triggers a forward look and concrete steps."
+  },
+  {
+   "id": "practices/advice-not-feedback#2",
+   "page": "practices/advice-not-feedback",
+   "kind": "recall",
+   "q": "Why is it useful to ask for \"one\" thing?",
+   "a": "It lowers the bar for candour and forces the other person to pick what matters most."
+  },
+  {
+   "id": "practices/advice-not-feedback#3",
+   "page": "practices/advice-not-feedback",
+   "kind": "recall",
+   "q": "What is the fourth step in taking advice and why does it matter?",
+   "a": "Closing the loop: telling them what you changed; it's a thank-you and an invitation for the next piece of advice."
+  },
+  {
+   "id": "practices/judging-committee#1",
+   "page": "practices/judging-committee",
+   "kind": "recall",
+   "q": "Why does the committee also need outsiders?",
+   "a": "Because insiders share the same assumptions; outsiders see with fresh eyes and are less polite about house habits."
+  },
+  {
+   "id": "practices/judging-committee#2",
+   "page": "practices/judging-committee",
+   "kind": "recall",
+   "q": "Why isn't it enough to look only at the mean score?",
+   "a": "Because the mean hides spread: one very low score can point to a serious problem others don't see."
+  },
+  {
+   "id": "practices/judging-committee#3",
+   "page": "practices/judging-committee",
+   "kind": "recall",
+   "q": "What do you add to a 0–10 score to get useful information?",
+   "a": "The question of what would bring the work closer to a 10 (forward-looking advice)."
+  },
+  {
+   "id": "practices/mistake-quota#1",
+   "page": "practices/mistake-quota",
+   "kind": "recall",
+   "q": "What is a mistake quota and why does it work?",
+   "a": "A daily or weekly target number of mistakes or awkward attempts; it turns a mistake from something you avoid into a point you collect and increases the number of attempt–feedback loops."
+  },
+  {
+   "id": "practices/mistake-quota#2",
+   "page": "practices/mistake-quota",
+   "kind": "recall",
+   "q": "What is the right purpose of reviewing mistakes?",
+   "a": "To educate your future self, not to shame your past self."
+  },
+  {
+   "id": "practices/mistake-quota#3",
+   "page": "practices/mistake-quota",
+   "kind": "recall",
+   "q": "How can a mistake quota lose its meaning?",
+   "a": "If you start making easy, deliberate mistakes to fill it (Goodhart's law)."
+  },
+  {
    "id": "studies/bloom-talent#1",
    "page": "studies/bloom-talent",
    "kind": "recall",
@@ -146,6 +377,34 @@
    "kind": "recall",
    "q": "What is the main methodological weakness of Bloom's study?",
    "a": "Retrospective interviews with no comparison group: survivorship bias; we don't know how many similar children didn't succeed."
+  },
+  {
+   "id": "studies/learning-styles#1",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "What is the \"meshing hypothesis\" of learning styles, and what does research show?",
+   "a": "That learners learn better when instruction matches their style; properly run experiments don't confirm it."
+  },
+  {
+   "id": "studies/learning-styles#2",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "What kind of experiment would be needed to prove learning styles?",
+   "a": "Classify learners by style and randomly teach each group in different modes; the proof would be an interaction (each group learns best in its own mode)."
+  },
+  {
+   "id": "studies/learning-styles#3",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "What is true about modes of learning?",
+   "a": "People have preferences; some content is better delivered in a particular mode; combining words and pictures helps everyone."
+  },
+  {
+   "id": "studies/learning-styles#4",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "What broader lesson does Grant draw from the learning-styles myth?",
+   "a": "That we confuse comfort with effectiveness; the mode we like isn't necessarily the one we learn most from."
   },
   {
    "id": "studies/tennessee-star#1",
@@ -213,6 +472,104 @@
    "a": "Disciplino, veščino, ki so jo vadili dve leti; o strategiji ni govoril."
   },
   {
+   "id": "chapters/01-discomfort#1",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "Katere so tri oblike poguma za nelagodje?",
+   "a": "Sprejmi nelagodje (opusti udobne metode), išči ga (začni, preden se počutiš pripravljenega) in ga okrepi (naredi več napak, kot jih drugi sploh poskusijo)."
+  },
+  {
+   "id": "chapters/01-discomfort#2",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "Zakaj so učni stili po Grantu zavajajoči?",
+   "a": "Raziskave ne podpirajo prilagajanja pouka stilu; stil, ki ga imamo radi, je tisti, ki nam je udoben, ne nujno tisti, s katerim se največ naučimo."
+  },
+  {
+   "id": "chapters/01-discomfort#3",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "Kakšne vrste problem je odlašanje?",
+   "a": "Problem upravljanja s čustvi, ne s časom: izogibamo se neprijetnim občutkom, ki jih zbudi naloga."
+  },
+  {
+   "id": "chapters/01-discomfort#4",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus Woolleyjeve in Fishbacha z improvizacijo?",
+   "a": "Udeleženci, ki so jim rekli, da je nerodnost znak, da vaja deluje, so vztrajali dlje in več tvegali."
+  },
+  {
+   "id": "chapters/01-discomfort#5",
+   "page": "chapters/01-discomfort",
+   "kind": "recall",
+   "q": "Koliko napak na dan si je zadal Benny Lewis?",
+   "a": "Najmanj 200; napredek je meril s številom napak."
+  },
+  {
+   "id": "chapters/02-sponges#1",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "Kaj loči povratno informacijo od nasveta?",
+   "a": "Povratna informacija ocenjuje, kako si bil zadnjič (nazaj); nasvet pove, kako biti boljši naslednjič (naprej)."
+  },
+  {
+   "id": "chapters/02-sponges#2",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "Katero vprašanje Grant uporablja namesto prošnje za povratno informacijo?",
+   "a": "»Kaj je ena stvar, ki jo lahko naredim bolje?«"
+  },
+  {
+   "id": "chapters/02-sponges#3",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "Kaj sta Becker in Woessmann ugotovila o protestantski delovni etiki?",
+   "a": "Da je bila prednost protestantskih območij posledica predvsem pismenosti, ne delovne etike."
+  },
+  {
+   "id": "chapters/02-sponges#4",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "Po katerih treh merilih izbereš, pri kom iščeš nasvet?",
+   "a": "Skrb (mu je mar zate), verodostojnost (se spozna) in poznavanje (pozna tebe in nalogo)."
+  },
+  {
+   "id": "chapters/02-sponges#5",
+   "page": "chapters/02-sponges",
+   "kind": "recall",
+   "q": "Kako Grant loči vljudnost od prijaznosti?",
+   "a": "Vljudnost zamolči povratno informacijo, da se danes počutiš dobro; prijaznost ponudi odkrit nasvet za jutri."
+  },
+  {
+   "id": "chapters/03-imperfectionists#1",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "Katere so tri napake perfekcionistov po Grantu?",
+   "a": "Obsedenost z nepomembnimi podrobnostmi, izogibanje težkim neznanim nalogam in samobičanje po napakah."
+  },
+  {
+   "id": "chapters/03-imperfectionists#2",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "Zakaj »naredi, kar najbolje znaš« deluje slabše od konkretnega zahtevnega cilja?",
+   "a": "Ker ne da jasne mere: konkreten zahteven cilj usmeri pozornost, poveča trud in vztrajnost ter spodbudi iskanje strategij."
+  },
+  {
+   "id": "chapters/03-imperfectionists#3",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "Kako deluje Grantova ocenjevalna komisija?",
+   "a": "5–7 notranjih in zunanjih ljudi oceni delo od 0 do 10 in pove, kako ga približati desetki; nehaš, ko dosežeš ciljno (npr. 9) oziroma sprejemljivo oceno (npr. 8)."
+  },
+  {
+   "id": "chapters/03-imperfectionists#4",
+   "page": "chapters/03-imperfectionists",
+   "kind": "recall",
+   "q": "Čemu je po Grantu namenjen pregled napak?",
+   "a": "Da poučiš svoj prihodnji jaz, ne da osramotiš preteklega."
+  },
+  {
    "id": "concepts/character-skills#1",
    "page": "concepts/character-skills",
    "kind": "recall",
@@ -239,6 +596,34 @@
    "kind": "recall",
    "q": "Kaj je pokazal poskus s podjetniki v uvodu v I. del?",
    "a": "Pet dni urjenja osebne pobude je dobičke povečalo za 30 % v dveh letih, skoraj trikrat bolj kot klasično poslovno usposabljanje."
+  },
+  {
+   "id": "concepts/discomfort#1",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "Kaj je po Grantu najboljši način za pospešitev rasti?",
+   "a": "Nelagodje sprejeti, ga iskati in ga okrepiti."
+  },
+  {
+   "id": "concepts/discomfort#2",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "Kaj so »želene težave« (Bjork)?",
+   "a": "Učni pogoji, ki upočasnijo napredek med vadbo, a izboljšajo trajno znanje, npr. priklic, razpršena in prepletena vadba."
+  },
+  {
+   "id": "concepts/discomfort#3",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "Zakaj učenci pogosto izberejo slabše učne metode?",
+   "a": "Ker tekočnost zamenjujejo z učenjem: ko gre gladko, se jim zdi, da se učijo, čeprav se naučijo manj."
+  },
+  {
+   "id": "concepts/discomfort#4",
+   "page": "concepts/discomfort",
+   "kind": "recall",
+   "q": "Katero nelagodje ne pomaga pri učenju?",
+   "a": "Nelagodje zaradi preobremenitve, strahu ali sramu, ki presega rob zmožnosti."
   },
   {
    "id": "concepts/distance-traveled#1",
@@ -269,6 +654,48 @@
    "a": "Da so ljudje z velikim napredkom večinoma rezultat priložnosti, motivacije in učenja, ne prirojenih izjemnih sposobnosti."
   },
   {
+   "id": "concepts/human-sponge#1",
+   "page": "concepts/human-sponge",
+   "kind": "recall",
+   "q": "Katere tri stvari počne »človeška goba«?",
+   "a": "Proaktivno vpija informacije, jih filtrira (izbere kakovostne vire) in se prilagodi."
+  },
+  {
+   "id": "concepts/human-sponge#2",
+   "page": "concepts/human-sponge",
+   "kind": "recall",
+   "q": "Kaj je absorpcijska sposobnost in od česa je odvisna?",
+   "a": "Zmožnost prepoznati, vgraditi in uporabiti novo znanje; odvisna je od obstoječega znanja."
+  },
+  {
+   "id": "concepts/human-sponge#3",
+   "page": "concepts/human-sponge",
+   "kind": "recall",
+   "q": "Kateri dve napaki naredimo ob kritiki namesto prilagoditve?",
+   "a": "Pretiran odziv (spremenimo vse) in premajhen popravek (kritiko zavrnemo ali vzamemo le simbolično)."
+  },
+  {
+   "id": "concepts/imperfectionism#1",
+   "page": "concepts/imperfectionism",
+   "kind": "recall",
+   "q": "Kateri obraz perfekcionizma je škodljiv: stremljenja ali skrbi?",
+   "a": "Skrbi (strah pred napako, samokritika); stremljenja (visoki standardi) so lahko celo nekoliko koristna."
+  },
+  {
+   "id": "concepts/imperfectionism#2",
+   "page": "concepts/imperfectionism",
+   "kind": "recall",
+   "q": "Pri katerih nalogah je popolnost smiselna?",
+   "a": "Pri ozkih, predvidljivih nalogah z jasnim merilom, kot so potapljanje, gimnastika ali varnostni postopki."
+  },
+  {
+   "id": "concepts/imperfectionism#3",
+   "page": "concepts/imperfectionism",
+   "kind": "recall",
+   "q": "Kaj je zadovoljevanje (satisficing)?",
+   "a": "Izbira prve možnosti, ki je dovolj dobra, namesto iskanja najboljše (Herbert Simon)."
+  },
+  {
    "id": "concepts/scaffolding#1",
    "page": "concepts/scaffolding",
    "kind": "recall",
@@ -297,6 +724,69 @@
    "a": "Ljudje, ki ne vidijo poti, nehajo sanjati o cilju; voljo vžgemo tako, da pokažemo pot."
   },
   {
+   "id": "practices/advice-not-feedback#1",
+   "page": "practices/advice-not-feedback",
+   "kind": "recall",
+   "q": "Zakaj prošnja za nasvet prinese več uporabnih predlogov kot prošnja za povratno informacijo?",
+   "a": "Ker »povratna informacija« sproži ocenjevanje in vljudnost, »nasvet« pa pogled naprej in konkretne korake."
+  },
+  {
+   "id": "practices/advice-not-feedback#2",
+   "page": "practices/advice-not-feedback",
+   "kind": "recall",
+   "q": "Zakaj je koristno, da vprašaš za »eno« stvar?",
+   "a": "Zniža prag za iskrenost in prisili sogovornika, da izbere najpomembnejše."
+  },
+  {
+   "id": "practices/advice-not-feedback#3",
+   "page": "practices/advice-not-feedback",
+   "kind": "recall",
+   "q": "Kaj je četrti korak pri sprejemanju nasveta in zakaj je pomemben?",
+   "a": "Zapreti zanko: povedati, kaj si spremenil; to je zahvala in povabilo k naslednjemu nasvetu."
+  },
+  {
+   "id": "practices/judging-committee#1",
+   "page": "practices/judging-committee",
+   "kind": "recall",
+   "q": "Zakaj komisija potrebuje tudi zunanje člane?",
+   "a": "Ker notranji ljudje delijo iste predpostavke; zunanji vidijo s svežimi očmi in so manj vljudni do domačih navad."
+  },
+  {
+   "id": "practices/judging-committee#2",
+   "page": "practices/judging-committee",
+   "kind": "recall",
+   "q": "Zakaj ni dovolj gledati samo povprečne ocene?",
+   "a": "Ker povprečje skrije razpršenost: ena zelo nizka ocena lahko kaže resno težavo, ki jo drugi ne vidijo."
+  },
+  {
+   "id": "practices/judging-committee#3",
+   "page": "practices/judging-committee",
+   "kind": "recall",
+   "q": "Kaj dodaš k oceni 0–10, da dobiš uporabno informacijo?",
+   "a": "Vprašanje, kaj bi delo približalo desetki (nasvet, obrnjen naprej)."
+  },
+  {
+   "id": "practices/mistake-quota#1",
+   "page": "practices/mistake-quota",
+   "kind": "recall",
+   "q": "Kaj je kvota napak in zakaj deluje?",
+   "a": "Dnevni ali tedenski cilj števila napak ali nerodnih poskusov; napako spremeni iz nečesa, čemur se izogibaš, v točko, ki jo zbiraš, in poveča število zank poskus–povratna informacija."
+  },
+  {
+   "id": "practices/mistake-quota#2",
+   "page": "practices/mistake-quota",
+   "kind": "recall",
+   "q": "Kakšna je pravilna vloga pregleda napak?",
+   "a": "Izobraziti prihodnjega sebe, ne osramotiti preteklega."
+  },
+  {
+   "id": "practices/mistake-quota#3",
+   "page": "practices/mistake-quota",
+   "kind": "recall",
+   "q": "Kako lahko kvota napak izgubi smisel?",
+   "a": "Če začneš delati lahke, namerne napake, da napolniš kvoto (Goodhartov zakon)."
+  },
+  {
    "id": "studies/bloom-talent#1",
    "page": "studies/bloom-talent",
    "kind": "recall",
@@ -323,6 +813,34 @@
    "kind": "recall",
    "q": "Katera je glavna metodološka slabost Bloomove raziskave?",
    "a": "Retrospektivni intervjuji brez primerjalne skupine: pristranskost preživelih, ne vemo, koliko podobnih otrok ni uspelo."
+  },
+  {
+   "id": "studies/learning-styles#1",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "Kaj je »hipoteza ujemanja« pri učnih stilih in kaj kažejo raziskave?",
+   "a": "Da se učenci bolje učijo, če pouk ustreza njihovemu stilu; ustrezno izvedeni poskusi tega ne potrjujejo."
+  },
+  {
+   "id": "studies/learning-styles#2",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "Kakšen poskus bi potreboval dokaz za učne stile?",
+   "a": "Učence razdeliš po stilu in vsako skupino naključno poučuješ v različnih načinih; dokaz bi bila interakcija (vsaka skupina se najbolje uči v svojem načinu)."
+  },
+  {
+   "id": "studies/learning-styles#3",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "Kaj v zvezi z načini učenja vendarle drži?",
+   "a": "Ljudje imajo preference; nekatere vsebine je bolje podati v določenem načinu; kombinacija besed in slik pomaga vsem."
+  },
+  {
+   "id": "studies/learning-styles#4",
+   "page": "studies/learning-styles",
+   "kind": "recall",
+   "q": "Kakšno splošnejšo lekcijo Grant izpelje iz mita o učnih stilih?",
+   "a": "Da zamenjujemo udobje z učinkovitostjo; način, ki ga imamo radi, ni nujno tisti, s katerim se največ naučimo."
   },
   {
    "id": "studies/tennessee-star#1",

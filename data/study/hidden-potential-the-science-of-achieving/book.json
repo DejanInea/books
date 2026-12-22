@@ -71,6 +71,8 @@
   },
   "sims": [
     ["headstart", "concepts/distance-traveled"],
+    ["discomfort", "practices/mistake-quota"],
+    ["committee", "practices/judging-committee"],
     ["dip", "concepts/backtracking"],
     ["passion", "concepts/harmonious-passion"]
   ]
