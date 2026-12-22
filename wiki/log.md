@@ -258,3 +258,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Prolog (Mann Gulch, Storm King, zmota prvega vtisa) s pojmom ponovni premislek in odučenje ter raziskavo zmota prvega vtisa; 1. poglavje s pojmoma štirje načini in krog ponovnega premisleka ter raziskavo italijanskih podjetnikov.
 - Nova modela v `models.js`: `cycles` (prepričanost upočasni posodabljanje pogleda, ko se svet spremeni) in `polarize` (črno-belo okvirjanje in poslušanje; za 8. pogl.); številke v besedilu preverjene s skripto.
 - Viri: uradni odlomek prologa (Penguin AU), intervju Greater Good (2021), neodvisni povzetki; ozadje označeno. Kviz: 12 vprašanj; 29 kartic; 8 točk za preverjanje (⚠️).
+
+## [2026-12-22] enrich | Premisli še enkrat: faza 2, I. del (pogl. 2–4)
+- Poglavja 2–4 (SL + EN): Kavčni strokovnjak in slepar, Veselje ob zmoti, Klub dobrega spopada; pojmi samozavestna ponižnost, gora neumnosti in umerjenost (s kritiko Dunning-Krugerja kot `[!contradiction]`), odmik, konflikt o nalogi in v odnosu; raziskava supernapovedovalci; praksi dnevnik ponovnega premisleka in izzivalna mreža.
+- Nova datoteka `app/public/study/think-tools.js` z orodjema `calibrate` (10 trditev s prepričanostjo, razlika, Brierjeva ocena, zgodovina krogov) in `rethink` (prepričanja s pogoji za spremembo in pregledi); preverjeni v jsdom.
+- Kviz: 26 vprašanj; 66 kartic; 17 točk za preverjanje (⚠️).

@@ -92,6 +92,160 @@
    "a": "Because smarter people are better at finding reasons for what they already believe (rationalizing); with politically charged data they can even be more biased."
   },
   {
+   "id": "chapters/02-confidence#1",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "What is armchair quarterback syndrome?",
+   "a": "When confidence exceeds competence, like the fan on the couch who knows better than the coach."
+  },
+  {
+   "id": "chapters/02-confidence#2",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "What is impostor syndrome in Grant's framework?",
+   "a": "When competence exceeds confidence: you're more capable than you believe."
+  },
+  {
+   "id": "chapters/02-confidence#3",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Where did the worst performers in Dunning and Kruger's study rate themselves, and where were they really?",
+   "a": "They rated themselves at the 62nd percentile but were actually at the 12th."
+  },
+  {
+   "id": "chapters/02-confidence#4",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "How did Halla Tómasdóttir respond to her own doubt?",
+   "a": "She channelled it into learning (about campaigning and voters), not retreat; from about 1 % she reached second place with about 28 %."
+  },
+  {
+   "id": "chapters/02-confidence#5",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Which three benefits of impostor thoughts does Grant list?",
+   "a": "They motivate you to work harder, to work smarter (rethink strategy) and to learn better (ask others for help)."
+  },
+  {
+   "id": "chapters/02-confidence#6",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "What is Anton's syndrome, and why does Grant mention it?",
+   "a": "Blindness the patient isn't aware of; a metaphor for blind spots in our knowledge that we can't see because we don't know what we don't know."
+  },
+  {
+   "id": "chapters/03-joy-wrong#1",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "What did Kahneman say when he learned he was wrong?",
+   "a": "That it was wonderful, because being wrong is the only way he feels sure he has learned anything."
+  },
+  {
+   "id": "chapters/03-joy-wrong#2",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "What is Greenwald's \"totalitarian ego\"?",
+   "a": "An inner dictator that controls information, rewrites history and rejects evidence that threatens the self-image."
+  },
+  {
+   "id": "chapters/03-joy-wrong#3",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "Which two kinds of detachment does Grant recommend?",
+   "a": "Detaching your present self from your past self, and detaching your opinions from your identity (anchor identity in values)."
+  },
+  {
+   "id": "chapters/03-joy-wrong#4",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "What was the strongest predictor of superforecasters' success?",
+   "a": "How often they updated their beliefs (not intelligence)."
+  },
+  {
+   "id": "chapters/03-joy-wrong#5",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "What happened when Andrew Lyne publicly admitted his mistake?",
+   "a": "His colleagues at the conference gave him a standing ovation."
+  },
+  {
+   "id": "chapters/04-good-fight#1",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "What's the difference between relationship conflict and task conflict?",
+   "a": "Relationship conflict is a personal, emotional clash (\"I don't like you\"); task conflict is a clash about ideas and decisions."
+  },
+  {
+   "id": "chapters/04-good-fight#2",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "How did the Wright brothers test arguments?",
+   "a": "They argued for hours and sometimes switched sides to test an argument from the other angle."
+  },
+  {
+   "id": "chapters/04-good-fight#3",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Who are disagreeable givers, and why are they valuable?",
+   "a": "People who are rough on the outside but care about others; they challenge you because they care, which makes them the best members of a challenge network."
+  },
+  {
+   "id": "chapters/04-good-fight#4",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Why does Grant advise against \"agreeing to disagree\"?",
+   "a": "Because it often means the thinking stops; it's better to keep the dispute going as a discussion about what's true."
+  },
+  {
+   "id": "chapters/04-good-fight#5",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Whom did Brad Bird recruit for The Incredibles?",
+   "a": "\"Pirates\": malcontents and black sheep who challenged the established ways of working."
+  },
+  {
+   "id": "concepts/confident-humility#1",
+   "page": "concepts/confident-humility",
+   "kind": "recall",
+   "q": "In confident humility, what does the confidence refer to, and what does the humility refer to?",
+   "a": "Confidence refers to your ability to learn and find a solution; humility to your current knowledge, methods and opinions."
+  },
+  {
+   "id": "concepts/confident-humility#2",
+   "page": "concepts/confident-humility",
+   "kind": "recall",
+   "q": "Why isn't confident humility a midpoint between confidence and humility?",
+   "a": "Because they refer to different things, so both can be high at the same time."
+  },
+  {
+   "id": "concepts/confident-humility#3",
+   "page": "concepts/confident-humility",
+   "kind": "recall",
+   "q": "How do humble leaders affect teams, according to Owens and Hekman's research?",
+   "a": "Teams learn more and are more engaged, especially when the leader shows humility from strength."
+  },
+  {
+   "id": "concepts/detachment#1",
+   "page": "concepts/detachment",
+   "kind": "recall",
+   "q": "Why does Grant recommend anchoring your identity in values rather than opinions?",
+   "a": "Because values stay while opinions can change; if identity rests on opinions, every piece of counter-evidence is an attack on you."
+  },
+  {
+   "id": "concepts/detachment#2",
+   "page": "concepts/detachment",
+   "kind": "recall",
+   "q": "How does the totalitarian ego block rethinking?",
+   "a": "It controls information, rewrites the memory of past predictions and rejects evidence that threatens the self-image."
+  },
+  {
+   "id": "concepts/detachment#3",
+   "page": "concepts/detachment",
+   "kind": "recall",
+   "q": "What is detaching your present self from your past self?",
+   "a": "Being able to say \"I was wrong then\" without shame, because it means you've made progress."
+  },
+  {
    "id": "concepts/four-modes#1",
    "page": "concepts/four-modes",
    "kind": "recall",
@@ -125,6 +279,41 @@
    "kind": "recall",
    "q": "How do the preacher and prosecutor reinforce each other in conversation?",
    "a": "When one person acts as prosecutor, the other defends by preaching, and vice versa; the spiral makes it less likely that anyone rethinks."
+  },
+  {
+   "id": "concepts/mount-stupid#1",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "What is Mount Stupid?",
+   "a": "The peak of overconfidence when you've learned a little about something: enough to feel competent, too little to see what you don't know."
+  },
+  {
+   "id": "concepts/mount-stupid#2",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "What does it mean for someone to be well calibrated?",
+   "a": "Their confidence matches how often they're right (at 90 % they're right about 9 times out of 10)."
+  },
+  {
+   "id": "concepts/mount-stupid#3",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "What is Dunning and Kruger's \"double burden\"?",
+   "a": "Recognizing a good answer takes the same knowledge as producing one, so the least skilled are worst at seeing their own mistakes."
+  },
+  {
+   "id": "concepts/mount-stupid#4",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "What is the main critique of the Dunning-Kruger effect?",
+   "a": "The signature graph also emerges from random data (regression to the mean, the better-than-average effect), so the claim that the worst performers overestimate themselves most is weaker than it looks."
+  },
+  {
+   "id": "concepts/mount-stupid#5",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "What does the Brier score measure?",
+   "a": "The mean squared difference between forecast probability and outcome; 0 is perfect, and always forecasting 50 % gives 0.25."
   },
   {
    "id": "concepts/rethinking-cycle#1",
@@ -169,6 +358,55 @@
    "a": "Experts are so anchored in existing rules that they adapt worse to change; experienced bridge players adapted to changed rules worse than novices."
   },
   {
+   "id": "concepts/task-vs-relationship-conflict#1",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "recall",
+   "q": "Which two kinds of conflict does Karen Jehn distinguish, and how do they affect performance?",
+   "a": "Relationship conflict (personal, emotional) hurts performance; task conflict (about ideas) can help it, conditionally."
+  },
+  {
+   "id": "concepts/task-vs-relationship-conflict#2",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "recall",
+   "q": "Under which conditions is task conflict most likely to help?",
+   "a": "When relationship conflict is low, on non-routine tasks and decisions, in top management teams and with high psychological safety."
+  },
+  {
+   "id": "concepts/task-vs-relationship-conflict#3",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "recall",
+   "q": "How do you check whether a dispute is really about the task?",
+   "a": "Ask whether it would disappear if someone else had proposed the same idea; if so, it's probably relationship or status conflict."
+  },
+  {
+   "id": "practices/challenge-network#1",
+   "page": "practices/challenge-network",
+   "kind": "recall",
+   "q": "How does a challenge network differ from a support network?",
+   "a": "A support network gives you courage and safety; a challenge network shows you blind spots and brings doubt and new information."
+  },
+  {
+   "id": "practices/challenge-network#2",
+   "page": "practices/challenge-network",
+   "kind": "recall",
+   "q": "What's a simple test of whether your challenge network works?",
+   "a": "Whether anyone in it has convinced you to change your mind in the past year."
+  },
+  {
+   "id": "practices/rethinking-log#1",
+   "page": "practices/rethinking-log",
+   "kind": "recall",
+   "q": "Why does it matter to write down what would change your mind before looking for evidence?",
+   "a": "Because later you can check whether you changed your view because of evidence or mood, and because it forces you to frame the belief as a testable hypothesis."
+  },
+  {
+   "id": "practices/rethinking-log#2",
+   "page": "practices/rethinking-log",
+   "kind": "recall",
+   "q": "What does it mean if you haven't updated a single belief in the log in a year?",
+   "a": "You're probably not looking for disconfirming evidence, or the beliefs are too vague to be refuted."
+  },
+  {
    "id": "studies/first-instinct-fallacy#1",
    "page": "studies/first-instinct-fallacy",
    "kind": "recall",
@@ -202,6 +440,27 @@
    "kind": "recall",
    "q": "Why can comparing mean revenue in this study be misleading?",
    "a": "Because startup revenue is highly skewed; a few successful firms can greatly raise the mean of a small group."
+  },
+  {
+   "id": "studies/superforecasters#1",
+   "page": "studies/superforecasters",
+   "kind": "recall",
+   "q": "According to Tetlock and Mellers, what was the strongest predictor of superforecasters' success?",
+   "a": "Perpetual beta: the habit of frequently updating beliefs and self-improvement; per Tetlock roughly three times as powerful as intelligence."
+  },
+  {
+   "id": "studies/superforecasters#2",
+   "page": "studies/superforecasters",
+   "kind": "recall",
+   "q": "How do superforecasters update their forecasts?",
+   "a": "Often and in small steps, with fine-grained probabilities, not in jumps."
+  },
+  {
+   "id": "studies/superforecasters#3",
+   "page": "studies/superforecasters",
+   "kind": "recall",
+   "q": "What's the difference between Tetlock's foxes and hedgehogs?",
+   "a": "Foxes use several models and are self-critical; hedgehogs have one big theory and lots of confidence. Foxes forecast better."
   }
  ],
  "sl": [
@@ -297,6 +556,160 @@
    "a": "Ker pametnejši ljudje bolje najdejo razloge za to, kar že verjamejo (racionalizirajo); pri politično nabitih podatkih so zato lahko celo bolj pristranski."
   },
   {
+   "id": "chapters/02-confidence#1",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Kaj je sindrom kavčnega strokovnjaka?",
+   "a": "Ko je samozavest večja od kompetence; kot gledalec, ki s kavča ve bolje od trenerja."
+  },
+  {
+   "id": "chapters/02-confidence#2",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Kaj je sindrom sleparja v Grantovem okviru?",
+   "a": "Ko je kompetenca večja od samozavesti: si sposobnejši, kot verjameš."
+  },
+  {
+   "id": "chapters/02-confidence#3",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Kje so se v raziskavi Dunninga in Krugerja ocenili najslabši in kje so bili v resnici?",
+   "a": "Ocenili so se pri 62. percentilu, v resnici pa so bili pri 12."
+  },
+  {
+   "id": "chapters/02-confidence#4",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Kako se je Halla Tómasdóttir odzvala na lasten dvom?",
+   "a": "Dvom je usmerila v učenje (o kampanji in volivcih), ne v umik; s približno 1 % je prišla na drugo mesto z okoli 28 %."
+  },
+  {
+   "id": "chapters/02-confidence#5",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Katere tri koristi sleparskih misli našteje Grant?",
+   "a": "Motivirajo, da delaš več, da delaš pametneje (premisliš strategijo) in da se bolje učiš (vprašaš druge za pomoč)."
+  },
+  {
+   "id": "chapters/02-confidence#6",
+   "page": "chapters/02-confidence",
+   "kind": "recall",
+   "q": "Kaj je Antonov sindrom in zakaj ga Grant omeni?",
+   "a": "Slepota, ki se je bolnik ne zaveda; metafora za slepe pege v znanju, ki jih ne vidimo, ker ne vemo, česa ne vemo."
+  },
+  {
+   "id": "chapters/03-joy-wrong#1",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "Kaj je Kahneman rekel, ko je izvedel, da se je motil?",
+   "a": "Da je to super, ker je zmota edini način, da je prepričan, da se je kaj naučil."
+  },
+  {
+   "id": "chapters/03-joy-wrong#2",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "Kaj je »totalitarni ego« po Greenwaldu?",
+   "a": "Notranji diktator, ki nadzoruje informacije, prepisuje zgodovino in zavrača dokaze, ki ogrožajo samopodobo."
+  },
+  {
+   "id": "chapters/03-joy-wrong#3",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "Kateri dve vrsti odmika priporoča Grant?",
+   "a": "Odmik sedanjega sebe od preteklega in odmik mnenj od identitete (identiteta naj temelji na vrednotah)."
+  },
+  {
+   "id": "chapters/03-joy-wrong#4",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "Kaj je bil najmočnejši napovednik uspeha supernapovedovalcev?",
+   "a": "Kako pogosto so posodabljali svoja prepričanja (ne inteligenca)."
+  },
+  {
+   "id": "chapters/03-joy-wrong#5",
+   "page": "chapters/03-joy-wrong",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo, ko je Andrew Lyne javno priznal napako?",
+   "a": "Dobil je stoječe ovacije kolegov na konferenci."
+  },
+  {
+   "id": "chapters/04-good-fight#1",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Kakšna je razlika med konfliktom v odnosu in konfliktom o nalogi?",
+   "a": "Konflikt v odnosu je osebni, čustveni spor (»ne maram te«); konflikt o nalogi je spor o idejah in odločitvah."
+  },
+  {
+   "id": "chapters/04-good-fight#2",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Kako sta brata Wright preizkušala argumente?",
+   "a": "Prepirala sta se ure in ure in včasih zamenjala strani, da bi argument preizkusila z drugega zornega kota."
+  },
+  {
+   "id": "chapters/04-good-fight#3",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Kdo so neprijetni dajalci in zakaj so dragoceni?",
+   "a": "Ljudje, ki so na zunaj hrapavi, a jim je mar za druge; izzovejo te, ker jim je mar, zato so najboljši člani izzivalne mreže."
+  },
+  {
+   "id": "chapters/04-good-fight#4",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Zakaj Grant odsvetuje »dogovor, da se ne strinjamo«?",
+   "a": "Ker pogosto pomeni konec razmišljanja; bolje je spor nadaljevati kot razpravo o tem, kaj je res."
+  },
+  {
+   "id": "chapters/04-good-fight#5",
+   "page": "chapters/04-good-fight",
+   "kind": "recall",
+   "q": "Koga je Brad Bird zbral za film Neverjetni?",
+   "a": "»Pirate«: nezadovoljneže in črne ovce, ki so izzivali ustaljene načine dela."
+  },
+  {
+   "id": "concepts/confident-humility#1",
+   "page": "concepts/confident-humility",
+   "kind": "recall",
+   "q": "Na kaj se v samozavestni ponižnosti nanaša samozavest in na kaj ponižnost?",
+   "a": "Samozavest na tvojo sposobnost, da se naučiš in najdeš rešitev; ponižnost na tvoje trenutno znanje, metode in mnenja."
+  },
+  {
+   "id": "concepts/confident-humility#2",
+   "page": "concepts/confident-humility",
+   "kind": "recall",
+   "q": "Zakaj samozavestna ponižnost ni sredina med samozavestjo in ponižnostjo?",
+   "a": "Ker se nanašata na različni stvari, zato sta lahko obe hkrati visoki."
+  },
+  {
+   "id": "concepts/confident-humility#3",
+   "page": "concepts/confident-humility",
+   "kind": "recall",
+   "q": "Kako ponižni vodje vplivajo na ekipe po raziskavah Owensa in Hekmana?",
+   "a": "Ekipe se več učijo in so bolj vključene, zlasti ko vodja ponižnost pokaže iz moči."
+  },
+  {
+   "id": "concepts/detachment#1",
+   "page": "concepts/detachment",
+   "kind": "recall",
+   "q": "Zakaj Grant priporoča, da identiteto vežeš na vrednote in ne na mnenja?",
+   "a": "Ker vrednote ostanejo, mnenja pa se lahko spremenijo; če je identiteta na mnenjih, je vsak nasprotni dokaz napad nate."
+  },
+  {
+   "id": "concepts/detachment#2",
+   "page": "concepts/detachment",
+   "kind": "recall",
+   "q": "Kako totalitarni ego ovira premislek?",
+   "a": "Nadzoruje informacije, prepisuje spomin na pretekle napovedi in zavrača dokaze, ki ogrožajo samopodobo."
+  },
+  {
+   "id": "concepts/detachment#3",
+   "page": "concepts/detachment",
+   "kind": "recall",
+   "q": "Kaj je odmik sedanjega sebe od preteklega?",
+   "a": "Zmožnost reči »takrat sem se motil« brez sramu, ker to pomeni, da si napredoval."
+  },
+  {
    "id": "concepts/four-modes#1",
    "page": "concepts/four-modes",
    "kind": "recall",
@@ -330,6 +743,41 @@
    "kind": "recall",
    "q": "Kako se pridigar in tožilec v pogovoru okrepita?",
    "a": "Ko nekdo nastopi kot tožilec, se drugi brani s pridiganjem, in obratno; spirala zmanjša možnost, da bi kdor koli premislil."
+  },
+  {
+   "id": "concepts/mount-stupid#1",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "Kaj je gora neumnosti?",
+   "a": "Vrh pretirane samozavesti, ko se o nečem malo naučiš: dovolj, da se počutiš kompetentnega, premalo, da bi videl, česa ne veš."
+  },
+  {
+   "id": "concepts/mount-stupid#2",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "Kaj pomeni, da je nekdo dobro umerjen?",
+   "a": "Da se njegova prepričanost ujema s pogostostjo, s katero ima prav (pri 90 % ima prav približno 9-krat od 10)."
+  },
+  {
+   "id": "concepts/mount-stupid#3",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "Kaj je »dvojno breme« po Dunningu in Krugerju?",
+   "a": "Za prepoznavanje dobrega odgovora potrebuješ isto znanje kot za njegovo tvorbo, zato najmanj vešči najslabše vidijo svoje napake."
+  },
+  {
+   "id": "concepts/mount-stupid#4",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "Kaj je glavna kritika Dunning-Krugerjevega učinka?",
+   "a": "Značilen graf nastane tudi iz naključnih podatkov (regresija k povprečju, učinek »boljši od povprečja«), zato je trditev, da se najslabši najbolj precenjujejo, šibkejša, kot se zdi."
+  },
+  {
+   "id": "concepts/mount-stupid#5",
+   "page": "concepts/mount-stupid",
+   "kind": "recall",
+   "q": "Kaj meri Brierjeva ocena?",
+   "a": "Povprečje kvadratov razlik med napovedano verjetnostjo in izidom; 0 je popolno, 0,25 dobiš z vedno enako napovedjo 50 %."
   },
   {
    "id": "concepts/rethinking-cycle#1",
@@ -374,6 +822,55 @@
    "a": "Strokovnjaki so tako zasidrani v obstoječa pravila, da se slabše prilagodijo spremembi; izkušeni igralci bridža so se slabše prilagodili spremenjenim pravilom kot začetniki."
   },
   {
+   "id": "concepts/task-vs-relationship-conflict#1",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "recall",
+   "q": "Kateri vrsti konflikta loči Karen Jehn in kakšen je njun vpliv na uspešnost?",
+   "a": "Konflikt v odnosu (oseben, čustven) uspešnosti škodi; konflikt o nalogi (o idejah) ji lahko koristi, pogojno."
+  },
+  {
+   "id": "concepts/task-vs-relationship-conflict#2",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "recall",
+   "q": "Pod katerimi pogoji konflikt o nalogi najverjetneje koristi?",
+   "a": "Ko je konflikt v odnosu nizek, pri nerutinskih nalogah in odločanju, v vodstvenih ekipah in ob visoki psihološki varnosti."
+  },
+  {
+   "id": "concepts/task-vs-relationship-conflict#3",
+   "page": "concepts/task-vs-relationship-conflict",
+   "kind": "recall",
+   "q": "Kako preveriš, ali je spor v resnici o nalogi?",
+   "a": "Vprašaš, ali bi spor izginil, če bi isto idejo predlagal kdo drug; če bi, gre verjetno za konflikt v odnosu ali o statusu."
+  },
+  {
+   "id": "practices/challenge-network#1",
+   "page": "practices/challenge-network",
+   "kind": "recall",
+   "q": "V čem se izzivalna mreža razlikuje od mreže podpore?",
+   "a": "Mreža podpore ti da pogum in varnost; izzivalna mreža ti pokaže slepe pege in prinese dvom ter nove informacije."
+  },
+  {
+   "id": "practices/challenge-network#2",
+   "page": "practices/challenge-network",
+   "kind": "recall",
+   "q": "Kakšen je preprost test, ali tvoja izzivalna mreža deluje?",
+   "a": "Ali te je kdo iz nje v zadnjem letu prepričal, da spremeniš mnenje."
+  },
+  {
+   "id": "practices/rethinking-log#1",
+   "page": "practices/rethinking-log",
+   "kind": "recall",
+   "q": "Zakaj je pomembno zapisati, kaj bi te prepričalo v nasprotno, še preden iščeš dokaze?",
+   "a": "Ker kasneje lahko preveriš, ali si mnenje spremenil zaradi dokazov ali zaradi razpoloženja, in ker te prisili, da prepričanje oblikuješ kot preverljivo hipotezo."
+  },
+  {
+   "id": "practices/rethinking-log#2",
+   "page": "practices/rethinking-log",
+   "kind": "recall",
+   "q": "Kaj pomeni, če v letu dni nisi posodobil nobenega prepričanja v dnevniku?",
+   "a": "Verjetno ne iščeš nasprotnih dokazov ali so prepričanja preveč nejasna, da bi jih bilo mogoče ovreči."
+  },
+  {
    "id": "studies/first-instinct-fallacy#1",
    "page": "studies/first-instinct-fallacy",
    "kind": "recall",
@@ -407,6 +904,27 @@
    "kind": "recall",
    "q": "Zakaj je primerjava povprečnih prihodkov v tej študiji lahko zavajajoča?",
    "a": "Ker so prihodki zagonskih podjetij zelo nesimetrično porazdeljeni; nekaj uspešnih podjetij lahko močno dvigne povprečje majhne skupine."
+  },
+  {
+   "id": "studies/superforecasters#1",
+   "page": "studies/superforecasters",
+   "kind": "recall",
+   "q": "Kaj je bil po Tetlocku in Mellersovi najmočnejši napovednik uspeha supernapovedovalcev?",
+   "a": "Trajna beta: navada pogostega posodabljanja prepričanj in samoizboljševanja; po Tetlocku približno trikrat močnejša od inteligence."
+  },
+  {
+   "id": "studies/superforecasters#2",
+   "page": "studies/superforecasters",
+   "kind": "recall",
+   "q": "Kako supernapovedovalci posodabljajo napovedi?",
+   "a": "Pogosto in v majhnih korakih, z natančnimi verjetnostmi, ne s skoki."
+  },
+  {
+   "id": "studies/superforecasters#3",
+   "page": "studies/superforecasters",
+   "kind": "recall",
+   "q": "Kakšna je razlika med Tetlockovimi lisicami in ježi?",
+   "a": "Lisice uporabljajo več modelov in so samokritične; ježi imajo eno veliko teorijo in veliko samozavest. Lisice napovedujejo bolje."
   }
  ]
 }

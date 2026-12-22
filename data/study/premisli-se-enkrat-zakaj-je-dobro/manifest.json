@@ -29,6 +29,76 @@
     "confidence": "medium"
    }
   },
+  "chapters/02-confidence": {
+   "en": {
+    "title": "Ch. 2 The Armchair Quarterback and the Impostor",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "2. pogl. Kavčni strokovnjak in slepar",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "chapters/03-joy-wrong": {
+   "en": {
+    "title": "Ch. 3 The Joy of Being Wrong",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Veselje ob zmoti",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "chapters/04-good-fight": {
+   "en": {
+    "title": "Ch. 4 The Good Fight Club",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "4. pogl. Klub dobrega spopada",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/confident-humility": {
+   "en": {
+    "title": "Confident humility",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Samozavestna ponižnost",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/detachment": {
+   "en": {
+    "title": "Detachment: values, not opinions",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Odmik: vrednote, ne mnenja",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
   "concepts/four-modes": {
    "en": {
     "title": "Preacher, prosecutor, politician, scientist",
@@ -41,6 +111,20 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   }
+  },
+  "concepts/mount-stupid": {
+   "en": {
+    "title": "Mount Stupid and calibration",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Gora neumnosti in umerjenost",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
    }
   },
   "concepts/rethinking-cycle": {
@@ -71,6 +155,20 @@
     "confidence": "high"
    }
   },
+  "concepts/task-vs-relationship-conflict": {
+   "en": {
+    "title": "Task conflict and relationship conflict",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Konflikt o nalogi in konflikt v odnosu",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "Think Again: overview",
@@ -83,6 +181,34 @@
     "type": "overview",
     "chapter": null,
     "confidence": "high"
+   }
+  },
+  "practices/challenge-network": {
+   "en": {
+    "title": "A challenge network",
+    "type": "practice",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Izzivalna mreža",
+    "type": "practice",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "practices/rethinking-log": {
+   "en": {
+    "title": "A rethinking log",
+    "type": "practice",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Dnevnik ponovnega premisleka",
+    "type": "practice",
+    "chapter": 3,
+    "confidence": "medium"
    }
   },
   "studies/first-instinct-fallacy": {
@@ -110,6 +236,20 @@
     "title": "Zagonska podjetja, ki razmišljajo kot znanstveniki (Italija)",
     "type": "study",
     "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "studies/superforecasters": {
+   "en": {
+    "title": "Superforecasters",
+    "type": "study",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Supernapovedovalci",
+    "type": "study",
+    "chapter": 3,
     "confidence": "medium"
    }
   }

@@ -324,6 +324,384 @@
     }
    ],
    "a": 1
+  },
+  {
+   "chapter": 2,
+   "page": "chapters/02-confidence",
+   "q": {
+    "en": "What is armchair quarterback syndrome?",
+    "sl": "Kaj je sindrom kavčnega strokovnjaka?"
+   },
+   "o": [
+    {
+     "en": "Competence exceeds confidence",
+     "sl": "Kompetenca je večja od samozavesti"
+    },
+    {
+     "en": "Confidence exceeds competence",
+     "sl": "Samozavest je večja od kompetence"
+    },
+    {
+     "en": "Fear of public speaking",
+     "sl": "Strah pred javnim nastopanjem"
+    },
+    {
+     "en": "Refusing to watch sports",
+     "sl": "Zavračanje gledanja športa"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 2,
+   "page": "concepts/mount-stupid",
+   "q": {
+    "en": "In Dunning and Kruger's study, where did the bottom performers rate themselves on average?",
+    "sl": "Kje so se v raziskavi Dunninga in Krugerja v povprečju ocenili najslabši?"
+   },
+   "o": [
+    {
+     "en": "12th percentile",
+     "sl": "Pri 12. percentilu"
+    },
+    {
+     "en": "35th percentile",
+     "sl": "Pri 35. percentilu"
+    },
+    {
+     "en": "62nd percentile",
+     "sl": "Pri 62. percentilu"
+    },
+    {
+     "en": "90th percentile",
+     "sl": "Pri 90. percentilu"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 2,
+   "page": "concepts/mount-stupid",
+   "q": {
+    "en": "Where does overconfidence peak, according to the 'Mount Stupid' idea?",
+    "sl": "Kje je po zamisli »gore neumnosti« pretirana samozavest največja?"
+   },
+   "o": [
+    {
+     "en": "Among complete beginners",
+     "sl": "Pri popolnih začetnikih"
+    },
+    {
+     "en": "Among those who have learned a little",
+     "sl": "Pri tistih, ki so se malo naučili"
+    },
+    {
+     "en": "Among world experts",
+     "sl": "Pri svetovnih strokovnjakih"
+    },
+    {
+     "en": "It's the same at every level",
+     "sl": "Na vseh ravneh enaka"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 2,
+   "page": "concepts/confident-humility",
+   "q": {
+    "en": "What does confident humility combine?",
+    "sl": "Kaj združuje samozavestna ponižnost?"
+   },
+   "o": [
+    {
+     "en": "Confidence in your ability to learn with humility about your current knowledge",
+     "sl": "Samozavest v sposobnost učenja s ponižnostjo glede trenutnega znanja"
+    },
+    {
+     "en": "Moderate confidence with moderate humility",
+     "sl": "Zmerno samozavest z zmerno ponižnostjo"
+    },
+    {
+     "en": "Public confidence with private doubt",
+     "sl": "Javno samozavest z zasebnim dvomom"
+    },
+    {
+     "en": "Humility about your abilities with confidence in your opinions",
+     "sl": "Ponižnost glede sposobnosti s samozavestjo glede mnenj"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 2,
+   "page": "chapters/02-confidence",
+   "q": {
+    "en": "According to Tewfik's research, how were employees with more frequent impostor thoughts rated?",
+    "sl": "Kako so bili po raziskavi Tewfikove ocenjeni zaposleni s pogostejšimi sleparskimi mislimi?"
+   },
+   "o": [
+    {
+     "en": "Less competent",
+     "sl": "Kot manj kompetentni"
+    },
+    {
+     "en": "More interpersonally effective",
+     "sl": "Kot medosebno učinkovitejši"
+    },
+    {
+     "en": "More arrogant",
+     "sl": "Kot bolj arogantni"
+    },
+    {
+     "en": "No differently",
+     "sl": "Nič drugače"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 3,
+   "page": "chapters/03-joy-wrong",
+   "q": {
+    "en": "How did Daniel Kahneman react on learning he was wrong?",
+    "sl": "Kako se je Daniel Kahneman odzval, ko je izvedel, da se je motil?"
+   },
+   "o": [
+    {
+     "en": "He questioned the data",
+     "sl": "Podvomil je o podatkih"
+    },
+    {
+     "en": "He was delighted: being wrong meant he'd learned something",
+     "sl": "Navdušen je bil: zmota pomeni, da se je nekaj naučil"
+    },
+    {
+     "en": "He changed the subject",
+     "sl": "Zamenjal je temo"
+    },
+    {
+     "en": "He asked for a replication first",
+     "sl": "Najprej je zahteval ponovitev"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 3,
+   "page": "concepts/detachment",
+   "q": {
+    "en": "Where does Grant suggest anchoring your identity?",
+    "sl": "Na kaj naj po Grantu veže identiteto?"
+   },
+   "o": [
+    {
+     "en": "Your opinions",
+     "sl": "Na svoja mnenja"
+    },
+    {
+     "en": "Your profession",
+     "sl": "Na svoj poklic"
+    },
+    {
+     "en": "Your values",
+     "sl": "Na svoje vrednote"
+    },
+    {
+     "en": "Your group",
+     "sl": "Na svojo skupino"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 3,
+   "page": "concepts/detachment",
+   "q": {
+    "en": "What does Greenwald's 'totalitarian ego' do?",
+    "sl": "Kaj počne Greenwaldov »totalitarni ego«?"
+   },
+   "o": [
+    {
+     "en": "Controls information and rejects threatening evidence",
+     "sl": "Nadzoruje informacije in zavrača ogrožajoče dokaze"
+    },
+    {
+     "en": "Seeks out criticism",
+     "sl": "Išče kritiko"
+    },
+    {
+     "en": "Makes us overly modest",
+     "sl": "Nas naredi pretirano skromne"
+    },
+    {
+     "en": "Helps us update quickly",
+     "sl": "Pomaga nam hitro posodabljati"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 3,
+   "page": "studies/superforecasters",
+   "q": {
+    "en": "What best predicted superforecasters' accuracy?",
+    "sl": "Kaj je najbolje napovedovalo točnost supernapovedovalcev?"
+   },
+   "o": [
+    {
+     "en": "IQ",
+     "sl": "Inteligenčni količnik"
+    },
+    {
+     "en": "Access to classified data",
+     "sl": "Dostop do tajnih podatkov"
+    },
+    {
+     "en": "How often they updated their beliefs",
+     "sl": "Kako pogosto so posodabljali prepričanja"
+    },
+    {
+     "en": "Years of political experience",
+     "sl": "Leta politične izkušnje"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 3,
+   "page": "practices/rethinking-log",
+   "q": {
+    "en": "In a rethinking log, when should you write down what would change your mind?",
+    "sl": "Kdaj naj v dnevnik premisleka zapišeš, kaj bi te prepričalo v nasprotno?"
+   },
+   "o": [
+    {
+     "en": "After you find evidence",
+     "sl": "Ko najdeš dokaze"
+    },
+    {
+     "en": "Before you look for evidence",
+     "sl": "Preden začneš iskati dokaze"
+    },
+    {
+     "en": "Only if you change your mind",
+     "sl": "Le če spremeniš mnenje"
+    },
+    {
+     "en": "At the yearly review",
+     "sl": "Ob letnem pregledu"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 4,
+   "page": "concepts/task-vs-relationship-conflict",
+   "q": {
+    "en": "Which kind of conflict does the meta-analysis find consistently harmful to team performance?",
+    "sl": "Katera vrsta konflikta po metaanalizi uspešnosti ekip dosledno škodi?"
+   },
+   "o": [
+    {
+     "en": "Task conflict",
+     "sl": "Konflikt o nalogi"
+    },
+    {
+     "en": "Relationship conflict",
+     "sl": "Konflikt v odnosu"
+    },
+    {
+     "en": "Both equally",
+     "sl": "Obe enako"
+    },
+    {
+     "en": "Neither",
+     "sl": "Nobena"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 4,
+   "page": "chapters/04-good-fight",
+   "q": {
+    "en": "What did the Wright brothers sometimes do in their arguments?",
+    "sl": "Kaj sta brata Wright včasih naredila med prepirom?"
+   },
+   "o": [
+    {
+     "en": "Stopped speaking for weeks",
+     "sl": "Tedne nista govorila"
+    },
+    {
+     "en": "Switched sides to test the argument",
+     "sl": "Zamenjala strani, da bi preizkusila argument"
+    },
+    {
+     "en": "Asked their sister to decide",
+     "sl": "Prosila sestro, naj odloči"
+    },
+    {
+     "en": "Agreed to disagree",
+     "sl": "Dogovorila sta se, da se ne strinjata"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 4,
+   "page": "practices/challenge-network",
+   "q": {
+    "en": "What is a challenge network for?",
+    "sl": "Čemu služi izzivalna mreža?"
+   },
+   "o": [
+    {
+     "en": "Emotional support in hard times",
+     "sl": "Čustveni podpori v težkih časih"
+    },
+    {
+     "en": "Pointing out your blind spots and errors",
+     "sl": "Opozarjanju na slepe pege in napake"
+    },
+    {
+     "en": "Finding new clients",
+     "sl": "Iskanju novih strank"
+    },
+    {
+     "en": "Winning debates",
+     "sl": "Zmagovanju v razpravah"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 4,
+   "page": "chapters/04-good-fight",
+   "q": {
+    "en": "Who are 'disagreeable givers'?",
+    "sl": "Kdo so »neprijetni dajalci«?"
+   },
+   "o": [
+    {
+     "en": "People who are rough on the outside but care about others",
+     "sl": "Ljudje, ki so na zunaj hrapavi, a jim je mar za druge"
+    },
+    {
+     "en": "Generous people who never disagree",
+     "sl": "Radodarni ljudje, ki se nikoli ne strinjajo"
+    },
+    {
+     "en": "Takers who pretend to give",
+     "sl": "Jemalci, ki se pretvarjajo, da dajejo"
+    },
+    {
+     "en": "People pleasers",
+     "sl": "Ugajalci"
+    }
+   ],
+   "a": 0
   }
  ]
 }

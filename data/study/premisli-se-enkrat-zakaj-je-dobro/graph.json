@@ -19,12 +19,66 @@
    }
   },
   {
+   "id": "chapters/02-confidence",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 The Armchair Quarterback and the Impostor",
+    "sl": "2. pogl. Kavčni strokovnjak in slepar"
+   }
+  },
+  {
+   "id": "chapters/03-joy-wrong",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 The Joy of Being Wrong",
+    "sl": "3. pogl. Veselje ob zmoti"
+   }
+  },
+  {
+   "id": "chapters/04-good-fight",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 The Good Fight Club",
+    "sl": "4. pogl. Klub dobrega spopada"
+   }
+  },
+  {
+   "id": "concepts/confident-humility",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Confident humility",
+    "sl": "Samozavestna ponižnost"
+   }
+  },
+  {
+   "id": "concepts/detachment",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Detachment: values, not opinions",
+    "sl": "Odmik: vrednote, ne mnenja"
+   }
+  },
+  {
    "id": "concepts/four-modes",
    "type": "concept",
    "chapter": 1,
    "title": {
     "en": "Preacher, prosecutor, politician, scientist",
     "sl": "Pridigar, tožilec, politik, znanstvenik"
+   }
+  },
+  {
+   "id": "concepts/mount-stupid",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Mount Stupid and calibration",
+    "sl": "Gora neumnosti in umerjenost"
    }
   },
   {
@@ -46,12 +100,39 @@
    }
   },
   {
+   "id": "concepts/task-vs-relationship-conflict",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Task conflict and relationship conflict",
+    "sl": "Konflikt o nalogi in konflikt v odnosu"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
    "title": {
     "en": "Think Again: overview",
     "sl": "Premisli še enkrat: pregled"
+   }
+  },
+  {
+   "id": "practices/challenge-network",
+   "type": "practice",
+   "chapter": 4,
+   "title": {
+    "en": "A challenge network",
+    "sl": "Izzivalna mreža"
+   }
+  },
+  {
+   "id": "practices/rethinking-log",
+   "type": "practice",
+   "chapter": 3,
+   "title": {
+    "en": "A rethinking log",
+    "sl": "Dnevnik ponovnega premisleka"
    }
   },
   {
@@ -70,6 +151,15 @@
    "title": {
     "en": "Startups that think like scientists (Italy)",
     "sl": "Zagonska podjetja, ki razmišljajo kot znanstveniki (Italija)"
+   }
+  },
+  {
+   "id": "studies/superforecasters",
+   "type": "study",
+   "chapter": 3,
+   "title": {
+    "en": "Superforecasters",
+    "sl": "Supernapovedovalci"
    }
   }
  ],
@@ -95,12 +185,92 @@
    "concepts/rethinking-cycle"
   ],
   [
+   "chapters/01-four-modes",
+   "studies/superforecasters"
+  ],
+  [
+   "chapters/02-confidence",
+   "concepts/mount-stupid"
+  ],
+  [
+   "chapters/02-confidence",
+   "concepts/confident-humility"
+  ],
+  [
+   "chapters/03-joy-wrong",
+   "concepts/detachment"
+  ],
+  [
+   "chapters/03-joy-wrong",
+   "studies/superforecasters"
+  ],
+  [
+   "chapters/03-joy-wrong",
+   "practices/rethinking-log"
+  ],
+  [
+   "chapters/04-good-fight",
+   "concepts/task-vs-relationship-conflict"
+  ],
+  [
+   "chapters/04-good-fight",
+   "practices/challenge-network"
+  ],
+  [
+   "concepts/confident-humility",
+   "concepts/mount-stupid"
+  ],
+  [
+   "concepts/confident-humility",
+   "concepts/rethinking-cycle"
+  ],
+  [
+   "concepts/detachment",
+   "practices/rethinking-log"
+  ],
+  [
+   "concepts/detachment",
+   "concepts/four-modes"
+  ],
+  [
+   "concepts/four-modes",
+   "studies/superforecasters"
+  ],
+  [
    "concepts/four-modes",
    "studies/italian-startups"
   ],
   [
    "concepts/four-modes",
+   "practices/rethinking-log"
+  ],
+  [
+   "concepts/four-modes",
    "concepts/rethinking-cycle"
+  ],
+  [
+   "concepts/confident-humility",
+   "concepts/four-modes"
+  ],
+  [
+   "concepts/mount-stupid",
+   "studies/superforecasters"
+  ],
+  [
+   "concepts/mount-stupid",
+   "practices/rethinking-log"
+  ],
+  [
+   "concepts/rethinking-cycle",
+   "practices/challenge-network"
+  ],
+  [
+   "concepts/mount-stupid",
+   "concepts/rethinking"
+  ],
+  [
+   "concepts/detachment",
+   "concepts/rethinking"
   ],
   [
    "concepts/four-modes",
@@ -108,7 +278,19 @@
   ],
   [
    "concepts/rethinking",
+   "studies/superforecasters"
+  ],
+  [
+   "concepts/rethinking",
    "concepts/rethinking-cycle"
+  ],
+  [
+   "concepts/rethinking",
+   "practices/rethinking-log"
+  ],
+  [
+   "concepts/task-vs-relationship-conflict",
+   "practices/challenge-network"
   ],
   [
    "chapters/00-prologue",
@@ -116,6 +298,18 @@
   ],
   [
    "chapters/01-four-modes",
+   "index"
+  ],
+  [
+   "chapters/02-confidence",
+   "index"
+  ],
+  [
+   "chapters/03-joy-wrong",
+   "index"
+  ],
+  [
+   "chapters/04-good-fight",
    "index"
   ],
   [
@@ -133,6 +327,22 @@
   [
    "concepts/rethinking-cycle",
    "index"
+  ],
+  [
+   "concepts/confident-humility",
+   "index"
+  ],
+  [
+   "concepts/detachment",
+   "index"
+  ],
+  [
+   "concepts/task-vs-relationship-conflict",
+   "index"
+  ],
+  [
+   "practices/rethinking-log",
+   "studies/superforecasters"
   ],
   [
    "concepts/rethinking",

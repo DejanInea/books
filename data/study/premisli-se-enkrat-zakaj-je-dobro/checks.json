@@ -24,6 +24,54 @@
    "inline": true
   },
   {
+   "page": "chapters/02-confidence",
+   "chapter": 2,
+   "text": "⚠️ check whether Grant uses this term and the Sanchez and Dunning research",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-confidence",
+   "chapter": 2,
+   "text": "⚠️ check the details in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-joy-wrong",
+   "chapter": 3,
+   "text": "⚠️ check how Grant explains the difference between the two groups.",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-joy-wrong",
+   "chapter": 3,
+   "text": "⚠️ check whether it's in this chapter",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-joy-wrong",
+   "chapter": 3,
+   "text": "⚠️ check where Grant quotes it",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-good-fight",
+   "chapter": 4,
+   "text": "⚠️ check exactly how Grant describes the research on framing a dispute as a debate",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-good-fight",
+   "chapter": 4,
+   "text": "⚠️ check the list in the book",
+   "inline": true
+  },
+  {
+   "page": "concepts/mount-stupid",
+   "chapter": 2,
+   "text": "⚠️ check whether Grant cites this research",
+   "inline": true
+  },
+  {
    "page": "concepts/rethinking",
    "chapter": 0,
    "text": "⚠️ check where in the book the term appears",
@@ -38,6 +86,12 @@
    "page": "index",
    "chapter": null,
    "text": "⚠️ check in the book whether this episode really is in the epilogue",
+   "inline": true
+  },
+  {
+   "page": "practices/challenge-network",
+   "chapter": 4,
+   "text": "⚠️ check how he describes this in the book",
    "inline": true
   },
   {
@@ -72,6 +126,54 @@
    "inline": true
   },
   {
+   "page": "chapters/02-confidence",
+   "chapter": 2,
+   "text": "⚠️ preveri, ali Grant uporabi ta izraz in raziskavo Sanchez in Dunning",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-confidence",
+   "chapter": 2,
+   "text": "⚠️ preveri podrobnosti v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-joy-wrong",
+   "chapter": 3,
+   "text": "⚠️ preveri, kako Grant razloži razliko med obema skupinama.",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-joy-wrong",
+   "chapter": 3,
+   "text": "⚠️ preveri, ali je v tem poglavju",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-joy-wrong",
+   "chapter": 3,
+   "text": "⚠️ preveri, kje ga Grant navede",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-good-fight",
+   "chapter": 4,
+   "text": "⚠️ preveri, kako natančno Grant opiše raziskavo o okvirjanju spora kot debate",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-good-fight",
+   "chapter": 4,
+   "text": "⚠️ preveri seznam v knjigi",
+   "inline": true
+  },
+  {
+   "page": "concepts/mount-stupid",
+   "chapter": 2,
+   "text": "⚠️ preveri, ali Grant navaja to raziskavo",
+   "inline": true
+  },
+  {
    "page": "concepts/rethinking",
    "chapter": 0,
    "text": "⚠️ preveri, kje v knjigi se izraz pojavi",
@@ -86,6 +188,12 @@
    "page": "index",
    "chapter": null,
    "text": "⚠️ preveri v knjigi, ali je ta epizoda res v epilogu",
+   "inline": true
+  },
+  {
+   "page": "practices/challenge-network",
+   "chapter": 4,
+   "text": "⚠️ preveri, kako to opiše v knjigi",
    "inline": true
   },
   {

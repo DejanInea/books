@@ -288,3 +288,11 @@ svg.dag .dag-a.cut { stroke: var(--muted); stroke-dasharray: 3 3; }
 .hp-idea span { flex: 1; }
 .hp-svg { width: 100%; height: auto; max-height: 320px; }
 .hp-svg text { font-size: 11px; fill: currentColor; }
+/* Think Again tools */
+.ta-cal .hp-big.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.ta-cal table td { padding: .15em .8em .15em 0; }
+.ta-cal button[disabled] { opacity: .45; }
+.ta-re .ta-entry { padding: .5em .7em; margin: .4em 0; border: 1px solid rgba(127,127,127,.3); border-radius: 6px; }
+.ta-re .ta-entry.due { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
+.ta-re .ta-entry p { margin: .2em 0; }
+.ta-re .ta-entry input[data-f] { margin-top: .3em; }
