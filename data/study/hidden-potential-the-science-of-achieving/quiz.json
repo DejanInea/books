@@ -1242,6 +1242,168 @@
     }
    ],
    "a": 0
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/impostor-thoughts",
+   "q": {
+    "en": "How does Grant reframe impostor feelings?",
+    "sl": "Kako Grant preokviri občutek sleparja?"
+   },
+   "o": [
+    {
+     "en": "As proof you should quit",
+     "sl": "Kot dokaz, da moraš odnehati"
+    },
+    {
+     "en": "As a sign you've grown faster than your self-image",
+     "sl": "Kot znak, da si zrasel hitreje kot tvoja samopodoba"
+    },
+    {
+     "en": "As a clinical disorder",
+     "sl": "Kot klinično motnjo"
+    },
+    {
+     "en": "As arrogance",
+     "sl": "Kot aroganco"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/impostor-thoughts",
+   "q": {
+    "en": "When do impostor feelings become harmful?",
+    "sl": "Kdaj občutek sleparja postane škodljiv?"
+   },
+   "o": [
+    {
+     "en": "When they lead to avoidance, overwork or perfectionism",
+     "sl": "Ko vodi v izogibanje, pretirano delo ali perfekcionizem"
+    },
+    {
+     "en": "Always",
+     "sl": "Vedno"
+    },
+    {
+     "en": "Never",
+     "sl": "Nikoli"
+    },
+    {
+     "en": "Only in leaders",
+     "sl": "Le pri vodjih"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 10,
+   "page": "chapters/10-epilogue",
+   "q": {
+    "en": "What is the book's main structure, from inside out?",
+    "sl": "Kakšna je glavna zgradba knjige, od znotraj navzven?"
+   },
+   "o": [
+    {
+     "en": "Talent → effort → luck",
+     "sl": "Talent → trud → sreča"
+    },
+    {
+     "en": "Character skills → scaffolding → systems of opportunity",
+     "sl": "Veščine značaja → opore → sistemi priložnosti"
+    },
+    {
+     "en": "Goals → habits → results",
+     "sl": "Cilji → navade → rezultati"
+    },
+    {
+     "en": "School → work → retirement",
+     "sl": "Šola → služba → upokojitev"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 10,
+   "page": "chapters/10-epilogue",
+   "q": {
+    "en": "Which bias is the main risk in reading the book's success stories?",
+    "sl": "Katera pristranost je glavno tveganje pri branju zgodb o uspehu v knjigi?"
+   },
+   "o": [
+    {
+     "en": "Confirmation bias",
+     "sl": "Potrditvena pristranost"
+    },
+    {
+     "en": "Survivorship bias",
+     "sl": "Pristranost preživelih"
+    },
+    {
+     "en": "Anchoring",
+     "sl": "Sidranje"
+    },
+    {
+     "en": "Hindsight bias",
+     "sl": "Pristranost za nazaj"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 0,
+   "page": "concepts/distance-traveled",
+   "q": {
+    "en": "In the 'head start' simulation, what decides who ends up ahead over the long run?",
+    "sl": "Kaj v simulaciji »prednost na startu« dolgoročno odloči, kdo bo spredaj?"
+   },
+   "o": [
+    {
+     "en": "The starting score",
+     "sl": "Začetni rezultat"
+    },
+    {
+     "en": "The learning rate",
+     "sl": "Hitrost učenja"
+    },
+    {
+     "en": "Luck",
+     "sl": "Sreča"
+    },
+    {
+     "en": "Nothing: they always tie",
+     "sl": "Nič: vedno sta izenačena"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 10,
+   "page": "practices/actions-for-impact",
+   "q": {
+    "en": "Which is an 'Action for Impact' for leaders rather than individuals?",
+    "sl": "Kateri »korak za učinek« je za vodje in ne za posameznike?"
+   },
+   "o": [
+    {
+     "en": "A mistake quota",
+     "sl": "Kvota napak"
+    },
+    {
+     "en": "Deliberate play",
+     "sl": "Namerna igra"
+    },
+    {
+     "en": "Brainwriting in meetings",
+     "sl": "Možgansko pisanje na sestankih"
+    },
+    {
+     "en": "Seeking advice",
+     "sl": "Prošnja za nasvet"
+    }
+   ],
+   "a": 2
   }
  ]
 }

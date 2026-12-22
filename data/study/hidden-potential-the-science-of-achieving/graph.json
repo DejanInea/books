@@ -91,6 +91,24 @@
    }
   },
   {
+   "id": "chapters/10-epilogue",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "Epilogue: Going the Distance",
+    "sl": "Epilog: Prehoditi vso pot"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/backtracking",
    "type": "concept",
    "chapter": 5,
@@ -199,6 +217,15 @@
    }
   },
   {
+   "id": "concepts/impostor-thoughts",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Impostor thoughts as a sign of potential",
+    "sl": "Občutek sleparja kot znak potenciala"
+   }
+  },
+  {
    "id": "concepts/lattice",
    "type": "concept",
    "chapter": 8,
@@ -244,12 +271,30 @@
    }
   },
   {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
    "title": {
     "en": "Hidden Potential: overview",
     "sl": "Hidden Potential: pregled"
+   }
+  },
+  {
+   "id": "practices/actions-for-impact",
+   "type": "practice",
+   "chapter": 10,
+   "title": {
+    "en": "Actions for impact",
+    "sl": "Koraki za učinek"
    }
   },
   {
@@ -499,6 +544,142 @@
    "index"
   ],
   [
+   "chapters/10-epilogue",
+   "concepts/impostor-thoughts"
+  ],
+  [
+   "chapters/10-epilogue",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/00-prologue",
+   "chapters/10-epilogue"
+  ],
+  [
+   "chapters/10-epilogue",
+   "concepts/distance-traveled"
+  ],
+  [
+   "chapters/01-discomfort",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/mistake-quota"
+  ],
+  [
+   "chapters/02-sponges",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/advice-not-feedback"
+  ],
+  [
+   "chapters/03-imperfectionists",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/judging-committee"
+  ],
+  [
+   "chapters/04-daily-grind",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/harmonious-passion"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/deliberate-play"
+  ],
+  [
+   "chapters/05-unstuck",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/backtracking"
+  ],
+  [
+   "cheat-sheet",
+   "practices/drop-pins"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/detours"
+  ],
+  [
+   "chapters/06-defying-gravity",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/tutor-coach-effect"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/expectations"
+  ],
+  [
+   "chapters/07-schools",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "studies/inventor-gap"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/looping"
+  ],
+  [
+   "chapters/08-teams",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/collective-intelligence"
+  ],
+  [
+   "cheat-sheet",
+   "practices/brainwriting"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/lattice"
+  ],
+  [
+   "chapters/09-selection",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/slope-over-level"
+  ],
+  [
+   "cheat-sheet",
+   "practices/better-selection"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/distance-traveled"
+  ],
+  [
+   "cheat-sheet",
+   "glossary"
+  ],
+  [
+   "cheat-sheet",
+   "practices/actions-for-impact"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
    "concepts/backtracking",
    "concepts/discomfort"
   ],
@@ -631,6 +812,34 @@
    "concepts/imperfectionism"
   ],
   [
+   "concepts/impostor-thoughts",
+   "concepts/slope-over-level"
+  ],
+  [
+   "concepts/discomfort",
+   "concepts/impostor-thoughts"
+  ],
+  [
+   "concepts/expectations",
+   "concepts/impostor-thoughts"
+  ],
+  [
+   "concepts/harmonious-passion",
+   "concepts/impostor-thoughts"
+  ],
+  [
+   "concepts/imperfectionism",
+   "concepts/impostor-thoughts"
+  ],
+  [
+   "concepts/impostor-thoughts",
+   "practices/advice-not-feedback"
+  ],
+  [
+   "concepts/impostor-thoughts",
+   "concepts/tutor-coach-effect"
+  ],
+  [
    "concepts/lattice",
    "practices/brainwriting"
   ],
@@ -679,6 +888,126 @@
    "studies/experts-as-teachers"
   ],
   [
+   "glossary",
+   "index"
+  ],
+  [
+   "concepts/distance-traveled",
+   "glossary"
+  ],
+  [
+   "concepts/character-skills",
+   "glossary"
+  ],
+  [
+   "concepts/scaffolding",
+   "glossary"
+  ],
+  [
+   "chapters/00-prologue",
+   "glossary"
+  ],
+  [
+   "concepts/discomfort",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/mistake-quota"
+  ],
+  [
+   "glossary",
+   "studies/learning-styles"
+  ],
+  [
+   "concepts/human-sponge",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/advice-not-feedback"
+  ],
+  [
+   "concepts/imperfectionism",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/judging-committee"
+  ],
+  [
+   "concepts/harmonious-passion",
+   "glossary"
+  ],
+  [
+   "concepts/deliberate-play",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/deliberate-practice-debate"
+  ],
+  [
+   "concepts/backtracking",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/drop-pins"
+  ],
+  [
+   "glossary",
+   "studies/experts-as-teachers"
+  ],
+  [
+   "chapters/05-unstuck",
+   "glossary"
+  ],
+  [
+   "concepts/detours",
+   "glossary"
+  ],
+  [
+   "concepts/tutor-coach-effect",
+   "glossary"
+  ],
+  [
+   "concepts/expectations",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/inventor-gap"
+  ],
+  [
+   "concepts/looping",
+   "glossary"
+  ],
+  [
+   "concepts/collective-intelligence",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/brainwriting"
+  ],
+  [
+   "concepts/lattice",
+   "glossary"
+  ],
+  [
+   "concepts/slope-over-level",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/better-selection"
+  ],
+  [
+   "concepts/impostor-thoughts",
+   "glossary"
+  ],
+  [
    "chapters/00-prologue",
    "index"
   ],
@@ -708,6 +1037,10 @@
   ],
   [
    "chapters/08-teams",
+   "index"
+  ],
+  [
+   "chapters/10-epilogue",
    "index"
   ],
   [
@@ -741,6 +1074,82 @@
   [
    "concepts/scaffolding",
    "index"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/mistake-quota"
+  ],
+  [
+   "concepts/discomfort",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/advice-not-feedback"
+  ],
+  [
+   "concepts/human-sponge",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/judging-committee"
+  ],
+  [
+   "concepts/deliberate-play",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/harmonious-passion",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/backtracking",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/drop-pins"
+  ],
+  [
+   "concepts/detours",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/tutor-coach-effect",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "studies/inventor-gap"
+  ],
+  [
+   "concepts/looping",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/collective-intelligence",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/brainwriting"
+  ],
+  [
+   "concepts/lattice",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/better-selection"
+  ],
+  [
+   "concepts/slope-over-level",
+   "practices/actions-for-impact"
+  ],
+  [
+   "glossary",
+   "practices/actions-for-impact"
   ],
   [
    "practices/advice-not-feedback",

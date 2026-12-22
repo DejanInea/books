@@ -246,3 +246,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 7–9 (SL + EN): Vsak otrok napreduje (z uvodom v III. del), Iskanje zlata, Nebrušeni diamanti; raziskava izgubljeni Einsteini (Chetty); pojmi finske šole (s kritiko upada na PISA), kroženje, kolektivna inteligenca in učinek blebetanja, mreža namesto lestve, naklon pred ravnjo; praksi možgansko pisanje in izbor, ki najde potencial.
 - Novi orodji: `brainwriting` (ena naprava, ki si jo podajate: sam ustvari, anonimno zberi, sam oceni, pogovor z oznako nestrinjanja) in `slope` (raven, naklon in napoved po metodi najmanjših kvadratov, prilagoditev težavnosti, dve razvrstitvi, graf SVG); preverjeni v jsdom.
 - Kviz: 46 vprašanj; 138 kartic; 71 točk za preverjanje (⚠️).
+
+## [2026-12-22] enrich | Hidden Potential: faza 5, epilog, slovarček, plonk listek (zaključek)
+- Epilog (SL + EN, zanesljivost nizka) s pojmom sleparske misli kot znak potenciala in praksa koraki za učinek (rekonstruiran seznam s povezavami in 30-dnevnim načrtom).
+- Slovarček (38 izrazov po delih knjige + tabela EN↔SL), plonk listek (tri plasti v devetih vrsticah, »ko se zatakne«, številke, trije pomisleki).
+- Končno stanje: 45 strani (SL + EN), 3 simulacije (`headstart`, `dip`, `passion`) z 12 grafi, 5 orodij (`discomfort`, `committee`, `play`, `brainwriting`, `slope`), 185 kartic, 52 vprašanj v kvizu, 83 točk za preverjanje (⚠️), 0 načrtovanih strani.
+- Preverjanje: build brez napak; 36 izrisov strani in orodij (SL + EN) v jsdom proti testnemu strežniku brez napak. Headless Edge se še vedno ne odziva, zato vizualni pregled v brskalniku ni bil narejen.

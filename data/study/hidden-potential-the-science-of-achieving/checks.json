@@ -290,6 +290,56 @@
    "text": "The exact figures of the experience meta-analysis (44 studies, more than 11,000 people)."
   },
   {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "We had the fewest sources for the epilogue (readers' summaries, one summary from \"URSummary\"). The stories and order below are less reliable than for other chapters."
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "a story about failing a college writing test, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "source: summaries, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "source: summaries, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "source: TIME Charter, p. 242, ⚠️ context",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "The story of Grant failing a writing test (whether it's in the epilogue and how it's told)."
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "How exactly Grant talks about success as living your values."
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "The context of the \"learning is fun\" quote (p. 242)."
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ check the figures",
+   "inline": true
+  },
+  {
    "page": "concepts/character-skills",
    "chapter": 0,
    "text": "source: a reader's notes; ⚠️ check the details",
@@ -305,6 +355,12 @@
    "page": "concepts/expectations",
    "chapter": 6,
    "text": "⚠️ details",
+   "inline": true
+  },
+  {
+   "page": "concepts/impostor-thoughts",
+   "chapter": 10,
+   "text": "⚠️ check whether Grant cites this study",
    "inline": true
   },
   {
@@ -326,9 +382,20 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ a Slovenian edition, if any, may use different terms",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Whether a Slovenian translation exists and how it renders the chapter titles."
+  },
+  {
+   "page": "practices/actions-for-impact",
+   "chapter": 10,
+   "text": "We reconstructed the list at the end of the book from summaries (mainly \"URSummary\") and from the chapters. Check the exact order, number and wording of the steps in the book."
   },
   {
    "page": "practices/advice-not-feedback",
@@ -687,6 +754,56 @@
    "text": "Natančni podatki metaanalize o izkušnjah (44 študij, več kot 11.000 ljudi)."
   },
   {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "Za epilog smo imeli najmanj virov (povzetki bralcev, en povzetek s strani »URSummary«). Zgodbe in vrstni red spodaj so manj zanesljivi kot pri drugih poglavjih."
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "zgodba o neuspehu pri preizkusu pisanja na fakulteti, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "vir: povzetki, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "vir: povzetki, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "vir: TIME Charter, str. 242, ⚠️ kontekst",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "Zgodba o Grantovem neuspehu pri preizkusu pisanja (ali je v epilogu in kako je opisana)."
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "Kako natančno Grant govori o uspehu kot življenju po vrednotah."
+  },
+  {
+   "page": "chapters/10-epilogue",
+   "chapter": 10,
+   "text": "Kontekst citata »učenje je zabavno« (str. 242)."
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ številke preveri",
+   "inline": true
+  },
+  {
    "page": "concepts/character-skills",
    "chapter": 0,
    "text": "vir: zapiski bralca; ⚠️ preveri podrobnosti",
@@ -702,6 +819,12 @@
    "page": "concepts/expectations",
    "chapter": 6,
    "text": "⚠️ podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "concepts/impostor-thoughts",
+   "chapter": 10,
+   "text": "⚠️ preveri, ali Grant navaja to raziskavo",
    "inline": true
   },
   {
@@ -723,9 +846,20 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ morebitni slovenski prevod knjige lahko uporablja druge izraze",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Ali obstaja slovenski prevod knjige in kako so v njem prevedeni naslovi poglavij."
+  },
+  {
+   "page": "practices/actions-for-impact",
+   "chapter": 10,
+   "text": "Seznam na koncu knjige smo rekonstruirali iz povzetkov (predvsem »URSummary«) in iz poglavij. Natančen vrstni red, število in formulacije korakov preveri v knjigi."
   },
   {
    "page": "practices/advice-not-feedback",

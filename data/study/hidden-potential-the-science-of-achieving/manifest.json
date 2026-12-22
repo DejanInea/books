@@ -141,6 +141,34 @@
     "confidence": "medium"
    }
   },
+  "chapters/10-epilogue": {
+   "en": {
+    "title": "Epilogue: Going the Distance",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Epilog: Prehoditi vso pot",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "low"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "concepts/backtracking": {
    "en": {
     "title": "Backtracking: worse before better",
@@ -309,6 +337,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/impostor-thoughts": {
+   "en": {
+    "title": "Impostor thoughts as a sign of potential",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Občutek sleparja kot znak potenciala",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
   "concepts/lattice": {
    "en": {
     "title": "Lattices instead of ladders",
@@ -379,6 +421,20 @@
     "confidence": "medium"
    }
   },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "Hidden Potential: overview",
@@ -391,6 +447,20 @@
     "type": "overview",
     "chapter": null,
     "confidence": "high"
+   }
+  },
+  "practices/actions-for-impact": {
+   "en": {
+    "title": "Actions for impact",
+    "type": "practice",
+    "chapter": 10,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Koraki za učinek",
+    "type": "practice",
+    "chapter": 10,
+    "confidence": "low"
    }
   },
   "practices/advice-not-feedback": {
