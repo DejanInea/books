@@ -66,6 +66,66 @@
    "inline": true
   },
   {
+   "page": "chapters/05-dances-foes",
+   "chapter": 5,
+   "text": "⚠️ check which research Grant cites in this section",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-dances-foes",
+   "chapter": 5,
+   "text": "⚠️ check whether Grant cites Karmarkar and Tormala's research",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-dances-foes",
+   "chapter": 5,
+   "text": "⚠️ check: background sources give 38 % vs 11 % for common ground and 21 % vs 10 % for questions",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-bad-blood",
+   "chapter": 6,
+   "text": "⚠️ check in the book exactly how the experiments and their results are described",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-bad-blood",
+   "chapter": 6,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "⚠️ check her name, the story's details and the results of Gagneur's research in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "source: chapter summaries*; ⚠️ check the details in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "⚠️ check which research Grant cites; the background includes well-known analyses by Laurence and Emily Alison",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "⚠️ check whether he gives such an example",
+   "inline": true
+  },
+  {
+   "page": "concepts/motivational-interviewing",
+   "chapter": 7,
+   "text": "⚠️ check the figures Grant cites",
+   "inline": true
+  },
+  {
    "page": "concepts/mount-stupid",
    "chapter": 2,
    "text": "⚠️ check whether Grant cites this research",
@@ -95,10 +155,21 @@
    "inline": true
   },
   {
+   "page": "studies/expert-negotiators",
+   "chapter": 5,
+   "text": "⚠️ the figures in the table are background, not from the book; check which ones Grant cites.",
+   "inline": true
+  },
+  {
    "page": "studies/italian-startups",
    "chapter": 1,
    "text": "⚠️ check the literature; this is not a claim of the book",
    "inline": true
+  },
+  {
+   "page": "studies/rivalry-fans",
+   "chapter": 6,
+   "text": "The available sources don't make clear which fan experiment Grant describes (his own or someone else's), how the conditions were designed or how large the effect was. This page therefore covers only the general frame and background research."
   }
  ],
  "sl": [
@@ -168,6 +239,66 @@
    "inline": true
   },
   {
+   "page": "chapters/05-dances-foes",
+   "chapter": 5,
+   "text": "⚠️ preveri, katere raziskave Grant navaja v tem razdelku",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-dances-foes",
+   "chapter": 5,
+   "text": "⚠️ preveri, ali Grant navaja raziskavo Karmarkarja in Tormale",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-dances-foes",
+   "chapter": 5,
+   "text": "⚠️ preveri: v ozadju je navedeno 38 % proti 11 % za skupne točke in 21 % proti 10 % za vprašanja",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-bad-blood",
+   "chapter": 6,
+   "text": "⚠️ preveri v knjigi, kako natančno sta opisana poskusa in njuni izidi",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-bad-blood",
+   "chapter": 6,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "⚠️ preveri ime in podrobnosti zgodbe ter izide Gagneurjevih raziskav v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "vir: povzetki poglavja*; ⚠️ preveri podrobnosti v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "⚠️ preveri, katere raziskave Grant navaja; v ozadju so znane analize Laurenca in Emily Alison",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-listening",
+   "chapter": 7,
+   "text": "⚠️ preveri, ali takšen primer navaja",
+   "inline": true
+  },
+  {
+   "page": "concepts/motivational-interviewing",
+   "chapter": 7,
+   "text": "⚠️ preveri številke, ki jih navaja Grant",
+   "inline": true
+  },
+  {
    "page": "concepts/mount-stupid",
    "chapter": 2,
    "text": "⚠️ preveri, ali Grant navaja to raziskavo",
@@ -197,10 +328,21 @@
    "inline": true
   },
   {
+   "page": "studies/expert-negotiators",
+   "chapter": 5,
+   "text": "⚠️ številke v tabeli so iz ozadja, ne iz knjige; preveri, katere Grant navaja.",
+   "inline": true
+  },
+  {
    "page": "studies/italian-startups",
    "chapter": 1,
    "text": "⚠️ preveri v literaturi; to ni trditev knjige",
    "inline": true
+  },
+  {
+   "page": "studies/rivalry-fans",
+   "chapter": 6,
+   "text": "Iz razpoložljivih virov ni jasno, kateri poskus z navijači Grant opiše (lasten ali tuj), kako so bili pogoji zasnovani in kako velik je bil učinek. Ta stran zato povzema le splošni okvir in raziskave iz ozadja."
   }
  ]
 }

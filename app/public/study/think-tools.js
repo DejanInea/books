@@ -181,7 +181,165 @@ function mountRethink(el, lang) {
   draw();
 }
 
+// ---------- 3. Argument dilution (chapter 5) ----------
+// Anderson's averaging model of information integration: the impression is a weighted average of a prior attitude
+// (weight w0) and each argument's strength (weight 1). A weak argument pulls the average down; it doesn't add.
+export function impression(strengths, prior = 3, w0 = 2) {
+  const xs = strengths.filter((x) => Number.isFinite(x));
+  return (w0 * prior + xs.reduce((a, b) => a + b, 0)) / (w0 + xs.length);
+}
+// Best subset under averaging = the k strongest arguments for some k (adding the next one helps only while it beats the current average).
+export function bestSubset(strengths, prior = 3, w0 = 2) {
+  const idx = strengths.map((s, i) => [s, i]).filter(([s]) => Number.isFinite(s)).sort((a, b) => b[0] - a[0]);
+  let best = { keep: [], value: prior };
+  for (let k = 1; k <= idx.length; k++) {
+    const v = impression(idx.slice(0, k).map((x) => x[0]), prior, w0);
+    if (v > best.value + 1e-9) best = { keep: idx.slice(0, k).map((x) => x[1]), value: v };
+  }
+  return best;
+}
+const DIL_T = {
+  en: { title: "Argument dilution: fewer, stronger reasons", claim: "What are you arguing for?", arg: "Reason", str: "Strength 1–10", add: "+ reason", prior: "Audience's starting attitude (0 hostile, 10 on your side)", w0: "How firmly they hold it",
+    all: "All reasons together", best: "Best subset", keep: "Keep", drop: "Drop: it's weaker than the average and dilutes it", gain: "Dropping the weak ones moves the audience from", to: "to",
+    sample: { claim: "Our team should adopt code review", args: [["Fewer bugs reach production", 9], ["Knowledge spreads across the team", 8], ["Google does it", 4], ["It looks more professional", 3], ["I read a blog post about it", 2]] },
+    tryThis: ["Start with the sample: all five reasons give an impression of 4.6; the two strongest alone give 5.8. Grant's advice: two reasons instead of five.", "Add a sixth reason of strength 5: the best subset is still the two strongest, because 5 is below the 5.8 they already reach.", "Replace the three weak reasons with strong ones (7, 7, 6): now five reasons beat two (6.1 vs 5.8). The problem isn't the number of reasons but the weak ones.", "Set the audience to 0 and firmness to 6: four of five reasons are kept, because even a weak reason beats a very low starting point. The model has a limit: it ignores that a hostile listener attacks your weakest reason."] },
+  sl: { title: "Razredčenje argumentov: manj, a močnejših razlogov", claim: "Za kaj se zavzemaš?", arg: "Razlog", str: "Moč 1–10", add: "+ razlog", prior: "Začetna drža občinstva (0 sovražno, 10 na tvoji strani)", w0: "Kako trdno se je drži",
+    all: "Vsi razlogi skupaj", best: "Najboljša izbira", keep: "Obdrži", drop: "Izpusti: je šibkejši od povprečja in ga razredči", gain: "Ko izpustiš šibke, se občinstvo premakne s", to: "na",
+    sample: { claim: "Naša ekipa naj uvede pregled kode", args: [["Manj napak pride v produkcijo", 9], ["Znanje se razširi po ekipi", 8], ["Google to počne", 4], ["Videti je bolj profesionalno", 3], ["Bral sem blog o tem", 2]] },
+    tryThis: ["Začni s primerom: vseh pet razlogov da vtis 4,6; samo dva najmočnejša dasta 5,8. Grantov nasvet: dva razloga namesto petih.", "Dodaj šesti razlog moči 5: najboljša izbira sta še vedno dva najmočnejša, ker je 5 pod 5,8, ki ga že dosežeta.", "Tri šibke razloge zamenjaj z močnimi (7, 7, 6): zdaj pet razlogov premaga dva (6,1 proti 5,8). Težava ni število razlogov, ampak šibki razlogi.", "Občinstvo nastavi na 0 in trdnost na 6: obdržiš štiri od petih razlogov, ker že šibek razlog premaga zelo nizko izhodišče. Model ima mejo: ne upošteva, da sovražen poslušalec napade tvoj najšibkejši razlog."] },
+};
+const fmt1 = (x, lang) => (lang === "sl" ? x.toFixed(1).replace(".", ",") : x.toFixed(1));
+function mountDilution(el, lang) {
+  const tx = DIL_T[lang] || DIL_T.en;
+  const st = store.get("dilution", null) || { claim: tx.sample.claim, prior: 3, w0: 2, args: tx.sample.args.map(([t, s]) => ({ t, s })) };
+  el.classList.add("simw", "toolw", "ta-dil");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns"><button class="small" data-add>${tx.add}</button></span></div>
+    <label class="small">${tx.claim} <input data-claim maxlength="100" style="width:100%"></label>
+    <div class="hp-row small"><label>${tx.prior} <input type="range" min="0" max="10" step="1" data-prior> <b data-pv></b></label>
+      <label>${tx.w0} <input type="range" min="0.5" max="6" step="0.5" data-w0> <b data-wv></b></label></div>
+    <div data-rows></div><div data-out></div>${tryBox(lang, tx.tryThis)}`;
+  const $ = (s) => el.querySelector(s);
+  const save = () => store.set("dilution", st);
+  $("[data-claim]").value = st.claim; $("[data-prior]").value = st.prior; $("[data-w0]").value = st.w0;
+  const rows = () => {
+    $("[data-rows]").innerHTML = st.args.map((a, i) => `<div class="hp-member" data-i="${i}"><input data-f="t" value="${esc(a.t)}" placeholder="${tx.arg}" maxlength="100">
+      <input data-f="s" type="number" min="1" max="10" value="${a.s}" style="width:4.5em" title="${tx.str}"><span class="small" data-tag></span><button class="small ghost" data-del>×</button></div>`).join("");
+    el.querySelectorAll("[data-i]").forEach((r) => {
+      const a = st.args[Number(r.dataset.i)];
+      r.querySelectorAll("[data-f]").forEach((inp) => (inp.oninput = () => { a[inp.dataset.f] = inp.dataset.f === "s" ? Math.max(1, Math.min(10, Number(inp.value) || 1)) : inp.value; save(); out(); }));
+      r.querySelector("[data-del]").onclick = () => { st.args.splice(Number(r.dataset.i), 1); save(); rows(); out(); };
+    });
+  };
+  const out = () => {
+    $("[data-pv]").textContent = st.prior; $("[data-wv]").textContent = st.w0;
+    const ss = st.args.map((a) => Number(a.s)), all = impression(ss, st.prior, st.w0), best = bestSubset(ss, st.prior, st.w0);
+    el.querySelectorAll("[data-i]").forEach((r) => { const keep = best.keep.includes(Number(r.dataset.i)); r.querySelector("[data-tag]").innerHTML = keep ? `✓ ${tx.keep}` : `<span class="muted">✗ ${tx.drop}</span>`; });
+    const bar = (label, v, cls = "") => `<div class="small">${label}: <b>${fmt1(v, lang)}</b></div><div class="hp-meter"><div class="bar ${cls}" style="width:${v * 10}%"></div></div>`;
+    $("[data-out]").innerHTML = bar(tx.all + ` (${ss.length})`, all) + bar(tx.best + ` (${best.keep.length})`, best.value) +
+      (best.value > all + 0.05 ? `<p class="hp-msg">${tx.gain} ${fmt1(all, lang)} ${tx.to} ${fmt1(best.value, lang)}.</p>` : "");
+  };
+  $("[data-claim]").oninput = (e) => { st.claim = e.target.value; save(); };
+  $("[data-prior]").oninput = (e) => { st.prior = Number(e.target.value); save(); out(); };
+  $("[data-w0]").oninput = (e) => { st.w0 = Number(e.target.value); save(); out(); };
+  $("[data-add]").onclick = () => { st.args.push({ t: "", s: 5 }); save(); rows(); out(); };
+  rows(); out();
+}
+
+// ---------- 4. Motivational interviewing trainer (chapter 7) ----------
+// Each situation: [statement en, sl, options: [en, sl, type]]. MI-consistent types: reflect, open, affirm. Not: fix (righting reflex), closed, argue.
+export const MI_GOOD = ["reflect", "open", "affirm"];
+export const MI_ITEMS = [
+  ["I know vaccines are supposed to be safe, but I keep reading stories that scare me.", "Vem, da naj bi bila cepiva varna, ampak berem zgodbe, ki me prestrašijo.", [
+    ["Those stories are mostly misinformation. The science is clear.", "Te zgodbe so večinoma dezinformacije. Znanost je jasna.", "argue"],
+    ["Part of you trusts the evidence, and part of you is worried by what you've read.", "Del tebe zaupa dokazom, drugi del pa skrbi zaradi tega, kar si prebral.", "reflect"],
+    ["Have you talked to your doctor?", "Si se pogovoril z zdravnikom?", "closed"],
+    ["You should only read reliable sources.", "Bral bi moral le zanesljive vire.", "fix"]]],
+  ["I should probably exercise more, but I'm just too busy.", "Verjetno bi moral več telovaditi, ampak sem preprosto prezaposlen.", [
+    ["What would make it worth fitting in?", "Kaj bi naredilo, da bi bilo vredno najti čas zanj?", "open"],
+    ["Everyone has time if they make it a priority.", "Vsak ima čas, če je to zanj prednostna naloga.", "argue"],
+    ["Try waking up 30 minutes earlier.", "Poskusi vstajati pol ure prej.", "fix"],
+    ["Do you exercise at all?", "Sploh kaj telovadiš?", "closed"]]],
+  ["My team will never accept the new system. They hate change.", "Moja ekipa nikoli ne bo sprejela novega sistema. Sovražijo spremembe.", [
+    ["You need to show them the data on productivity.", "Pokazati jim moraš podatke o produktivnosti.", "fix"],
+    ["You're worried that pushing it will cost you their goodwill.", "Skrbi te, da bi te vsiljevanje stalo njihove naklonjenosti.", "reflect"],
+    ["Have you tried a pilot?", "Si poskusil s pilotnim projektom?", "closed"],
+    ["That's a very negative way to see your team.", "To je zelo negativen pogled na ekipo.", "argue"]]],
+  ["I've cut down to five cigarettes a day, but I can't seem to quit completely.", "Zmanjšal sem na pet cigaret na dan, ampak se mi ne uspe popolnoma odvaditi.", [
+    ["Going from a pack to five took real determination.", "Od škatlice do pet cigaret je bila potrebna prava odločnost.", "affirm"],
+    ["Five a day is still very harmful.", "Pet na dan je še vedno zelo škodljivo.", "argue"],
+    ["Have you tried nicotine patches?", "Si poskusil z nikotinskimi obliži?", "closed"],
+    ["Just set a quit date and stick to it.", "Določi datum in se ga drži.", "fix"]]],
+  ["Climate change is real, but nothing I do will make a difference.", "Podnebne spremembe so resnične, ampak nič, kar naredim, ne bo spremenilo ničesar.", [
+    ["If everyone thought that way, nothing would change.", "Če bi vsi tako razmišljali, se ne bi nič spremenilo.", "argue"],
+    ["You care about the problem and feel powerless at the same time.", "Za problem ti je mar, hkrati pa se počutiš nemočnega.", "reflect"],
+    ["You could start by eating less meat.", "Lahko začneš z manj mesa.", "fix"],
+    ["Do you recycle?", "Ali ločuješ odpadke?", "closed"]]],
+  ["I keep putting off my thesis. I'll start properly next month.", "Diplomo kar naprej odlagam. Zares bom začel naslednji mesec.", [
+    ["What gets in the way when you sit down to write?", "Kaj te ovira, ko se usedeš k pisanju?", "open"],
+    ["You said that last month too.", "To si rekel tudi prejšnji mesec.", "argue"],
+    ["Use the Pomodoro technique.", "Uporabi tehniko pomodoro.", "fix"],
+    ["Is your supervisor pressuring you?", "Te mentor priganja?", "closed"]]],
+  ["I don't think I drink too much. It's just what everyone does on weekends.", "Mislim, da ne pijem preveč. Ob vikendih to počnejo vsi.", [
+    ["Drinking every weekend can still be a problem.", "Pitje vsak vikend je lahko vseeno problem.", "argue"],
+    ["You should keep a drinking diary.", "Voditi bi moral dnevnik pitja.", "fix"],
+    ["For you, weekend drinking feels normal, and you're not sure it's a concern.", "Pitje ob vikendih se ti zdi običajno in nisi prepričan, da je to razlog za skrb.", "reflect"],
+    ["How many drinks do you have?", "Koliko pijač spiješ?", "closed"]]],
+  ["I want to change careers, but I'd be throwing away ten years of experience.", "Rad bi zamenjal kariero, ampak bi s tem zavrgel deset let izkušenj.", [
+    ["Experience is never wasted; you'll find a way to use it.", "Izkušnje nikoli niso zavržene; našel boš način, kako jih uporabiti.", "fix"],
+    ["What would you miss most, and what would you gain?", "Kaj bi najbolj pogrešal in kaj bi pridobil?", "open"],
+    ["Plenty of people change careers at your age.", "Veliko ljudi pri tvojih letih zamenja kariero.", "argue"],
+    ["Have you updated your CV?", "Si posodobil življenjepis?", "closed"]]],
+];
+export function miScore(picks) {
+  const xs = picks.filter(Boolean), n = xs.length;
+  const good = xs.filter((t) => MI_GOOD.includes(t)).length, refl = xs.filter((t) => t === "reflect").length, q = xs.filter((t) => t === "open" || t === "closed").length;
+  return { n, good, share: n ? good / n : 0, refl, q, ratio: q ? refl / q : refl ? Infinity : 0 };
+}
+const MI_T = {
+  en: { title: "Motivational interviewing trainer", of: "of", pick: "How do you respond?", next: "Next", again: "Start over", result: "Result", good: "MI-consistent responses", ratio: "Reflections per question (MI aims for about 2 : 1)",
+    types: { reflect: "Reflection", open: "Open question", affirm: "Affirmation", fix: "Righting reflex", closed: "Closed question", argue: "Arguing" },
+    fb: { reflect: "Reflective listening: you mirror what they said, including both sides of their ambivalence. People hear their own reasons and feel understood.", open: "Open question: it invites them to explore their own reasons for change (change talk) rather than answering yes or no.", affirm: "Affirmation: you recognise a real strength or effort, which builds the confidence to change.", fix: "Righting reflex: the urge to fix it for them. Even good advice triggers resistance when it isn't asked for.", closed: "Closed question: it gets a fact, not their motivation, and puts you in the role of interrogator.", argue: "Arguing: you take one side of their ambivalence, so they defend the other (sustain talk)." },
+    end: (s) => s.share >= 0.75 ? "Strong MI instincts: you guided rather than directed." : s.share >= 0.5 ? "Mixed: watch for the urge to fix or argue." : "The righting reflex is strong. That's normal; MI is a learned skill.",
+    tryThis: ["Answer quickly, as you would in real life, then read the feedback.", "Notice which wrong option tempted you most: for most people it's the righting reflex (advice).", "In your next real conversation, try two reflections before you ask a question.", "Reflections can name both sides: 'Part of you… and part of you…'. That's where change talk starts."] },
+  sl: { title: "Vadnica motivacijskega intervjuja", of: "od", pick: "Kako odgovoriš?", next: "Naprej", again: "Začni znova", result: "Rezultat", good: "Odzivi v duhu motivacijskega intervjuja", ratio: "Odsevi na vprašanje (cilj je približno 2 : 1)",
+    types: { reflect: "Odsev", open: "Odprto vprašanje", affirm: "Potrditev", fix: "Popravljalni refleks", closed: "Zaprto vprašanje", argue: "Prepričevanje" },
+    fb: { reflect: "Odsevno poslušanje: zrcališ, kar je rekel, vključno z obema stranema ambivalence. Človek sliši lastne razloge in se počuti razumljenega.", open: "Odprto vprašanje: povabi ga, da razišče lastne razloge za spremembo (govor o spremembi), namesto da odgovori z da ali ne.", affirm: "Potrditev: prepoznaš resnično moč ali trud, kar gradi zaupanje vase za spremembo.", fix: "Popravljalni refleks: želja, da bi stvar rešil namesto njega. Tudi dober nasvet sproži odpor, če ni zaželen.", closed: "Zaprto vprašanje: dobiš podatek, ne motivacije, in postaneš zasliševalec.", argue: "Prepričevanje: zavzameš eno stran njegove ambivalence, zato on brani drugo (govor o ohranjanju)." },
+    end: (s) => s.share >= 0.75 ? "Močni nagoni za motivacijski intervju: vodil si, nisi ukazoval." : s.share >= 0.5 ? "Mešano: pazi na željo, da bi popravljal ali prepričeval." : "Popravljalni refleks je močan. To je običajno; motivacijski intervju je naučena veščina.",
+    tryThis: ["Odgovarjaj hitro, kot bi v resničnem pogovoru, nato preberi povratno informacijo.", "Opazi, katera napačna možnost te je najbolj mamila: za večino je to popravljalni refleks (nasvet).", "V naslednjem resničnem pogovoru poskusi dva odseva, preden vprašaš.", "Odsev lahko poimenuje obe strani: »Del tebe… drugi del pa…«. Tam se začne govor o spremembi."] },
+};
+function mountMi(el, lang) {
+  const tx = MI_T[lang] || MI_T.en, L = lang === "sl" ? 1 : 0;
+  let i = 0, picks = [];
+  el.classList.add("simw", "toolw", "ta-mi");
+  const order = (k) => [0, 1, 2, 3].sort((a, b) => ((a * 7 + k * 3) % 4) - ((b * 7 + k * 3) % 4));
+  const ask = () => {
+    const it = MI_ITEMS[i];
+    el.innerHTML = `<div class="sim-head"><b>${esc(tx.title)}</b><span class="muted small">${i + 1} ${tx.of} ${MI_ITEMS.length}</span></div>
+      <p class="hp-msg">“${esc(it[L])}”</p><p class="small">${tx.pick}</p>
+      <div data-opts>${order(i).map((j) => `<button class="hp-big" data-j="${j}">${esc(it[2][j][L])}</button>`).join("")}</div><div data-fb></div>${i === 0 ? tryBox(lang, tx.tryThis) : ""}`;
+    el.querySelectorAll("[data-j]").forEach((b) => (b.onclick = () => {
+      const o = it[2][Number(b.dataset.j)], ok = MI_GOOD.includes(o[2]);
+      picks[i] = o[2];
+      el.querySelectorAll("[data-j]").forEach((x) => { x.disabled = true; const t = it[2][Number(x.dataset.j)][2]; x.classList.toggle("on", x === b); x.insertAdjacentHTML("beforeend", ` <span class="small muted">· ${tx.types[t]}</span>`); });
+      el.querySelector("[data-fb]").innerHTML = `<p class="small">${ok ? "✓" : "✗"} <b>${tx.types[o[2]]}.</b> ${esc(tx.fb[o[2]])}</p><button class="small" data-next>${i + 1 < MI_ITEMS.length ? tx.next : tx.result}</button>`;
+      el.querySelector("[data-next]").onclick = () => { i++; if (i < MI_ITEMS.length) ask(); else finish(); };
+    }));
+  };
+  const finish = () => {
+    const s = miScore(picks);
+    const hist = store.get("mi", []); hist.push({ date: today(), share: s.share }); store.set("mi", hist.slice(-20));
+    el.innerHTML = `<div class="sim-head"><b>${tx.result}</b><span class="sim-btns"><button class="small" data-again>${tx.again}</button></span></div>
+      <p>${tx.good}: <b>${s.good} ${tx.of} ${s.n}</b></p><div class="hp-meter"><div class="bar" style="width:${Math.round(100 * s.share)}%"></div></div>
+      <p class="small">${tx.ratio}: <b>${s.refl} : ${s.q}</b></p><p class="hp-msg">${esc(tx.end(s))}</p>`;
+    el.querySelector("[data-again]").onclick = () => { i = 0; picks = []; ask(); };
+  };
+  ask();
+}
+
 export const THINK_TOOLS = {
   calibrate: { title: { en: "Confidence calibrator", sl: "Umerjanje samozavesti" }, mount: mountCalibrate },
   rethink: { title: { en: "Rethinking log", sl: "Dnevnik ponovnega premisleka" }, mount: mountRethink },
+  dilution: { title: { en: "Argument dilution", sl: "Razredčenje argumentov" }, mount: mountDilution },
+  mi: { title: { en: "Motivational interviewing trainer", sl: "Vadnica motivacijskega intervjuja" }, mount: mountMi },
 };

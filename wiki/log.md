@@ -263,3 +263,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 2–4 (SL + EN): Kavčni strokovnjak in slepar, Veselje ob zmoti, Klub dobrega spopada; pojmi samozavestna ponižnost, gora neumnosti in umerjenost (s kritiko Dunning-Krugerja kot `[!contradiction]`), odmik, konflikt o nalogi in v odnosu; raziskava supernapovedovalci; praksi dnevnik ponovnega premisleka in izzivalna mreža.
 - Nova datoteka `app/public/study/think-tools.js` z orodjema `calibrate` (10 trditev s prepričanostjo, razlika, Brierjeva ocena, zgodovina krogov) in `rethink` (prepričanja s pogoji za spremembo in pregledi); preverjeni v jsdom.
 - Kviz: 26 vprašanj; 66 kartic; 17 točk za preverjanje (⚠️).
+
+## [2026-12-22] enrich | Premisli še enkrat: faza 3, II. del (pogl. 5–7)
+- Poglavja 5–7 (SL + EN): Ples z nasprotniki, Slaba kri na igrišču, Šepetalci o cepivih in blagi zasliševalci; pojmi razprava kot ples, razredčenje argumentov, omajanje stereotipov, motivacijski intervju, kakovostno poslušanje; raziskave Rackhamovi pogajalci (številke iz ozadja, ⚠️), navijači Red Soxov in Yankeejev.
+- Orodji v `think-tools.js`: `dilution` (Andersonov model povprečenja, najboljša izbira razlogov; številke v besedilu preverjene) in `mi` (vadnica motivacijskega intervjuja: 8 situacij, vrste odzivov, razmerje odsevov in vprašanj); preverjeni v jsdom.
+- Kviz: 39 vprašanj; 100 kartic; 29 točk za preverjanje (⚠️).

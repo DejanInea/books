@@ -71,6 +71,62 @@
     "confidence": "medium"
    }
   },
+  "chapters/05-dances-foes": {
+   "en": {
+    "title": "Ch. 5 Dances with Foes",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "5. pogl. Ples z nasprotniki",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "chapters/06-bad-blood": {
+   "en": {
+    "title": "Ch. 6 Bad Blood on the Diamond",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "6. pogl. Slaba kri na igrišču",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "low"
+   }
+  },
+  "chapters/07-listening": {
+   "en": {
+    "title": "Ch. 7 Vaccine Whisperers and Mild-Mannered Interrogators",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "7. pogl. Šepetalci o cepivih in blagi zasliševalci",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
+  "concepts/argument-dilution": {
+   "en": {
+    "title": "Argument dilution",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Razredčenje argumentov",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
   "concepts/confident-humility": {
    "en": {
     "title": "Confident humility",
@@ -83,6 +139,34 @@
     "type": "concept",
     "chapter": 2,
     "confidence": "high"
+   }
+  },
+  "concepts/debate-as-dance": {
+   "en": {
+    "title": "Debate as a dance",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Razprava kot ples",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "concepts/destabilizing-stereotypes": {
+   "en": {
+    "title": "Destabilizing stereotypes",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Omajanje stereotipov",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
    }
   },
   "concepts/detachment": {
@@ -113,6 +197,20 @@
     "confidence": "high"
    }
   },
+  "concepts/motivational-interviewing": {
+   "en": {
+    "title": "Motivational interviewing",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Motivacijski intervju",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
   "concepts/mount-stupid": {
    "en": {
     "title": "Mount Stupid and calibration",
@@ -124,6 +222,20 @@
     "title": "Gora neumnosti in umerjenost",
     "type": "concept",
     "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "concepts/quality-listening": {
+   "en": {
+    "title": "High-quality listening",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kakovostno poslušanje",
+    "type": "concept",
+    "chapter": 7,
     "confidence": "medium"
    }
   },
@@ -211,6 +323,20 @@
     "confidence": "medium"
    }
   },
+  "studies/expert-negotiators": {
+   "en": {
+    "title": "What expert negotiators do (Rackham)",
+    "type": "study",
+    "chapter": 5,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Kaj počnejo izkušeni pogajalci (Rackham)",
+    "type": "study",
+    "chapter": 5,
+    "confidence": "low"
+   }
+  },
   "studies/first-instinct-fallacy": {
    "en": {
     "title": "The first-instinct fallacy",
@@ -237,6 +363,20 @@
     "type": "study",
     "chapter": 1,
     "confidence": "medium"
+   }
+  },
+  "studies/rivalry-fans": {
+   "en": {
+    "title": "Red Sox and Yankees fans",
+    "type": "study",
+    "chapter": 6,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Navijači Red Soxov in Yankeejev",
+    "type": "study",
+    "chapter": 6,
+    "confidence": "low"
    }
   },
   "studies/superforecasters": {

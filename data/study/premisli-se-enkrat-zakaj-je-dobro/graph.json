@@ -46,12 +46,66 @@
    }
   },
   {
+   "id": "chapters/05-dances-foes",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 Dances with Foes",
+    "sl": "5. pogl. Ples z nasprotniki"
+   }
+  },
+  {
+   "id": "chapters/06-bad-blood",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Bad Blood on the Diamond",
+    "sl": "6. pogl. Slaba kri na igrišču"
+   }
+  },
+  {
+   "id": "chapters/07-listening",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 Vaccine Whisperers and Mild-Mannered Interrogators",
+    "sl": "7. pogl. Šepetalci o cepivih in blagi zasliševalci"
+   }
+  },
+  {
+   "id": "concepts/argument-dilution",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Argument dilution",
+    "sl": "Razredčenje argumentov"
+   }
+  },
+  {
    "id": "concepts/confident-humility",
    "type": "concept",
    "chapter": 2,
    "title": {
     "en": "Confident humility",
     "sl": "Samozavestna ponižnost"
+   }
+  },
+  {
+   "id": "concepts/debate-as-dance",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Debate as a dance",
+    "sl": "Razprava kot ples"
+   }
+  },
+  {
+   "id": "concepts/destabilizing-stereotypes",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Destabilizing stereotypes",
+    "sl": "Omajanje stereotipov"
    }
   },
   {
@@ -73,12 +127,30 @@
    }
   },
   {
+   "id": "concepts/motivational-interviewing",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Motivational interviewing",
+    "sl": "Motivacijski intervju"
+   }
+  },
+  {
    "id": "concepts/mount-stupid",
    "type": "concept",
    "chapter": 2,
    "title": {
     "en": "Mount Stupid and calibration",
     "sl": "Gora neumnosti in umerjenost"
+   }
+  },
+  {
+   "id": "concepts/quality-listening",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "High-quality listening",
+    "sl": "Kakovostno poslušanje"
    }
   },
   {
@@ -136,6 +208,15 @@
    }
   },
   {
+   "id": "studies/expert-negotiators",
+   "type": "study",
+   "chapter": 5,
+   "title": {
+    "en": "What expert negotiators do (Rackham)",
+    "sl": "Kaj počnejo izkušeni pogajalci (Rackham)"
+   }
+  },
+  {
    "id": "studies/first-instinct-fallacy",
    "type": "study",
    "chapter": 0,
@@ -151,6 +232,15 @@
    "title": {
     "en": "Startups that think like scientists (Italy)",
     "sl": "Zagonska podjetja, ki razmišljajo kot znanstveniki (Italija)"
+   }
+  },
+  {
+   "id": "studies/rivalry-fans",
+   "type": "study",
+   "chapter": 6,
+   "title": {
+    "en": "Red Sox and Yankees fans",
+    "sl": "Navijači Red Soxov in Yankeejev"
    }
   },
   {
@@ -217,12 +307,80 @@
    "practices/challenge-network"
   ],
   [
+   "chapters/05-dances-foes",
+   "concepts/debate-as-dance"
+  ],
+  [
+   "chapters/05-dances-foes",
+   "studies/expert-negotiators"
+  ],
+  [
+   "chapters/05-dances-foes",
+   "concepts/argument-dilution"
+  ],
+  [
+   "chapters/05-dances-foes",
+   "concepts/four-modes"
+  ],
+  [
+   "chapters/06-bad-blood",
+   "studies/rivalry-fans"
+  ],
+  [
+   "chapters/06-bad-blood",
+   "concepts/destabilizing-stereotypes"
+  ],
+  [
+   "chapters/07-listening",
+   "concepts/motivational-interviewing"
+  ],
+  [
+   "chapters/07-listening",
+   "concepts/quality-listening"
+  ],
+  [
+   "concepts/argument-dilution",
+   "concepts/debate-as-dance"
+  ],
+  [
+   "concepts/argument-dilution",
+   "studies/expert-negotiators"
+  ],
+  [
    "concepts/confident-humility",
    "concepts/mount-stupid"
   ],
   [
    "concepts/confident-humility",
    "concepts/rethinking-cycle"
+  ],
+  [
+   "concepts/debate-as-dance",
+   "concepts/motivational-interviewing"
+  ],
+  [
+   "concepts/debate-as-dance",
+   "studies/expert-negotiators"
+  ],
+  [
+   "concepts/debate-as-dance",
+   "concepts/four-modes"
+  ],
+  [
+   "concepts/destabilizing-stereotypes",
+   "concepts/motivational-interviewing"
+  ],
+  [
+   "concepts/destabilizing-stereotypes",
+   "concepts/four-modes"
+  ],
+  [
+   "concepts/destabilizing-stereotypes",
+   "studies/rivalry-fans"
+  ],
+  [
+   "concepts/destabilizing-stereotypes",
+   "concepts/detachment"
   ],
   [
    "concepts/detachment",
@@ -253,6 +411,10 @@
    "concepts/four-modes"
   ],
   [
+   "concepts/motivational-interviewing",
+   "concepts/quality-listening"
+  ],
+  [
    "concepts/mount-stupid",
    "studies/superforecasters"
   ],
@@ -277,6 +439,10 @@
    "concepts/rethinking"
   ],
   [
+   "concepts/motivational-interviewing",
+   "concepts/rethinking"
+  ],
+  [
    "concepts/rethinking",
    "studies/superforecasters"
   ],
@@ -291,6 +457,10 @@
   [
    "concepts/task-vs-relationship-conflict",
    "practices/challenge-network"
+  ],
+  [
+   "concepts/debate-as-dance",
+   "concepts/task-vs-relationship-conflict"
   ],
   [
    "chapters/00-prologue",
@@ -310,6 +480,18 @@
   ],
   [
    "chapters/04-good-fight",
+   "index"
+  ],
+  [
+   "chapters/05-dances-foes",
+   "index"
+  ],
+  [
+   "chapters/06-bad-blood",
+   "index"
+  ],
+  [
+   "chapters/07-listening",
    "index"
   ],
   [
@@ -341,8 +523,20 @@
    "index"
   ],
   [
+   "concepts/debate-as-dance",
+   "index"
+  ],
+  [
+   "concepts/motivational-interviewing",
+   "index"
+  ],
+  [
    "practices/rethinking-log",
    "studies/superforecasters"
+  ],
+  [
+   "concepts/motivational-interviewing",
+   "studies/expert-negotiators"
   ],
   [
    "concepts/rethinking",

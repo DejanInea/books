@@ -702,6 +702,357 @@
     }
    ],
    "a": 0
+  },
+  {
+   "chapter": 5,
+   "page": "chapters/05-dances-foes",
+   "q": {
+    "en": "How did Harish Natarajan beat IBM's Project Debater?",
+    "sl": "Kako je Harish Natarajan premagal IBM-ov Project Debater?"
+   },
+   "o": [
+    {
+     "en": "With more data and statistics",
+     "sl": "Z več podatki in statistiko"
+    },
+    {
+     "en": "Common ground, fewer arguments and steelmanning",
+     "sl": "S skupnimi točkami, manj argumenti in steelmanom"
+    },
+    {
+     "en": "By speaking faster",
+     "sl": "S hitrejšim govorjenjem"
+    },
+    {
+     "en": "By attacking the machine's errors",
+     "sl": "Z napadanjem napak stroja"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/debate-as-dance",
+   "q": {
+    "en": "What is a steelman?",
+    "sl": "Kaj je steelman?"
+   },
+   "o": [
+    {
+     "en": "The weakest version of the opposing view",
+     "sl": "Najšibkejša različica nasprotnega stališča"
+    },
+    {
+     "en": "The strongest version of the opposing view",
+     "sl": "Najmočnejša različica nasprotnega stališča"
+    },
+    {
+     "en": "A personal attack",
+     "sl": "Osebni napad"
+    },
+    {
+     "en": "A compromise proposal",
+     "sl": "Predlog kompromisa"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/argument-dilution",
+   "q": {
+    "en": "Why can adding a weak reason make you less persuasive?",
+    "sl": "Zakaj te lahko dodaten šibek razlog naredi manj prepričljivega?"
+   },
+   "o": [
+    {
+     "en": "Listeners average arguments, so it lowers the overall impression",
+     "sl": "Poslušalci argumente povprečijo, zato zniža skupni vtis"
+    },
+    {
+     "en": "It makes the talk too long",
+     "sl": "Govor postane predolg"
+    },
+    {
+     "en": "Listeners only remember the last reason",
+     "sl": "Poslušalci si zapomnijo le zadnji razlog"
+    },
+    {
+     "en": "It can't; more reasons always help",
+     "sl": "Ne more; več razlogov vedno pomaga"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 5,
+   "page": "studies/expert-negotiators",
+   "q": {
+    "en": "According to Rackham, what did skilled negotiators do compared with average ones?",
+    "sl": "Kaj so po Rackhamu izkušeni pogajalci počeli v primerjavi s povprečnimi?"
+   },
+   "o": [
+    {
+     "en": "Offered more reasons per argument",
+     "sl": "Ponudili več razlogov na argument"
+    },
+    {
+     "en": "Made more counter-proposals",
+     "sl": "Dali več protipredlogov"
+    },
+    {
+     "en": "Asked more questions and sought common ground",
+     "sl": "Postavili več vprašanj in iskali skupne točke"
+    },
+    {
+     "en": "Attacked more often",
+     "sl": "Pogosteje napadali"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/debate-as-dance",
+   "q": {
+    "en": "What is reactance?",
+    "sl": "Kaj je reaktanca?"
+   },
+   "o": [
+    {
+     "en": "Resistance when we feel our freedom is threatened",
+     "sl": "Odpor, ko čutimo, da je ogrožena naša svoboda"
+    },
+    {
+     "en": "Quick agreement under pressure",
+     "sl": "Hitro strinjanje pod pritiskom"
+    },
+    {
+     "en": "A type of memory bias",
+     "sl": "Vrsta pristranosti spomina"
+    },
+    {
+     "en": "Mirroring the other person's posture",
+     "sl": "Posnemanje drže sogovornika"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 6,
+   "page": "chapters/06-bad-blood",
+   "q": {
+    "en": "Which technique helps destabilize a stereotype, according to Grant?",
+    "sl": "Katera tehnika po Grantu pomaga omajati stereotip?"
+   },
+   "o": [
+    {
+     "en": "Lecturing about bias",
+     "sl": "Predavanje o pristranosti"
+    },
+    {
+     "en": "Counterfactual thinking about how arbitrary your allegiance is",
+     "sl": "Protidejstveno razmišljanje o naključnosti lastne pripadnosti"
+    },
+    {
+     "en": "Avoiding the other group",
+     "sl": "Izogibanje drugi skupini"
+    },
+    {
+     "en": "Stressing only the similarities",
+     "sl": "Poudarjanje le podobnosti"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 6,
+   "page": "chapters/06-bad-blood",
+   "q": {
+    "en": "What did Daryl Davis do with Klan members?",
+    "sl": "Kaj je Daryl Davis počel s pripadniki Klana?"
+   },
+   "o": [
+    {
+     "en": "Publicly exposed them",
+     "sl": "Javno jih je razkrinkal"
+    },
+    {
+     "en": "Asked questions and listened",
+     "sl": "Spraševal je in poslušal"
+    },
+    {
+     "en": "Sued them",
+     "sl": "Tožil jih je"
+    },
+    {
+     "en": "Avoided them",
+     "sl": "Izogibal se jim je"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/destabilizing-stereotypes",
+   "q": {
+    "en": "What is outgroup homogeneity?",
+    "sl": "Kaj je homogenost tuje skupine?"
+   },
+   "o": [
+    {
+     "en": "Seeing the other group as all the same",
+     "sl": "Prepričanje, da so pripadniki druge skupine vsi enaki"
+    },
+    {
+     "en": "Wanting to join the other group",
+     "sl": "Želja, da bi se pridružil drugi skupini"
+    },
+    {
+     "en": "A group's shared values",
+     "sl": "Skupne vrednote skupine"
+    },
+    {
+     "en": "Agreement within your own group",
+     "sl": "Strinjanje v lastni skupini"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/motivational-interviewing",
+   "q": {
+    "en": "What is the 'righting reflex' in motivational interviewing?",
+    "sl": "Kaj je »popravljalni refleks« v motivacijskem intervjuju?"
+   },
+   "o": [
+    {
+     "en": "The urge to fix things or tell people what to do",
+     "sl": "Želja, da bi stvar popravil ali drugemu povedal, kaj naj naredi"
+    },
+    {
+     "en": "Repeating back what someone said",
+     "sl": "Ponavljanje tega, kar je nekdo rekel"
+    },
+    {
+     "en": "Changing your own mind quickly",
+     "sl": "Hitro spreminjanje lastnega mnenja"
+    },
+    {
+     "en": "Praising effort",
+     "sl": "Hvaljenje truda"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/motivational-interviewing",
+   "q": {
+    "en": "In motivational interviewing, what happens when you argue for change with an ambivalent person?",
+    "sl": "Kaj se v motivacijskem intervjuju zgodi, ko ambivalentnega človeka prepričuješ v spremembo?"
+   },
+   "o": [
+    {
+     "en": "They usually agree",
+     "sl": "Običajno se strinja"
+    },
+    {
+     "en": "They tend to argue for the status quo",
+     "sl": "Začne zagovarjati obstoječe stanje"
+    },
+    {
+     "en": "Nothing changes",
+     "sl": "Nič se ne spremeni"
+    },
+    {
+     "en": "They ask for more information",
+     "sl": "Prosi za več informacij"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/motivational-interviewing",
+   "q": {
+    "en": "Which of these is a reflection?",
+    "sl": "Kateri od teh odzivov je odsev?"
+   },
+   "o": [
+    {
+     "en": "\"You should really quit.\"",
+     "sl": "»Res bi moral nehati.«"
+    },
+    {
+     "en": "\"Have you tried patches?\"",
+     "sl": "»Si poskusil z obliži?«"
+    },
+    {
+     "en": "\"Part of you wants to quit, and part of you enjoys it.\"",
+     "sl": "»Del tebe bi rad nehal, drugi del pa v tem uživa.«"
+    },
+    {
+     "en": "\"Five a day is still harmful.\"",
+     "sl": "»Pet na dan je še vedno škodljivo.«"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/quality-listening",
+   "q": {
+    "en": "How does high-quality listening change the speaker's attitudes?",
+    "sl": "Kako kakovostno poslušanje spremeni govorčeva stališča?"
+   },
+   "o": [
+    {
+     "en": "More extreme",
+     "sl": "Postanejo bolj skrajna"
+    },
+    {
+     "en": "Closer to the listener's",
+     "sl": "Bližje poslušalčevim"
+    },
+    {
+     "en": "More complex and less extreme",
+     "sl": "Bolj kompleksna in manj skrajna"
+    },
+    {
+     "en": "Unchanged",
+     "sl": "Ostanejo nespremenjena"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 7,
+   "page": "chapters/07-listening",
+   "q": {
+    "en": "Why did Arnaud Gagneur switch to motivational interviewing with parents?",
+    "sl": "Zakaj je Arnaud Gagneur pri starših prešel na motivacijski intervju?"
+   },
+   "o": [
+    {
+     "en": "Lectures and data often hardened their resistance",
+     "sl": "Predavanja in podatki so pogosto okrepili odpor"
+    },
+    {
+     "en": "It was required by law",
+     "sl": "Tako je zahteval zakon"
+    },
+    {
+     "en": "Parents asked for it",
+     "sl": "Starši so to zahtevali"
+    },
+    {
+     "en": "It takes less time than a lecture",
+     "sl": "Vzame manj časa kot predavanje"
+    }
+   ],
+   "a": 0
   }
  ]
 }

@@ -204,6 +204,132 @@
    "a": "\"Pirates\": malcontents and black sheep who challenged the established ways of working."
   },
   {
+   "id": "chapters/05-dances-foes#1",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "How did Harish Natarajan beat IBM Project Debater?",
+   "a": "He started with common ground, used fewer arguments and presented the opposing position in its strongest form; he moved more listeners."
+  },
+  {
+   "id": "chapters/05-dances-foes#2",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "What is steelmanning?",
+   "a": "Presenting your opponent's position in its strongest form before rebutting it (the opposite of a straw man)."
+  },
+  {
+   "id": "chapters/05-dances-foes#3",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "Which four habits of skilled negotiators did Rackham describe?",
+   "a": "More time on common ground, more questions, fewer reasons and avoiding attack-defend spirals."
+  },
+  {
+   "id": "chapters/05-dances-foes#4",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "Why does Grant advise \"two reasons instead of five\"?",
+   "a": "Because people average arguments; weak reasons dilute strong ones and give the other side a target."
+  },
+  {
+   "id": "chapters/05-dances-foes#5",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "What's Grant's objection to \"strong opinions, weakly held\"?",
+   "a": "Whoever expresses an opinion strongly starts defending it strongly; it's better to express uncertainty where it exists."
+  },
+  {
+   "id": "chapters/06-bad-blood#1",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "Why doesn't highlighting similarities between groups necessarily reduce hostility?",
+   "a": "Because it can threaten the group's sense of distinctiveness and trigger defensiveness."
+  },
+  {
+   "id": "chapters/06-bad-blood#2",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "How does counterfactual thinking destabilize a stereotype?",
+   "a": "When you consider that, had you grown up elsewhere, you'd belong to the other group, you see how arbitrary your allegiance is, and the stereotype loses its grip."
+  },
+  {
+   "id": "chapters/06-bad-blood#3",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "What question did Daryl Davis ask Klan members?",
+   "a": "\"How can you hate me when you don't even know me?\""
+  },
+  {
+   "id": "chapters/06-bad-blood#4",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "What does the contact hypothesis say?",
+   "a": "That contact between groups reduces prejudice, especially with equal status, shared goals and support from authorities."
+  },
+  {
+   "id": "chapters/07-listening#1",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "What is the righting reflex?",
+   "a": "The urge to tell the other person what to do or to fix things for them; in motivational interviewing it triggers resistance."
+  },
+  {
+   "id": "chapters/07-listening#2",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "What are the three key techniques of motivational interviewing according to Grant?",
+   "a": "Open questions, reflective listening and affirming the desire and ability to change."
+  },
+  {
+   "id": "chapters/07-listening#3",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "Why did Gagneur give up lecturing parents about vaccines?",
+   "a": "Because data and lectures didn't help and often hardened resistance; with motivational interviewing he helped parents find their own reasons."
+  },
+  {
+   "id": "chapters/07-listening#4",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "How does high-quality listening affect the speaker's attitudes, according to Itzchakov and Kluger?",
+   "a": "The speaker becomes less defensive and more aware of their ambivalence, and their attitudes become more complex and less extreme."
+  },
+  {
+   "id": "chapters/07-listening#5",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "What did Betty Bigombe do differently from other negotiators with Kony?",
+   "a": "She listened to him and treated him as a human being instead of condemning him."
+  },
+  {
+   "id": "concepts/argument-dilution#1",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "Why does a weak argument lower persuasiveness instead of raising it?",
+   "a": "Because listeners average arguments rather than add them up; a weak argument lowers the average and gives the other side an easy target."
+  },
+  {
+   "id": "concepts/argument-dilution#2",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "When does an extra reason help, according to the averaging model?",
+   "a": "Only when it's stronger than the current impression (the average of the starting attitude and the reasons so far)."
+  },
+  {
+   "id": "concepts/argument-dilution#3",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "What is the presenter's paradox?",
+   "a": "The presenter thinks every extra item adds value, while the evaluator averages; a bundle with a cheap item added is therefore rated lower."
+  },
+  {
+   "id": "concepts/argument-dilution#4",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "With which audience is dilution strongest, and why?",
+   "a": "With an involved audience that weighs the arguments; with an uninvolved audience the number of reasons can act as a shortcut."
+  },
+  {
    "id": "concepts/confident-humility#1",
    "page": "concepts/confident-humility",
    "kind": "recall",
@@ -223,6 +349,48 @@
    "kind": "recall",
    "q": "How do humble leaders affect teams, according to Owens and Hekman's research?",
    "a": "Teams learn more and are more engaged, especially when the leader shows humility from strength."
+  },
+  {
+   "id": "concepts/debate-as-dance#1",
+   "page": "concepts/debate-as-dance",
+   "kind": "recall",
+   "q": "How does debate as a dance differ from debate as war?",
+   "a": "In war the goal is to knock the opponent down with attacks and as many arguments as possible; in a dance you start with common ground and use a few of the strongest arguments, a steelman and questions, aiming for both to move."
+  },
+  {
+   "id": "concepts/debate-as-dance#2",
+   "page": "concepts/debate-as-dance",
+   "kind": "recall",
+   "q": "Why does a steelman increase your credibility?",
+   "a": "Because it shows you've understood the opposing view in its strongest form, so the other person trusts your rebuttal more."
+  },
+  {
+   "id": "concepts/debate-as-dance#3",
+   "page": "concepts/debate-as-dance",
+   "kind": "recall",
+   "q": "What is reactance, and why does it matter for persuasion?",
+   "a": "The resistance triggered by feeling that someone is taking away our freedom of choice or thought; pressure therefore often strengthens the opposing view."
+  },
+  {
+   "id": "concepts/destabilizing-stereotypes#1",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "recall",
+   "q": "What is outgroup homogeneity?",
+   "a": "The belief that members of another group are all the same, while your own group is diverse."
+  },
+  {
+   "id": "concepts/destabilizing-stereotypes#2",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "recall",
+   "q": "Which three routes to destabilizing stereotypes does the guide describe?",
+   "a": "Counterfactual thinking (the arbitrariness of allegiance), curious contact with questions, and seeing the variety within the other group."
+  },
+  {
+   "id": "concepts/destabilizing-stereotypes#3",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "recall",
+   "q": "What did Broockman and Kalla's deep-canvassing study show?",
+   "a": "That a short conversation in which the voter reflected on their own experience of exclusion lastingly reduced prejudice toward transgender people."
   },
   {
    "id": "concepts/detachment#1",
@@ -281,6 +449,34 @@
    "a": "When one person acts as prosecutor, the other defends by preaching, and vice versa; the spiral makes it less likely that anyone rethinks."
   },
   {
+   "id": "concepts/motivational-interviewing#1",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "What does OARS stand for in motivational interviewing?",
+   "a": "Open questions, Affirmations, Reflections, Summaries."
+  },
+  {
+   "id": "concepts/motivational-interviewing#2",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "What's the difference between change talk and sustain talk?",
+   "a": "Change talk is statements in favour of change, sustain talk statements in favour of the status quo; whatever a person voices strengthens that side."
+  },
+  {
+   "id": "concepts/motivational-interviewing#3",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "Why does arguing often strengthen an ambivalent person's resistance?",
+   "a": "Because when you argue for one side of their ambivalence, they start arguing for the other (sustain talk)."
+  },
+  {
+   "id": "concepts/motivational-interviewing#4",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "What ratio of reflections to questions do MI practitioners recommend?",
+   "a": "About two reflections for every question."
+  },
+  {
    "id": "concepts/mount-stupid#1",
    "page": "concepts/mount-stupid",
    "kind": "recall",
@@ -314,6 +510,20 @@
    "kind": "recall",
    "q": "What does the Brier score measure?",
    "a": "The mean squared difference between forecast probability and outcome; 0 is perfect, and always forecasting 50 % gives 0.25."
+  },
+  {
+   "id": "concepts/quality-listening#1",
+   "page": "concepts/quality-listening",
+   "kind": "recall",
+   "q": "According to Itzchakov and Kluger, how do the attitudes of a speaker who receives high-quality listening change?",
+   "a": "They become more complex and less extreme; the speaker is less defensive and more aware of contradictions."
+  },
+  {
+   "id": "concepts/quality-listening#2",
+   "page": "concepts/quality-listening",
+   "kind": "recall",
+   "q": "Does high-quality listening mean the speaker moves toward the listener's opinion?",
+   "a": "Not necessarily; they move toward moderation and complexity, not toward the listener."
   },
   {
    "id": "concepts/rethinking-cycle#1",
@@ -407,6 +617,20 @@
    "a": "You're probably not looking for disconfirming evidence, or the beliefs are too vague to be refuted."
   },
   {
+   "id": "studies/expert-negotiators#1",
+   "page": "studies/expert-negotiators",
+   "kind": "recall",
+   "q": "What is an attack-defend spiral?",
+   "a": "When one side's attack triggers the other's defence or counter-attack and the conversation escalates; skilled negotiators avoid them."
+  },
+  {
+   "id": "studies/expert-negotiators#2",
+   "page": "studies/expert-negotiators",
+   "kind": "recall",
+   "q": "Why is Rackham's research weaker evidence than it seems?",
+   "a": "Because it's small, observational and carried out by a consultancy; causation isn't established."
+  },
+  {
    "id": "studies/first-instinct-fallacy#1",
    "page": "studies/first-instinct-fallacy",
    "kind": "recall",
@@ -440,6 +664,20 @@
    "kind": "recall",
    "q": "Why can comparing mean revenue in this study be misleading?",
    "a": "Because startup revenue is highly skewed; a few successful firms can greatly raise the mean of a small group."
+  },
+  {
+   "id": "studies/rivalry-fans#1",
+   "page": "studies/rivalry-fans",
+   "kind": "recall",
+   "q": "What did Cikara and colleagues find about Red Sox and Yankees fans?",
+   "a": "That the rival's defeat (even against a third team) activated reward-related brain regions; fans enjoyed the rival's misfortune (schadenfreude)."
+  },
+  {
+   "id": "studies/rivalry-fans#2",
+   "page": "studies/rivalry-fans",
+   "kind": "recall",
+   "q": "What does the minimal group paradigm show?",
+   "a": "That even a random, meaningless split into groups triggers bias in favour of your own group."
   },
   {
    "id": "studies/superforecasters#1",
@@ -668,6 +906,132 @@
    "a": "»Pirate«: nezadovoljneže in črne ovce, ki so izzivali ustaljene načine dela."
   },
   {
+   "id": "chapters/05-dances-foes#1",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "Kako je Harish Natarajan premagal IBM Project Debater?",
+   "a": "Začel je s skupnimi točkami, uporabil manj argumentov in nasprotno stališče predstavil v najmočnejši obliki; premaknil je več poslušalcev."
+  },
+  {
+   "id": "chapters/05-dances-foes#2",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "Kaj je »steelman«?",
+   "a": "Predstavitev nasprotnikovega stališča v najmočnejši obliki, preden ga izpodbijaš (nasprotje strašila)."
+  },
+  {
+   "id": "chapters/05-dances-foes#3",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "Katere štiri navade izkušenih pogajalcev je opisal Rackham?",
+   "a": "Več časa za skupne točke, več vprašanj, manj razlogov in izogibanje spiralam napada in obrambe."
+  },
+  {
+   "id": "chapters/05-dances-foes#4",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "Zakaj Grant svetuje »dva razloga namesto petih«?",
+   "a": "Ker ljudje argumente povprečijo; šibki razlogi razredčijo močne in dajo nasprotniku tarčo."
+  },
+  {
+   "id": "chapters/05-dances-foes#5",
+   "page": "chapters/05-dances-foes",
+   "kind": "recall",
+   "q": "Kaj Grant očita geslu »močna mnenja, šibko držana«?",
+   "a": "Kdor mnenje izrazi močno, ga začne tudi močno braniti; bolje je izraziti negotovost tam, kjer je."
+  },
+  {
+   "id": "chapters/06-bad-blood#1",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "Zakaj poudarjanje podobnosti med skupinama ne zmanjša nujno sovraštva?",
+   "a": "Ker lahko ogrozi občutek posebnosti skupine in sproži obrambo."
+  },
+  {
+   "id": "chapters/06-bad-blood#2",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "Kako protidejstveno razmišljanje omaja stereotip?",
+   "a": "Ko pomisliš, da bi bil, če bi odraščal drugje, pripadnik druge skupine, uvidiš, kako naključna je tvoja pripadnost, in stereotip izgubi trdnost."
+  },
+  {
+   "id": "chapters/06-bad-blood#3",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "Katero vprašanje je Daryl Davis postavljal članom Klana?",
+   "a": "»Kako me lahko sovražiš, če me sploh ne poznaš?«"
+  },
+  {
+   "id": "chapters/06-bad-blood#4",
+   "page": "chapters/06-bad-blood",
+   "kind": "recall",
+   "q": "Kaj pravi hipoteza o stiku?",
+   "a": "Da stik med skupinami zmanjša predsodke, zlasti ob enakem statusu, skupnih ciljih in podpori avtoritet."
+  },
+  {
+   "id": "chapters/07-listening#1",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "Kaj je popravljalni refleks?",
+   "a": "Želja, da bi drugemu povedal, kaj naj naredi, ali mu stvar popravil; v motivacijskem intervjuju sproži odpor."
+  },
+  {
+   "id": "chapters/07-listening#2",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "Katere so tri ključne tehnike motivacijskega intervjuja po Grantu?",
+   "a": "Odprta vprašanja, odsevno poslušanje in potrjevanje želje in sposobnosti za spremembo."
+  },
+  {
+   "id": "chapters/07-listening#3",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "Zakaj je Gagneur opustil predavanja staršem o cepivih?",
+   "a": "Ker podatki in predavanja niso pomagali in so pogosto okrepili odpor; z motivacijskim intervjujem je staršem pomagal najti lastne razloge."
+  },
+  {
+   "id": "chapters/07-listening#4",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "Kako kakovostno poslušanje vpliva na stališča govorca po Itzchakovu in Klugerju?",
+   "a": "Govorec postane manj obrambni, bolj se zaveda ambivalence, njegova stališča postanejo bolj kompleksna in manj skrajna."
+  },
+  {
+   "id": "chapters/07-listening#5",
+   "page": "chapters/07-listening",
+   "kind": "recall",
+   "q": "Kaj je naredila Betty Bigombe drugače kot drugi pogajalci s Konyjem?",
+   "a": "Poslušala ga je in ga obravnavala kot človeka, namesto da bi ga obsojala."
+  },
+  {
+   "id": "concepts/argument-dilution#1",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "Zakaj šibek argument zmanjša prepričljivost, namesto da bi jo povečal?",
+   "a": "Ker poslušalci argumente povprečijo, ne seštevajo; šibek argument zniža povprečje in nasprotniku ponudi lahko tarčo."
+  },
+  {
+   "id": "concepts/argument-dilution#2",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "Kdaj dodaten razlog po modelu povprečenja pomaga?",
+   "a": "Le, ko je močnejši od trenutnega vtisa (povprečja začetne drže in dosedanjih razlogov)."
+  },
+  {
+   "id": "concepts/argument-dilution#3",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "Kaj je paradoks predstavljavca?",
+   "a": "Predstavljavec misli, da vsak dodaten element doda vrednost, ocenjevalec pa povpreči; paket z dodanim poceni elementom je zato ocenjen nižje."
+  },
+  {
+   "id": "concepts/argument-dilution#4",
+   "page": "concepts/argument-dilution",
+   "kind": "recall",
+   "q": "Pri katerem občinstvu je razredčenje najmočnejše in zakaj?",
+   "a": "Pri vpletenem občinstvu, ki se mu da argumente pretehtati; pri nevpletenem lahko število razlogov deluje kot bližnjica."
+  },
+  {
    "id": "concepts/confident-humility#1",
    "page": "concepts/confident-humility",
    "kind": "recall",
@@ -687,6 +1051,48 @@
    "kind": "recall",
    "q": "Kako ponižni vodje vplivajo na ekipe po raziskavah Owensa in Hekmana?",
    "a": "Ekipe se več učijo in so bolj vključene, zlasti ko vodja ponižnost pokaže iz moči."
+  },
+  {
+   "id": "concepts/debate-as-dance#1",
+   "page": "concepts/debate-as-dance",
+   "kind": "recall",
+   "q": "V čem se razprava kot ples razlikuje od razprave kot vojne?",
+   "a": "V vojni je cilj podreti nasprotnika z napadi in čim več argumenti; v plesu začneš s skupnimi točkami, uporabiš nekaj najmočnejših argumentov, steelman in vprašanja, cilj pa je premik obeh."
+  },
+  {
+   "id": "concepts/debate-as-dance#2",
+   "page": "concepts/debate-as-dance",
+   "kind": "recall",
+   "q": "Zakaj steelman poveča tvojo kredibilnost?",
+   "a": "Ker pokaže, da si nasprotno stališče razumel v najmočnejši obliki, zato sogovornik bolj zaupa tvoji zavrnitvi."
+  },
+  {
+   "id": "concepts/debate-as-dance#3",
+   "page": "concepts/debate-as-dance",
+   "kind": "recall",
+   "q": "Kaj je reaktanca in zakaj je pomembna pri prepričevanju?",
+   "a": "Odpor, ki ga sproži občutek, da nam nekdo jemlje svobodo izbire ali mišljenja; pritisk zato pogosto okrepi nasprotno stališče."
+  },
+  {
+   "id": "concepts/destabilizing-stereotypes#1",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "recall",
+   "q": "Kaj je homogenost tuje skupine?",
+   "a": "Prepričanje, da so pripadniki tuje skupine vsi enaki, medtem ko je lastna skupina raznolika."
+  },
+  {
+   "id": "concepts/destabilizing-stereotypes#2",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "recall",
+   "q": "Katere tri poti do omajanja stereotipov opiše vodič?",
+   "a": "Protidejstveno razmišljanje (naključnost pripadnosti), radoveden stik z vprašanji in spoznavanje raznolikosti znotraj tuje skupine."
+  },
+  {
+   "id": "concepts/destabilizing-stereotypes#3",
+   "page": "concepts/destabilizing-stereotypes",
+   "kind": "recall",
+   "q": "Kaj je pokazala raziskava globinskega agitiranja Broockmana in Kalle?",
+   "a": "Da kratek pogovor, v katerem volivec razmisli o lastni izkušnji izključenosti, trajno zmanjša predsodke do transspolnih oseb."
   },
   {
    "id": "concepts/detachment#1",
@@ -745,6 +1151,34 @@
    "a": "Ko nekdo nastopi kot tožilec, se drugi brani s pridiganjem, in obratno; spirala zmanjša možnost, da bi kdor koli premislil."
   },
   {
+   "id": "concepts/motivational-interviewing#1",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "Kaj pomeni kratica OARS v motivacijskem intervjuju?",
+   "a": "Odprta vprašanja, potrditve, odsevi in povzetki (Open questions, Affirmations, Reflections, Summaries)."
+  },
+  {
+   "id": "concepts/motivational-interviewing#2",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "Kakšna je razlika med govorom o spremembi in govorom o ohranjanju?",
+   "a": "Govor o spremembi so izjave v prid spremembi, govor o ohranjanju izjave v prid stanju, kakršno je; kar človek izreče, okrepi to stran."
+  },
+  {
+   "id": "concepts/motivational-interviewing#3",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "Zakaj prepričevanje pogosto okrepi odpor ambivalentnega človeka?",
+   "a": "Ker ko zagovarjaš eno stran njegove ambivalence, on začne zagovarjati drugo (govor o ohranjanju)."
+  },
+  {
+   "id": "concepts/motivational-interviewing#4",
+   "page": "concepts/motivational-interviewing",
+   "kind": "recall",
+   "q": "Kakšno razmerje med odsevi in vprašanji priporočajo praktiki motivacijskega intervjuja?",
+   "a": "Približno dva odseva na vsako vprašanje."
+  },
+  {
    "id": "concepts/mount-stupid#1",
    "page": "concepts/mount-stupid",
    "kind": "recall",
@@ -778,6 +1212,20 @@
    "kind": "recall",
    "q": "Kaj meri Brierjeva ocena?",
    "a": "Povprečje kvadratov razlik med napovedano verjetnostjo in izidom; 0 je popolno, 0,25 dobiš z vedno enako napovedjo 50 %."
+  },
+  {
+   "id": "concepts/quality-listening#1",
+   "page": "concepts/quality-listening",
+   "kind": "recall",
+   "q": "Kako se po Itzchakovu in Klugerju spremenijo stališča govorca, ki ga nekdo kakovostno posluša?",
+   "a": "Postanejo bolj kompleksna in manj skrajna; govorec je manj obrambni in se bolj zaveda protislovij."
+  },
+  {
+   "id": "concepts/quality-listening#2",
+   "page": "concepts/quality-listening",
+   "kind": "recall",
+   "q": "Ali kakovostno poslušanje pomeni, da se govorec premakne proti poslušalčevemu mnenju?",
+   "a": "Ne nujno; premakne se proti zmernosti in kompleksnosti, ne proti poslušalcu."
   },
   {
    "id": "concepts/rethinking-cycle#1",
@@ -871,6 +1319,20 @@
    "a": "Verjetno ne iščeš nasprotnih dokazov ali so prepričanja preveč nejasna, da bi jih bilo mogoče ovreči."
   },
   {
+   "id": "studies/expert-negotiators#1",
+   "page": "studies/expert-negotiators",
+   "kind": "recall",
+   "q": "Kaj je spirala napada in obrambe?",
+   "a": "Ko napad ene strani sproži obrambo ali protinapad druge in pogovor eskalira; izkušeni pogajalci se jim izogibajo."
+  },
+  {
+   "id": "studies/expert-negotiators#2",
+   "page": "studies/expert-negotiators",
+   "kind": "recall",
+   "q": "Zakaj je Rackhamova raziskava šibkejši dokaz, kot se zdi?",
+   "a": "Ker je majhna, opazovalna in izvedena v okviru svetovalnega podjetja; vzročnost ni dokazana."
+  },
+  {
    "id": "studies/first-instinct-fallacy#1",
    "page": "studies/first-instinct-fallacy",
    "kind": "recall",
@@ -904,6 +1366,20 @@
    "kind": "recall",
    "q": "Zakaj je primerjava povprečnih prihodkov v tej študiji lahko zavajajoča?",
    "a": "Ker so prihodki zagonskih podjetij zelo nesimetrično porazdeljeni; nekaj uspešnih podjetij lahko močno dvigne povprečje majhne skupine."
+  },
+  {
+   "id": "studies/rivalry-fans#1",
+   "page": "studies/rivalry-fans",
+   "kind": "recall",
+   "q": "Kaj so pokazale raziskave Cikare in sodelavcev o navijačih Red Soxov in Yankeejev?",
+   "a": "Da poraz rivala (tudi proti tretjemu moštvu) aktivira možganska področja za nagrado; navijači so v rivalu uživali (schadenfreude)."
+  },
+  {
+   "id": "studies/rivalry-fans#2",
+   "page": "studies/rivalry-fans",
+   "kind": "recall",
+   "q": "Kaj pokaže paradigma minimalnih skupin?",
+   "a": "Da že naključna, nepomembna razdelitev v skupine sproži pristranskost v korist lastne skupine."
   },
   {
    "id": "studies/superforecasters#1",
