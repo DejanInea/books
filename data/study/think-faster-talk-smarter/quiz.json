@@ -1,734 +1,1031 @@
 {
- "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained. Grows with each phase.",
- "items": [
-  {
-   "chapter": 0,
-   "page": "chapters/00-introduction",
-   "q": {
-    "en": "What is the book's central paradox?",
-    "sl": "Kakšen je osrednji paradoks knjige?"
-   },
-   "o": [
+  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained. Grows with each phase.",
+  "items": [
     {
-     "en": "The best speakers never prepare",
-     "sl": "Najboljši govorci se nikoli ne pripravljajo"
+      "chapter": 0,
+      "page": "chapters/00-introduction",
+      "q": {
+        "en": "What is the book's central paradox?",
+        "sl": "Kakšen je osrednji paradoks knjige?"
+      },
+      "o": [
+        {
+          "en": "The best speakers never prepare",
+          "sl": "Najboljši govorci se nikoli ne pripravljajo"
+        },
+        {
+          "en": "You have to prepare to be spontaneous",
+          "sl": "Na spontanost se je treba pripraviti"
+        },
+        {
+          "en": "Anxious people speak better",
+          "sl": "Tesnobni ljudje govorijo bolje"
+        },
+        {
+          "en": "Spontaneous speaking can't be learned",
+          "sl": "Spontanega govorjenja se ni mogoče naučiti"
+        }
+      ],
+      "a": 1
     },
     {
-     "en": "You have to prepare to be spontaneous",
-     "sl": "Na spontanost se je treba pripraviti"
+      "chapter": 0,
+      "page": "chapters/00-introduction",
+      "q": {
+        "en": "Why does Abrahams say \"life isn't a TED Talk\"?",
+        "sl": "Zakaj Abrahams pravi, da »življenje ni govor TED«?"
+      },
+      "o": [
+        {
+          "en": "TED Talks are too long",
+          "sl": "Govori TED so predolgi"
+        },
+        {
+          "en": "TED speakers are naturally gifted",
+          "sl": "Govorci TED so naravno nadarjeni"
+        },
+        {
+          "en": "TED Talks are scripted and rehearsed, so they're the wrong standard for spontaneous replies",
+          "sl": "Govori TED so napisani in vadeni, zato so napačno merilo za spontane odzive"
+        },
+        {
+          "en": "Nobody watches TED Talks any more",
+          "sl": "Govorov TED nihče več ne gleda"
+        }
+      ],
+      "a": 2
     },
     {
-     "en": "Anxious people speak better",
-     "sl": "Tesnobni ljudje govorijo bolje"
+      "chapter": 0,
+      "page": "concepts/spontaneous-speaking",
+      "q": {
+        "en": "Which musical comparison does the book use for spontaneous speaking?",
+        "sl": "S katero glasbeno primerjavo knjiga opiše spontano govorjenje?"
+      },
+      "o": [
+        {
+          "en": "A memorised Chopin étude",
+          "sl": "Chopinova etuda na pamet"
+        },
+        {
+          "en": "Jazz improvisation",
+          "sl": "Jazzovska improvizacija"
+        },
+        {
+          "en": "A marching band",
+          "sl": "Godba na pihala"
+        },
+        {
+          "en": "An opera aria",
+          "sl": "Operna arija"
+        }
+      ],
+      "a": 1
     },
     {
-     "en": "Spontaneous speaking can't be learned",
-     "sl": "Spontanega govorjenja se ni mogoče naučiti"
+      "chapter": 1,
+      "page": "chapters/01-calm",
+      "q": {
+        "en": "What is the goal of managing speaking anxiety in the book?",
+        "sl": "Kaj je po knjigi cilj obvladovanja tesnobe pri govorjenju?"
+      },
+      "o": [
+        {
+          "en": "To eliminate anxiety completely",
+          "sl": "Popolnoma odpraviti tesnobo"
+        },
+        {
+          "en": "To hide it from the audience",
+          "sl": "Skriti jo pred občinstvom"
+        },
+        {
+          "en": "To keep it from hampering us; some stress even helps",
+          "sl": "Preprečiti, da nas ovira; nekaj stresa celo pomaga"
+        },
+        {
+          "en": "To replace it with alcohol-induced calm",
+          "sl": "Nadomestiti jo z mirom ob kozarcu"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/abcs-of-anxiety",
+      "q": {
+        "en": "In the ABCs of anxiety, what does B stand for?",
+        "sl": "Kaj pomeni B pri tesnobi po ABC?"
+      },
+      "o": [
+        {
+          "en": "Beliefs",
+          "sl": "Prepričanja"
+        },
+        {
+          "en": "Behavioural / physiological symptoms",
+          "sl": "Vedenjski oziroma fiziološki simptomi"
+        },
+        {
+          "en": "Blanking out",
+          "sl": "Praznina v glavi"
+        },
+        {
+          "en": "Breathing",
+          "sl": "Dihanje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-calm",
+      "q": {
+        "en": "What breathing pattern does the chapter recommend?",
+        "sl": "Kakšen vzorec dihanja priporoča poglavje?"
+      },
+      "o": [
+        {
+          "en": "Inhale twice as long as you exhale",
+          "sl": "Vdih dvakrat daljši od izdiha"
+        },
+        {
+          "en": "Hold your breath for ten seconds",
+          "sl": "Zadrži dih za deset sekund"
+        },
+        {
+          "en": "Exhale twice as long as you inhale (e.g. 3 in, 6 out)",
+          "sl": "Izdih dvakrat daljši od vdiha (npr. vdih 3, izdih 6)"
+        },
+        {
+          "en": "Fast, shallow breaths to raise energy",
+          "sl": "Hitri, plitvi vdihi za več energije"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/anxiety-reappraisal",
+      "q": {
+        "en": "What did Alison Wood Brooks's participants say before speaking?",
+        "sl": "Kaj so udeleženci poskusov Alison Wood Brooks rekli pred nastopom?"
+      },
+      "o": [
+        {
+          "en": "\"I am calm\"",
+          "sl": "»Miren sem«"
+        },
+        {
+          "en": "\"I am excited\"",
+          "sl": "»Vznemirjen sem«"
+        },
+        {
+          "en": "\"Nobody is watching\"",
+          "sl": "»Nihče me ne gleda«"
+        },
+        {
+          "en": "\"I am prepared\"",
+          "sl": "»Pripravljen sem«"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/filler-words",
+      "q": {
+        "en": "How does \"landing\" your sentences reduce filler words?",
+        "sl": "Kako »pristajanje« stavkov zmanjša mašila?"
+      },
+      "o": [
+        {
+          "en": "You speak faster so there's no gap",
+          "sl": "Govoriš hitreje, da ni vrzeli"
+        },
+        {
+          "en": "You finish out of breath, so the next thing is an inhale, and you can't speak while inhaling",
+          "sl": "Končaš brez zraka, zato je naslednje vdih, med vdihom pa ne moreš govoriti"
+        },
+        {
+          "en": "You memorise every sentence",
+          "sl": "Vsak stavek se naučiš na pamet"
+        },
+        {
+          "en": "You raise your tone at the end",
+          "sl": "Na koncu dvigneš ton"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/anxiety-management-plan",
+      "q": {
+        "en": "How many techniques should an Anxiety Management Plan contain?",
+        "sl": "Koliko tehnik naj vsebuje načrt za obvladovanje tesnobe (AMP)?"
+      },
+      "o": [
+        {
+          "en": "One",
+          "sl": "Eno"
+        },
+        {
+          "en": "Three to five",
+          "sl": "Tri do pet"
+        },
+        {
+          "en": "Ten or more",
+          "sl": "Deset ali več"
+        },
+        {
+          "en": "All nine from the table",
+          "sl": "Vseh devet iz tabele"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/spotlight-effect",
+      "q": {
+        "en": "What is the spotlight effect?",
+        "sl": "Kaj je učinek žarometa?"
+      },
+      "o": [
+        {
+          "en": "Speaking better under stage lights",
+          "sl": "Boljši govor pod odrskimi lučmi"
+        },
+        {
+          "en": "Overestimating how much others notice our mistakes and nerves",
+          "sl": "Precenjevanje, koliko drugi opazijo naše napake in živčnost"
+        },
+        {
+          "en": "Forgetting what you meant to say",
+          "sl": "Pozabljanje, kaj si hotel reči"
+        },
+        {
+          "en": "Focusing the audience on one point",
+          "sl": "Usmerjanje občinstva v eno misel"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/maximize-mediocrity",
+      "q": {
+        "en": "Why does Abrahams tell students to strive for mediocrity?",
+        "sl": "Zakaj Abrahams študentom svetuje, naj si prizadevajo za povprečnost?"
+      },
+      "o": [
+        {
+          "en": "Because audiences prefer dull speakers",
+          "sl": "Ker imajo poslušalci raje dolgočasne govorce"
+        },
+        {
+          "en": "Because judging yourself uses the mental bandwidth you need to listen and respond",
+          "sl": "Ker samoocenjevanje porablja miselne zmogljivosti, ki jih potrebuješ za poslušanje in odziv"
+        },
+        {
+          "en": "Because preparation is useless",
+          "sl": "Ker je priprava nesmiselna"
+        },
+        {
+          "en": "Because great answers are impossible",
+          "sl": "Ker so odlični odgovori nemogoči"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/dare-to-be-dull",
+      "q": {
+        "en": "\"A beautiful cathedral is nothing more than a lot of bricks\" means…",
+        "sl": "»Čudovita katedrala ni nič drugega kot veliko opek« pomeni …"
+      },
+      "o": [
+        {
+          "en": "Great results are built from simple contributions",
+          "sl": "Veliki rezultati nastanejo iz preprostih prispevkov"
+        },
+        {
+          "en": "You should plan every word in advance",
+          "sl": "Vsako besedo načrtuj vnaprej"
+        },
+        {
+          "en": "Only experts can speak well",
+          "sl": "Dobro govorijo le strokovnjaki"
+        },
+        {
+          "en": "Long answers are best",
+          "sl": "Najboljši so dolgi odgovori"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-unlock",
+      "q": {
+        "en": "What does the improv game \"Shout the Wrong Name\" train?",
+        "sl": "Kaj trenira improvizacijska igra »Zavpij napačno ime«?"
+      },
+      "o": [
+        {
+          "en": "Memorising names",
+          "sl": "Pomnjenje imen"
+        },
+        {
+          "en": "Speaking loudly",
+          "sl": "Glasno govorjenje"
+        },
+        {
+          "en": "Overriding your brain's automatic response",
+          "sl": "Preklop samodejnega odziva možganov"
+        },
+        {
+          "en": "Insulting the audience",
+          "sl": "Žaljenje občinstva"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/missed-takes",
+      "q": {
+        "en": "In the book, a mistake is best seen as…",
+        "sl": "Napako je po knjigi najbolje videti kot …"
+      },
+      "o": [
+        {
+          "en": "A missed take you can redo",
+          "sl": "Zgrešen posnetek, ki ga lahko ponoviš"
+        },
+        {
+          "en": "Proof that you lack talent",
+          "sl": "Dokaz, da nimaš talenta"
+        },
+        {
+          "en": "Something to apologise for at length",
+          "sl": "Nekaj, za kar se je treba dolgo opravičevati"
+        },
+        {
+          "en": "A reason to stop speaking",
+          "sl": "Razlog, da nehaš govoriti"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/yes-and",
+      "q": {
+        "en": "Which reply follows the improv principle \"yes, and\"?",
+        "sl": "Kateri odgovor sledi improvizacijskemu načelu »da, in«?"
+      },
+      "o": [
+        {
+          "en": "\"Good idea, but we have no budget.\"",
+          "sl": "»Dobra ideja, ampak nimamo proračuna.«"
+        },
+        {
+          "en": "\"That won't work.\"",
+          "sl": "»To ne bo delovalo.«"
+        },
+        {
+          "en": "\"Good idea, and if we start with one team we stay in budget.\"",
+          "sl": "»Dobra ideja, in če začnemo z eno ekipo, ostanemo v proračunu.«"
+        },
+        {
+          "en": "\"Let's talk about something else.\"",
+          "sl": "»Pogovorimo se o čem drugem.«"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/threat-vs-opportunity",
+      "q": {
+        "en": "What changes when you see a spontaneous moment as an opportunity rather than a threat?",
+        "sl": "Kaj se spremeni, ko spontan trenutek vidiš kot priložnost namesto grožnje?"
+      },
+      "o": [
+        {
+          "en": "Your attention moves from yourself to the listener",
+          "sl": "Pozornost se premakne s sebe na poslušalca"
+        },
+        {
+          "en": "Your heart stops racing completely",
+          "sl": "Srce popolnoma neha razbijati"
+        },
+        {
+          "en": "You no longer need to listen",
+          "sl": "Ni ti več treba poslušati"
+        },
+        {
+          "en": "You must speak longer",
+          "sl": "Govoriti moraš dlje"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/pace-space-grace",
+      "q": {
+        "en": "Collins Dobbs's listening framework is…",
+        "sl": "Okvir za poslušanje Collinsa Dobbsa je …"
+      },
+      "o": [
+        {
+          "en": "Stop, look, listen",
+          "sl": "Ustavi se, poglej, poslušaj"
+        },
+        {
+          "en": "Pace, space, grace",
+          "sl": "Tempo, prostor, milost"
+        },
+        {
+          "en": "What, so what, now what",
+          "sl": "Kaj, in kaj potem, kaj zdaj"
+        },
+        {
+          "en": "Answer, detail, describe",
+          "sl": "Odgovor, podrobnost, opis"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/paraphrasing",
+      "q": {
+        "en": "\"By paraphrasing, I'm not …\"",
+        "sl": "»S parafraziranjem se ne …«"
+      },
+      "o": [
+        {
+          "en": "listening",
+          "sl": "poslušam"
+        },
+        {
+          "en": "agreeing",
+          "sl": "strinjam"
+        },
+        {
+          "en": "thinking",
+          "sl": "razmišljam"
+        },
+        {
+          "en": "answering honestly",
+          "sl": "odgovarjam iskreno"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/deep-listening",
+      "q": {
+        "en": "A colleague asks \"How did the meeting go?\" with a worried look. Deep listening suggests you…",
+        "sl": "Sodelavka z zaskrbljenim obrazom vpraša »Kako je šel sestanek?«. Globoko poslušanje predlaga, da …"
+      },
+      "o": [
+        {
+          "en": "give a full report of the agenda",
+          "sl": "podaš celotno poročilo o dnevnem redu"
+        },
+        {
+          "en": "change the subject",
+          "sl": "zamenjaš temo"
+        },
+        {
+          "en": "address the concern behind the question",
+          "sl": "nagovoriš skrb za vprašanjem"
+        },
+        {
+          "en": "say you are too busy",
+          "sl": "rečeš, da nimaš časa"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/structure-sets-you-free",
+      "q": {
+        "en": "Which art form does Abrahams use to show that structure enables improvisation?",
+        "sl": "S katero umetnostjo Abrahams pokaže, da struktura omogoča improvizacijo?"
+      },
+      "o": [
+        {
+          "en": "Ballet",
+          "sl": "Balet"
+        },
+        {
+          "en": "Jazz",
+          "sl": "Jazz"
+        },
+        {
+          "en": "Sculpture",
+          "sl": "Kiparstvo"
+        },
+        {
+          "en": "Opera",
+          "sl": "Opera"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-structure",
+      "q": {
+        "en": "Why do \"bullets kill\"?",
+        "sl": "Zakaj »alineje ubijajo«?"
+      },
+      "o": [
+        {
+          "en": "They are too short",
+          "sl": "Ker so prekratke"
+        },
+        {
+          "en": "They are disconnected points with no direction or ending",
+          "sl": "Ker so nepovezane točke brez smeri in konca"
+        },
+        {
+          "en": "Listeners dislike numbers",
+          "sl": "Ker poslušalci ne marajo številk"
+        },
+        {
+          "en": "They take too long to prepare",
+          "sl": "Ker vzamejo preveč priprave"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "structures/what-so-what-now-what",
+      "q": {
+        "en": "In \"What? So what? Now what?\", the \"So what?\" step is…",
+        "sl": "V strukturi »Kaj? In kaj potem? Kaj zdaj?« je korak »In kaj potem?« …"
+      },
+      "o": [
+        {
+          "en": "why it matters to the listener",
+          "sl": "zakaj je stvar pomembna za poslušalca"
+        },
+        {
+          "en": "a summary of the facts",
+          "sl": "povzetek dejstev"
+        },
+        {
+          "en": "the next action",
+          "sl": "naslednje dejanje"
+        },
+        {
+          "en": "an apology",
+          "sl": "opravičilo"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "structures/problem-solution-benefit",
+      "q": {
+        "en": "In \"Problem, solution, benefit\", what can replace the problem?",
+        "sl": "S čim lahko v strukturi »Problem, rešitev, korist« nadomestiš problem?"
+      },
+      "o": [
+        {
+          "en": "A joke",
+          "sl": "S šalo"
+        },
+        {
+          "en": "A statistic",
+          "sl": "S statistiko"
+        },
+        {
+          "en": "An opportunity",
+          "sl": "S priložnostjo"
+        },
+        {
+          "en": "A question",
+          "sl": "Z vprašanjem"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 6,
+      "page": "chapters/06-focus",
+      "q": {
+        "en": "\"Tell me the time, don't build me the clock\" warns against…",
+        "sl": "»Povej mi, koliko je ura, ne sestavljaj mi ure« svari pred …"
+      },
+      "o": [
+        {
+          "en": "speaking too slowly",
+          "sl": "prepočasnim govorjenjem"
+        },
+        {
+          "en": "giving unnecessary background instead of the answer",
+          "sl": "nepotrebnim ozadjem namesto odgovora"
+        },
+        {
+          "en": "being late",
+          "sl": "zamujanjem"
+        },
+        {
+          "en": "using numbers",
+          "sl": "uporabo številk"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/focus-prac",
+      "q": {
+        "en": "Which is NOT one of the four pillars of focus?",
+        "sl": "Kateri od naštetih NI eden od štirih stebrov fokusa?"
+      },
+      "o": [
+        {
+          "en": "Precision",
+          "sl": "Natančnost"
+        },
+        {
+          "en": "Relevance",
+          "sl": "Relevantnost"
+        },
+        {
+          "en": "Volume",
+          "sl": "Glasnost"
+        },
+        {
+          "en": "Concision",
+          "sl": "Jedrnatost"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/curse-of-knowledge",
+      "q": {
+        "en": "In Newton's \"tappers\" study, what share of songs did listeners actually recognise?",
+        "sl": "Kolikšen delež pesmi so poslušalci v Newtonini raziskavi s tapkanjem dejansko prepoznali?"
+      },
+      "o": [
+        {
+          "en": "About 2.5 %",
+          "sl": "Približno 2,5 %"
+        },
+        {
+          "en": "About 50 %",
+          "sl": "Približno 50 %"
+        },
+        {
+          "en": "About 25 %",
+          "sl": "Približno 25 %"
+        },
+        {
+          "en": "Nearly all",
+          "sl": "Skoraj vse"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "chapters/07-hone",
+      "q": {
+        "en": "According to the introduction, step 7 (Hone) asks you to…",
+        "sl": "Po uvodu sedmi korak (Izpili) zahteva, da …"
+      },
+      "o": [
+        {
+          "en": "eliminate every filler word",
+          "sl": "odpraviš vsako mašilo"
+        },
+        {
+          "en": "respond authentically without over-worrying about foibles and fillers",
+          "sl": "odgovarjaš pristno, brez pretirane skrbi zaradi spodrsljajev in mašil"
+        },
+        {
+          "en": "memorise your best answers",
+          "sl": "se naučiš najboljših odgovorov na pamet"
+        },
+        {
+          "en": "copy a famous speaker's style",
+          "sl": "posnemaš slog znanega govorca"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-small-talk",
+      "q": {
+        "en": "In the book's view, what keeps small talk going?",
+        "sl": "Kaj po knjigi ohranja kramljanje živo?"
+      },
+      "o": [
+        {
+          "en": "Having a prepared list of jokes",
+          "sl": "Pripravljen seznam šal"
+        },
+        {
+          "en": "Curiosity: asking follow-up questions and building on what the other person says",
+          "sl": "Radovednost: dodatna vprašanja in nadgrajevanje tega, kar pove sogovornik"
+        },
+        {
+          "en": "Talking mainly about yourself to fill silence",
+          "sl": "Govorjenje predvsem o sebi, da zapolniš tišino"
+        },
+        {
+          "en": "Avoiding any personal topics",
+          "sl": "Izogibanje vsem osebnim temam"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "structures/toast-what",
+      "q": {
+        "en": "What does the WHAT toast structure cover?",
+        "sl": "Kaj zajema struktura napitnice WHAT?"
+      },
+      "o": [
+        {
+          "en": "Why we're here, How you're connected, Anecdotes, Thank you",
+          "sl": "Zakaj smo tu, kako si povezan, anekdote, hvala"
+        },
+        {
+          "en": "Welcome, History, Applause, Toast",
+          "sl": "Dobrodošlica, zgodovina, aplavz, nazdravljanje"
+        },
+        {
+          "en": "Who, How, Agenda, Time",
+          "sl": "Kdo, kako, dnevni red, čas"
+        },
+        {
+          "en": "Wit, Humour, Anecdote, Tears",
+          "sl": "Duhovitost, humor, anekdota, solze"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 10,
+      "page": "structures/pitch-starters",
+      "q": {
+        "en": "Which sequence matches the four pitch starters?",
+        "sl": "Katero zaporedje ustreza štirim začetkom za predstavitev ideje?"
+      },
+      "o": [
+        {
+          "en": "Imagine… Because… Therefore… Finally…",
+          "sl": "Predstavljaj si … Ker … Zato … Na koncu …"
+        },
+        {
+          "en": "What if you could… so that… For example… That's not all…",
+          "sl": "Kaj, če bi lahko … tako da … Na primer … In to še ni vse …"
+        },
+        {
+          "en": "Problem… Cause… Effect… Solution…",
+          "sl": "Problem … vzrok … učinek … rešitev …"
+        },
+        {
+          "en": "Who… What… When… Why…",
+          "sl": "Kdo … kaj … kdaj … zakaj …"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 10,
+      "page": "chapters/10-pitch",
+      "q": {
+        "en": "Why does a pitch need \"for example\"?",
+        "sl": "Zakaj predstavitev ideje potrebuje »na primer«?"
+      },
+      "o": [
+        {
+          "en": "To make it longer",
+          "sl": "Da je daljša"
+        },
+        {
+          "en": "To show off expertise",
+          "sl": "Da pokažeš strokovnost"
+        },
+        {
+          "en": "To make an abstract idea concrete (against the curse of knowledge)",
+          "sl": "Da abstraktno idejo naredi konkretno (proti prekletstvu znanja)"
+        },
+        {
+          "en": "To delay the benefit",
+          "sl": "Da odloži korist"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 11,
+      "page": "structures/qa-add",
+      "q": {
+        "en": "In the ADD structure, what comes first?",
+        "sl": "Kaj je v strukturi ADD na prvem mestu?"
+      },
+      "o": [
+        {
+          "en": "Background and context",
+          "sl": "Ozadje in kontekst"
+        },
+        {
+          "en": "A one-sentence answer",
+          "sl": "Odgovor v enem stavku"
+        },
+        {
+          "en": "A joke to relax the room",
+          "sl": "Šala za sprostitev"
+        },
+        {
+          "en": "Thanking the asker",
+          "sl": "Zahvala spraševalcu"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-q-and-a",
+      "q": {
+        "en": "How does Abrahams suggest you reframe Q&A?",
+        "sl": "Kako Abrahams predlaga, da preokviriš vprašanja in odgovore?"
+      },
+      "o": [
+        {
+          "en": "As a test where you must get the right answer",
+          "sl": "Kot preizkus, kjer moraš zadeti pravi odgovor"
+        },
+        {
+          "en": "As something to keep as short as possible",
+          "sl": "Kot nekaj, kar naj bo čim krajše"
+        },
+        {
+          "en": "As a conversation and a chance to explain better",
+          "sl": "Kot pogovor in priložnost, da razložiš bolje"
+        },
+        {
+          "en": "As a debate to win",
+          "sl": "Kot debato, ki jo moraš dobiti"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 12,
+      "page": "chapters/12-feedback",
+      "q": {
+        "en": "What must good feedback include, according to Abrahams?",
+        "sl": "Kaj mora po Abrahamsu vsebovati dobra povratna informacija?"
+      },
+      "o": [
+        {
+          "en": "A summary of everything that went wrong",
+          "sl": "Povzetek vsega, kar je šlo narobe"
+        },
+        {
+          "en": "A measurable, agreed next step",
+          "sl": "Merljiv, dogovorjen naslednji korak"
+        },
+        {
+          "en": "At least three compliments",
+          "sl": "Vsaj tri pohvale"
+        },
+        {
+          "en": "A comparison with colleagues",
+          "sl": "Primerjavo s sodelavci"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 12,
+      "page": "structures/feedback-4i",
+      "q": {
+        "en": "Which of the four I's turns feedback into a conversation?",
+        "sl": "Kateri od štirih I-jev spremeni povratno informacijo v pogovor?"
+      },
+      "o": [
+        {
+          "en": "Information",
+          "sl": "Informacija"
+        },
+        {
+          "en": "Impact",
+          "sl": "Učinek"
+        },
+        {
+          "en": "Invitation",
+          "sl": "Povabilo"
+        },
+        {
+          "en": "Implications",
+          "sl": "Posledice"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 13,
+      "page": "chapters/13-apologies",
+      "q": {
+        "en": "Which word most often ruins an apology?",
+        "sl": "Katera beseda najpogosteje pokvari opravičilo?"
+      },
+      "o": [
+        {
+          "en": "\"Sorry\"",
+          "sl": "»Oprosti«"
+        },
+        {
+          "en": "\"But\"",
+          "sl": "»Ampak«"
+        },
+        {
+          "en": "\"Now\"",
+          "sl": "»Zdaj«"
+        },
+        {
+          "en": "\"I\"",
+          "sl": "»Jaz«"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 13,
+      "page": "structures/apology-aaa",
+      "q": {
+        "en": "What makes \"It won't happen again\" a weak amend?",
+        "sl": "Zakaj je »Ne bo se ponovilo« šibek popravek?"
+      },
+      "o": [
+        {
+          "en": "It is too long",
+          "sl": "Predolg je"
+        },
+        {
+          "en": "It admits too much",
+          "sl": "Prizna preveč"
+        },
+        {
+          "en": "It's a promise without a concrete plan",
+          "sl": "Je obljuba brez konkretnega načrta"
+        },
+        {
+          "en": "It mentions the impact",
+          "sl": "Omenja učinek"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 14,
+      "page": "concepts/conflict-deescalation",
+      "q": {
+        "en": "In a heated conflict, what comes before structuring your point?",
+        "sl": "Kaj v razgretem konfliktu pride pred strukturiranjem tvoje točke?"
+      },
+      "o": [
+        {
+          "en": "Listing all your arguments",
+          "sl": "Naštevanje vseh argumentov"
+        },
+        {
+          "en": "Calming your body and paraphrasing the other side",
+          "sl": "Umiritev telesa in parafraziranje druge strani"
+        },
+        {
+          "en": "Finding who is to blame",
+          "sl": "Iskanje krivca"
+        },
+        {
+          "en": "Raising your voice to be heard",
+          "sl": "Povišanje glasu, da te slišijo"
+        }
+      ],
+      "a": 1
     }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 0,
-   "page": "chapters/00-introduction",
-   "q": {
-    "en": "Why does Abrahams say \"life isn't a TED Talk\"?",
-    "sl": "Zakaj Abrahams pravi, da »življenje ni govor TED«?"
-   },
-   "o": [
-    {
-     "en": "TED Talks are too long",
-     "sl": "Govori TED so predolgi"
-    },
-    {
-     "en": "TED speakers are naturally gifted",
-     "sl": "Govorci TED so naravno nadarjeni"
-    },
-    {
-     "en": "TED Talks are scripted and rehearsed, so they're the wrong standard for spontaneous replies",
-     "sl": "Govori TED so napisani in vadeni, zato so napačno merilo za spontane odzive"
-    },
-    {
-     "en": "Nobody watches TED Talks any more",
-     "sl": "Govorov TED nihče več ne gleda"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 0,
-   "page": "concepts/spontaneous-speaking",
-   "q": {
-    "en": "Which musical comparison does the book use for spontaneous speaking?",
-    "sl": "S katero glasbeno primerjavo knjiga opiše spontano govorjenje?"
-   },
-   "o": [
-    {
-     "en": "A memorised Chopin étude",
-     "sl": "Chopinova etuda na pamet"
-    },
-    {
-     "en": "Jazz improvisation",
-     "sl": "Jazzovska improvizacija"
-    },
-    {
-     "en": "A marching band",
-     "sl": "Godba na pihala"
-    },
-    {
-     "en": "An opera aria",
-     "sl": "Operna arija"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "chapters/01-calm",
-   "q": {
-    "en": "What is the goal of managing speaking anxiety in the book?",
-    "sl": "Kaj je po knjigi cilj obvladovanja tesnobe pri govorjenju?"
-   },
-   "o": [
-    {
-     "en": "To eliminate anxiety completely",
-     "sl": "Popolnoma odpraviti tesnobo"
-    },
-    {
-     "en": "To hide it from the audience",
-     "sl": "Skriti jo pred občinstvom"
-    },
-    {
-     "en": "To keep it from hampering us; some stress even helps",
-     "sl": "Preprečiti, da nas ovira; nekaj stresa celo pomaga"
-    },
-    {
-     "en": "To replace it with alcohol-induced calm",
-     "sl": "Nadomestiti jo z mirom ob kozarcu"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/abcs-of-anxiety",
-   "q": {
-    "en": "In the ABCs of anxiety, what does B stand for?",
-    "sl": "Kaj pomeni B pri tesnobi po ABC?"
-   },
-   "o": [
-    {
-     "en": "Beliefs",
-     "sl": "Prepričanja"
-    },
-    {
-     "en": "Behavioural / physiological symptoms",
-     "sl": "Vedenjski oziroma fiziološki simptomi"
-    },
-    {
-     "en": "Blanking out",
-     "sl": "Praznina v glavi"
-    },
-    {
-     "en": "Breathing",
-     "sl": "Dihanje"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "chapters/01-calm",
-   "q": {
-    "en": "What breathing pattern does the chapter recommend?",
-    "sl": "Kakšen vzorec dihanja priporoča poglavje?"
-   },
-   "o": [
-    {
-     "en": "Inhale twice as long as you exhale",
-     "sl": "Vdih dvakrat daljši od izdiha"
-    },
-    {
-     "en": "Hold your breath for ten seconds",
-     "sl": "Zadrži dih za deset sekund"
-    },
-    {
-     "en": "Exhale twice as long as you inhale (e.g. 3 in, 6 out)",
-     "sl": "Izdih dvakrat daljši od vdiha (npr. vdih 3, izdih 6)"
-    },
-    {
-     "en": "Fast, shallow breaths to raise energy",
-     "sl": "Hitri, plitvi vdihi za več energije"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/anxiety-reappraisal",
-   "q": {
-    "en": "What did Alison Wood Brooks's participants say before speaking?",
-    "sl": "Kaj so udeleženci poskusov Alison Wood Brooks rekli pred nastopom?"
-   },
-   "o": [
-    {
-     "en": "\"I am calm\"",
-     "sl": "»Miren sem«"
-    },
-    {
-     "en": "\"I am excited\"",
-     "sl": "»Vznemirjen sem«"
-    },
-    {
-     "en": "\"Nobody is watching\"",
-     "sl": "»Nihče me ne gleda«"
-    },
-    {
-     "en": "\"I am prepared\"",
-     "sl": "»Pripravljen sem«"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/filler-words",
-   "q": {
-    "en": "How does \"landing\" your sentences reduce filler words?",
-    "sl": "Kako »pristajanje« stavkov zmanjša mašila?"
-   },
-   "o": [
-    {
-     "en": "You speak faster so there's no gap",
-     "sl": "Govoriš hitreje, da ni vrzeli"
-    },
-    {
-     "en": "You finish out of breath, so the next thing is an inhale, and you can't speak while inhaling",
-     "sl": "Končaš brez zraka, zato je naslednje vdih, med vdihom pa ne moreš govoriti"
-    },
-    {
-     "en": "You memorise every sentence",
-     "sl": "Vsak stavek se naučiš na pamet"
-    },
-    {
-     "en": "You raise your tone at the end",
-     "sl": "Na koncu dvigneš ton"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/anxiety-management-plan",
-   "q": {
-    "en": "How many techniques should an Anxiety Management Plan contain?",
-    "sl": "Koliko tehnik naj vsebuje načrt za obvladovanje tesnobe (AMP)?"
-   },
-   "o": [
-    {
-     "en": "One",
-     "sl": "Eno"
-    },
-    {
-     "en": "Three to five",
-     "sl": "Tri do pet"
-    },
-    {
-     "en": "Ten or more",
-     "sl": "Deset ali več"
-    },
-    {
-     "en": "All nine from the table",
-     "sl": "Vseh devet iz tabele"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 1,
-   "page": "concepts/spotlight-effect",
-   "q": {
-    "en": "What is the spotlight effect?",
-    "sl": "Kaj je učinek žarometa?"
-   },
-   "o": [
-    {
-     "en": "Speaking better under stage lights",
-     "sl": "Boljši govor pod odrskimi lučmi"
-    },
-    {
-     "en": "Overestimating how much others notice our mistakes and nerves",
-     "sl": "Precenjevanje, koliko drugi opazijo naše napake in živčnost"
-    },
-    {
-     "en": "Forgetting what you meant to say",
-     "sl": "Pozabljanje, kaj si hotel reči"
-    },
-    {
-     "en": "Focusing the audience on one point",
-     "sl": "Usmerjanje občinstva v eno misel"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 2,
-   "page": "concepts/maximize-mediocrity",
-   "q": {
-    "en": "Why does Abrahams tell students to strive for mediocrity?",
-    "sl": "Zakaj Abrahams študentom svetuje, naj si prizadevajo za povprečnost?"
-   },
-   "o": [
-    {
-     "en": "Because audiences prefer dull speakers",
-     "sl": "Ker imajo poslušalci raje dolgočasne govorce"
-    },
-    {
-     "en": "Because judging yourself uses the mental bandwidth you need to listen and respond",
-     "sl": "Ker samoocenjevanje porablja miselne zmogljivosti, ki jih potrebuješ za poslušanje in odziv"
-    },
-    {
-     "en": "Because preparation is useless",
-     "sl": "Ker je priprava nesmiselna"
-    },
-    {
-     "en": "Because great answers are impossible",
-     "sl": "Ker so odlični odgovori nemogoči"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 2,
-   "page": "concepts/dare-to-be-dull",
-   "q": {
-    "en": "\"A beautiful cathedral is nothing more than a lot of bricks\" means…",
-    "sl": "»Čudovita katedrala ni nič drugega kot veliko opek« pomeni …"
-   },
-   "o": [
-    {
-     "en": "Great results are built from simple contributions",
-     "sl": "Veliki rezultati nastanejo iz preprostih prispevkov"
-    },
-    {
-     "en": "You should plan every word in advance",
-     "sl": "Vsako besedo načrtuj vnaprej"
-    },
-    {
-     "en": "Only experts can speak well",
-     "sl": "Dobro govorijo le strokovnjaki"
-    },
-    {
-     "en": "Long answers are best",
-     "sl": "Najboljši so dolgi odgovori"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 2,
-   "page": "chapters/02-unlock",
-   "q": {
-    "en": "What does the improv game \"Shout the Wrong Name\" train?",
-    "sl": "Kaj trenira improvizacijska igra »Zavpij napačno ime«?"
-   },
-   "o": [
-    {
-     "en": "Memorising names",
-     "sl": "Pomnjenje imen"
-    },
-    {
-     "en": "Speaking loudly",
-     "sl": "Glasno govorjenje"
-    },
-    {
-     "en": "Overriding your brain's automatic response",
-     "sl": "Preklop samodejnega odziva možganov"
-    },
-    {
-     "en": "Insulting the audience",
-     "sl": "Žaljenje občinstva"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 3,
-   "page": "concepts/missed-takes",
-   "q": {
-    "en": "In the book, a mistake is best seen as…",
-    "sl": "Napako je po knjigi najbolje videti kot …"
-   },
-   "o": [
-    {
-     "en": "A missed take you can redo",
-     "sl": "Zgrešen posnetek, ki ga lahko ponoviš"
-    },
-    {
-     "en": "Proof that you lack talent",
-     "sl": "Dokaz, da nimaš talenta"
-    },
-    {
-     "en": "Something to apologise for at length",
-     "sl": "Nekaj, za kar se je treba dolgo opravičevati"
-    },
-    {
-     "en": "A reason to stop speaking",
-     "sl": "Razlog, da nehaš govoriti"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 3,
-   "page": "concepts/yes-and",
-   "q": {
-    "en": "Which reply follows the improv principle \"yes, and\"?",
-    "sl": "Kateri odgovor sledi improvizacijskemu načelu »da, in«?"
-   },
-   "o": [
-    {
-     "en": "\"Good idea, but we have no budget.\"",
-     "sl": "»Dobra ideja, ampak nimamo proračuna.«"
-    },
-    {
-     "en": "\"That won't work.\"",
-     "sl": "»To ne bo delovalo.«"
-    },
-    {
-     "en": "\"Good idea, and if we start with one team we stay in budget.\"",
-     "sl": "»Dobra ideja, in če začnemo z eno ekipo, ostanemo v proračunu.«"
-    },
-    {
-     "en": "\"Let's talk about something else.\"",
-     "sl": "»Pogovorimo se o čem drugem.«"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 3,
-   "page": "concepts/threat-vs-opportunity",
-   "q": {
-    "en": "What changes when you see a spontaneous moment as an opportunity rather than a threat?",
-    "sl": "Kaj se spremeni, ko spontan trenutek vidiš kot priložnost namesto grožnje?"
-   },
-   "o": [
-    {
-     "en": "Your attention moves from yourself to the listener",
-     "sl": "Pozornost se premakne s sebe na poslušalca"
-    },
-    {
-     "en": "Your heart stops racing completely",
-     "sl": "Srce popolnoma neha razbijati"
-    },
-    {
-     "en": "You no longer need to listen",
-     "sl": "Ni ti več treba poslušati"
-    },
-    {
-     "en": "You must speak longer",
-     "sl": "Govoriti moraš dlje"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 4,
-   "page": "concepts/pace-space-grace",
-   "q": {
-    "en": "Collins Dobbs's listening framework is…",
-    "sl": "Okvir za poslušanje Collinsa Dobbsa je …"
-   },
-   "o": [
-    {
-     "en": "Stop, look, listen",
-     "sl": "Ustavi se, poglej, poslušaj"
-    },
-    {
-     "en": "Pace, space, grace",
-     "sl": "Tempo, prostor, milost"
-    },
-    {
-     "en": "What, so what, now what",
-     "sl": "Kaj, in kaj potem, kaj zdaj"
-    },
-    {
-     "en": "Answer, detail, describe",
-     "sl": "Odgovor, podrobnost, opis"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 4,
-   "page": "concepts/paraphrasing",
-   "q": {
-    "en": "\"By paraphrasing, I'm not …\"",
-    "sl": "»S parafraziranjem se ne …«"
-   },
-   "o": [
-    {
-     "en": "listening",
-     "sl": "poslušam"
-    },
-    {
-     "en": "agreeing",
-     "sl": "strinjam"
-    },
-    {
-     "en": "thinking",
-     "sl": "razmišljam"
-    },
-    {
-     "en": "answering honestly",
-     "sl": "odgovarjam iskreno"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 4,
-   "page": "concepts/deep-listening",
-   "q": {
-    "en": "A colleague asks \"How did the meeting go?\" with a worried look. Deep listening suggests you…",
-    "sl": "Sodelavka z zaskrbljenim obrazom vpraša »Kako je šel sestanek?«. Globoko poslušanje predlaga, da …"
-   },
-   "o": [
-    {
-     "en": "give a full report of the agenda",
-     "sl": "podaš celotno poročilo o dnevnem redu"
-    },
-    {
-     "en": "change the subject",
-     "sl": "zamenjaš temo"
-    },
-    {
-     "en": "address the concern behind the question",
-     "sl": "nagovoriš skrb za vprašanjem"
-    },
-    {
-     "en": "say you are too busy",
-     "sl": "rečeš, da nimaš časa"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 5,
-   "page": "concepts/structure-sets-you-free",
-   "q": {
-    "en": "Which art form does Abrahams use to show that structure enables improvisation?",
-    "sl": "S katero umetnostjo Abrahams pokaže, da struktura omogoča improvizacijo?"
-   },
-   "o": [
-    {
-     "en": "Ballet",
-     "sl": "Balet"
-    },
-    {
-     "en": "Jazz",
-     "sl": "Jazz"
-    },
-    {
-     "en": "Sculpture",
-     "sl": "Kiparstvo"
-    },
-    {
-     "en": "Opera",
-     "sl": "Opera"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 5,
-   "page": "chapters/05-structure",
-   "q": {
-    "en": "Why do \"bullets kill\"?",
-    "sl": "Zakaj »alineje ubijajo«?"
-   },
-   "o": [
-    {
-     "en": "They are too short",
-     "sl": "Ker so prekratke"
-    },
-    {
-     "en": "They are disconnected points with no direction or ending",
-     "sl": "Ker so nepovezane točke brez smeri in konca"
-    },
-    {
-     "en": "Listeners dislike numbers",
-     "sl": "Ker poslušalci ne marajo številk"
-    },
-    {
-     "en": "They take too long to prepare",
-     "sl": "Ker vzamejo preveč priprave"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 5,
-   "page": "structures/what-so-what-now-what",
-   "q": {
-    "en": "In \"What? So what? Now what?\", the \"So what?\" step is…",
-    "sl": "V strukturi »Kaj? In kaj potem? Kaj zdaj?« je korak »In kaj potem?« …"
-   },
-   "o": [
-    {
-     "en": "why it matters to the listener",
-     "sl": "zakaj je stvar pomembna za poslušalca"
-    },
-    {
-     "en": "a summary of the facts",
-     "sl": "povzetek dejstev"
-    },
-    {
-     "en": "the next action",
-     "sl": "naslednje dejanje"
-    },
-    {
-     "en": "an apology",
-     "sl": "opravičilo"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 5,
-   "page": "structures/problem-solution-benefit",
-   "q": {
-    "en": "In \"Problem, solution, benefit\", what can replace the problem?",
-    "sl": "S čim lahko v strukturi »Problem, rešitev, korist« nadomestiš problem?"
-   },
-   "o": [
-    {
-     "en": "A joke",
-     "sl": "S šalo"
-    },
-    {
-     "en": "A statistic",
-     "sl": "S statistiko"
-    },
-    {
-     "en": "An opportunity",
-     "sl": "S priložnostjo"
-    },
-    {
-     "en": "A question",
-     "sl": "Z vprašanjem"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 6,
-   "page": "chapters/06-focus",
-   "q": {
-    "en": "\"Tell me the time, don't build me the clock\" warns against…",
-    "sl": "»Povej mi, koliko je ura, ne sestavljaj mi ure« svari pred …"
-   },
-   "o": [
-    {
-     "en": "speaking too slowly",
-     "sl": "prepočasnim govorjenjem"
-    },
-    {
-     "en": "giving unnecessary background instead of the answer",
-     "sl": "nepotrebnim ozadjem namesto odgovora"
-    },
-    {
-     "en": "being late",
-     "sl": "zamujanjem"
-    },
-    {
-     "en": "using numbers",
-     "sl": "uporabo številk"
-    }
-   ],
-   "a": 1
-  },
-  {
-   "chapter": 6,
-   "page": "concepts/focus-prac",
-   "q": {
-    "en": "Which is NOT one of the four pillars of focus?",
-    "sl": "Kateri od naštetih NI eden od štirih stebrov fokusa?"
-   },
-   "o": [
-    {
-     "en": "Precision",
-     "sl": "Natančnost"
-    },
-    {
-     "en": "Relevance",
-     "sl": "Relevantnost"
-    },
-    {
-     "en": "Volume",
-     "sl": "Glasnost"
-    },
-    {
-     "en": "Concision",
-     "sl": "Jedrnatost"
-    }
-   ],
-   "a": 2
-  },
-  {
-   "chapter": 6,
-   "page": "concepts/curse-of-knowledge",
-   "q": {
-    "en": "In Newton's \"tappers\" study, what share of songs did listeners actually recognise?",
-    "sl": "Kolikšen delež pesmi so poslušalci v Newtonini raziskavi s tapkanjem dejansko prepoznali?"
-   },
-   "o": [
-    {
-     "en": "About 2.5 %",
-     "sl": "Približno 2,5 %"
-    },
-    {
-     "en": "About 50 %",
-     "sl": "Približno 50 %"
-    },
-    {
-     "en": "About 25 %",
-     "sl": "Približno 25 %"
-    },
-    {
-     "en": "Nearly all",
-     "sl": "Skoraj vse"
-    }
-   ],
-   "a": 0
-  },
-  {
-   "chapter": 7,
-   "page": "chapters/07-hone",
-   "q": {
-    "en": "According to the introduction, step 7 (Hone) asks you to…",
-    "sl": "Po uvodu sedmi korak (Izpili) zahteva, da …"
-   },
-   "o": [
-    {
-     "en": "eliminate every filler word",
-     "sl": "odpraviš vsako mašilo"
-    },
-    {
-     "en": "respond authentically without over-worrying about foibles and fillers",
-     "sl": "odgovarjaš pristno, brez pretirane skrbi zaradi spodrsljajev in mašil"
-    },
-    {
-     "en": "memorise your best answers",
-     "sl": "se naučiš najboljših odgovorov na pamet"
-    },
-    {
-     "en": "copy a famous speaker's style",
-     "sl": "posnemaš slog znanega govorca"
-    }
-   ],
-   "a": 1
-  }
- ]
+  ]
 }

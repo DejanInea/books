@@ -73,6 +73,69 @@
    }
   },
   {
+   "id": "chapters/08-small-talk",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Application #1: Going Big on Small Talk",
+    "sl": "Uporaba 1: Velike stvari v malem pogovoru"
+   }
+  },
+  {
+   "id": "chapters/09-toasts",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Application #2: Toasts That Tantalize (and Tributes and Introductions, Too)",
+    "sl": "Uporaba 2: Napitnice, ki navdušijo (pa še poklonitve in predstavitve)"
+   }
+  },
+  {
+   "id": "chapters/10-pitch",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "Application #3: Make That (Im)perfect Pitch",
+    "sl": "Uporaba 3: (Ne)popolna predstavitev ideje"
+   }
+  },
+  {
+   "id": "chapters/11-q-and-a",
+   "type": "chapter",
+   "chapter": 11,
+   "title": {
+    "en": "Application #4: Rocking the Q&A",
+    "sl": "Uporaba 4: Blesti v vprašanjih in odgovorih"
+   }
+  },
+  {
+   "id": "chapters/12-feedback",
+   "type": "chapter",
+   "chapter": 12,
+   "title": {
+    "en": "Application #5: Feedback Without the Flames",
+    "sl": "Uporaba 5: Povratna informacija, ki ne pogori"
+   }
+  },
+  {
+   "id": "chapters/13-apologies",
+   "type": "chapter",
+   "chapter": 13,
+   "title": {
+    "en": "Application #6: Secrets of the Apology",
+    "sl": "Uporaba 6: Skrivnosti opravičila"
+   }
+  },
+  {
+   "id": "chapters/14-conflict",
+   "type": "chapter",
+   "chapter": 14,
+   "title": {
+    "en": "Application #7: Calm, Focused, and Clear When Conflict Strikes",
+    "sl": "Uporaba 7: Mirno, osredotočeno in jasno, ko udari konflikt"
+   }
+  },
+  {
    "id": "concepts/abcs-of-anxiety",
    "type": "concept",
    "chapter": 1,
@@ -97,6 +160,15 @@
    "title": {
     "en": "Reframing anxiety as excitement",
     "sl": "Tesnoba kot vznemirjenje"
+   }
+  },
+  {
+   "id": "concepts/conflict-deescalation",
+   "type": "concept",
+   "chapter": 14,
+   "title": {
+    "en": "De-escalating conflict",
+    "sl": "Umirjanje konflikta"
    }
   },
   {
@@ -244,12 +316,57 @@
    }
   },
   {
+   "id": "structures/apology-aaa",
+   "type": "structure",
+   "chapter": 13,
+   "title": {
+    "en": "AAA: the apology",
+    "sl": "AAA: opravičilo"
+   }
+  },
+  {
+   "id": "structures/feedback-4i",
+   "type": "structure",
+   "chapter": 12,
+   "title": {
+    "en": "The four I's of feedback",
+    "sl": "Štirje I-ji za povratno informacijo"
+   }
+  },
+  {
+   "id": "structures/pitch-starters",
+   "type": "structure",
+   "chapter": 10,
+   "title": {
+    "en": "Four sentence starters for a pitch",
+    "sl": "Štirje začetki stavkov za predstavitev ideje"
+   }
+  },
+  {
    "id": "structures/problem-solution-benefit",
    "type": "structure",
    "chapter": 5,
    "title": {
     "en": "Problem, solution, benefit",
     "sl": "Problem, rešitev, korist"
+   }
+  },
+  {
+   "id": "structures/qa-add",
+   "type": "structure",
+   "chapter": 11,
+   "title": {
+    "en": "ADD: answering questions",
+    "sl": "ADD: odgovarjanje na vprašanja"
+   }
+  },
+  {
+   "id": "structures/toast-what",
+   "type": "structure",
+   "chapter": 9,
+   "title": {
+    "en": "WHAT: the toast structure",
+    "sl": "WHAT: zgradba napitnice"
    }
   },
   {
@@ -428,6 +545,134 @@
    "concepts/presence"
   ],
   [
+   "chapters/07-hone",
+   "chapters/08-small-talk"
+  ],
+  [
+   "chapters/03-redefine",
+   "chapters/08-small-talk"
+  ],
+  [
+   "chapters/08-small-talk",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "chapters/08-small-talk",
+   "concepts/yes-and"
+  ],
+  [
+   "chapters/08-small-talk",
+   "concepts/dare-to-be-dull"
+  ],
+  [
+   "chapters/08-small-talk",
+   "concepts/deep-listening"
+  ],
+  [
+   "chapters/09-toasts",
+   "structures/toast-what"
+  ],
+  [
+   "chapters/09-toasts",
+   "concepts/focus-prac"
+  ],
+  [
+   "chapters/09-toasts",
+   "concepts/anxiety-management-plan"
+  ],
+  [
+   "chapters/10-pitch",
+   "structures/problem-solution-benefit"
+  ],
+  [
+   "chapters/10-pitch",
+   "structures/pitch-starters"
+  ],
+  [
+   "chapters/10-pitch",
+   "concepts/focus-prac"
+  ],
+  [
+   "chapters/10-pitch",
+   "concepts/curse-of-knowledge"
+  ],
+  [
+   "chapters/10-pitch",
+   "chapters/11-q-and-a"
+  ],
+  [
+   "chapters/11-q-and-a",
+   "structures/qa-add"
+  ],
+  [
+   "chapters/04-listen",
+   "chapters/11-q-and-a"
+  ],
+  [
+   "chapters/11-q-and-a",
+   "concepts/paraphrasing"
+  ],
+  [
+   "chapters/11-q-and-a",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
+   "chapters/11-q-and-a",
+   "concepts/structure-sets-you-free"
+  ],
+  [
+   "chapters/12-feedback",
+   "structures/feedback-4i"
+  ],
+  [
+   "chapters/12-feedback",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "chapters/12-feedback",
+   "concepts/deep-listening"
+  ],
+  [
+   "chapters/13-apologies",
+   "structures/apology-aaa"
+  ],
+  [
+   "chapters/13-apologies",
+   "concepts/focus-prac"
+  ],
+  [
+   "chapters/13-apologies",
+   "chapters/14-conflict"
+  ],
+  [
+   "chapters/01-calm",
+   "chapters/14-conflict"
+  ],
+  [
+   "chapters/04-listen",
+   "chapters/14-conflict"
+  ],
+  [
+   "chapters/14-conflict",
+   "concepts/paraphrasing"
+  ],
+  [
+   "chapters/05-structure",
+   "chapters/14-conflict"
+  ],
+  [
+   "chapters/06-focus",
+   "chapters/14-conflict"
+  ],
+  [
+   "chapters/14-conflict",
+   "concepts/conflict-deescalation"
+  ],
+  [
+   "chapters/14-conflict",
+   "concepts/anxiety-management-plan"
+  ],
+  [
    "concepts/abcs-of-anxiety",
    "concepts/anxiety-management-plan"
   ],
@@ -446,6 +691,42 @@
   [
    "concepts/anxiety-reappraisal",
    "concepts/threat-vs-opportunity"
+  ],
+  [
+   "concepts/abcs-of-anxiety",
+   "concepts/conflict-deescalation"
+  ],
+  [
+   "concepts/anxiety-reappraisal",
+   "concepts/conflict-deescalation"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "concepts/pace-space-grace"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "concepts/paraphrasing"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "concepts/focus-prac"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
+   "concepts/anxiety-management-plan",
+   "concepts/conflict-deescalation"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "concepts/deep-listening"
   ],
   [
    "concepts/curse-of-knowledge",
@@ -520,6 +801,10 @@
    "concepts/paraphrasing"
   ],
   [
+   "concepts/paraphrasing",
+   "structures/qa-add"
+  ],
+  [
    "chapters/00-introduction",
    "concepts/presence"
   ],
@@ -548,6 +833,10 @@
    "structures/what-so-what-now-what"
   ],
   [
+   "concepts/threat-vs-opportunity",
+   "structures/qa-add"
+  ],
+  [
    "chapters/04-listen",
    "concepts/yes-and"
   ],
@@ -557,6 +846,10 @@
   ],
   [
    "chapters/07-hone",
+   "index"
+  ],
+  [
+   "chapters/14-conflict",
    "index"
   ],
   [
@@ -577,6 +870,30 @@
   ],
   [
    "chapters/05-structure",
+   "index"
+  ],
+  [
+   "chapters/08-small-talk",
+   "index"
+  ],
+  [
+   "chapters/09-toasts",
+   "index"
+  ],
+  [
+   "chapters/10-pitch",
+   "index"
+  ],
+  [
+   "chapters/11-q-and-a",
+   "index"
+  ],
+  [
+   "chapters/12-feedback",
+   "index"
+  ],
+  [
+   "chapters/13-apologies",
    "index"
   ],
   [
@@ -616,11 +933,39 @@
    "structures/what-so-what-now-what"
   ],
   [
+   "concepts/structure-sets-you-free",
+   "structures/apology-aaa"
+  ],
+  [
+   "structures/feedback-4i",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "structures/pitch-starters",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "structures/pitch-starters",
+   "structures/problem-solution-benefit"
+  ],
+  [
    "concepts/deep-listening",
    "structures/problem-solution-benefit"
   ],
   [
    "structures/problem-solution-benefit",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "concepts/structure-sets-you-free",
+   "structures/qa-add"
+  ],
+  [
+   "structures/qa-add",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "structures/toast-what",
    "structures/what-so-what-now-what"
   ]
  ]

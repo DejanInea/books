@@ -148,9 +148,91 @@
    "text": "Whether \"connection, not perfection\" is in this chapter."
   },
   {
+   "page": "chapters/08-small-talk",
+   "chapter": 8,
+   "text": "⚠️ check which one he gives",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-small-talk",
+   "chapter": 8,
+   "text": "The structure Abrahams recommends for small talk."
+  },
+  {
+   "page": "chapters/08-small-talk",
+   "chapter": 8,
+   "text": "Tips for starting and ending a conversation."
+  },
+  {
+   "page": "chapters/09-toasts",
+   "chapter": 9,
+   "text": "The exact meaning of the WHAT letters in the book."
+  },
+  {
+   "page": "chapters/09-toasts",
+   "chapter": 9,
+   "text": "Adaptations for tributes and introductions."
+  },
+  {
+   "page": "chapters/10-pitch",
+   "chapter": 10,
+   "text": "Whether the four starters and the sorghum example are in this chapter."
+  },
+  {
+   "page": "chapters/11-q-and-a",
+   "chapter": 11,
+   "text": "The exact meaning of the ADD letters in the book."
+  },
+  {
+   "page": "chapters/11-q-and-a",
+   "chapter": 11,
+   "text": "Advice on hostile questions and interviews."
+  },
+  {
+   "page": "chapters/12-feedback",
+   "chapter": 12,
+   "text": "Whether the feedback structure really is \"the four I's\" and what the letters mean."
+  },
+  {
+   "page": "chapters/12-feedback",
+   "chapter": 12,
+   "text": "The example is Claude's."
+  },
+  {
+   "page": "chapters/13-apologies",
+   "chapter": 13,
+   "text": "The apology structure and step names (AAA is Claude's reconstruction)."
+  },
+  {
+   "page": "chapters/13-apologies",
+   "chapter": 13,
+   "text": "The example is Claude's."
+  },
+  {
+   "page": "chapters/14-conflict",
+   "chapter": 14,
+   "text": "This chapter is in the contents of the expanded (Macmillan) edition, but not in descriptions of the US first edition (6 steps and 6 applications). The content below is a **synthesis** of the method from earlier chapters, not a summary of the chapter."
+  },
+  {
+   "page": "chapters/14-conflict",
+   "chapter": 14,
+   "text": "The chapter's content and any structure it offers."
+  },
+  {
    "page": "concepts/abcs-of-anxiety",
    "chapter": 1,
    "text": "⚠️ check the source in the note",
+   "inline": true
+  },
+  {
+   "page": "concepts/conflict-deescalation",
+   "chapter": 14,
+   "text": "This page links tools from chapters 1, 4, 5 and 6 into a sequence for conflict. It isn't a summary of chapter 14 (see application 7)."
+  },
+  {
+   "page": "concepts/conflict-deescalation",
+   "chapter": 14,
+   "text": "Claude's addition, ⚠️ check whether the book gives similar advice",
    "inline": true
   },
   {
@@ -210,6 +292,34 @@
    "page": "index",
    "chapter": null,
    "text": "background ⚠️ check whether he mentions it",
+   "inline": true
+  },
+  {
+   "page": "structures/apology-aaa",
+   "chapter": 13,
+   "text": "The name and steps are Claude's reconstruction, consistent with research on apologies. Check what structure the book uses."
+  },
+  {
+   "page": "structures/feedback-4i",
+   "chapter": 12,
+   "text": "This structure is known only from one reader's summary. Check whether the book really uses it and in what words."
+  },
+  {
+   "page": "structures/pitch-starters",
+   "chapter": 10,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "structures/qa-add",
+   "chapter": 11,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "structures/toast-what",
+   "chapter": 9,
+   "text": "⚠️",
    "inline": true
   },
   {
@@ -368,9 +478,91 @@
    "text": "Ali je »povezava, ne popolnost« v tem poglavju."
   },
   {
+   "page": "chapters/08-small-talk",
+   "chapter": 8,
+   "text": "⚠️ preveri, katero navaja",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-small-talk",
+   "chapter": 8,
+   "text": "Struktura, ki jo Abrahams priporoča za kramljanje."
+  },
+  {
+   "page": "chapters/08-small-talk",
+   "chapter": 8,
+   "text": "Nasveti za začetek in konec pogovora."
+  },
+  {
+   "page": "chapters/09-toasts",
+   "chapter": 9,
+   "text": "Točen pomen črk WHAT v knjigi."
+  },
+  {
+   "page": "chapters/09-toasts",
+   "chapter": 9,
+   "text": "Prilagoditve za poklonitve in predstavitve."
+  },
+  {
+   "page": "chapters/10-pitch",
+   "chapter": 10,
+   "text": "Ali so štirje začetki in primer s sirkom v tem poglavju."
+  },
+  {
+   "page": "chapters/11-q-and-a",
+   "chapter": 11,
+   "text": "Točen pomen črk ADD v knjigi."
+  },
+  {
+   "page": "chapters/11-q-and-a",
+   "chapter": 11,
+   "text": "Nasveti za sovražna vprašanja in razgovore."
+  },
+  {
+   "page": "chapters/12-feedback",
+   "chapter": 12,
+   "text": "Ali je struktura za povratno informacijo res »štirje I-ji« in kaj pomenijo črke."
+  },
+  {
+   "page": "chapters/12-feedback",
+   "chapter": 12,
+   "text": "Zgled je Claudov."
+  },
+  {
+   "page": "chapters/13-apologies",
+   "chapter": 13,
+   "text": "Struktura opravičila in imena korakov (AAA je Claudova rekonstrukcija)."
+  },
+  {
+   "page": "chapters/13-apologies",
+   "chapter": 13,
+   "text": "Zgled je Claudov."
+  },
+  {
+   "page": "chapters/14-conflict",
+   "chapter": 14,
+   "text": "To poglavje je v kazalu razširjene izdaje (Macmillan), ne pa v opisih prve ameriške izdaje (6 korakov in 6 uporab). Vsebina spodaj je **sinteza** metode iz prejšnjih poglavij, ne povzetek poglavja."
+  },
+  {
+   "page": "chapters/14-conflict",
+   "chapter": 14,
+   "text": "Vsebina in morebitna struktura poglavja."
+  },
+  {
    "page": "concepts/abcs-of-anxiety",
    "chapter": 1,
    "text": "⚠️ preveri vir v opombi",
+   "inline": true
+  },
+  {
+   "page": "concepts/conflict-deescalation",
+   "chapter": 14,
+   "text": "Ta stran povezuje orodja iz 1., 4., 5. in 6. poglavja v zaporedje za konflikt. Ni povzetek poglavja 14 (glej uporabo 7)."
+  },
+  {
+   "page": "concepts/conflict-deescalation",
+   "chapter": 14,
+   "text": "Claudova dopolnitev, ⚠️ preveri, ali knjiga daje podoben nasvet",
    "inline": true
   },
   {
@@ -430,6 +622,34 @@
    "page": "index",
    "chapter": null,
    "text": "ozadje ⚠️ preveri, ali jo omenja",
+   "inline": true
+  },
+  {
+   "page": "structures/apology-aaa",
+   "chapter": 13,
+   "text": "Ime in koraki so Claudova rekonstrukcija, skladna z raziskavami o opravičilih. Preveri, kakšno strukturo ima knjiga."
+  },
+  {
+   "page": "structures/feedback-4i",
+   "chapter": 12,
+   "text": "Struktura je znana le iz enega bralskega povzetka. Preveri, ali jo knjiga res uporablja in s katerimi besedami."
+  },
+  {
+   "page": "structures/pitch-starters",
+   "chapter": 10,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "structures/qa-add",
+   "chapter": 11,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "structures/toast-what",
+   "chapter": 9,
+   "text": "⚠️",
    "inline": true
   },
   {

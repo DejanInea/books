@@ -214,3 +214,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Orodja preizkušena v brskalniku (headless Edge): popravljena napaka v vaji govorjenja na mestu (oznaka faze je prepisala kartico z nalogo) in berljivost označenih mašil v temnem načinu. Številke v zgledu jedrnatosti preverjene s funkcijo orodja (54 → 16 besed SL, 67 → 18 EN).
 - Kviz: 27 vprašanj; 82 kartic.
 - Odprto (⚠️): dodatne strukture v 5. pogl., vaje za jedrnatost, celotna vsebina 7. pogl.
+
+## [2026-12-22] enrich | Think Faster, Talk Smarter: faza 4, II. del (uporabe 1–7)
+- Nove strani (SL + EN): pogl. 8–14 (kramljanje, napitnice, predstavitev ideje, vprašanja in odgovori, povratna informacija, opravičilo, konflikt); strukture WHAT (napitnica), štirje začetki za predstavitev ideje, ADD (odgovor na vprašanje), štirje I-ji (povratna informacija), AAA (opravičilo); pojem umirjanje konflikta (sinteza, Mermaid).
+- Zanesljivost: srednja za uporabe 1–4 (strukture potrjene v avtorjevih intervjujih in povzetkih podkasta); nizka za 5–7 (štirje I-ji iz enega bralskega povzetka, AAA je Claudova rekonstrukcija, 14. pogl. le v razširjeni izdaji, vsebina je sinteza).
+- Kviz: 38 vprašanj; 114 kartic; 60 točk za preverjanje.

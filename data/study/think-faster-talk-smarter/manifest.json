@@ -113,6 +113,104 @@
     "confidence": "low"
    }
   },
+  "chapters/08-small-talk": {
+   "en": {
+    "title": "Application #1: Going Big on Small Talk",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uporaba 1: Velike stvari v malem pogovoru",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "chapters/09-toasts": {
+   "en": {
+    "title": "Application #2: Toasts That Tantalize (and Tributes and Introductions, Too)",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uporaba 2: Napitnice, ki navdušijo (pa še poklonitve in predstavitve)",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
+  "chapters/10-pitch": {
+   "en": {
+    "title": "Application #3: Make That (Im)perfect Pitch",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uporaba 3: (Ne)popolna predstavitev ideje",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
+  "chapters/11-q-and-a": {
+   "en": {
+    "title": "Application #4: Rocking the Q&A",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uporaba 4: Blesti v vprašanjih in odgovorih",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "chapters/12-feedback": {
+   "en": {
+    "title": "Application #5: Feedback Without the Flames",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Uporaba 5: Povratna informacija, ki ne pogori",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "low"
+   }
+  },
+  "chapters/13-apologies": {
+   "en": {
+    "title": "Application #6: Secrets of the Apology",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Uporaba 6: Skrivnosti opravičila",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "low"
+   }
+  },
+  "chapters/14-conflict": {
+   "en": {
+    "title": "Application #7: Calm, Focused, and Clear When Conflict Strikes",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Uporaba 7: Mirno, osredotočeno in jasno, ko udari konflikt",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "low"
+   }
+  },
   "concepts/abcs-of-anxiety": {
    "en": {
     "title": "The ABCs of speaking anxiety",
@@ -153,6 +251,20 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   }
+  },
+  "concepts/conflict-deescalation": {
+   "en": {
+    "title": "De-escalating conflict",
+    "type": "concept",
+    "chapter": 14,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Umirjanje konflikta",
+    "type": "concept",
+    "chapter": 14,
+    "confidence": "low"
    }
   },
   "concepts/curse-of-knowledge": {
@@ -379,6 +491,48 @@
     "confidence": "high"
    }
   },
+  "structures/apology-aaa": {
+   "en": {
+    "title": "AAA: the apology",
+    "type": "structure",
+    "chapter": 13,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "AAA: opravičilo",
+    "type": "structure",
+    "chapter": 13,
+    "confidence": "low"
+   }
+  },
+  "structures/feedback-4i": {
+   "en": {
+    "title": "The four I's of feedback",
+    "type": "structure",
+    "chapter": 12,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Štirje I-ji za povratno informacijo",
+    "type": "structure",
+    "chapter": 12,
+    "confidence": "low"
+   }
+  },
+  "structures/pitch-starters": {
+   "en": {
+    "title": "Four sentence starters for a pitch",
+    "type": "structure",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Štirje začetki stavkov za predstavitev ideje",
+    "type": "structure",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
   "structures/problem-solution-benefit": {
    "en": {
     "title": "Problem, solution, benefit",
@@ -391,6 +545,34 @@
     "type": "structure",
     "chapter": 5,
     "confidence": "high"
+   }
+  },
+  "structures/qa-add": {
+   "en": {
+    "title": "ADD: answering questions",
+    "type": "structure",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "ADD: odgovarjanje na vprašanja",
+    "type": "structure",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "structures/toast-what": {
+   "en": {
+    "title": "WHAT: the toast structure",
+    "type": "structure",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "WHAT: zgradba napitnice",
+    "type": "structure",
+    "chapter": 9,
+    "confidence": "medium"
    }
   },
   "structures/what-so-what-now-what": {

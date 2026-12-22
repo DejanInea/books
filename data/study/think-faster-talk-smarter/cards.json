@@ -288,6 +288,146 @@
    "a": "Because excessive self-control sounds inauthentic and pulls us back into self-judgment, which consumes mental bandwidth."
   },
   {
+   "id": "chapters/08-small-talk#1",
+   "page": "chapters/08-small-talk",
+   "kind": "recall",
+   "q": "How does Abrahams reframe small talk?",
+   "a": "From a test in which you hunt for the right answer into a chance to be a delightful, engaging conversation partner."
+  },
+  {
+   "id": "chapters/08-small-talk#2",
+   "page": "chapters/08-small-talk",
+   "kind": "recall",
+   "q": "Why end a small-talk answer with a question?",
+   "a": "It hands the ball back and keeps the conversation going; a question is a natural \"Now what?\"."
+  },
+  {
+   "id": "chapters/08-small-talk#3",
+   "page": "chapters/08-small-talk",
+   "kind": "recall",
+   "q": "What did research on follow-up questions show?",
+   "a": "That people who ask more follow-up questions are better liked."
+  },
+  {
+   "id": "chapters/09-toasts#1",
+   "page": "chapters/09-toasts",
+   "kind": "recall",
+   "q": "What do the letters WHAT stand for?",
+   "a": "Why are we here, How am I connected, Anecdote, Thank/toast."
+  },
+  {
+   "id": "chapters/09-toasts#2",
+   "page": "chapters/09-toasts",
+   "kind": "recall",
+   "q": "Which three situations does WHAT cover?",
+   "a": "Toasts, tributes and introducing speakers."
+  },
+  {
+   "id": "chapters/09-toasts#3",
+   "page": "chapters/09-toasts",
+   "kind": "recall",
+   "q": "What is the most common mistake in toasts?",
+   "a": "The speaker talks about themselves instead of the person or occasion being toasted."
+  },
+  {
+   "id": "chapters/10-pitch#1",
+   "page": "chapters/10-pitch",
+   "kind": "recall",
+   "q": "What are the four sentence starters for a pitch?",
+   "a": "\"What if you could…\", \"…so that…\", \"For example…\", \"That's not all…\"."
+  },
+  {
+   "id": "chapters/10-pitch#2",
+   "page": "chapters/10-pitch",
+   "kind": "recall",
+   "q": "Why is \"For example\" an important part of a pitch?",
+   "a": "Because it makes an abstract idea concrete and understandable; it's a cure for the curse of knowledge."
+  },
+  {
+   "id": "chapters/10-pitch#3",
+   "page": "chapters/10-pitch",
+   "kind": "recall",
+   "q": "When do you use an opportunity instead of a problem in \"problem, solution, benefit\"?",
+   "a": "When there's nothing to fix but something to gain."
+  },
+  {
+   "id": "chapters/11-q-and-a#1",
+   "page": "chapters/11-q-and-a",
+   "kind": "recall",
+   "q": "What does ADD stand for?",
+   "a": "Answer, Detail (an example), Describe the value for the asker."
+  },
+  {
+   "id": "chapters/11-q-and-a#2",
+   "page": "chapters/11-q-and-a",
+   "kind": "recall",
+   "q": "Why does the answer belong in the first sentence?",
+   "a": "Because under stress we easily start with background and the listener never gets the answer; ADD forces the first sentence to answer."
+  },
+  {
+   "id": "chapters/11-q-and-a#3",
+   "page": "chapters/11-q-and-a",
+   "kind": "recall",
+   "q": "How do you prepare for questions without memorising?",
+   "a": "Anticipate likely questions and practise answering them with the ADD structure."
+  },
+  {
+   "id": "chapters/12-feedback#1",
+   "page": "chapters/12-feedback",
+   "kind": "recall",
+   "q": "Why does Abrahams point feedback toward the future?",
+   "a": "Because the goal is change; so it must include a measurable, agreed next step, not just an assessment of the past."
+  },
+  {
+   "id": "chapters/12-feedback#2",
+   "page": "chapters/12-feedback",
+   "kind": "recall",
+   "q": "What does \"information\" mean in the four I's and why does it come first?",
+   "a": "Observed facts without judgements; because it's easier to agree on facts than on an assessment of the person."
+  },
+  {
+   "id": "chapters/12-feedback#3",
+   "page": "chapters/12-feedback",
+   "kind": "recall",
+   "q": "Which confirmed structure can you use for feedback?",
+   "a": "What? (what I noticed) So what? (why it matters) Now what? (what I suggest)."
+  },
+  {
+   "id": "chapters/13-apologies#1",
+   "page": "chapters/13-apologies",
+   "kind": "recall",
+   "q": "What are the three steps of an apology in the AAA structure?",
+   "a": "Acknowledge, Appreciate the impact, Amend."
+  },
+  {
+   "id": "chapters/13-apologies#2",
+   "page": "chapters/13-apologies",
+   "kind": "recall",
+   "q": "Why does \"but\" ruin an apology?",
+   "a": "Because it turns the apology into an excuse; the listener only hears what follows \"but\"."
+  },
+  {
+   "id": "chapters/13-apologies#3",
+   "page": "chapters/13-apologies",
+   "kind": "recall",
+   "q": "Which part of an apology counts most according to research?",
+   "a": "Acknowledging responsibility and offering repair."
+  },
+  {
+   "id": "chapters/14-conflict#1",
+   "page": "chapters/14-conflict",
+   "kind": "recall",
+   "q": "Which three pillars of the method does conflict bring together, and how?",
+   "a": "Calm (managing anxiety), focused (listening and paraphrasing), clear (structure and focus)."
+  },
+  {
+   "id": "chapters/14-conflict#2",
+   "page": "chapters/14-conflict",
+   "kind": "recall",
+   "q": "Why is paraphrasing so useful in conflict?",
+   "a": "It shows the other side they've been heard, slows the conversation and clarifies what you're actually arguing about; but it isn't agreement."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -328,6 +468,20 @@
    "kind": "recall",
    "q": "Why is it easier to move from anxiety to excitement than to calm?",
    "a": "Because anxiety and excitement are both high-arousal states; only the label (valence) has to change, not the level of arousal."
+  },
+  {
+   "id": "concepts/conflict-deescalation#1",
+   "page": "concepts/conflict-deescalation",
+   "kind": "recall",
+   "q": "Why does calming the body come before structure?",
+   "a": "Because high arousal takes up working memory; structure doesn't work until the body calms down."
+  },
+  {
+   "id": "concepts/conflict-deescalation#2",
+   "page": "concepts/conflict-deescalation",
+   "kind": "recall",
+   "q": "How does paraphrasing calm the other side?",
+   "a": "Once heard, they no longer need to repeat and escalate; the conversation slows down."
   },
   {
    "id": "concepts/curse-of-knowledge#1",
@@ -540,6 +694,48 @@
    "a": "No. \"Yes\" acknowledges the offer; you can build disagreement forward (\"I understand the concern, and I suggest…\")."
   },
   {
+   "id": "structures/apology-aaa#1",
+   "page": "structures/apology-aaa",
+   "kind": "recall",
+   "q": "Why is \"It won't happen again\" a weak amend?",
+   "a": "Because it's a promise without a plan; a strong amend says what concretely you'll do differently."
+  },
+  {
+   "id": "structures/apology-aaa#2",
+   "page": "structures/apology-aaa",
+   "kind": "recall",
+   "q": "What's wrong with \"I'm sorry if you felt offended\"?",
+   "a": "It doesn't acknowledge the act and shifts responsibility onto the other person's feelings."
+  },
+  {
+   "id": "structures/feedback-4i#1",
+   "page": "structures/feedback-4i",
+   "kind": "recall",
+   "q": "What are the four I's of feedback?",
+   "a": "Information, Impact, Invitation, Implications."
+  },
+  {
+   "id": "structures/feedback-4i#2",
+   "page": "structures/feedback-4i",
+   "kind": "recall",
+   "q": "When is an invitation not a real invitation?",
+   "a": "When it's rhetorical and you don't listen to or act on the answer."
+  },
+  {
+   "id": "structures/pitch-starters#1",
+   "page": "structures/pitch-starters",
+   "kind": "recall",
+   "q": "What is the job of the starter \"That's not all…\"?",
+   "a": "To add one extra benefit and then end the pitch, without starting a new speech."
+  },
+  {
+   "id": "structures/pitch-starters#2",
+   "page": "structures/pitch-starters",
+   "kind": "recall",
+   "q": "When is \"What if you could\" a better entry than \"problem\"?",
+   "a": "When the listener doesn't see the problem or would get defensive; a possibility invites imagination rather than defence."
+  },
+  {
    "id": "structures/problem-solution-benefit#1",
    "page": "structures/problem-solution-benefit",
    "kind": "recall",
@@ -552,6 +748,34 @@
    "kind": "recall",
    "q": "How should the problem be described?",
    "a": "As the listener sees it, in their words and with their consequences."
+  },
+  {
+   "id": "structures/qa-add#1",
+   "page": "structures/qa-add",
+   "kind": "recall",
+   "q": "What goes in the second D (describe the value)?",
+   "a": "Why the answer matters to the asker: what it lets them do or how it affects them."
+  },
+  {
+   "id": "structures/qa-add#2",
+   "page": "structures/qa-add",
+   "kind": "recall",
+   "q": "What do you do before ADD if the question is hostile?",
+   "a": "Paraphrase it in neutral form, then answer."
+  },
+  {
+   "id": "structures/toast-what#1",
+   "page": "structures/toast-what",
+   "kind": "recall",
+   "q": "What is the letter H (how am I connected) for, and what's its trap?",
+   "a": "It tells the audience why you are the one speaking; the trap is that it grows into a speech about yourself."
+  },
+  {
+   "id": "structures/toast-what#2",
+   "page": "structures/toast-what",
+   "kind": "recall",
+   "q": "How does WHAT change when introducing a speaker?",
+   "a": "A becomes a short fact or story about the speaker, and T is the handover with their name."
   },
   {
    "id": "structures/what-so-what-now-what#1",
@@ -864,6 +1088,146 @@
    "a": "Ker pretirana samokontrola zveni nepristno in nas vrne v samoocenjevanje, ki porablja miselne zmogljivosti."
   },
   {
+   "id": "chapters/08-small-talk#1",
+   "page": "chapters/08-small-talk",
+   "kind": "recall",
+   "q": "Kako Abrahams preokviri kramljanje?",
+   "a": "Iz preizkusa, v katerem iščeš pravi odgovor, v priložnost, da si prijeten in zanimiv sogovornik."
+  },
+  {
+   "id": "chapters/08-small-talk#2",
+   "page": "chapters/08-small-talk",
+   "kind": "recall",
+   "q": "Zakaj je dobro odgovor pri kramljanju končati z vprašanjem?",
+   "a": "Ker sogovorniku vrne žogico in pogovor nadaljuje; vprašanje je naravni »Kaj zdaj?«."
+  },
+  {
+   "id": "chapters/08-small-talk#3",
+   "page": "chapters/08-small-talk",
+   "kind": "recall",
+   "q": "Kaj so pokazale raziskave o vprašanjih za nadaljevanje?",
+   "a": "Da ljudje, ki postavijo več vprašanj za nadaljevanje, delujejo bolj simpatično."
+  },
+  {
+   "id": "chapters/09-toasts#1",
+   "page": "chapters/09-toasts",
+   "kind": "recall",
+   "q": "Kaj pomenijo črke WHAT?",
+   "a": "Why are we here (zakaj smo tu), How am I connected (kako sem povezan), Anecdote (anekdota), Thank/toast (zahvala, napitnica)."
+  },
+  {
+   "id": "chapters/09-toasts#2",
+   "page": "chapters/09-toasts",
+   "kind": "recall",
+   "q": "Katere tri situacije pokriva struktura WHAT?",
+   "a": "Napitnice, poklonitve in predstavitve govornikov."
+  },
+  {
+   "id": "chapters/09-toasts#3",
+   "page": "chapters/09-toasts",
+   "kind": "recall",
+   "q": "Katera je najpogostejša napaka pri napitnicah?",
+   "a": "Da govorec govori o sebi namesto o osebi ali priložnosti, ki ji je napitnica namenjena."
+  },
+  {
+   "id": "chapters/10-pitch#1",
+   "page": "chapters/10-pitch",
+   "kind": "recall",
+   "q": "Katere so štirje začetki stavkov za predstavitev ideje?",
+   "a": "»Kaj, če bi lahko …«, »… tako da …«, »Na primer …«, »In to še ni vse …«."
+  },
+  {
+   "id": "chapters/10-pitch#2",
+   "page": "chapters/10-pitch",
+   "kind": "recall",
+   "q": "Zakaj je »Na primer« pomemben del predstavitve?",
+   "a": "Ker abstraktno idejo naredi konkretno in razumljivo; je zdravilo za prekletstvo znanja."
+  },
+  {
+   "id": "chapters/10-pitch#3",
+   "page": "chapters/10-pitch",
+   "kind": "recall",
+   "q": "Kdaj v strukturi »problem, rešitev, korist« uporabiš priložnost namesto problema?",
+   "a": "Ko ni česa popraviti, je pa kaj pridobiti."
+  },
+  {
+   "id": "chapters/11-q-and-a#1",
+   "page": "chapters/11-q-and-a",
+   "kind": "recall",
+   "q": "Kaj pomeni ADD?",
+   "a": "Answer (odgovori), Detail (podrobnost, primer), Describe the value (opiši vrednost za spraševalca)."
+  },
+  {
+   "id": "chapters/11-q-and-a#2",
+   "page": "chapters/11-q-and-a",
+   "kind": "recall",
+   "q": "Zakaj je odgovor v prvem stavku tako pomemben?",
+   "a": "Ker pod stresom zlahka začnemo z ozadjem in poslušalec ne dobi odgovora; ADD prisili, da prvi stavek odgovori."
+  },
+  {
+   "id": "chapters/11-q-and-a#3",
+   "page": "chapters/11-q-and-a",
+   "kind": "recall",
+   "q": "Kako se pripraviš na vprašanja, ne da bi se učil na pamet?",
+   "a": "Predvidiš verjetna vprašanja in vadiš odgovore po strukturi ADD."
+  },
+  {
+   "id": "chapters/12-feedback#1",
+   "page": "chapters/12-feedback",
+   "kind": "recall",
+   "q": "Zakaj Abrahams povratno informacijo usmeri v prihodnost?",
+   "a": "Ker je cilj sprememba; zato mora vsebovati merljiv, dogovorjen naslednji korak, ne le oceno preteklosti."
+  },
+  {
+   "id": "chapters/12-feedback#2",
+   "page": "chapters/12-feedback",
+   "kind": "recall",
+   "q": "Kaj pomeni »informacija« v štirih I-jih in zakaj je na začetku?",
+   "a": "Opažena dejstva brez sodb; ker se je o dejstvih lažje strinjati kot o oceni osebe."
+  },
+  {
+   "id": "chapters/12-feedback#3",
+   "page": "chapters/12-feedback",
+   "kind": "recall",
+   "q": "Katero potrjeno strukturo lahko uporabiš za povratno informacijo?",
+   "a": "Kaj? (kaj sem opazil) In kaj potem? (zakaj je pomembno) Kaj zdaj? (kaj predlagam)."
+  },
+  {
+   "id": "chapters/13-apologies#1",
+   "page": "chapters/13-apologies",
+   "kind": "recall",
+   "q": "Katere so trije koraki opravičila po strukturi AAA?",
+   "a": "Acknowledge (priznaj), Appreciate the impact (pokaži razumevanje učinka), Amend (popravi)."
+  },
+  {
+   "id": "chapters/13-apologies#2",
+   "page": "chapters/13-apologies",
+   "kind": "recall",
+   "q": "Zakaj »ampak« pokvari opravičilo?",
+   "a": "Ker spremeni opravičilo v izgovor; poslušalec sliši le, kar sledi »ampak«."
+  },
+  {
+   "id": "chapters/13-apologies#3",
+   "page": "chapters/13-apologies",
+   "kind": "recall",
+   "q": "Kateri del opravičila po raziskavah največ šteje?",
+   "a": "Prevzem odgovornosti in ponudba popravka."
+  },
+  {
+   "id": "chapters/14-conflict#1",
+   "page": "chapters/14-conflict",
+   "kind": "recall",
+   "q": "Katere tri stebre metode združuje konflikt in kako?",
+   "a": "Mirno (obvladanje tesnobe), osredotočeno (poslušanje in parafraziranje), jasno (struktura in fokus)."
+  },
+  {
+   "id": "chapters/14-conflict#2",
+   "page": "chapters/14-conflict",
+   "kind": "recall",
+   "q": "Zakaj je parafraza v konfliktu tako koristna?",
+   "a": "Ker drugi strani pokaže, da je slišana, upočasni pogovor in razjasni, o čem se dejansko prepirata; ni pa strinjanje."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -904,6 +1268,20 @@
    "kind": "recall",
    "q": "Zakaj je lažje preiti iz tesnobe v vznemirjenje kot v mir?",
    "a": "Ker sta tesnoba in vznemirjenje obe stanji visokega vzburjenja; spremeniti je treba le oznako (valenco), ne pa ravni vzburjenja."
+  },
+  {
+   "id": "concepts/conflict-deescalation#1",
+   "page": "concepts/conflict-deescalation",
+   "kind": "recall",
+   "q": "Zakaj umiritev telesa pride pred strukturo?",
+   "a": "Ker visoka vznemirjenost zasede delovni spomin; struktura ne deluje, dokler se telo ne umiri."
+  },
+  {
+   "id": "concepts/conflict-deescalation#2",
+   "page": "concepts/conflict-deescalation",
+   "kind": "recall",
+   "q": "Kako parafraza umiri drugo stran?",
+   "a": "Ko je slišana, ji ni treba več ponavljati in stopnjevati; pogovor se upočasni."
   },
   {
    "id": "concepts/curse-of-knowledge#1",
@@ -1116,6 +1494,48 @@
    "a": "Ne. »Da« pomeni priznanje ponudbe; nestrinjanje lahko gradiš naprej (»Razumem skrb, in predlagam …«)."
   },
   {
+   "id": "structures/apology-aaa#1",
+   "page": "structures/apology-aaa",
+   "kind": "recall",
+   "q": "Zakaj je »Ne bo se ponovilo« šibek popravek?",
+   "a": "Ker je obljuba brez načrta; močan popravek pove, kaj konkretno boš naredil drugače."
+  },
+  {
+   "id": "structures/apology-aaa#2",
+   "page": "structures/apology-aaa",
+   "kind": "recall",
+   "q": "Kaj je narobe z opravičilom »Žal mi je, če si se počutil užaljenega«?",
+   "a": "Ne prizna dejanja in odgovornost prenese na občutke drugega."
+  },
+  {
+   "id": "structures/feedback-4i#1",
+   "page": "structures/feedback-4i",
+   "kind": "recall",
+   "q": "Katere so štirje I-ji povratne informacije?",
+   "a": "Information (informacija), Impact (učinek), Invitation (povabilo), Implications (posledice)."
+  },
+  {
+   "id": "structures/feedback-4i#2",
+   "page": "structures/feedback-4i",
+   "kind": "recall",
+   "q": "Kdaj povabilo ni pravo povabilo?",
+   "a": "Ko je retorično in odgovora ne poslušaš ali ga ne upoštevaš."
+  },
+  {
+   "id": "structures/pitch-starters#1",
+   "page": "structures/pitch-starters",
+   "kind": "recall",
+   "q": "Kakšna je naloga začetka »In to še ni vse …«?",
+   "a": "Doda eno dodatno korist in nato zaključi predstavitev, ne da bi začel nov govor."
+  },
+  {
+   "id": "structures/pitch-starters#2",
+   "page": "structures/pitch-starters",
+   "kind": "recall",
+   "q": "Kdaj je »Kaj, če bi lahko« boljši vstop kot »problem«?",
+   "a": "Ko poslušalec problema ne vidi ali bi se ob njem branil; možnost ga povabi k domišljiji namesto k obrambi."
+  },
+  {
    "id": "structures/problem-solution-benefit#1",
    "page": "structures/problem-solution-benefit",
    "kind": "recall",
@@ -1128,6 +1548,34 @@
    "kind": "recall",
    "q": "Kako mora biti opisan problem?",
    "a": "Tako, kot ga vidi poslušalec, z njegovimi besedami in posledicami."
+  },
+  {
+   "id": "structures/qa-add#1",
+   "page": "structures/qa-add",
+   "kind": "recall",
+   "q": "Kaj sodi v drugi D (describe the value)?",
+   "a": "Zakaj je odgovor pomemben za spraševalca: kaj mu odgovor omogoča ali kako vpliva nanj."
+  },
+  {
+   "id": "structures/qa-add#2",
+   "page": "structures/qa-add",
+   "kind": "recall",
+   "q": "Kaj narediš pred ADD, če je vprašanje napadalno?",
+   "a": "Parafraziraš ga v nevtralni obliki in nato odgovoriš."
+  },
+  {
+   "id": "structures/toast-what#1",
+   "page": "structures/toast-what",
+   "kind": "recall",
+   "q": "Čemu služi črka H (kako sem povezan) in kakšna past preži nanjo?",
+   "a": "Občinstvu pove, zakaj govoriš prav ti; past je, da se razširi v govor o sebi."
+  },
+  {
+   "id": "structures/toast-what#2",
+   "page": "structures/toast-what",
+   "kind": "recall",
+   "q": "Kako se WHAT spremeni pri predstavitvi govornika?",
+   "a": "A postane kratek podatek ali zgodba o govorniku, T pa predaja besede z njegovim imenom."
   },
   {
    "id": "structures/what-so-what-now-what#1",
