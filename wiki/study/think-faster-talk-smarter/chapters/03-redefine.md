@@ -36,7 +36,7 @@ Sorodna orodja:
 
 Temeljno improvizacijsko načelo: **sprejmi ponudbo** (»da«) in **jo nadgradi** (»in«), namesto da jo zavrneš (»ne«) ali zablokiraš (»da, ampak«). V pogovoru pomeni graditi na tem, kar je rekel sogovornik. → [[study/think-faster-talk-smarter/concepts/yes-and|da, in …]] *(⚠️ po povzetkih; ali je v 3. pogl.)*
 
-Druge vaje, ki jih omenjajo povzetki: **namišljeno darilo** (partnerju podariš nevidno darilo, on ga poimenuje in se zahvali; vaja sprejemanja ponudbe) *(⚠️)*.
+Druge vaje, ki jih omenjajo povzetki: **namišljeno darilo** (partnerju podariš nevidno darilo, on ga poimenuje in se zahvali; vaja sprejemanja ponudbe) *(⚠️ po povzetkih; ali je vaja v knjigi)*.
 
 ## Ključne ideje
 

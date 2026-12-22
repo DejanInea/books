@@ -51,4 +51,4 @@ In the [[study/think-faster-talk-smarter/concepts/structure-sets-you-free.en|spo
 
 ## Confidence
 
-**Medium.** The structure is confirmed in several podcast summaries; the book's exact wording *(⚠️)* is unverified. The examples are Claude's.
+**Medium.** The structure is confirmed in several podcast summaries; the book's exact wording *(⚠️ check the letters in ch. 11)* is unverified. The examples are Claude's.

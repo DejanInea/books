@@ -211,6 +211,34 @@
     "confidence": "low"
    }
   },
+  "chapters/15-epilogue": {
+   "en": {
+    "title": "Epilogue and appendices",
+    "type": "chapter",
+    "chapter": 15,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Epilog in dodatki",
+    "type": "chapter",
+    "chapter": 15,
+    "confidence": "low"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "concepts/abcs-of-anxiety": {
    "en": {
     "title": "The ABCs of speaking anxiety",
@@ -477,6 +505,20 @@
     "confidence": "medium"
    }
   },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "Think Faster, Talk Smarter: overview",
@@ -558,6 +600,20 @@
     "title": "ADD: odgovarjanje na vprašanja",
     "type": "structure",
     "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "structures/structure-library": {
+   "en": {
+    "title": "Structure library (Appendix 1)",
+    "type": "structure",
+    "chapter": 15,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Knjižnica struktur (dodatek 1)",
+    "type": "structure",
+    "chapter": 15,
     "confidence": "medium"
    }
   },

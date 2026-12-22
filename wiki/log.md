@@ -219,3 +219,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Nove strani (SL + EN): pogl. 8–14 (kramljanje, napitnice, predstavitev ideje, vprašanja in odgovori, povratna informacija, opravičilo, konflikt); strukture WHAT (napitnica), štirje začetki za predstavitev ideje, ADD (odgovor na vprašanje), štirje I-ji (povratna informacija), AAA (opravičilo); pojem umirjanje konflikta (sinteza, Mermaid).
 - Zanesljivost: srednja za uporabe 1–4 (strukture potrjene v avtorjevih intervjujih in povzetkih podkasta); nizka za 5–7 (štirje I-ji iz enega bralskega povzetka, AAA je Claudova rekonstrukcija, 14. pogl. le v razširjeni izdaji, vsebina je sinteza).
 - Kviz: 38 vprašanj; 114 kartic; 60 točk za preverjanje.
+
+## [2026-12-22] enrich | Think Faster, Talk Smarter: faza 5, zaključek vodiča
+- Nove strani (SL + EN): epilog in dodatki (nizka zanesljivost, vsebina epiloga ni bila dostopna), knjižnica struktur (dodatek 1, tabela po situacijah + odločitveni diagram), slovarček (27 vnosov po korakih + tabela izrazov EN↔SL), plonk listek.
+- Pregled: povezave na knjižnico struktur in slovarček, zanesljivost po delih (visoka: zgradba, uvod, 1. pogl.; srednja: 2.–6. pogl., uporabe 1–4; nizka: 7. pogl., uporabe 5–7, epilog).
+- Popravki: naslovi strani v `book.json` usklajeni s stranmi; vse vrstične ⚠️ oznake dobile opis (prej 7 praznih vnosov na seznamu za preverjanje).
+- Končno stanje: 46 strani v obeh jezikih, 144 kartic, 39 vprašanj v kvizu, 67 točk za preverjanje, 5 orodij za vajo, 0 manjkajočih strani.

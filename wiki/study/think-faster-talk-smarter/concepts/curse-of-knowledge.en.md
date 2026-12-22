@@ -47,4 +47,4 @@ The **curse of knowledge** is a cognitive bias: once we know something, it's har
 
 ## Confidence
 
-**Medium.** That Abrahams uses the concept is confirmed in an interview; whether he cites studies, and which, is unverified *(⚠️)*.
+**Medium.** That Abrahams uses the concept is confirmed in an interview; whether he cites studies, and which, is unverified *(⚠️ check the chapter 6 notes)*.

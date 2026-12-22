@@ -136,6 +136,24 @@
    }
   },
   {
+   "id": "chapters/15-epilogue",
+   "type": "chapter",
+   "chapter": 15,
+   "title": {
+    "en": "Epilogue and appendices",
+    "sl": "Epilog in dodatki"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/abcs-of-anxiety",
    "type": "concept",
    "chapter": 1,
@@ -307,6 +325,15 @@
    }
   },
   {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
@@ -358,6 +385,15 @@
    "title": {
     "en": "ADD: answering questions",
     "sl": "ADD: odgovarjanje na vprašanja"
+   }
+  },
+  {
+   "id": "structures/structure-library",
+   "type": "structure",
+   "chapter": 15,
+   "title": {
+    "en": "Structure library (Appendix 1)",
+    "sl": "Knjižnica struktur (dodatek 1)"
    }
   },
   {
@@ -507,6 +543,10 @@
   [
    "chapters/05-structure",
    "structures/problem-solution-benefit"
+  ],
+  [
+   "chapters/05-structure",
+   "structures/structure-library"
   ],
   [
    "chapters/05-structure",
@@ -673,6 +713,122 @@
    "concepts/anxiety-management-plan"
   ],
   [
+   "chapters/15-epilogue",
+   "structures/structure-library"
+  ],
+  [
+   "chapters/15-epilogue",
+   "concepts/anxiety-management-plan"
+  ],
+  [
+   "chapters/15-epilogue",
+   "concepts/structure-sets-you-free"
+  ],
+  [
+   "chapters/15-epilogue",
+   "concepts/paraphrasing"
+  ],
+  [
+   "chapters/15-epilogue",
+   "concepts/focus-prac"
+  ],
+  [
+   "chapters/15-epilogue",
+   "concepts/filler-words"
+  ],
+  [
+   "chapters/15-epilogue",
+   "index"
+  ],
+  [
+   "chapters/15-epilogue",
+   "cheat-sheet"
+  ],
+  [
+   "chapters/01-calm",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/anxiety-management-plan"
+  ],
+  [
+   "chapters/02-unlock",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/maximize-mediocrity"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/dare-to-be-dull"
+  ],
+  [
+   "chapters/03-redefine",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/threat-vs-opportunity"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/missed-takes"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/yes-and"
+  ],
+  [
+   "chapters/04-listen",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/pace-space-grace"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/paraphrasing"
+  ],
+  [
+   "chapters/05-structure",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/structure-sets-you-free"
+  ],
+  [
+   "chapters/06-focus",
+   "cheat-sheet"
+  ],
+  [
+   "chapters/07-hone",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "structures/structure-library"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/filler-words"
+  ],
+  [
+   "cheat-sheet",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/focus-prac"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
    "concepts/abcs-of-anxiety",
    "concepts/anxiety-management-plan"
   ],
@@ -833,12 +989,120 @@
    "structures/what-so-what-now-what"
   ],
   [
+   "concepts/structure-sets-you-free",
+   "structures/structure-library"
+  ],
+  [
    "concepts/threat-vs-opportunity",
    "structures/qa-add"
   ],
   [
    "chapters/04-listen",
    "concepts/yes-and"
+  ],
+  [
+   "concepts/spontaneous-speaking",
+   "glossary"
+  ],
+  [
+   "concepts/abcs-of-anxiety",
+   "glossary"
+  ],
+  [
+   "concepts/anxiety-reappraisal",
+   "glossary"
+  ],
+  [
+   "concepts/spotlight-effect",
+   "glossary"
+  ],
+  [
+   "concepts/filler-words",
+   "glossary"
+  ],
+  [
+   "concepts/anxiety-management-plan",
+   "glossary"
+  ],
+  [
+   "concepts/maximize-mediocrity",
+   "glossary"
+  ],
+  [
+   "concepts/dare-to-be-dull",
+   "glossary"
+  ],
+  [
+   "concepts/threat-vs-opportunity",
+   "glossary"
+  ],
+  [
+   "concepts/missed-takes",
+   "glossary"
+  ],
+  [
+   "concepts/yes-and",
+   "glossary"
+  ],
+  [
+   "concepts/pace-space-grace",
+   "glossary"
+  ],
+  [
+   "concepts/deep-listening",
+   "glossary"
+  ],
+  [
+   "concepts/paraphrasing",
+   "glossary"
+  ],
+  [
+   "concepts/structure-sets-you-free",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "glossary",
+   "structures/problem-solution-benefit"
+  ],
+  [
+   "concepts/focus-prac",
+   "glossary"
+  ],
+  [
+   "concepts/curse-of-knowledge",
+   "glossary"
+  ],
+  [
+   "concepts/presence",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "structures/toast-what"
+  ],
+  [
+   "glossary",
+   "structures/pitch-starters"
+  ],
+  [
+   "glossary",
+   "structures/qa-add"
+  ],
+  [
+   "glossary",
+   "structures/feedback-4i"
+  ],
+  [
+   "glossary",
+   "structures/apology-aaa"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "glossary"
   ],
   [
    "chapters/00-introduction",
@@ -933,12 +1197,28 @@
    "structures/what-so-what-now-what"
   ],
   [
+   "index",
+   "structures/structure-library"
+  ],
+  [
+   "glossary",
+   "index"
+  ],
+  [
    "concepts/structure-sets-you-free",
    "structures/apology-aaa"
   ],
   [
+   "structures/apology-aaa",
+   "structures/structure-library"
+  ],
+  [
    "structures/feedback-4i",
    "structures/what-so-what-now-what"
+  ],
+  [
+   "structures/feedback-4i",
+   "structures/structure-library"
   ],
   [
    "structures/pitch-starters",
@@ -947,6 +1227,10 @@
   [
    "structures/pitch-starters",
    "structures/problem-solution-benefit"
+  ],
+  [
+   "structures/pitch-starters",
+   "structures/structure-library"
   ],
   [
    "concepts/deep-listening",
@@ -963,6 +1247,26 @@
   [
    "structures/qa-add",
    "structures/what-so-what-now-what"
+  ],
+  [
+   "structures/qa-add",
+   "structures/structure-library"
+  ],
+  [
+   "structures/structure-library",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "structures/problem-solution-benefit",
+   "structures/structure-library"
+  ],
+  [
+   "structures/structure-library",
+   "structures/toast-what"
+  ],
+  [
+   "concepts/conflict-deescalation",
+   "structures/structure-library"
   ],
   [
    "structures/toast-what",

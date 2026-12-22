@@ -51,4 +51,4 @@ V [[study/think-faster-talk-smarter/concepts/structure-sets-you-free|vaji govorj
 
 ## Zanesljivost
 
-**Srednja.** Struktura je potrjena v več povzetkih podkasta; točne besede v knjigi *(⚠️)* niso preverjene. Zgledi so Claudovi.
+**Srednja.** Struktura je potrjena v več povzetkih podkasta; točne besede v knjigi *(⚠️ preveri pomen črk v 11. pogl.)* niso preverjene. Zgledi so Claudovi.

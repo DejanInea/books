@@ -428,6 +428,20 @@
    "a": "It shows the other side they've been heard, slows the conversation and clarifies what you're actually arguing about; but it isn't agreement."
   },
   {
+   "id": "chapters/15-epilogue#1",
+   "page": "chapters/15-epilogue",
+   "kind": "recall",
+   "q": "Which three sentences condense the method's seven steps?",
+   "a": "Prepare to be spontaneous (anxiety, structures, practice); in the moment, listen and keep it simple; speak for the listener (focus and connection, not perfection)."
+  },
+  {
+   "id": "chapters/15-epilogue#2",
+   "page": "chapters/15-epilogue",
+   "kind": "recall",
+   "q": "What does the book's first appendix contain?",
+   "a": "A collection of structures for specific situations (toasts, pitches, Q&A, feedback, apologies…)."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -694,6 +708,188 @@
    "a": "No. \"Yes\" acknowledges the offer; you can build disagreement forward (\"I understand the concern, and I suggest…\")."
   },
   {
+   "id": "term#1",
+   "page": "concepts/spontaneous-speaking",
+   "kind": "term",
+   "q": "Spontaneous speaking (spontano govorjenje)",
+   "a": "speaking without a prepared text, when we're unexpectedly called on to talk; according to Abrahams, most of our speaking."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/abcs-of-anxiety",
+   "kind": "term",
+   "q": "ABCs of anxiety (tesnoba po ABC)",
+   "a": "sorting anxiety symptoms into affective (feelings), behavioural/physical and cognitive (thoughts); each group needs its own techniques."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/anxiety-reappraisal",
+   "kind": "term",
+   "q": "Anxiety reappraisal (preokvir v vznemirjenje)",
+   "a": "relabelling anxiety as excitement (\"I am excited\"), because the two feel the same in the body and the label changes the performance."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/spotlight-effect",
+   "kind": "term",
+   "q": "Spotlight effect (učinek žarometa)",
+   "a": "the tendency to overestimate how much others notice our mistakes and nerves."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/filler-words",
+   "kind": "term",
+   "q": "Filler words (mašila)",
+   "a": "\"um\", \"like\", \"basically\" at transitions between thoughts; reduced by ending each sentence on the out-breath (landing the phrase)."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/anxiety-management-plan",
+   "kind": "term",
+   "q": "Anxiety Management Plan, AMP (načrt za obvladovanje tesnobe)",
+   "a": "a personal pick of a few techniques for the symptoms that bother you most, with a name so you remember it in the moment."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/maximize-mediocrity",
+   "kind": "term",
+   "q": "Maximize mediocrity (maksimiraj povprečnost)",
+   "a": "aim for a good-enough answer instead of a perfect one, freeing attention for listening and thinking."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/dare-to-be-dull",
+   "kind": "term",
+   "q": "Dare to be dull (drzni si biti dolgočasen)",
+   "a": "say the obvious, simple thing instead of hunting for the original one; adequate is often best."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/threat-vs-opportunity",
+   "kind": "term",
+   "q": "Threat vs. opportunity (grožnja ali priložnost)",
+   "a": "the same situation can feel like a test to pass or a conversation you can add to; the second frame frees you."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/missed-takes",
+   "kind": "term",
+   "q": "Missed take (zgrešeni posnetek)",
+   "a": "a mistake seen as a take you can reshoot, not a verdict on yourself."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/yes-and",
+   "kind": "term",
+   "q": "Yes, and (da, in)",
+   "a": "the improv principle: accept your partner's offer and build on it."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/pace-space-grace",
+   "kind": "term",
+   "q": "Pace, space, grace (tempo, prostor, milost)",
+   "a": "slow down, make physical and mental room to listen, give yourself permission to listen to others and yourself."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/deep-listening",
+   "kind": "term",
+   "q": "Deep listening (globoko poslušanje)",
+   "a": "listening to content, manner, the need behind the question, what's left unsaid, and your own intuition."
+  },
+  {
+   "id": "term#14",
+   "page": "concepts/paraphrasing",
+   "kind": "term",
+   "q": "Paraphrasing (parafraziranje)",
+   "a": "restating what you heard in your own words; shows understanding, buys time, and isn't agreement."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/structure-sets-you-free",
+   "kind": "term",
+   "q": "Structure sets you free (struktura osvobaja)",
+   "a": "a known shape (a sequence of steps) lowers mental load and makes you easier to follow."
+  },
+  {
+   "id": "term#16",
+   "page": "structures/what-so-what-now-what",
+   "kind": "term",
+   "q": "What? So what? Now what? (Kaj? In kaj potem? Kaj zdaj?)",
+   "a": "the all-purpose structure: a fact, why it matters, the next step."
+  },
+  {
+   "id": "term#17",
+   "page": "structures/problem-solution-benefit",
+   "kind": "term",
+   "q": "Problem, solution, benefit (problem, rešitev, korist)",
+   "a": "the persuasion structure; an opportunity can replace the problem."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/focus-prac",
+   "kind": "term",
+   "q": "Four pillars of focus (natančnost, relevantnost, dostopnost, jedrnatost)",
+   "a": "precision, relevance, accessibility, concision."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/curse-of-knowledge",
+   "kind": "term",
+   "q": "Curse of knowledge (prekletstvo znanja)",
+   "a": "once we know something, it's hard to imagine not knowing it, so we speak too abstractly."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/presence",
+   "kind": "term",
+   "q": "Authentic presence (pristna navzočnost)",
+   "a": "being present through voice, body, attention and authenticity; the motto \"connection, not perfection\"."
+  },
+  {
+   "id": "term#21",
+   "page": "structures/toast-what",
+   "kind": "term",
+   "q": "WHAT (WHAT)",
+   "a": "a toast: why we're here, how I'm connected, an anecdote, thank you or cheers."
+  },
+  {
+   "id": "term#22",
+   "page": "structures/pitch-starters",
+   "kind": "term",
+   "q": "Four pitch starters (štirje začetki za predstavitev ideje)",
+   "a": "\"What if you could…\", \"so that…\", \"For example…\", \"That's not all…\"."
+  },
+  {
+   "id": "term#23",
+   "page": "structures/qa-add",
+   "kind": "term",
+   "q": "ADD (ADD)",
+   "a": "answering a question: Answer, Detail (an example), Describe the value for the asker."
+  },
+  {
+   "id": "term#24",
+   "page": "structures/feedback-4i",
+   "kind": "term",
+   "q": "Four I's (štirje I-ji)",
+   "a": "feedback: information, impact, invitation, implications (⚠️ low confidence)."
+  },
+  {
+   "id": "term#25",
+   "page": "structures/apology-aaa",
+   "kind": "term",
+   "q": "AAA (AAA)",
+   "a": "an apology: acknowledge, appreciate the impact, amend (⚠️ Claude's reconstruction)."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/conflict-deescalation",
+   "kind": "term",
+   "q": "De-escalation (umirjanje konflikta)",
+   "a": "a sequence: calm the body, name it, listen, paraphrase, one point."
+  },
+  {
    "id": "structures/apology-aaa#1",
    "page": "structures/apology-aaa",
    "kind": "recall",
@@ -762,6 +958,20 @@
    "kind": "recall",
    "q": "What do you do before ADD if the question is hostile?",
    "a": "Paraphrase it in neutral form, then answer."
+  },
+  {
+   "id": "structures/structure-library#1",
+   "page": "structures/structure-library",
+   "kind": "recall",
+   "q": "Which structure do you use when someone asks \"What do you think about this?\"",
+   "a": "ADD: answer, detail (an example), value."
+  },
+  {
+   "id": "structures/structure-library#2",
+   "page": "structures/structure-library",
+   "kind": "recall",
+   "q": "Which structure is the fallback when you don't know which to choose?",
+   "a": "What? So what? Now what?"
   },
   {
    "id": "structures/toast-what#1",
@@ -1228,6 +1438,20 @@
    "a": "Ker drugi strani pokaže, da je slišana, upočasni pogovor in razjasni, o čem se dejansko prepirata; ni pa strinjanje."
   },
   {
+   "id": "chapters/15-epilogue#1",
+   "page": "chapters/15-epilogue",
+   "kind": "recall",
+   "q": "Kateri trije stavki strnejo sedem korakov metode?",
+   "a": "Pripravi se na spontanost (tesnoba, strukture, vaja); v trenutku poslušaj in ostani preprost; govori za poslušalca (fokus in povezava, ne popolnost)."
+  },
+  {
+   "id": "chapters/15-epilogue#2",
+   "page": "chapters/15-epilogue",
+   "kind": "recall",
+   "q": "Kaj vsebuje prvi dodatek knjige?",
+   "a": "Zbirko struktur za posamezne situacije (napitnice, predstavitev ideje, vprašanja, povratna informacija, opravičilo …)."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -1494,6 +1718,188 @@
    "a": "Ne. »Da« pomeni priznanje ponudbe; nestrinjanje lahko gradiš naprej (»Razumem skrb, in predlagam …«)."
   },
   {
+   "id": "term#1",
+   "page": "concepts/spontaneous-speaking",
+   "kind": "term",
+   "q": "Spontano govorjenje (spontaneous speaking)",
+   "a": "govorjenje brez vnaprejšnje priprave besedila, ko nas kdo nepričakovano pokliče k besedi; po Abrahamsu večina vsega našega govorjenja."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/abcs-of-anxiety",
+   "kind": "term",
+   "q": "Tesnoba po ABC (ABCs of anxiety)",
+   "a": "razvrstitev simptomov tesnobe na afektivne (občutki), vedenjske/telesne in kognitivne (misli); vsaka skupina potrebuje svoje tehnike."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/anxiety-reappraisal",
+   "kind": "term",
+   "q": "Preokvir v vznemirjenje (anxiety reappraisal)",
+   "a": "tesnobo poimenuješ kot vznemirjenje (»Vznemirjen sem«), ker se v telesu čutita enako, oznaka pa spremeni nastop."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/spotlight-effect",
+   "kind": "term",
+   "q": "Učinek žarometa (spotlight effect)",
+   "a": "težnja, da precenjujemo, koliko drugi opazijo naše napake in živčnost."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/filler-words",
+   "kind": "term",
+   "q": "Mašila (filler words)",
+   "a": "»eee«, »no«, »v bistvu« ob prehodih med mislimi; zmanjšaš jih s tem, da stavek končaš z izdihom (pristaneš stavek)."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/anxiety-management-plan",
+   "kind": "term",
+   "q": "Načrt za obvladovanje tesnobe (Anxiety Management Plan, AMP)",
+   "a": "osebni izbor nekaj tehnik za simptome, ki te najbolj pestijo, z imenom, da se ga spomniš v trenutku."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/maximize-mediocrity",
+   "kind": "term",
+   "q": "Maksimiraj povprečnost (maximize mediocrity)",
+   "a": "ciljaj na dovolj dober odgovor namesto na popolnega, da sprostiš pozornost za poslušanje in misel."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/dare-to-be-dull",
+   "kind": "term",
+   "q": "Drzni si biti dolgočasen (dare to be dull)",
+   "a": "reci očitno, preprosto stvar, namesto da iščeš izvirno; zadostna je pogosto najboljša."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/threat-vs-opportunity",
+   "kind": "term",
+   "q": "Grožnja ali priložnost (threat vs. opportunity)",
+   "a": "isto situacijo lahko doživiš kot preizkus, ki ga moraš prestati, ali kot pogovor, v katerem lahko kaj dodaš; drugi okvir sprosti."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/missed-takes",
+   "kind": "term",
+   "q": "Zgrešeni posnetek (missed take)",
+   "a": "napaka kot posnetek, ki ga ponoviš, ne kot sodba o sebi."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/yes-and",
+   "kind": "term",
+   "q": "Da, in (yes, and)",
+   "a": "improvizacijsko načelo: ponudbo sogovornika sprejmi in jo nadgradi."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/pace-space-grace",
+   "kind": "term",
+   "q": "Tempo, prostor, milost (pace, space, grace)",
+   "a": "upočasni se, naredi telesni in miselni prostor za poslušanje, dovoli si poslušati druge in sebe."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/deep-listening",
+   "kind": "term",
+   "q": "Globoko poslušanje (deep listening)",
+   "a": "poslušanje vsebine, načina, potrebe za vprašanjem, tega, kar ni rečeno, in lastne intuicije."
+  },
+  {
+   "id": "term#14",
+   "page": "concepts/paraphrasing",
+   "kind": "term",
+   "q": "Parafraziranje (paraphrasing)",
+   "a": "s svojimi besedami povzameš, kar si slišal; pokaže razumevanje, kupi čas in ni strinjanje."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/structure-sets-you-free",
+   "kind": "term",
+   "q": "Struktura osvobaja (structure sets you free)",
+   "a": "vnaprej znana zgradba (zaporedje korakov) zmanjša miselno obremenitev in poslušalcu olajša sledenje."
+  },
+  {
+   "id": "term#16",
+   "page": "structures/what-so-what-now-what",
+   "kind": "term",
+   "q": "Kaj? In kaj potem? Kaj zdaj? (What? So what? Now what?)",
+   "a": "splošna struktura: dejstvo, zakaj je pomembno, naslednji korak."
+  },
+  {
+   "id": "term#17",
+   "page": "structures/problem-solution-benefit",
+   "kind": "term",
+   "q": "Problem, rešitev, korist (problem, solution, benefit)",
+   "a": "struktura za prepričevanje; problem lahko zamenja priložnost."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/focus-prac",
+   "kind": "term",
+   "q": "Štirje stebri fokusa (precision, relevance, accessibility, concision)",
+   "a": "natančnost, relevantnost, dostopnost, jedrnatost."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/curse-of-knowledge",
+   "kind": "term",
+   "q": "Prekletstvo znanja (curse of knowledge)",
+   "a": "ko nekaj znamo, si težko predstavljamo, kako je ne vedeti, zato govorimo preveč abstraktno."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/presence",
+   "kind": "term",
+   "q": "Pristna navzočnost (authentic presence)",
+   "a": "prisotnost z glasom, telesom, pozornostjo in pristnostjo; vodilo »povezava, ne popolnost«."
+  },
+  {
+   "id": "term#21",
+   "page": "structures/toast-what",
+   "kind": "term",
+   "q": "WHAT (WHAT toast structure)",
+   "a": "napitnica: zakaj smo tu, kako sem povezan, anekdota, hvala ali nazdravimo."
+  },
+  {
+   "id": "term#22",
+   "page": "structures/pitch-starters",
+   "kind": "term",
+   "q": "Štirje začetki za predstavitev ideje (four pitch starters)",
+   "a": "»Kaj, če bi lahko …«, »tako da …«, »Na primer …«, »In to še ni vse …«."
+  },
+  {
+   "id": "term#23",
+   "page": "structures/qa-add",
+   "kind": "term",
+   "q": "ADD (Answer, Detail, Describe the value)",
+   "a": "odgovor na vprašanje: odgovor, primer, vrednost za spraševalca."
+  },
+  {
+   "id": "term#24",
+   "page": "structures/feedback-4i",
+   "kind": "term",
+   "q": "Štirje I-ji (four I's)",
+   "a": "povratna informacija: informacija, učinek, povabilo, posledice (⚠️ nizka zanesljivost)."
+  },
+  {
+   "id": "term#25",
+   "page": "structures/apology-aaa",
+   "kind": "term",
+   "q": "AAA (Acknowledge, Appreciate, Amend)",
+   "a": "opravičilo: priznaj, pokaži razumevanje učinka, popravi (⚠️ Claudova rekonstrukcija)."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/conflict-deescalation",
+   "kind": "term",
+   "q": "Umirjanje konflikta (de-escalation)",
+   "a": "zaporedje: umiri telo, poimenuj, poslušaj, parafraziraj, ena točka."
+  },
+  {
    "id": "structures/apology-aaa#1",
    "page": "structures/apology-aaa",
    "kind": "recall",
@@ -1562,6 +1968,20 @@
    "kind": "recall",
    "q": "Kaj narediš pred ADD, če je vprašanje napadalno?",
    "a": "Parafraziraš ga v nevtralni obliki in nato odgovoriš."
+  },
+  {
+   "id": "structures/structure-library#1",
+   "page": "structures/structure-library",
+   "kind": "recall",
+   "q": "Katero strukturo uporabiš, ko te nekdo vpraša »Kaj misliš o tem?«",
+   "a": "ADD: odgovor, podrobnost (primer), vrednost."
+  },
+  {
+   "id": "structures/structure-library#2",
+   "page": "structures/structure-library",
+   "kind": "recall",
+   "q": "Katera struktura je »rezervna«, ko ne veš, katero izbrati?",
+   "a": "Kaj? In kaj potem? Kaj zdaj?"
   },
   {
    "id": "structures/toast-what#1",

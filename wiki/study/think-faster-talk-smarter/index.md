@@ -55,7 +55,7 @@ Abrahams sam deli korake na dve polovici: prvi trije so **miselnost** (*mindset*
 Knjige še nisi prebral, zato vodič deluje v treh fazah:
 - **Pred branjem:** preberi ta pregled in [[study/think-faster-talk-smarter/cheat-sheet|plonk listek]], da veš, kam knjiga pelje.
 - **Med branjem:** ob vsakem poglavju odpri njegovo stran; razdelek »Na kaj biti pozoren« ti pove, kaj preveriti v izvodu. Vse, kar je označeno z ⚠️, je zbrano na strani za preverjanje.
-- **Po branju (in ves čas):** knjiga je o veščini, zato je jedro vodiča **vaja**. Orodja: [[study/think-faster-talk-smarter/concepts/anxiety-management-plan|načrt za obvladovanje tesnobe]] z ritmom dihanja, [[study/think-faster-talk-smarter/concepts/filler-words|števec mašil]] (mikrofon), [[study/think-faster-talk-smarter/concepts/structure-sets-you-free|vaja govorjenja na mestu]], [[study/think-faster-talk-smarter/structures/what-so-what-now-what|sestavljalnik strukture]] in [[study/think-faster-talk-smarter/concepts/focus-prac|vaja jedrnatosti]]. Strani v mapi `structures/` so galerija okvirov z zgledi v slovenščini.
+- **Po branju (in ves čas):** knjiga je o veščini, zato je jedro vodiča **vaja**. Orodja: [[study/think-faster-talk-smarter/concepts/anxiety-management-plan|načrt za obvladovanje tesnobe]] z ritmom dihanja, [[study/think-faster-talk-smarter/concepts/filler-words|števec mašil]] (mikrofon), [[study/think-faster-talk-smarter/concepts/structure-sets-you-free|vaja govorjenja na mestu]], [[study/think-faster-talk-smarter/structures/what-so-what-now-what|sestavljalnik strukture]] in [[study/think-faster-talk-smarter/concepts/focus-prac|vaja jedrnatosti]]. Vse strukture so zbrane v [[study/think-faster-talk-smarter/structures/structure-library|knjižnici struktur]], izrazi v [[study/think-faster-talk-smarter/glossary|slovarčku]].
 
 ## Povezave
 
@@ -65,4 +65,4 @@ Knjige še nisi prebral, zato vodič deluje v treh fazah:
 
 ## Zanesljivost
 
-**Visoka** za zgradbo knjige, uvod in 1. poglavje (prebrano v predogledu založbe); **srednja** za ostala poglavja, ki temeljijo na avtorjevih intervjujih, povzetkih in splošnem znanju. Podrobnosti so označene na straneh poglavij.
+**Visoka** za zgradbo knjige, uvod in 1. poglavje (prebrano v predogledu založbe); **srednja** za poglavja 2–6 in uporabe 1–4, ki temeljijo na avtorjevih intervjujih, povzetkih in splošnem znanju; **nizka** za 7. poglavje, uporabe 5–7 (povratna informacija, opravičilo, konflikt) in epilog. Podrobnosti so označene na straneh poglavij.

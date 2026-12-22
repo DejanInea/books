@@ -66,7 +66,7 @@
   {
    "page": "chapters/03-redefine",
    "chapter": 3,
-   "text": "⚠️",
+   "text": "⚠️ per summaries; is the exercise in the book",
    "inline": true
   },
   {
@@ -219,6 +219,23 @@
    "text": "The chapter's content and any structure it offers."
   },
   {
+   "page": "chapters/15-epilogue",
+   "chapter": 15,
+   "text": "The epilogue's main message and the web address in Appendix 2."
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ low confidence",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ Claude's reconstruction",
+   "inline": true
+  },
+  {
    "page": "concepts/abcs-of-anxiety",
    "chapter": 1,
    "text": "⚠️ check the source in the note",
@@ -238,7 +255,7 @@
   {
    "page": "concepts/curse-of-knowledge",
    "chapter": 6,
-   "text": "⚠️",
+   "text": "⚠️ check the chapter 6 notes",
    "inline": true
   },
   {
@@ -284,6 +301,24 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ as far as we know, the book hasn't been published in Slovenian",
+   "inline": true
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ low confidence",
+   "inline": true
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ Claude's reconstruction",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "The Macmillan preview this guide is based on has **seven steps** in Part I (step 7, *Hone*, added) and **seven applications** in Part II (conflict added). US descriptions of the first edition (2023) speak of **six** steps and six applications. Check which edition you have; the pages for chapter 7 and application 7 may only apply to the expanded edition."
@@ -307,19 +342,25 @@
   {
    "page": "structures/pitch-starters",
    "chapter": 10,
-   "text": "⚠️",
+   "text": "⚠️ check in ch. 10",
    "inline": true
   },
   {
    "page": "structures/qa-add",
    "chapter": 11,
-   "text": "⚠️",
+   "text": "⚠️ check the letters in ch. 11",
+   "inline": true
+  },
+  {
+   "page": "structures/structure-library",
+   "chapter": 15,
+   "text": "⚠️ compare with Appendix 1",
    "inline": true
   },
   {
    "page": "structures/toast-what",
    "chapter": 9,
-   "text": "⚠️",
+   "text": "⚠️ check in ch. 9",
    "inline": true
   },
   {
@@ -396,7 +437,7 @@
   {
    "page": "chapters/03-redefine",
    "chapter": 3,
-   "text": "⚠️",
+   "text": "⚠️ po povzetkih; ali je vaja v knjigi",
    "inline": true
   },
   {
@@ -549,6 +590,23 @@
    "text": "Vsebina in morebitna struktura poglavja."
   },
   {
+   "page": "chapters/15-epilogue",
+   "chapter": 15,
+   "text": "Glavno sporočilo epiloga in naslov spletne strani iz dodatka 2."
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ nizka zanesljivost",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ Claudova rekonstrukcija",
+   "inline": true
+  },
+  {
    "page": "concepts/abcs-of-anxiety",
    "chapter": 1,
    "text": "⚠️ preveri vir v opombi",
@@ -568,7 +626,7 @@
   {
    "page": "concepts/curse-of-knowledge",
    "chapter": 6,
-   "text": "⚠️",
+   "text": "⚠️ preveri v opombah 6. pogl.",
    "inline": true
   },
   {
@@ -614,6 +672,24 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ knjiga v slovenščini ni izšla, kolikor vemo",
+   "inline": true
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ nizka zanesljivost",
+   "inline": true
+  },
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ Claudova rekonstrukcija",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Predogled založbe Macmillan, po katerem je narejen ta vodič, ima v I. delu **sedem korakov** (dodan 7. korak *Hone*, izpili) in v II. delu **sedem uporab** (dodan konflikt). Ameriški opisi prve izdaje (2023) govorijo o **šestih** korakih in šestih uporabah. Preveri, katero izdajo imaš; strani 7. pogl. in uporaba 7 morda veljata le za razširjeno izdajo."
@@ -637,19 +713,25 @@
   {
    "page": "structures/pitch-starters",
    "chapter": 10,
-   "text": "⚠️",
+   "text": "⚠️ preveri v 10. pogl.",
    "inline": true
   },
   {
    "page": "structures/qa-add",
    "chapter": 11,
-   "text": "⚠️",
+   "text": "⚠️ preveri pomen črk v 11. pogl.",
+   "inline": true
+  },
+  {
+   "page": "structures/structure-library",
+   "chapter": 15,
+   "text": "⚠️ primerjaj z dodatkom 1",
    "inline": true
   },
   {
    "page": "structures/toast-what",
    "chapter": 9,
-   "text": "⚠️",
+   "text": "⚠️ preveri v 9. pogl.",
    "inline": true
   },
   {

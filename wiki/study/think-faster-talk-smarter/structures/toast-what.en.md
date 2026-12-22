@@ -65,4 +65,4 @@ In the [[study/think-faster-talk-smarter/structures/what-so-what-now-what.en|str
 
 ## Confidence
 
-**Medium.** The structure is confirmed in the author's podcast; the book's exact wording is unverified *(⚠️)*. The examples are Claude's.
+**Medium.** The structure is confirmed in the author's podcast; the book's exact wording is unverified *(⚠️ check in ch. 9)*. The examples are Claude's.

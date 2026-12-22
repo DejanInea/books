@@ -55,7 +55,7 @@ Abrahams himself splits the steps into two halves: the first three are **mindset
 You haven't read the book yet, so the guide works in three stages:
 - **Before reading:** read this overview and the [[study/think-faster-talk-smarter/cheat-sheet.en|cheat sheet]] to see where the book is heading.
 - **While reading:** open each chapter's page as you go; the "What to look for" section tells you what to check in your copy. Everything marked ⚠️ is collected on the checks page.
-- **After reading (and always):** the book is about a skill, so the heart of the guide is **practice**. Tools: an [[study/think-faster-talk-smarter/concepts/anxiety-management-plan.en|anxiety management plan]] with a breathing pacer, a [[study/think-faster-talk-smarter/concepts/filler-words.en|filler-word counter]] (microphone), a [[study/think-faster-talk-smarter/concepts/structure-sets-you-free.en|spot-speaking drill]], a [[study/think-faster-talk-smarter/structures/what-so-what-now-what.en|structure builder]] and a [[study/think-faster-talk-smarter/concepts/focus-prac.en|concision trainer]]. The pages in `structures/` are a gallery of frameworks with worked examples.
+- **After reading (and always):** the book is about a skill, so the heart of the guide is **practice**. Tools: an [[study/think-faster-talk-smarter/concepts/anxiety-management-plan.en|anxiety management plan]] with a breathing pacer, a [[study/think-faster-talk-smarter/concepts/filler-words.en|filler-word counter]] (microphone), a [[study/think-faster-talk-smarter/concepts/structure-sets-you-free.en|spot-speaking drill]], a [[study/think-faster-talk-smarter/structures/what-so-what-now-what.en|structure builder]] and a [[study/think-faster-talk-smarter/concepts/focus-prac.en|concision trainer]]. All structures are collected in the [[study/think-faster-talk-smarter/structures/structure-library.en|structure library]], the terms in the [[study/think-faster-talk-smarter/glossary.en|glossary]].
 
 ## Connections
 
@@ -65,4 +65,4 @@ You haven't read the book yet, so the guide works in three stages:
 
 ## Confidence
 
-**High** for the book's structure, the introduction and chapter 1 (read in the publisher's preview); **medium** for the other chapters, which rest on the author's interviews, summaries and general knowledge. Details are flagged on the chapter pages.
+**High** for the book's structure, the introduction and chapter 1 (read in the publisher's preview); **medium** for chapters 2–6 and applications 1–4, which rest on the author's interviews, summaries and general knowledge; **low** for chapter 7, applications 5–7 (feedback, apology, conflict) and the epilogue. Details are flagged on the chapter pages.

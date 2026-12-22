@@ -59,4 +59,4 @@ Both frames share a core (solution and benefit). The difference is the entry: **
 
 ## Confidence
 
-**Medium.** The four starters are confirmed in the author's interview; whether the book uses the same form *(⚠️)* is unverified. The examples are Claude's.
+**Medium.** The four starters are confirmed in the author's interview; whether the book uses the same form *(⚠️ check in ch. 10)* is unverified. The examples are Claude's.

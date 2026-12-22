@@ -61,13 +61,13 @@
       ["structures/qa-add", "ADD: answering questions", "ADD: odgovarjanje na vprašanja"]
     ]},
     "12-feedback": { "n": 12, "title": { "en": "Application #5: Feedback That Doesn't Flop", "sl": "Uporaba 5: Povratna informacija, ki ne pogori" }, "pages": [
-      ["structures/feedback-4i", "The 4 I's of feedback", "4 I povratne informacije"]
+      ["structures/feedback-4i", "The four I's of feedback", "Štirje I-ji za povratno informacijo"]
     ]},
     "13-apologies": { "n": 13, "title": { "en": "Application #6: The Secrets to Saying We're Sorry", "sl": "Uporaba 6: Skrivnosti opravičila" }, "pages": [
-      ["structures/apology-aaa", "AAA: the apology structure", "AAA: zgradba opravičila"]
+      ["structures/apology-aaa", "AAA: the apology", "AAA: opravičilo"]
     ]},
     "14-conflict": { "n": 14, "title": { "en": "Application #7: Staying Calm, Focused, and Clear When Conflict Strikes", "sl": "Uporaba 7: Mirno, osredotočeno in jasno, ko udari konflikt" }, "pages": [
-      ["concepts/conflict-deescalation", "Speaking in conflict", "Govorjenje v konfliktu"]
+      ["concepts/conflict-deescalation", "De-escalating conflict", "Umirjanje konflikta"]
     ]},
     "15-epilogue": { "n": 15, "title": { "en": "Epilogue and appendices", "sl": "Epilog in dodatki" }, "pages": [
       ["structures/structure-library", "Structure library (Appendix 1)", "Knjižnica struktur (dodatek 1)"]

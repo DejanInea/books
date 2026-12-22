@@ -1,5 +1,5 @@
 {
-  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained. Grows with each phase.",
+  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
   "items": [
     {
       "chapter": 0,
@@ -1026,6 +1026,33 @@
         }
       ],
       "a": 1
+    },
+    {
+      "chapter": 15,
+      "page": "structures/structure-library",
+      "q": {
+        "en": "You don't know which structure fits. Which one works almost everywhere?",
+        "sl": "Ne veš, katera struktura ustreza. Katera deluje skoraj povsod?"
+      },
+      "o": [
+        {
+          "en": "ADD",
+          "sl": "ADD"
+        },
+        {
+          "en": "WHAT",
+          "sl": "WHAT"
+        },
+        {
+          "en": "What? So what? Now what?",
+          "sl": "Kaj? In kaj potem? Kaj zdaj?"
+        },
+        {
+          "en": "AAA",
+          "sl": "AAA"
+        }
+      ],
+      "a": 2
     }
   ]
 }

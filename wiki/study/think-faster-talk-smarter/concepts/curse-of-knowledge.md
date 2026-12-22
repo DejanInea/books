@@ -47,4 +47,4 @@ updated: "2026-12-22"
 
 ## Zanesljivost
 
-**Srednja.** Da Abrahams pojem uporablja, je potrjeno v intervjuju; ali navaja poskuse in katere, ni preverjeno *(⚠️)*.
+**Srednja.** Da Abrahams pojem uporablja, je potrjeno v intervjuju; ali navaja poskuse in katere, ni preverjeno *(⚠️ preveri v opombah 6. pogl.)*.

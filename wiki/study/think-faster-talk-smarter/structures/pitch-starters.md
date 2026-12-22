@@ -59,4 +59,4 @@ Oba okvira imata isto jedro (rešitev in korist). Razlika je v vstopu: **problem
 
 ## Zanesljivost
 
-**Srednja.** Štirje začetki so potrjeni v avtorjevem intervjuju; ali so v knjigi v isti obliki *(⚠️)*, ni preverjeno. Zgledi so Claudovi.
+**Srednja.** Štirje začetki so potrjeni v avtorjevem intervjuju; ali so v knjigi v isti obliki *(⚠️ preveri v 10. pogl.)*, ni preverjeno. Zgledi so Claudovi.

@@ -36,7 +36,7 @@ Related tools:
 
 The founding improv principle: **accept the offer** ("yes") and **build on it** ("and"), rather than rejecting it ("no") or blocking it ("yes, but"). In conversation it means building on what the other person said. → [[study/think-faster-talk-smarter/concepts/yes-and.en|yes, and…]] *(⚠️ from summaries; whether it's in ch. 3)*
 
-Other exercises mentioned in summaries: **the imaginary gift** (you hand a partner an invisible gift; they name it and thank you; a drill in accepting offers) *(⚠️)*.
+Other exercises mentioned in summaries: **the imaginary gift** (you hand a partner an invisible gift; they name it and thank you; a drill in accepting offers) *(⚠️ per summaries; is the exercise in the book)*.
 
 ## Key ideas
 

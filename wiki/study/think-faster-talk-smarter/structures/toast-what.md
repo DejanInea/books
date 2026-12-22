@@ -65,4 +65,4 @@ V [[study/think-faster-talk-smarter/structures/what-so-what-now-what|sestavljaln
 
 ## Zanesljivost
 
-**Srednja.** Struktura je potrjena v avtorjevem podkastu; točne besede v knjigi niso preverjene *(⚠️)*. Zgledi so Claudovi.
+**Srednja.** Struktura je potrjena v avtorjevem podkastu; točne besede v knjigi niso preverjene *(⚠️ preveri v 9. pogl.)*. Zgledi so Claudovi.
