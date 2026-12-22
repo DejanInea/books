@@ -24,11 +24,11 @@ export function streak(log, quota, end = new Date()) {
 const DIS_T = {
   en: { title: "Mistake quota: a daily discomfort log", quota: "Daily quota", kinds: { awkward: "Felt awkward (stayed with it)", mistake: "Made a mistake (and noticed it)", early: "Jumped in before I felt ready" },
     today: "Today", of: "of", met: "Quota met. That awkward feeling is the sign it's working.", left: "to go", streak: "day streak", undo: "undo", last14: "Last 14 days",
-    reframe: ["Your goal today is to feel awkward.", "A mistake is data about where your edge is.", "Benny Lewis aimed for 200 mistakes a day in a new language.", "If you're comfortable, you're doing it wrong (Ted Lasso, via Grant).", "Count attempts, not successes."],
+    reframe: ["Your goal today is to feel awkward.", "A mistake is data about where your edge is.", "Benny Lewis aimed for 200 mistakes a day in a new language.", "Discomfort is a sign of progress, not a signal to stop.", "Count attempts, not successes."],
     tryThis: ["Pick one skill (a language, writing, public speaking) and set a quota you'll actually reach, e.g. 10.", "Each time you feel the cringe and don't back away, tap the first button.", "At the end of the week, look at the bars: days with more discomfort are usually the days you learned most.", "Raise the quota once you meet it five days in a row."] },
   sl: { title: "Kvota napak: dnevnik nelagodja", quota: "Dnevna kvota", kinds: { awkward: "Bilo mi je nerodno (in sem vztrajal)", mistake: "Naredil sem napako (in jo opazil)", early: "Skočil sem v vodo, preden sem bil pripravljen" },
     today: "Danes", of: "od", met: "Kvota dosežena. Občutek nerodnosti je znak, da deluje.", left: "še", streak: "dni zapored", undo: "razveljavi", last14: "Zadnjih 14 dni",
-    reframe: ["Tvoj današnji cilj je, da ti je nerodno.", "Napaka je podatek o tem, kje je tvoja meja.", "Benny Lewis si je pri novem jeziku zadal 200 napak na dan.", "Če ti je udobno, delaš narobe (Ted Lasso, po Grantu).", "Štej poskuse, ne uspehov."],
+    reframe: ["Tvoj današnji cilj je, da ti je nerodno.", "Napaka je podatek o tem, kje je tvoja meja.", "Benny Lewis si je pri novem jeziku zadal 200 napak na dan.", "Nelagodje je znak napredka, ne znak za ustavitev.", "Štej poskuse, ne uspehov."],
     tryThis: ["Izberi eno veščino (jezik, pisanje, nastopanje) in kvoto, ki jo boš res dosegel, npr. 10.", "Vsakič, ko te spreleti nerodnost in se ne umakneš, pritisni prvi gumb.", "Ob koncu tedna poglej stolpce: dnevi z več nelagodja so običajno dnevi, ko si se največ naučil.", "Kvoto dvigni, ko jo dosežeš pet dni zapored."] },
 };
 function mountDiscomfort(el, lang) {
@@ -153,7 +153,110 @@ function mountCommittee(el, lang) {
   rows(); out();
 }
 
+// ---------- 3. Deliberate play session designer (chapter 4) ----------
+// Break the skill into elements, turn each into a game with a number and a time to beat,
+// rotate (interleave) the games in short blocks and put a short break between blocks.
+export function playPlan({ minutes = 60, block = 20, brk = 5, elements = [] } = {}) {
+  const els = elements.filter((e) => e && String(e.name || "").trim());
+  const rows = [];
+  if (!els.length || block <= 0) return rows;
+  let t = 0, i = 0;
+  while (t + Math.min(block, 5) <= minutes) {
+    const len = Math.min(block, minutes - t);
+    rows.push({ kind: "play", el: i % els.length, start: t, end: t + len });
+    t += len; i++;
+    if (t + brk + Math.min(block, 5) <= minutes && brk > 0) { rows.push({ kind: "break", start: t, end: t + brk }); t += brk; }
+    else if (brk > 0) break;
+  }
+  return rows;
+}
+const PLAY_T = {
+  en: { title: "Deliberate play: design a practice session", skill: "Skill", skillPh: "e.g. basketball shooting, Spanish, piano", minutes: "Session (min)", block: "Block (min)", brk: "Break (min)",
+    el: "Element of the skill", game: "Game (how it becomes fun)", target: "Number to beat", best: "Best", add: "+ element", plan: "Plan", time: "Time", what: "What", brkRow: "Break: walk, stretch, no screens",
+    start: "Start", pause: "Pause", reset: "Reset", score: "Score", log: "save", beat: "New record! You beat your own number.", missed: "Not this time; the number stays. Change one thing in the game.",
+    empty: "Add at least one element of the skill.", note: "Grant's examples: Brandon Payne gave Stephen Curry a time and a number to beat and changed the challenge about every 20 minutes; a 5–10 minute break helps consolidation.",
+    tryThis: ["Split the skill into 3–4 elements (for shooting: footwork, release, shots off the dribble, shots under fatigue).", "For each, invent a game with a clear number and a time limit: '7 of 10 from the corner in 60 seconds'.", "Keep blocks around 20 minutes and rotate the games (interleaving) instead of finishing one element at a time.", "Log your score after each block: you compete against your previous self, not against others."] },
+  sl: { title: "Namerna igra: načrtuj vadbo", skill: "Veščina", skillPh: "npr. met na koš, španščina, klavir", minutes: "Vadba (min)", block: "Blok (min)", brk: "Odmor (min)",
+    el: "Element veščine", game: "Igra (kako postane zabavno)", target: "Številka, ki jo premagaš", best: "Rekord", add: "+ element", plan: "Načrt", time: "Čas", what: "Kaj", brkRow: "Odmor: sprehod, raztezanje, brez zaslonov",
+    start: "Začni", pause: "Premor", reset: "Ponastavi", score: "Rezultat", log: "shrani", beat: "Nov rekord! Premagal si lastno številko.", missed: "Tokrat ne; številka ostane. Spremeni eno stvar v igri.",
+    empty: "Dodaj vsaj en element veščine.", note: "Grantovi primeri: Brandon Payne je Stephenu Curryju dal čas in številko, ki ju mora premagati, izziv pa je menjal približno vsakih 20 minut; 5–10-minutni odmor pomaga utrjevanju.",
+    tryThis: ["Razdeli veščino na 3–4 elemente (pri metu: delo nog, izmet, met iz vodenja, met v utrujenosti).", "Za vsakega si izmisli igro z jasno številko in časovno omejitvijo: »7 od 10 iz kota v 60 sekundah«.", "Bloki naj trajajo okoli 20 minut, igre pa menjavaj (prepletanje), namesto da končaš en element naenkrat.", "Po vsakem bloku vpiši rezultat: tekmuješ s svojim prejšnjim jazom, ne z drugimi."] },
+};
+const fmt = (m) => `${Math.floor(m / 60) ? Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0") : m}′`;
+function mountPlay(el, lang) {
+  const tx = PLAY_T[lang] || PLAY_T.en;
+  const st = store.get("play", { skill: "", minutes: 60, block: 20, brk: 5, elements: [] });
+  if (!st.elements.length) st.elements = [{ name: "", game: "", target: "", best: null }, { name: "", game: "", target: "", best: null }, { name: "", game: "", target: "", best: null }];
+  el.classList.add("simw", "toolw", "hp-play");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns"><button class="small" data-add>${tx.add}</button></span></div>
+    <label class="small">${tx.skill} <input data-skill placeholder="${esc(tx.skillPh)}" maxlength="50" style="width:100%"></label>
+    <div class="hp-row small"><label>${tx.minutes} <input type="number" min="10" max="240" step="5" data-minutes style="width:4.5em"></label>
+      <label>${tx.block} <input type="number" min="5" max="60" step="5" data-block style="width:4em"></label>
+      <label>${tx.brk} <input type="number" min="0" max="15" data-brk style="width:4em"></label></div>
+    <div data-els></div>
+    <h4 class="small">${tx.plan}</h4><div data-plan></div>
+    <div class="hp-row"><button data-go>${tx.start}</button><button class="ghost" data-reset>${tx.reset}</button><b data-clock class="hp-big"></b></div>
+    <p class="small" data-msg></p>
+    <p class="muted small">${esc(tx.note)}</p>
+    ${tryBox(lang, tx.tryThis)}`;
+  const $ = (s) => el.querySelector(s);
+  const save = () => store.set("play", st);
+  ["skill", "minutes", "block", "brk"].forEach((k) => {
+    $(`[data-${k}]`).value = st[k];
+    $(`[data-${k}]`).oninput = (e) => { st[k] = k === "skill" ? e.target.value : Math.max(0, Number(e.target.value) || 0); save(); stop(); plan(); };
+  });
+  let rows = [], cur = 0, left = 0, timer = null;
+  const els = () => {
+    $("[data-els]").innerHTML = st.elements.map((e, i) => `
+      <div class="hp-member" data-i="${i}">
+        <input data-f="name" placeholder="${esc(tx.el)}" value="${esc(e.name)}" maxlength="40">
+        <input data-f="game" placeholder="${esc(tx.game)}" value="${esc(e.game)}" maxlength="80">
+        <input data-f="target" placeholder="${esc(tx.target)}" value="${esc(e.target)}" maxlength="12" style="width:6em">
+        <span class="small muted">${tx.best}: <b>${e.best ?? "–"}</b></span>
+        <button class="small ghost" data-del="${i}">×</button>
+      </div>`).join("");
+    el.querySelectorAll("[data-els] [data-f]").forEach((inp) => (inp.oninput = () => { st.elements[Number(inp.closest("[data-i]").dataset.i)][inp.dataset.f] = inp.value; save(); plan(); }));
+    el.querySelectorAll("[data-del]").forEach((b) => (b.onclick = () => { st.elements.splice(Number(b.dataset.del), 1); save(); stop(); els(); plan(); }));
+  };
+  const named = () => st.elements.filter((e) => String(e.name || "").trim());
+  const plan = () => {
+    rows = playPlan(st);
+    const ne = named();
+    $("[data-plan]").innerHTML = !rows.length ? `<p class="muted small">${tx.empty}</p>` : `<table class="hp-plan small"><tr><th>${tx.time}</th><th>${tx.what}</th><th>${tx.score}</th></tr>${rows.map((r, i) => {
+      if (r.kind === "break") return `<tr class="brk${i === cur && timer ? " now" : ""}"><td>${fmt(r.start)}–${fmt(r.end)}</td><td colspan="2">${esc(tx.brkRow)}</td></tr>`;
+      const e = ne[r.el];
+      return `<tr class="${i === cur && timer ? "now" : ""}"><td>${fmt(r.start)}–${fmt(r.end)}</td><td><b>${esc(e.name)}</b>${e.game ? ` · ${esc(e.game)}` : ""}${e.target ? ` · <i>${esc(e.target)}</i>` : ""}</td>
+        <td><input type="number" data-score="${i}" style="width:4.5em"> <button class="small ghost" data-log="${i}">${tx.log}</button></td></tr>`;
+    }).join("")}</table>`;
+    el.querySelectorAll("[data-log]").forEach((b) => (b.onclick = () => {
+      const i = Number(b.dataset.log), v = Number(el.querySelector(`[data-score="${i}"]`).value);
+      if (!Number.isFinite(v) || el.querySelector(`[data-score="${i}"]`).value === "") return;
+      const e = named()[rows[i].el], tgt = Number(e.target), better = e.best === null || e.best === undefined || v > e.best;
+      if (better) e.best = v;
+      $("[data-msg]").textContent = (Number.isFinite(tgt) && e.target !== "" ? v >= tgt : better) ? tx.beat : tx.missed;
+      save(); els(); plan();
+    }));
+  };
+  const tick = () => {
+    if (left <= 0) { cur++; if (cur >= rows.length) { stop(); return; } left = (rows[cur].end - rows[cur].start) * 60; plan(); }
+    left--; const m = Math.floor(left / 60), s = left % 60;
+    $("[data-clock]").textContent = `${m}:${String(s).padStart(2, "0")}`;
+  };
+  function stop() { clearInterval(timer); timer = null; $("[data-go]").textContent = tx.start; }
+  $("[data-go]").onclick = () => {
+    if (timer) { stop(); plan(); return; }
+    if (!rows.length) return;
+    if (left <= 0) { cur = 0; left = (rows[0].end - rows[0].start) * 60; }
+    timer = setInterval(tick, 1000); $("[data-go]").textContent = tx.pause; plan();
+  };
+  $("[data-reset]").onclick = () => { stop(); cur = 0; left = 0; $("[data-clock]").textContent = ""; plan(); };
+  $("[data-add]").onclick = () => { st.elements.push({ name: "", game: "", target: "", best: null }); save(); els(); plan(); };
+  els(); plan();
+}
+
 export const POTENTIAL_TOOLS = {
   discomfort: { title: { en: DIS_T.en.title, sl: DIS_T.sl.title }, mount: mountDiscomfort },
   committee: { title: { en: COM_T.en.title, sl: COM_T.sl.title }, mount: mountCommittee },
+  play: { title: { en: PLAY_T.en.title, sl: PLAY_T.sl.title }, mount: mountPlay },
 };

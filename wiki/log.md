@@ -236,3 +236,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 1–3 (SL + EN): Bitja nelagodja, Človeške gobe, Neperfekcionisti; pojmi nelagodje, človeška goba, neperfekcionizem; prakse kvota napak, prosi za nasvet (ne za povratno informacijo), ocenjevalna komisija; raziskava učni stili (Pashler 2008 in nasl.).
 - Novi orodji v `potential-tools.js`: `discomfort` (dnevna kvota nerodnih poskusov in napak, niz dni, 14-dnevni prikaz) in `committee` (ocenjevalna komisija 0–10, ciljna in sprejemljiva ocena, nasveti po najnižji oceni, besedilo prošnje); preverjeni v jsdom (headless Edge še vedno visi).
 - Kviz: 18 vprašanj; 62 kartic; 20 točk za preverjanje (⚠️).
+
+## [2026-12-22] enrich | Hidden Potential: faza 3, II. del (pogl. 4–6)
+- Poglavja 4–6 (SL + EN): Preobrazba vsakdanjega garanja (z uvodom v II. del), Iz zastoja, Kljubovanje težnosti; pojmi harmonična in obsesivna strast, namerna igra, korak nazaj, ovinki, učinek tutorja in trenerja, Pigmalion/Golem/outsider; praksa »označi točke«; raziskavi razprava o namerni vadbi (Ericsson proti Macnamari) in strokovnjaki kot učitelji (Northwestern).
+- Simulaciji `passion` in `dip` vstavljeni z grafi (passion:baseline/harmonious, dip:baseline/noBetter); novo orodje `play` (načrt namerne igre: elementi, številka za premagati, prepleten urnik z odmori, časovnik, rekordi), preverjeno v jsdom.
+- Kviz: 32 vprašanj; 102 kartici; 48 točk za preverjanje (⚠️).

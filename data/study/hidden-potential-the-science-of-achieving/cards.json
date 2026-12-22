@@ -134,6 +134,125 @@
    "a": "To educate your future self, not to shame your past self."
   },
   {
+   "id": "chapters/04-daily-grind#1",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "For which skills is deliberate practice most effective?",
+   "a": "Predictable skills with stable rules (chess, music, sport)."
+  },
+  {
+   "id": "chapters/04-daily-grind#2",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "What separates obsessive from harmonious passion?",
+   "a": "Obsessive is driven by \"I should\" (guilt, pressure, can't stop); harmonious by \"I want to\" (the practice is chosen and fits with the rest of life)."
+  },
+  {
+   "id": "chapters/04-daily-grind#3",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "What is deliberate play and how does it differ from gamification?",
+   "a": "You break the skill into elements and turn each into a game with a clear challenge; gamification only adds points or badges to a boring task without changing the practice."
+  },
+  {
+   "id": "chapters/04-daily-grind#4",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "How did Brandon Payne keep Curry's practice fresh?",
+   "a": "He gave him a time and a number to beat, and changed the challenges about every 20 minutes."
+  },
+  {
+   "id": "chapters/04-daily-grind#5",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "According to Duckworth, what do disciplined people do instead of relying on willpower?",
+   "a": "They design situations in which temptation can't reach them."
+  },
+  {
+   "id": "chapters/05-unstuck#1",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "What did Gray and Lindstedt find with Tetris players?",
+   "a": "That performance often gets worse before it gets better: a new, better strategy first brings worse results."
+  },
+  {
+   "id": "chapters/05-unstuck#2",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "What did the Northwestern University data show about introductory courses?",
+   "a": "Freshmen taught by lecturers learned more and more often continued in the field than those taught by tenure-track professors."
+  },
+  {
+   "id": "chapters/05-unstuck#3",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "What does asking a guide to \"drop pins\" mean?",
+   "a": "To recall their route: the landmarks and crossroads where they had to decide, not just the final destination."
+  },
+  {
+   "id": "chapters/05-unstuck#4",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "What is languishing?",
+   "a": "A state between depression and flourishing: emptiness and aimlessness without clear symptoms of illness."
+  },
+  {
+   "id": "chapters/05-unstuck#5",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "How do detours help you get unstuck?",
+   "a": "Progress in another domain restores a sense of progress and motivation, which you then carry back."
+  },
+  {
+   "id": "chapters/06-defying-gravity#1",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "What's the difference between the tutor effect and the coach effect?",
+   "a": "Tutor effect: teaching others builds our knowledge (competence). Coach effect: encouraging others builds our confidence."
+  },
+  {
+   "id": "chapters/06-defying-gravity#2",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "What did the Golden Thirteen do to succeed despite low expectations?",
+   "a": "They taught each other: they reviewed material together and split up the topics."
+  },
+  {
+   "id": "chapters/06-defying-gravity#3",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "What is the underdog effect?",
+   "a": "Others' low expectations can spur us to prove them wrong and improve performance."
+  },
+  {
+   "id": "chapters/06-defying-gravity#4",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "What separates experiencing a threat from experiencing a challenge?",
+   "a": "In a threat we think we can't handle the task; in a challenge that we can learn it. The same arousal leads to different physical responses and outcomes."
+  },
+  {
+   "id": "concepts/backtracking#1",
+   "page": "concepts/backtracking",
+   "kind": "recall",
+   "q": "When doesn't backtracking pay off?",
+   "a": "When the new method has no higher ceiling: you pay the dip and gain nothing."
+  },
+  {
+   "id": "concepts/backtracking#2",
+   "page": "concepts/backtracking",
+   "kind": "recall",
+   "q": "Why is switching early cheaper (in the model)?",
+   "a": "Because there's less skill to lose, so the dip is smaller and you overtake sooner."
+  },
+  {
+   "id": "concepts/backtracking#3",
+   "page": "concepts/backtracking",
+   "kind": "recall",
+   "q": "What did Gray and Lindstedt describe as the shape of the learning curve?",
+   "a": "A sequence of plateaus, dips and leaps, not smooth growth."
+  },
+  {
    "id": "concepts/character-skills#1",
    "page": "concepts/character-skills",
    "kind": "recall",
@@ -160,6 +279,48 @@
    "kind": "recall",
    "q": "What did the entrepreneur experiment in the Part I introduction show?",
    "a": "Five days of personal-initiative training raised profits by 30 % over two years, nearly three times the effect of classic business training."
+  },
+  {
+   "id": "concepts/deliberate-play#1",
+   "page": "concepts/deliberate-play",
+   "kind": "recall",
+   "q": "What are the four ingredients of deliberate play (in Claude's arrangement)?",
+   "a": "Break the skill into elements, give each a challenge (a number and a time), change the challenges (novelty), compete with others or yourself."
+  },
+  {
+   "id": "concepts/deliberate-play#2",
+   "page": "concepts/deliberate-play",
+   "kind": "recall",
+   "q": "Why does interleaving work even though it feels harder during practice?",
+   "a": "It forces the brain to choose the right strategy each time, which improves long-term retention and transfer (a desirable difficulty)."
+  },
+  {
+   "id": "concepts/deliberate-play#3",
+   "page": "concepts/deliberate-play",
+   "kind": "recall",
+   "q": "Why can gamification backfire?",
+   "a": "External rewards (points, badges) can crowd out intrinsic motivation; deliberate play instead changes the task itself."
+  },
+  {
+   "id": "concepts/detours#1",
+   "page": "concepts/detours",
+   "kind": "recall",
+   "q": "What is the progress principle?",
+   "a": "Amabile and Kramer's finding that a sense of progress in meaningful work is the strongest source of good mood and motivation during a workday."
+  },
+  {
+   "id": "concepts/detours#2",
+   "page": "concepts/detours",
+   "kind": "recall",
+   "q": "How does a detour help against languishing?",
+   "a": "It brings an experience of mastery and progress in another domain, which restores motivation."
+  },
+  {
+   "id": "concepts/detours#3",
+   "page": "concepts/detours",
+   "kind": "recall",
+   "q": "What separates a good detour from a bad one?",
+   "a": "A good one has clear progress, is time-limited, offers a different challenge and gives back energy; a bad one is mere distraction or a permanent escape."
   },
   {
    "id": "concepts/discomfort#1",
@@ -216,6 +377,48 @@
    "kind": "recall",
    "q": "What does \"freaks of nurture\" mean?",
    "a": "That people who make major strides are mostly the product of opportunity, motivation and learning, not innate exceptional ability."
+  },
+  {
+   "id": "concepts/expectations#1",
+   "page": "concepts/expectations",
+   "kind": "recall",
+   "q": "What is the Golem effect?",
+   "a": "Others' low expectations lower our performance (fewer opportunities and less support, internalising the low rating)."
+  },
+  {
+   "id": "concepts/expectations#2",
+   "page": "concepts/expectations",
+   "kind": "recall",
+   "q": "How large is the expectancy effect according to Jussim and Harber's review?",
+   "a": "Real but mostly small; larger for stigmatised groups and younger pupils."
+  },
+  {
+   "id": "concepts/expectations#3",
+   "page": "concepts/expectations",
+   "kind": "recall",
+   "q": "When do low expectations lead to the underdog effect rather than Golem?",
+   "a": "When we experience them as a challenge (to prove them wrong), not as a threat or a verdict on ourselves."
+  },
+  {
+   "id": "concepts/harmonious-passion#1",
+   "page": "concepts/harmonious-passion",
+   "kind": "recall",
+   "q": "What is boreout?",
+   "a": "Exhaustion that comes not from overload but from monotony: the same drill day after day."
+  },
+  {
+   "id": "concepts/harmonious-passion#2",
+   "page": "concepts/harmonious-passion",
+   "kind": "recall",
+   "q": "Why does harmonious practice at 4 hours a day overtake obsessive practice at 10 hours in the model?",
+   "a": "Because fatigue grows faster than linearly with hours: at 10 hours almost all hours become ineffective, while at 4 hours with rest they stay effective."
+  },
+  {
+   "id": "concepts/harmonious-passion#3",
+   "page": "concepts/harmonious-passion",
+   "kind": "recall",
+   "q": "For which outcome is the difference between harmonious and obsessive passion clearest?",
+   "a": "Burnout and well-being (sustainability); for short-term performance it is less clear."
   },
   {
    "id": "concepts/human-sponge#1",
@@ -288,6 +491,27 @@
    "a": "When people can't see a path, they stop dreaming of the destination; we ignite the will by showing the way."
   },
   {
+   "id": "concepts/tutor-coach-effect#1",
+   "page": "concepts/tutor-coach-effect",
+   "kind": "recall",
+   "q": "What did the study by Eskreis-Winkler et al. (2018) show?",
+   "a": "That students who advised younger students on studying then spent more time on their own homework; giving advice motivated more than receiving it."
+  },
+  {
+   "id": "concepts/tutor-coach-effect#2",
+   "page": "concepts/tutor-coach-effect",
+   "kind": "recall",
+   "q": "Give two reasons why a tutor learns while teaching others.",
+   "a": "They organise the material and find its structure when preparing; explaining is retrieval that strengthens memory; explaining exposes gaps; they work harder for a pupil."
+  },
+  {
+   "id": "concepts/tutor-coach-effect#3",
+   "page": "concepts/tutor-coach-effect",
+   "kind": "recall",
+   "q": "What is the jigsaw method?",
+   "a": "Each group member masters one part of the material and teaches it to the others, so everyone is both learner and teacher."
+  },
+  {
    "id": "practices/advice-not-feedback#1",
    "page": "practices/advice-not-feedback",
    "kind": "recall",
@@ -307,6 +531,20 @@
    "kind": "recall",
    "q": "What is the fourth step in taking advice and why does it matter?",
    "a": "Closing the loop: telling them what you changed; it's a thank-you and an invitation for the next piece of advice."
+  },
+  {
+   "id": "practices/drop-pins#1",
+   "page": "practices/drop-pins",
+   "kind": "recall",
+   "q": "Why is \"How did you get there?\" a better question than \"What should I do?\"",
+   "a": "Because it forces the guide to recall their route and the beginner's experience, instead of giving you their present-day answer."
+  },
+  {
+   "id": "practices/drop-pins#2",
+   "page": "practices/drop-pins",
+   "kind": "recall",
+   "q": "What do you gain from several guides instead of one?",
+   "a": "Triangulation (agreement = general rule, differences = choice), different roles and less risk from the curse of knowledge."
   },
   {
    "id": "practices/judging-committee#1",
@@ -377,6 +615,48 @@
    "kind": "recall",
    "q": "What is the main methodological weakness of Bloom's study?",
    "a": "Retrospective interviews with no comparison group: survivorship bias; we don't know how many similar children didn't succeed."
+  },
+  {
+   "id": "studies/deliberate-practice-debate#1",
+   "page": "studies/deliberate-practice-debate",
+   "kind": "recall",
+   "q": "What did the meta-analysis by Macnamara et al. (2014) show?",
+   "a": "That deliberate practice explains a meaningful share of differences in games, music and sports (18–26 %), but very little in education and professions."
+  },
+  {
+   "id": "studies/deliberate-practice-debate#2",
+   "page": "studies/deliberate-practice-debate",
+   "kind": "recall",
+   "q": "How did Ericsson object to the meta-analysis?",
+   "a": "That it included practice that isn't deliberate, so it underestimated the effect; the debate is partly about definition."
+  },
+  {
+   "id": "studies/deliberate-practice-debate#3",
+   "page": "studies/deliberate-practice-debate",
+   "kind": "recall",
+   "q": "What does Grant add to Ericsson's idea?",
+   "a": "A limit (it works for predictable skills) and a supplement (enjoyment and rest so practice is sustainable)."
+  },
+  {
+   "id": "studies/experts-as-teachers#1",
+   "page": "studies/experts-as-teachers",
+   "kind": "recall",
+   "q": "What measure did the Northwestern study use and why is it good?",
+   "a": "Whether the student continued to the next course and what grade they got there; it captures knowledge actually taken away and interest, not the teacher's grades."
+  },
+  {
+   "id": "studies/experts-as-teachers#2",
+   "page": "studies/experts-as-teachers",
+   "kind": "recall",
+   "q": "What is the expert blind spot?",
+   "a": "Experts skip steps that have become self-evident to them and underestimate how long a beginner needs."
+  },
+  {
+   "id": "studies/experts-as-teachers#3",
+   "page": "studies/experts-as-teachers",
+   "kind": "recall",
+   "q": "What is the practical lesson for a learner?",
+   "a": "The best expert isn't necessarily the best guide; look for people who still remember the route, and for several guides."
   },
   {
    "id": "studies/learning-styles#1",
@@ -570,6 +850,125 @@
    "a": "Da poučiš svoj prihodnji jaz, ne da osramotiš preteklega."
   },
   {
+   "id": "chapters/04-daily-grind#1",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "Pri katerih veščinah je namerna vadba najučinkovitejša?",
+   "a": "Pri predvidljivih veščinah s stabilnimi pravili (šah, glasba, šport)."
+  },
+  {
+   "id": "chapters/04-daily-grind#2",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "Kaj loči obsesivno od harmonične strasti?",
+   "a": "Obsesivno poganja »moram« (krivda, pritisk, ne znaš nehati); harmonično »hočem« (vadba je izbrana in se usklajuje z ostalim življenjem)."
+  },
+  {
+   "id": "chapters/04-daily-grind#3",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "Kaj je namerna igra in kako se razlikuje od igrifikacije?",
+   "a": "Veščino razstaviš na elemente in iz vsakega narediš igro z jasnim izzivom; igrifikacija le doda točke ali značke dolgočasni nalogi, ne da bi spremenila vadbo."
+  },
+  {
+   "id": "chapters/04-daily-grind#4",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "Kako je Brandon Payne ohranjal Curryjevo vadbo svežo?",
+   "a": "Dal mu je čas in številko, ki ju mora premagati, izzive pa je menjal približno vsakih 20 minut."
+  },
+  {
+   "id": "chapters/04-daily-grind#5",
+   "page": "chapters/04-daily-grind",
+   "kind": "recall",
+   "q": "Kaj po Duckworthovi počnejo disciplinirani ljudje namesto zanašanja na moč volje?",
+   "a": "Oblikujejo situacije, v katerih jih skušnjava ne doseže."
+  },
+  {
+   "id": "chapters/05-unstuck#1",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "Kaj sta Gray in Lindstedt ugotovila pri igralcih Tetrisa?",
+   "a": "Da se izvedba pogosto poslabša, preden se izboljša: nova, boljša strategija najprej prinese slabše rezultate."
+  },
+  {
+   "id": "chapters/05-unstuck#2",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "Kaj so pokazali podatki z Univerze Northwestern o uvodnih predmetih?",
+   "a": "Bruci, ki so jih učili predavatelji, so se naučili več in pogosteje nadaljevali na področju kot tisti, ki so jih učili profesorji na rednih mestih."
+  },
+  {
+   "id": "chapters/05-unstuck#3",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "Kaj pomeni prositi vodnika, naj »označi točke«?",
+   "a": "Naj se spomni svoje poti: mejnikov in razpotij, kjer se je moral odločiti, ne le končnega cilja."
+  },
+  {
+   "id": "chapters/05-unstuck#4",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "Kaj je prazen tek (languishing)?",
+   "a": "Stanje med depresijo in razcvetom: praznina in brezciljnost brez izrazitih simptomov bolezni."
+  },
+  {
+   "id": "chapters/05-unstuck#5",
+   "page": "chapters/05-unstuck",
+   "kind": "recall",
+   "q": "Kako ovinki pomagajo iz zastoja?",
+   "a": "Napredek na drugem področju obnovi občutek napredka in motivacijo, ki ju nato preneseš nazaj."
+  },
+  {
+   "id": "chapters/06-defying-gravity#1",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "Kakšna je razlika med učinkom tutorja in učinkom trenerja?",
+   "a": "Učinek tutorja: z učenjem drugih pridobimo znanje (kompetentnost). Učinek trenerja: s spodbujanjem drugih pridobimo samozaupanje."
+  },
+  {
+   "id": "chapters/06-defying-gravity#2",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "Kaj so naredili Zlatih trinajst, da so uspeli kljub nizkim pričakovanjem?",
+   "a": "Učili so drug drugega: skupaj so ponavljali snov in si razdelili področja."
+  },
+  {
+   "id": "chapters/06-defying-gravity#3",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "Kaj je učinek outsiderja?",
+   "a": "Nizka pričakovanja drugih nas lahko spodbudijo, da dokažemo nasprotno, in izboljšajo uspešnost."
+  },
+  {
+   "id": "chapters/06-defying-gravity#4",
+   "page": "chapters/06-defying-gravity",
+   "kind": "recall",
+   "q": "Kaj loči doživljanje grožnje od doživljanja izziva?",
+   "a": "Pri grožnji mislimo, da naloge ne zmoremo; pri izzivu, da se je lahko naučimo. Ista vznemirjenost vodi v drugačne telesne odzive in izide."
+  },
+  {
+   "id": "concepts/backtracking#1",
+   "page": "concepts/backtracking",
+   "kind": "recall",
+   "q": "Kdaj se korak nazaj ne splača?",
+   "a": "Ko nova metoda nima višjega stropa: padec plačaš, ne dobiš pa ničesar."
+  },
+  {
+   "id": "concepts/backtracking#2",
+   "page": "concepts/backtracking",
+   "kind": "recall",
+   "q": "Zakaj je zgodnji preklop cenejši (v modelu)?",
+   "a": "Ker je manj znanja za izgubiti, zato je padec manjši in prehitiš prej."
+  },
+  {
+   "id": "concepts/backtracking#3",
+   "page": "concepts/backtracking",
+   "kind": "recall",
+   "q": "Kaj sta Gray in Lindstedt opisala kot obliko učne krivulje?",
+   "a": "Zaporedje planot, padcev in skokov, ne gladko rast."
+  },
+  {
    "id": "concepts/character-skills#1",
    "page": "concepts/character-skills",
    "kind": "recall",
@@ -596,6 +995,48 @@
    "kind": "recall",
    "q": "Kaj je pokazal poskus s podjetniki v uvodu v I. del?",
    "a": "Pet dni urjenja osebne pobude je dobičke povečalo za 30 % v dveh letih, skoraj trikrat bolj kot klasično poslovno usposabljanje."
+  },
+  {
+   "id": "concepts/deliberate-play#1",
+   "page": "concepts/deliberate-play",
+   "kind": "recall",
+   "q": "Katere so štiri sestavine namerne igre (po Claudovi ureditvi)?",
+   "a": "Razstavi veščino na elemente, vsakemu daj izziv (številko in čas), menjaj izzive (novost), tekmuj z drugimi ali s sabo."
+  },
+  {
+   "id": "concepts/deliberate-play#2",
+   "page": "concepts/deliberate-play",
+   "kind": "recall",
+   "q": "Zakaj prepletanje deluje, čeprav se med vadbo zdi težje?",
+   "a": "Ker prisili možgane, da vsakič znova izberejo pravo strategijo, kar izboljša dolgoročno pomnjenje in prenos (zaželena težava)."
+  },
+  {
+   "id": "concepts/deliberate-play#3",
+   "page": "concepts/deliberate-play",
+   "kind": "recall",
+   "q": "Zakaj igrifikacija lahko škodi?",
+   "a": "Zunanje nagrade (točke, značke) lahko izrinejo notranjo motivacijo; namerna igra namesto tega spremeni samo nalogo."
+  },
+  {
+   "id": "concepts/detours#1",
+   "page": "concepts/detours",
+   "kind": "recall",
+   "q": "Kaj je načelo napredka?",
+   "a": "Ugotovitev Amabile in Kramerja, da je občutek napredka pri smiselnem delu najmočnejši vir dobrega razpoloženja in motivacije med delovnim dnem."
+  },
+  {
+   "id": "concepts/detours#2",
+   "page": "concepts/detours",
+   "kind": "recall",
+   "q": "Kako ovinek pomaga proti praznemu teku?",
+   "a": "Prinese izkušnjo obvladovanja in napredka na drugem področju, ki obnovi motivacijo."
+  },
+  {
+   "id": "concepts/detours#3",
+   "page": "concepts/detours",
+   "kind": "recall",
+   "q": "Kaj loči dober ovinek od slabega?",
+   "a": "Dober ima jasen napredek, je časovno omejen, daje drugačen izziv in vrne energijo; slab je le zamotitev ali trajni beg."
   },
   {
    "id": "concepts/discomfort#1",
@@ -652,6 +1093,48 @@
    "kind": "recall",
    "q": "Kaj pomeni »čudaki vzgoje« (freaks of nurture)?",
    "a": "Da so ljudje z velikim napredkom večinoma rezultat priložnosti, motivacije in učenja, ne prirojenih izjemnih sposobnosti."
+  },
+  {
+   "id": "concepts/expectations#1",
+   "page": "concepts/expectations",
+   "kind": "recall",
+   "q": "Kaj je učinek Golema?",
+   "a": "Nizka pričakovanja drugih znižajo našo uspešnost (manj priložnosti in podpore, ponotranjenje nizke ocene)."
+  },
+  {
+   "id": "concepts/expectations#2",
+   "page": "concepts/expectations",
+   "kind": "recall",
+   "q": "Kako velik je po pregledu Jussima in Harberja učinek pričakovanj?",
+   "a": "Resničen, a večinoma majhen; večji pri stigmatiziranih skupinah in mlajših učencih."
+  },
+  {
+   "id": "concepts/expectations#3",
+   "page": "concepts/expectations",
+   "kind": "recall",
+   "q": "Kdaj nizka pričakovanja vodijo v učinek outsiderja namesto Golema?",
+   "a": "Ko jih doživimo kot izziv (dokazati nasprotno), ne kot grožnjo ali oceno sebe."
+  },
+  {
+   "id": "concepts/harmonious-passion#1",
+   "page": "concepts/harmonious-passion",
+   "kind": "recall",
+   "q": "Kaj je »dolgočasenje« (boreout)?",
+   "a": "Izčrpanost, ki ne nastane iz preobremenjenosti, ampak iz monotonije: ista vaja dan za dnem."
+  },
+  {
+   "id": "concepts/harmonious-passion#2",
+   "page": "concepts/harmonious-passion",
+   "kind": "recall",
+   "q": "Zakaj v modelu harmonična vadba s 4 urami na dan prehiti obsesivno z 10 urami?",
+   "a": "Ker utrujenost raste hitreje kot linearno z urami: pri 10 urah skoraj vse ure postanejo neučinkovite, pri 4 urah s počitkom pa ostanejo učinkovite."
+  },
+  {
+   "id": "concepts/harmonious-passion#3",
+   "page": "concepts/harmonious-passion",
+   "kind": "recall",
+   "q": "Pri katerem izidu je razlika med harmonično in obsesivno strastjo najjasnejša?",
+   "a": "Pri izgorelosti in dobrem počutju (vzdržnosti); pri kratkoročni uspešnosti je manj jasna."
   },
   {
    "id": "concepts/human-sponge#1",
@@ -724,6 +1207,27 @@
    "a": "Ljudje, ki ne vidijo poti, nehajo sanjati o cilju; voljo vžgemo tako, da pokažemo pot."
   },
   {
+   "id": "concepts/tutor-coach-effect#1",
+   "page": "concepts/tutor-coach-effect",
+   "kind": "recall",
+   "q": "Kaj je pokazala raziskava Eskreis-Winkler in sod. (2018)?",
+   "a": "Da so učenci, ki so mlajšim svetovali o učenju, nato sami porabili več časa za domače naloge; dajanje nasveta je motiviralo bolj kot prejemanje."
+  },
+  {
+   "id": "concepts/tutor-coach-effect#2",
+   "page": "concepts/tutor-coach-effect",
+   "kind": "recall",
+   "q": "Navedi dva razloga, zakaj se tutor uči, ko uči druge.",
+   "a": "Snov uredi in poišče strukturo, ko se pripravlja; razlaga je priklic, ki utrjuje spomin; ob razlagi opazi vrzeli; za učenca se bolj potrudi."
+  },
+  {
+   "id": "concepts/tutor-coach-effect#3",
+   "page": "concepts/tutor-coach-effect",
+   "kind": "recall",
+   "q": "Kaj je metoda »sestavljanka« (jigsaw)?",
+   "a": "Vsak član skupine obvlada en del snovi in ga uči druge, tako da je vsak hkrati učenec in učitelj."
+  },
+  {
    "id": "practices/advice-not-feedback#1",
    "page": "practices/advice-not-feedback",
    "kind": "recall",
@@ -743,6 +1247,20 @@
    "kind": "recall",
    "q": "Kaj je četrti korak pri sprejemanju nasveta in zakaj je pomemben?",
    "a": "Zapreti zanko: povedati, kaj si spremenil; to je zahvala in povabilo k naslednjemu nasvetu."
+  },
+  {
+   "id": "practices/drop-pins#1",
+   "page": "practices/drop-pins",
+   "kind": "recall",
+   "q": "Zakaj je vprašanje »Kako si ti prišel tja?« boljše od »Kaj naj naredim?«",
+   "a": "Ker prisili vodnika, da se spomni svoje poti in izkušnje začetnika, namesto da ti da svoj današnji odgovor."
+  },
+  {
+   "id": "practices/drop-pins#2",
+   "page": "practices/drop-pins",
+   "kind": "recall",
+   "q": "Kaj pridobiš z več vodniki namesto enega?",
+   "a": "Triangulacijo (ujemanje = splošno pravilo, razlike = izbira), različne vloge in manjše tveganje prekletstva znanja."
   },
   {
    "id": "practices/judging-committee#1",
@@ -813,6 +1331,48 @@
    "kind": "recall",
    "q": "Katera je glavna metodološka slabost Bloomove raziskave?",
    "a": "Retrospektivni intervjuji brez primerjalne skupine: pristranskost preživelih, ne vemo, koliko podobnih otrok ni uspelo."
+  },
+  {
+   "id": "studies/deliberate-practice-debate#1",
+   "page": "studies/deliberate-practice-debate",
+   "kind": "recall",
+   "q": "Kaj je pokazala metaanaliza Macnamare in sod. (2014)?",
+   "a": "Da namerna vadba pojasni pomemben del razlik pri igrah, glasbi in športu (18–26 %), a zelo malo pri izobraževanju in poklicih."
+  },
+  {
+   "id": "studies/deliberate-practice-debate#2",
+   "page": "studies/deliberate-practice-debate",
+   "kind": "recall",
+   "q": "Kako je Ericsson ugovarjal metaanalizi?",
+   "a": "Da zajame tudi vadbo, ki ni namerna, zato podceni učinek; razprava je delno vprašanje definicije."
+  },
+  {
+   "id": "studies/deliberate-practice-debate#3",
+   "page": "studies/deliberate-practice-debate",
+   "kind": "recall",
+   "q": "Kaj Grant doda Ericssonovi ideji?",
+   "a": "Omejitev (deluje pri predvidljivih veščinah) in dopolnitev (užitek in počitek, da je vadba vzdržna)."
+  },
+  {
+   "id": "studies/experts-as-teachers#1",
+   "page": "studies/experts-as-teachers",
+   "kind": "recall",
+   "q": "Katero merilo so uporabili v raziskavi z Northwesterna in zakaj je dobro?",
+   "a": "Ali je študent nadaljeval z naslednjim predmetom in kakšno oceno je tam dobil; meri dejansko odneseno znanje in zanimanje, ne ocene učitelja."
+  },
+  {
+   "id": "studies/experts-as-teachers#2",
+   "page": "studies/experts-as-teachers",
+   "kind": "recall",
+   "q": "Kaj je strokovna slepa pega?",
+   "a": "Strokovnjaki preskakujejo korake, ki so jim postali samoumevni, in podcenijo, koliko časa začetnik potrebuje."
+  },
+  {
+   "id": "studies/experts-as-teachers#3",
+   "page": "studies/experts-as-teachers",
+   "kind": "recall",
+   "q": "Kakšen je praktičen nauk za učenca?",
+   "a": "Najboljši strokovnjak ni nujno najboljši vodnik; išči ljudi, ki se poti še spominjajo, in več vodnikov."
   },
   {
    "id": "studies/learning-styles#1",

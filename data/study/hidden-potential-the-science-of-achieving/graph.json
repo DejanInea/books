@@ -37,12 +37,66 @@
    }
   },
   {
+   "id": "chapters/04-daily-grind",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 Transforming the Daily Grind",
+    "sl": "4. pogl. Preobrazba vsakdanjega garanja"
+   }
+  },
+  {
+   "id": "chapters/05-unstuck",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 Getting Unstuck",
+    "sl": "5. pogl. Iz zastoja"
+   }
+  },
+  {
+   "id": "chapters/06-defying-gravity",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Defying Gravity",
+    "sl": "6. pogl. Kljubovanje težnosti"
+   }
+  },
+  {
+   "id": "concepts/backtracking",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Backtracking: worse before better",
+    "sl": "Korak nazaj: najprej slabše, nato bolje"
+   }
+  },
+  {
    "id": "concepts/character-skills",
    "type": "concept",
    "chapter": 0,
    "title": {
     "en": "Character skills",
     "sl": "Veščine značaja"
+   }
+  },
+  {
+   "id": "concepts/deliberate-play",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Deliberate play",
+    "sl": "Namerna igra"
+   }
+  },
+  {
+   "id": "concepts/detours",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Detours: progress elsewhere",
+    "sl": "Ovinki: napredek drugje"
    }
   },
   {
@@ -61,6 +115,24 @@
    "title": {
     "en": "Distance traveled",
     "sl": "Prepotovana razdalja"
+   }
+  },
+  {
+   "id": "concepts/expectations",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Pygmalion, Golem and the underdog",
+    "sl": "Pigmalion, Golem in outsider"
+   }
+  },
+  {
+   "id": "concepts/harmonious-passion",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Harmonious and obsessive passion",
+    "sl": "Harmonična in obsesivna strast"
    }
   },
   {
@@ -91,6 +163,15 @@
    }
   },
   {
+   "id": "concepts/tutor-coach-effect",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "The tutor effect and the coach effect",
+    "sl": "Učinek tutorja in učinek trenerja"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
@@ -106,6 +187,15 @@
    "title": {
     "en": "Ask for advice, not feedback",
     "sl": "Prosi za nasvet, ne za povratno informacijo"
+   }
+  },
+  {
+   "id": "practices/drop-pins",
+   "type": "practice",
+   "chapter": 5,
+   "title": {
+    "en": "Many guides who drop pins",
+    "sl": "Več vodnikov, ki označijo točke na poti"
    }
   },
   {
@@ -133,6 +223,24 @@
    "title": {
     "en": "Where exceptional talent comes from (Bloom's 120)",
     "sl": "Od kod izjemni talent (Bloomovih 120)"
+   }
+  },
+  {
+   "id": "studies/deliberate-practice-debate",
+   "type": "study",
+   "chapter": 4,
+   "title": {
+    "en": "The deliberate-practice debate",
+    "sl": "Razprava o namerni vadbi"
+   }
+  },
+  {
+   "id": "studies/experts-as-teachers",
+   "type": "study",
+   "chapter": 5,
+   "title": {
+    "en": "Experts as teachers of beginners (Northwestern)",
+    "sl": "Strokovnjaki kot učitelji začetnikov (Northwestern)"
    }
   },
   {
@@ -204,6 +312,62 @@
    "concepts/imperfectionism"
   ],
   [
+   "chapters/04-daily-grind",
+   "concepts/scaffolding"
+  ],
+  [
+   "chapters/04-daily-grind",
+   "studies/deliberate-practice-debate"
+  ],
+  [
+   "chapters/04-daily-grind",
+   "concepts/harmonious-passion"
+  ],
+  [
+   "chapters/04-daily-grind",
+   "concepts/deliberate-play"
+  ],
+  [
+   "chapters/05-unstuck",
+   "concepts/backtracking"
+  ],
+  [
+   "chapters/05-unstuck",
+   "studies/experts-as-teachers"
+  ],
+  [
+   "chapters/05-unstuck",
+   "practices/drop-pins"
+  ],
+  [
+   "chapters/05-unstuck",
+   "concepts/detours"
+  ],
+  [
+   "chapters/06-defying-gravity",
+   "concepts/tutor-coach-effect"
+  ],
+  [
+   "chapters/06-defying-gravity",
+   "concepts/expectations"
+  ],
+  [
+   "chapters/06-defying-gravity",
+   "practices/advice-not-feedback"
+  ],
+  [
+   "concepts/backtracking",
+   "concepts/discomfort"
+  ],
+  [
+   "concepts/backtracking",
+   "practices/drop-pins"
+  ],
+  [
+   "concepts/backtracking",
+   "concepts/distance-traveled"
+  ],
+  [
    "concepts/character-skills",
    "studies/tennessee-star"
   ],
@@ -228,6 +392,22 @@
    "concepts/human-sponge"
   ],
   [
+   "concepts/deliberate-play",
+   "concepts/harmonious-passion"
+  ],
+  [
+   "concepts/deliberate-play",
+   "studies/deliberate-practice-debate"
+  ],
+  [
+   "concepts/backtracking",
+   "concepts/detours"
+  ],
+  [
+   "concepts/detours",
+   "concepts/harmonious-passion"
+  ],
+  [
    "concepts/discomfort",
    "practices/mistake-quota"
   ],
@@ -236,12 +416,24 @@
    "studies/learning-styles"
   ],
   [
+   "concepts/deliberate-play",
+   "concepts/discomfort"
+  ],
+  [
    "concepts/distance-traveled",
    "studies/bloom-talent"
   ],
   [
    "concepts/distance-traveled",
    "studies/tennessee-star"
+  ],
+  [
+   "concepts/expectations",
+   "concepts/tutor-coach-effect"
+  ],
+  [
+   "concepts/harmonious-passion",
+   "studies/deliberate-practice-debate"
   ],
   [
    "concepts/human-sponge",
@@ -264,6 +456,22 @@
    "concepts/imperfectionism"
   ],
   [
+   "concepts/deliberate-play",
+   "concepts/scaffolding"
+  ],
+  [
+   "concepts/scaffolding",
+   "practices/drop-pins"
+  ],
+  [
+   "concepts/scaffolding",
+   "concepts/tutor-coach-effect"
+  ],
+  [
+   "concepts/tutor-coach-effect",
+   "studies/experts-as-teachers"
+  ],
+  [
    "chapters/00-prologue",
    "index"
   ],
@@ -277,6 +485,18 @@
   ],
   [
    "chapters/03-imperfectionists",
+   "index"
+  ],
+  [
+   "chapters/04-daily-grind",
+   "index"
+  ],
+  [
+   "chapters/05-unstuck",
+   "index"
+  ],
+  [
+   "chapters/06-defying-gravity",
    "index"
   ],
   [
@@ -316,8 +536,32 @@
    "practices/judging-committee"
   ],
   [
+   "practices/drop-pins",
+   "studies/experts-as-teachers"
+  ],
+  [
+   "practices/advice-not-feedback",
+   "practices/drop-pins"
+  ],
+  [
    "concepts/human-sponge",
    "practices/judging-committee"
+  ],
+  [
+   "concepts/deliberate-play",
+   "studies/bloom-talent"
+  ],
+  [
+   "studies/bloom-talent",
+   "studies/deliberate-practice-debate"
+  ],
+  [
+   "studies/deliberate-practice-debate",
+   "studies/learning-styles"
+  ],
+  [
+   "studies/experts-as-teachers",
+   "studies/tennessee-star"
   ],
   [
    "index",

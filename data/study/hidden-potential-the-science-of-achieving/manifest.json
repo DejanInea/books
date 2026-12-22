@@ -57,6 +57,62 @@
     "confidence": "medium"
    }
   },
+  "chapters/04-daily-grind": {
+   "en": {
+    "title": "Ch. 4 Transforming the Daily Grind",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "4. pogl. Preobrazba vsakdanjega garanja",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "chapters/05-unstuck": {
+   "en": {
+    "title": "Ch. 5 Getting Unstuck",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "5. pogl. Iz zastoja",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "chapters/06-defying-gravity": {
+   "en": {
+    "title": "Ch. 6 Defying Gravity",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "6. pogl. Kljubovanje težnosti",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "concepts/backtracking": {
+   "en": {
+    "title": "Backtracking: worse before better",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Korak nazaj: najprej slabše, nato bolje",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
   "concepts/character-skills": {
    "en": {
     "title": "Character skills",
@@ -69,6 +125,34 @@
     "type": "concept",
     "chapter": 0,
     "confidence": "high"
+   }
+  },
+  "concepts/deliberate-play": {
+   "en": {
+    "title": "Deliberate play",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Namerna igra",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/detours": {
+   "en": {
+    "title": "Detours: progress elsewhere",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Ovinki: napredek drugje",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
    }
   },
   "concepts/discomfort": {
@@ -97,6 +181,34 @@
     "type": "concept",
     "chapter": 0,
     "confidence": "high"
+   }
+  },
+  "concepts/expectations": {
+   "en": {
+    "title": "Pygmalion, Golem and the underdog",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Pigmalion, Golem in outsider",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "concepts/harmonious-passion": {
+   "en": {
+    "title": "Harmonious and obsessive passion",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Harmonična in obsesivna strast",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
    }
   },
   "concepts/human-sponge": {
@@ -141,6 +253,20 @@
     "confidence": "high"
    }
   },
+  "concepts/tutor-coach-effect": {
+   "en": {
+    "title": "The tutor effect and the coach effect",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Učinek tutorja in učinek trenerja",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "Hidden Potential: overview",
@@ -166,6 +292,20 @@
     "title": "Prosi za nasvet, ne za povratno informacijo",
     "type": "practice",
     "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "practices/drop-pins": {
+   "en": {
+    "title": "Many guides who drop pins",
+    "type": "practice",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Več vodnikov, ki označijo točke na poti",
+    "type": "practice",
+    "chapter": 5,
     "confidence": "medium"
    }
   },
@@ -209,6 +349,34 @@
     "type": "study",
     "chapter": 0,
     "confidence": "high"
+   }
+  },
+  "studies/deliberate-practice-debate": {
+   "en": {
+    "title": "The deliberate-practice debate",
+    "type": "study",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Razprava o namerni vadbi",
+    "type": "study",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "studies/experts-as-teachers": {
+   "en": {
+    "title": "Experts as teachers of beginners (Northwestern)",
+    "type": "study",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Strokovnjaki kot učitelji začetnikov (Northwestern)",
+    "type": "study",
+    "chapter": 5,
+    "confidence": "medium"
    }
   },
   "studies/learning-styles": {

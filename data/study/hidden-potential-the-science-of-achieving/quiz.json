@@ -486,6 +486,384 @@
     }
    ],
    "a": 0
+  },
+  {
+   "chapter": 4,
+   "page": "chapters/04-daily-grind",
+   "q": {
+    "en": "According to Grant, deliberate practice works best for…",
+    "sl": "Po Grantu namerna vadba najbolj deluje pri…"
+   },
+   "o": [
+    {
+     "en": "…unpredictable, creative work",
+     "sl": "…nepredvidljivem, ustvarjalnem delu"
+    },
+    {
+     "en": "…predictable skills with stable rules",
+     "sl": "…predvidljivih veščinah s stabilnimi pravili"
+    },
+    {
+     "en": "…any skill, equally",
+     "sl": "…vseh veščinah enako"
+    },
+    {
+     "en": "…only for children",
+     "sl": "…le pri otrocih"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 4,
+   "page": "concepts/harmonious-passion",
+   "q": {
+    "en": "What drives obsessive passion?",
+    "sl": "Kaj poganja obsesivno strast?"
+   },
+   "o": [
+    {
+     "en": "\"I want to\"",
+     "sl": "»Hočem«"
+    },
+    {
+     "en": "\"I should\"",
+     "sl": "»Moram«"
+    },
+    {
+     "en": "Curiosity",
+     "sl": "Radovednost"
+    },
+    {
+     "en": "Play",
+     "sl": "Igra"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 4,
+   "page": "concepts/harmonious-passion",
+   "q": {
+    "en": "What is 'boreout'?",
+    "sl": "Kaj je »boreout« (dolgočasenje)?"
+   },
+   "o": [
+    {
+     "en": "Exhaustion from monotony",
+     "sl": "Izčrpanost zaradi monotonije"
+    },
+    {
+     "en": "Exhaustion from overload",
+     "sl": "Izčrpanost zaradi preobremenjenosti"
+    },
+    {
+     "en": "Fear of failure",
+     "sl": "Strah pred neuspehom"
+    },
+    {
+     "en": "A type of deliberate play",
+     "sl": "Vrsta namerne igre"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 4,
+   "page": "concepts/deliberate-play",
+   "q": {
+    "en": "How did Brandon Payne keep Stephen Curry's practice fresh?",
+    "sl": "Kako je Brandon Payne ohranjal svežino vadbe Stephena Curryja?"
+   },
+   "o": [
+    {
+     "en": "He doubled the number of hours",
+     "sl": "Podvojil je število ur"
+    },
+    {
+     "en": "A time and number to beat, with challenges changing about every 20 minutes",
+     "sl": "Čas in številka za premagati, izzivi pa so se menjali približno vsakih 20 minut"
+    },
+    {
+     "en": "He added points and badges",
+     "sl": "Dodal je točke in značke"
+    },
+    {
+     "en": "He removed all feedback",
+     "sl": "Odstranil je vso povratno informacijo"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 4,
+   "page": "studies/deliberate-practice-debate",
+   "q": {
+    "en": "In Macnamara et al.'s meta-analysis, where did deliberate practice explain the least?",
+    "sl": "Kje je v metaanalizi Macnamare in sod. namerna vadba pojasnila najmanj?"
+   },
+   "o": [
+    {
+     "en": "Games",
+     "sl": "Igre"
+    },
+    {
+     "en": "Music",
+     "sl": "Glasba"
+    },
+    {
+     "en": "Sports",
+     "sl": "Šport"
+    },
+    {
+     "en": "Professions",
+     "sl": "Poklici"
+    }
+   ],
+   "a": 3
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/backtracking",
+   "q": {
+    "en": "What did Gray and Lindstedt find with Tetris players?",
+    "sl": "Kaj sta Gray in Lindstedt ugotovila pri igralcih Tetrisa?"
+   },
+   "o": [
+    {
+     "en": "Performance improves smoothly",
+     "sl": "Izvedba se izboljšuje gladko"
+    },
+    {
+     "en": "Performance often dips before it improves",
+     "sl": "Izvedba se pogosto poslabša, preden se izboljša"
+    },
+    {
+     "en": "Talent predicts everything",
+     "sl": "Talent napove vse"
+    },
+    {
+     "en": "Breaks hurt performance",
+     "sl": "Odmori škodijo izvedbi"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/backtracking",
+   "q": {
+    "en": "In the 'dip' model, when does switching to a new method NOT pay off?",
+    "sl": "Kdaj se v modelu »korak nazaj« preklop na novo metodo NE splača?"
+   },
+   "o": [
+    {
+     "en": "When you switch early",
+     "sl": "Ko preklopiš zgodaj"
+    },
+    {
+     "en": "When the dip is large",
+     "sl": "Ko je padec velik"
+    },
+    {
+     "en": "When the new method has no higher ceiling",
+     "sl": "Ko nova metoda nima višjega stropa"
+    },
+    {
+     "en": "Never: it always pays off",
+     "sl": "Nikoli: vedno se splača"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 5,
+   "page": "studies/experts-as-teachers",
+   "q": {
+    "en": "What did the Northwestern study find about introductory courses?",
+    "sl": "Kaj je ugotovila raziskava z Northwesterna o uvodnih predmetih?"
+   },
+   "o": [
+    {
+     "en": "Tenure-track experts produced better later outcomes",
+     "sl": "Profesorji na rednih mestih so dosegli boljše poznejše izide"
+    },
+    {
+     "en": "Lecturers produced better later outcomes",
+     "sl": "Predavatelji so dosegli boljše poznejše izide"
+    },
+    {
+     "en": "No difference",
+     "sl": "Ni bilo razlike"
+    },
+    {
+     "en": "Online courses were best",
+     "sl": "Najboljši so bili spletni tečaji"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 5,
+   "page": "practices/drop-pins",
+   "q": {
+    "en": "What does asking a guide to 'drop pins' mean?",
+    "sl": "Kaj pomeni prositi vodnika, naj »označi točke«?"
+   },
+   "o": [
+    {
+     "en": "To give you the answer",
+     "sl": "Da ti da odgovor"
+    },
+    {
+     "en": "To recall the landmarks and crossroads of their own route",
+     "sl": "Da se spomni mejnikov in razpotij svoje poti"
+    },
+    {
+     "en": "To grade your work",
+     "sl": "Da oceni tvoje delo"
+    },
+    {
+     "en": "To introduce you to their contacts",
+     "sl": "Da te predstavi svojim znancem"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/detours",
+   "q": {
+    "en": "Why can a detour help when you're stuck?",
+    "sl": "Zakaj ti ovinek lahko pomaga, ko si obstal?"
+   },
+   "o": [
+    {
+     "en": "It restores a sense of progress and motivation",
+     "sl": "Obnovi občutek napredka in motivacijo"
+    },
+    {
+     "en": "It lets you quit for good",
+     "sl": "Omogoči ti, da za vedno odnehaš"
+    },
+    {
+     "en": "It reduces your goals",
+     "sl": "Zniža tvoje cilje"
+    },
+    {
+     "en": "It replaces practice entirely",
+     "sl": "Povsem nadomesti vadbo"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/tutor-coach-effect",
+   "q": {
+    "en": "According to Grant, coaching others mainly builds our…",
+    "sl": "Po Grantu treniranje drugih predvsem gradi naše…"
+   },
+   "o": [
+    {
+     "en": "…competence",
+     "sl": "…kompetentnost"
+    },
+    {
+     "en": "…confidence",
+     "sl": "…samozaupanje"
+    },
+    {
+     "en": "…income",
+     "sl": "…dohodek"
+    },
+    {
+     "en": "…reputation",
+     "sl": "…ugled"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 6,
+   "page": "chapters/06-defying-gravity",
+   "q": {
+    "en": "What did the Golden Thirteen do to succeed?",
+    "sl": "Kaj so naredili Zlatih trinajst, da so uspeli?"
+   },
+   "o": [
+    {
+     "en": "They hired private tutors",
+     "sl": "Najeli so zasebne inštruktorje"
+    },
+    {
+     "en": "They taught each other",
+     "sl": "Učili so drug drugega"
+    },
+    {
+     "en": "They studied alone in secret",
+     "sl": "Učili so se sami na skrivaj"
+    },
+    {
+     "en": "They avoided the hardest topics",
+     "sl": "Izogibali so se najtežjim temam"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/expectations",
+   "q": {
+    "en": "What is the underdog effect?",
+    "sl": "Kaj je učinek outsiderja?"
+   },
+   "o": [
+    {
+     "en": "High expectations raise performance",
+     "sl": "Visoka pričakovanja dvignejo uspešnost"
+    },
+    {
+     "en": "Low expectations lower performance",
+     "sl": "Nizka pričakovanja znižajo uspešnost"
+    },
+    {
+     "en": "Low expectations spur people to prove others wrong",
+     "sl": "Nizka pričakovanja spodbudijo ljudi, da dokažejo nasprotno"
+    },
+    {
+     "en": "Expectations have no effect",
+     "sl": "Pričakovanja nimajo učinka"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/expectations",
+   "q": {
+    "en": "What did Jussim and Harber's review conclude about expectancy effects?",
+    "sl": "Kaj je ugotovil pregled Jussima in Harberja o učinkih pričakovanj?"
+   },
+   "o": [
+    {
+     "en": "They are huge and universal",
+     "sl": "So ogromni in splošni"
+    },
+    {
+     "en": "They are real but mostly small, larger for stigmatised groups",
+     "sl": "So resnični, a večinoma majhni, večji pri stigmatiziranih skupinah"
+    },
+    {
+     "en": "They don't exist",
+     "sl": "Ne obstajajo"
+    },
+    {
+     "en": "They only affect adults",
+     "sl": "Vplivajo le na odrasle"
+    }
+   ],
+   "a": 1
   }
  ]
 }
