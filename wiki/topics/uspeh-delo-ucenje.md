@@ -25,6 +25,7 @@ Adam Grant je najpogostejši avtor v knjižnici (4 knjige, vse prebrane). Skupaj
 - [[books/zacni-z-zakaj-kako-nas-veliki|Začni z zakaj: kako nas veliki voditelji navdihujejo k delovanju]] — Simon Sinek · Prebrano
 - [[books/zanos-psihologija-optimalnega-izkustva|Zanos: psihologija optimalnega izkustva]] — Mihaly Csikszentmihalyi · Čakalna lista
 - [[books/steve-jobs|Steve Jobs]] — Walter Isaacson · Prebrano
+- [[books/think-faster-talk-smarter|Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot]] — Matt Abrahams · Čakalna lista
 <!-- /auto:books -->
 
 ## Priporočila

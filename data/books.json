@@ -1830,5 +1830,40 @@
     "myNotes": "",
     "enrichedAt": "2026-12-03",
     "originalTitle": ""
+  },
+  {
+    "id": "think-faster-talk-smarter",
+    "status": "want",
+    "title": "Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot",
+    "originalTitle": "",
+    "author": "Matt Abrahams",
+    "language": "English",
+    "year": "2023",
+    "publisher": "Simon Element",
+    "format": "",
+    "isbn": [
+      "9781668010327"
+    ],
+    "pages": "256",
+    "source": "",
+    "url": "https://www.simonandschuster.com/books/Think-Faster-Talk-Smarter/Matt-Abrahams/9781668010327",
+    "notes": "Študijski vodič v pripravi (wiki/study/think-faster-talk-smarter/).",
+    "verification": "",
+    "topics": [
+      "uspeh-delo-ucenje",
+      "psihologija-custva"
+    ],
+    "rating": null,
+    "dateAdded": "2026-12-22",
+    "dateStarted": "",
+    "dateFinished": "",
+    "cover": "https://covers.openlibrary.org/b/id/14590000-M.jpg",
+    "description": "",
+    "subjects": [
+      "Success in business"
+    ],
+    "olKey": "/works/OL35744302W",
+    "myNotes": "",
+    "enrichedAt": "2026-12-22"
   }
 ]

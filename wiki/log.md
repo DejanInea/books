@@ -190,3 +190,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 
 ## [2026-12-15] app | Študij: stran z izbiro vodiča
 - Gumb »📘 Študij« (`study.html` brez knjige) zdaj odpre seznam vseh študijskih vodičev iz `data/study/index.json` (naslovnica, avtor, število strani in orodij, napredek) namesto preusmeritve na prvi vodič. Naslov »Študij« v glavi vodi nazaj na seznam.
+
+## [2026-12-22] ingest | Think Faster, Talk Smarter (Matt Abrahams)
+- Dodana na čakalno listo (status `want`), angleški izvirnik (Simon Element, 2023, ISBN 9781668010327, 256 str.); slovenskega prevoda ni bilo mogoče najti. Teme: uspeh-delo-ucenje, psihologija-custva.
+- Obogatitev: naslovnica, ključne besede, olKey. Nove strani: `books/think-faster-talk-smarter`, `authors/matt-abrahams`.
+- Začet načrt študijskega vodiča (veja `book/think-faster`).
