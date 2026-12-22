@@ -73,12 +73,48 @@
    }
   },
   {
+   "id": "chapters/08-charged",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Ch. 8 Charged Conversations",
+    "sl": "8. pogl. Nabiti pogovori"
+   }
+  },
+  {
+   "id": "chapters/09-textbook",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Ch. 9 Rewriting the Textbook",
+    "sl": "9. pogl. Na novo napisan učbenik"
+   }
+  },
+  {
+   "id": "chapters/10-culture",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "Ch. 10 That's Not the Way We've Always Done It",
+    "sl": "10. pogl. Tako pa še nikoli nismo delali"
+   }
+  },
+  {
    "id": "concepts/argument-dilution",
    "type": "concept",
    "chapter": 5,
    "title": {
     "en": "Argument dilution",
     "sl": "Razredčenje argumentov"
+   }
+  },
+  {
+   "id": "concepts/binary-bias",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Binary bias and complexifying",
+    "sl": "Črno-bela pristranost in zapletanje"
    }
   },
   {
@@ -118,6 +154,15 @@
    }
   },
   {
+   "id": "concepts/dumbstruck-effect",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "The dumbstruck effect",
+    "sl": "Učinek osuplosti"
+   }
+  },
+  {
    "id": "concepts/four-modes",
    "type": "concept",
    "chapter": 1,
@@ -142,6 +187,24 @@
    "title": {
     "en": "Mount Stupid and calibration",
     "sl": "Gora neumnosti in umerjenost"
+   }
+  },
+  {
+   "id": "concepts/process-accountability",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Process accountability",
+    "sl": "Odgovornost za proces"
+   }
+  },
+  {
+   "id": "concepts/psychological-safety",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Psychological safety and accountability",
+    "sl": "Psihološka varnost in odgovornost"
    }
   },
   {
@@ -199,12 +262,30 @@
    }
   },
   {
+   "id": "practices/multiple-drafts",
+   "type": "practice",
+   "chapter": 9,
+   "title": {
+    "en": "Multiple drafts (Austin's butterfly)",
+    "sl": "Več osnutkov (Austinov metulj)"
+   }
+  },
+  {
    "id": "practices/rethinking-log",
    "type": "practice",
    "chapter": 3,
    "title": {
     "en": "A rethinking log",
     "sl": "Dnevnik ponovnega premisleka"
+   }
+  },
+  {
+   "id": "studies/difficult-conversations-lab",
+   "type": "study",
+   "chapter": 8,
+   "title": {
+    "en": "The Difficult Conversations Lab (Coleman)",
+    "sl": "Laboratorij za težke pogovore (Coleman)"
    }
   },
   {
@@ -307,6 +388,10 @@
    "practices/challenge-network"
   ],
   [
+   "chapters/04-good-fight",
+   "concepts/psychological-safety"
+  ],
+  [
    "chapters/05-dances-foes",
    "concepts/debate-as-dance"
   ],
@@ -339,6 +424,34 @@
    "concepts/quality-listening"
   ],
   [
+   "chapters/08-charged",
+   "studies/difficult-conversations-lab"
+  ],
+  [
+   "chapters/08-charged",
+   "concepts/binary-bias"
+  ],
+  [
+   "chapters/09-textbook",
+   "concepts/dumbstruck-effect"
+  ],
+  [
+   "chapters/09-textbook",
+   "practices/multiple-drafts"
+  ],
+  [
+   "chapters/10-culture",
+   "concepts/psychological-safety"
+  ],
+  [
+   "chapters/10-culture",
+   "concepts/process-accountability"
+  ],
+  [
+   "chapters/10-culture",
+   "concepts/rethinking-cycle"
+  ],
+  [
    "concepts/argument-dilution",
    "concepts/debate-as-dance"
   ],
@@ -347,12 +460,28 @@
    "studies/expert-negotiators"
   ],
   [
+   "concepts/binary-bias",
+   "studies/difficult-conversations-lab"
+  ],
+  [
+   "concepts/binary-bias",
+   "concepts/quality-listening"
+  ],
+  [
+   "concepts/binary-bias",
+   "concepts/rethinking-cycle"
+  ],
+  [
    "concepts/confident-humility",
    "concepts/mount-stupid"
   ],
   [
    "concepts/confident-humility",
    "concepts/rethinking-cycle"
+  ],
+  [
+   "concepts/confident-humility",
+   "concepts/psychological-safety"
   ],
   [
    "concepts/debate-as-dance",
@@ -365,6 +494,10 @@
   [
    "concepts/debate-as-dance",
    "concepts/four-modes"
+  ],
+  [
+   "concepts/binary-bias",
+   "concepts/debate-as-dance"
   ],
   [
    "concepts/destabilizing-stereotypes",
@@ -379,6 +512,10 @@
    "studies/rivalry-fans"
   ],
   [
+   "concepts/binary-bias",
+   "concepts/destabilizing-stereotypes"
+  ],
+  [
    "concepts/destabilizing-stereotypes",
    "concepts/detachment"
   ],
@@ -391,6 +528,14 @@
    "concepts/four-modes"
   ],
   [
+   "concepts/dumbstruck-effect",
+   "practices/multiple-drafts"
+  ],
+  [
+   "concepts/dumbstruck-effect",
+   "studies/first-instinct-fallacy"
+  ],
+  [
    "concepts/four-modes",
    "studies/superforecasters"
   ],
@@ -401,6 +546,10 @@
   [
    "concepts/four-modes",
    "practices/rethinking-log"
+  ],
+  [
+   "concepts/four-modes",
+   "concepts/process-accountability"
   ],
   [
    "concepts/four-modes",
@@ -423,6 +572,30 @@
    "practices/rethinking-log"
   ],
   [
+   "concepts/process-accountability",
+   "practices/rethinking-log"
+  ],
+  [
+   "concepts/process-accountability",
+   "concepts/psychological-safety"
+  ],
+  [
+   "concepts/process-accountability",
+   "studies/superforecasters"
+  ],
+  [
+   "concepts/psychological-safety",
+   "concepts/task-vs-relationship-conflict"
+  ],
+  [
+   "concepts/psychological-safety",
+   "practices/challenge-network"
+  ],
+  [
+   "concepts/quality-listening",
+   "studies/difficult-conversations-lab"
+  ],
+  [
    "concepts/rethinking-cycle",
    "practices/challenge-network"
   ],
@@ -432,6 +605,10 @@
   ],
   [
    "concepts/detachment",
+   "concepts/rethinking"
+  ],
+  [
+   "concepts/psychological-safety",
    "concepts/rethinking"
   ],
   [
@@ -495,6 +672,18 @@
    "index"
   ],
   [
+   "chapters/08-charged",
+   "index"
+  ],
+  [
+   "chapters/09-textbook",
+   "index"
+  ],
+  [
+   "chapters/10-culture",
+   "index"
+  ],
+  [
    "concepts/rethinking",
    "index"
   ],
@@ -531,8 +720,32 @@
    "index"
   ],
   [
+   "concepts/binary-bias",
+   "index"
+  ],
+  [
+   "concepts/psychological-safety",
+   "index"
+  ],
+  [
+   "practices/challenge-network",
+   "practices/multiple-drafts"
+  ],
+  [
+   "practices/multiple-drafts",
+   "practices/rethinking-log"
+  ],
+  [
+   "concepts/process-accountability",
+   "practices/multiple-drafts"
+  ],
+  [
    "practices/rethinking-log",
    "studies/superforecasters"
+  ],
+  [
+   "concepts/destabilizing-stereotypes",
+   "studies/difficult-conversations-lab"
   ],
   [
    "concepts/motivational-interviewing",
@@ -541,6 +754,10 @@
   [
    "concepts/rethinking",
    "studies/first-instinct-fallacy"
+  ],
+  [
+   "concepts/binary-bias",
+   "studies/rivalry-fans"
   ]
  ]
 }

@@ -120,6 +120,60 @@
    "inline": true
   },
   {
+   "page": "chapters/08-charged",
+   "chapter": 8,
+   "text": "source: chapter summaries*; ⚠️ check the figures in the book; background sources give 46 % vs 0 %",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-charged",
+   "chapter": 8,
+   "text": "⚠️ check whether Grant cites research by Epley and colleagues",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-charged",
+   "chapter": 8,
+   "text": "⚠️ check whether this is Grant's own conversation",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-textbook",
+   "chapter": 9,
+   "text": "source: chapter summaries*; ⚠️ check the details in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-textbook",
+   "chapter": 9,
+   "text": "⚠️ check exactly how he describes the assignment",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-culture",
+   "chapter": 10,
+   "text": "source: chapter summaries*; ⚠️ check the experiment's design and results in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-culture",
+   "chapter": 10,
+   "text": "⚠️ check the list of questions in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-culture",
+   "chapter": 10,
+   "text": "⚠️ check the details",
+   "inline": true
+  },
+  {
+   "page": "concepts/dumbstruck-effect",
+   "chapter": 9,
+   "text": "⚠️ check exactly which studies he cites",
+   "inline": true
+  },
+  {
    "page": "concepts/motivational-interviewing",
    "chapter": 7,
    "text": "⚠️ check the figures Grant cites",
@@ -129,6 +183,12 @@
    "page": "concepts/mount-stupid",
    "chapter": 2,
    "text": "⚠️ check whether Grant cites this research",
+   "inline": true
+  },
+  {
+   "page": "concepts/process-accountability",
+   "chapter": 10,
+   "text": "⚠️ check whether Grant uses such a matrix and which labels",
    "inline": true
   },
   {
@@ -152,6 +212,12 @@
    "page": "practices/challenge-network",
    "chapter": 4,
    "text": "⚠️ check how he describes this in the book",
+   "inline": true
+  },
+  {
+   "page": "studies/difficult-conversations-lab",
+   "chapter": 8,
+   "text": "⚠️ check the figures in the book",
    "inline": true
   },
   {
@@ -293,6 +359,60 @@
    "inline": true
   },
   {
+   "page": "chapters/08-charged",
+   "chapter": 8,
+   "text": "vir: povzetki poglavja*; ⚠️ preveri številke v knjigi; v ozadju je navedeno 46 % proti 0 %",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-charged",
+   "chapter": 8,
+   "text": "⚠️ preveri, ali Grant navaja raziskave Epleyja in sodelavcev",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-charged",
+   "chapter": 8,
+   "text": "⚠️ preveri, ali je to Grantov lasten pogovor",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-textbook",
+   "chapter": 9,
+   "text": "vir: povzetki poglavja*; ⚠️ preveri podrobnosti v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-textbook",
+   "chapter": 9,
+   "text": "⚠️ preveri, kako natančno opiše to nalogo",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-culture",
+   "chapter": 10,
+   "text": "vir: povzetki poglavja*; ⚠️ preveri zasnovo in izide poskusa v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-culture",
+   "chapter": 10,
+   "text": "⚠️ preveri seznam vprašanj v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-culture",
+   "chapter": 10,
+   "text": "⚠️ preveri podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "concepts/dumbstruck-effect",
+   "chapter": 9,
+   "text": "⚠️ preveri, katere raziskave natančno navaja",
+   "inline": true
+  },
+  {
    "page": "concepts/motivational-interviewing",
    "chapter": 7,
    "text": "⚠️ preveri številke, ki jih navaja Grant",
@@ -302,6 +422,12 @@
    "page": "concepts/mount-stupid",
    "chapter": 2,
    "text": "⚠️ preveri, ali Grant navaja to raziskavo",
+   "inline": true
+  },
+  {
+   "page": "concepts/process-accountability",
+   "chapter": 10,
+   "text": "⚠️ preveri, ali Grant uporabi takšno matriko in katere oznake",
    "inline": true
   },
   {
@@ -325,6 +451,12 @@
    "page": "practices/challenge-network",
    "chapter": 4,
    "text": "⚠️ preveri, kako to opiše v knjigi",
+   "inline": true
+  },
+  {
+   "page": "studies/difficult-conversations-lab",
+   "chapter": 8,
+   "text": "⚠️ preveri številke v knjigi",
    "inline": true
   },
   {

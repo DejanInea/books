@@ -113,6 +113,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/08-charged": {
+   "en": {
+    "title": "Ch. 8 Charged Conversations",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "8. pogl. Nabiti pogovori",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "chapters/09-textbook": {
+   "en": {
+    "title": "Ch. 9 Rewriting the Textbook",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "9. pogl. Na novo napisan učbenik",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
+  "chapters/10-culture": {
+   "en": {
+    "title": "Ch. 10 That's Not the Way We've Always Done It",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "10. pogl. Tako pa še nikoli nismo delali",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
   "concepts/argument-dilution": {
    "en": {
     "title": "Argument dilution",
@@ -124,6 +166,20 @@
     "title": "Razredčenje argumentov",
     "type": "concept",
     "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "concepts/binary-bias": {
+   "en": {
+    "title": "Binary bias and complexifying",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Črno-bela pristranost in zapletanje",
+    "type": "concept",
+    "chapter": 8,
     "confidence": "medium"
    }
   },
@@ -183,6 +239,20 @@
     "confidence": "high"
    }
   },
+  "concepts/dumbstruck-effect": {
+   "en": {
+    "title": "The dumbstruck effect",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Učinek osuplosti",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
   "concepts/four-modes": {
    "en": {
     "title": "Preacher, prosecutor, politician, scientist",
@@ -223,6 +293,34 @@
     "type": "concept",
     "chapter": 2,
     "confidence": "medium"
+   }
+  },
+  "concepts/process-accountability": {
+   "en": {
+    "title": "Process accountability",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Odgovornost za proces",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
+  "concepts/psychological-safety": {
+   "en": {
+    "title": "Psychological safety and accountability",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Psihološka varnost in odgovornost",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "high"
    }
   },
   "concepts/quality-listening": {
@@ -309,6 +407,20 @@
     "confidence": "medium"
    }
   },
+  "practices/multiple-drafts": {
+   "en": {
+    "title": "Multiple drafts (Austin's butterfly)",
+    "type": "practice",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Več osnutkov (Austinov metulj)",
+    "type": "practice",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
   "practices/rethinking-log": {
    "en": {
     "title": "A rethinking log",
@@ -320,6 +432,20 @@
     "title": "Dnevnik ponovnega premisleka",
     "type": "practice",
     "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "studies/difficult-conversations-lab": {
+   "en": {
+    "title": "The Difficult Conversations Lab (Coleman)",
+    "type": "study",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Laboratorij za težke pogovore (Coleman)",
+    "type": "study",
+    "chapter": 8,
     "confidence": "medium"
    }
   },

@@ -618,24 +618,24 @@ export const MODELS = {
       { id: "binary", label: L("Binary framing (0 = many sides, 1 = two sides)", "Črno-belo okvirjanje (0 = več plati, 1 = dve plati)"), min: 0, max: 1, step: 0.05, value: 0.8 },
       { id: "listen", label: L("Listening and perspective-seeking", "Poslušanje in spraševanje za poglede"), min: 0, max: 1, step: 0.05, value: 0 },
     ],
-    // Gap G between two camps (positions −G/2 and +G/2 on a −100…100 scale).
-    // dG/dt = G·(0.06·b·(1 − G/200) − 0.04·(1 − b) − 0.04·listen). Binary framing pushes apart (up to the extremes);
+    // Gap G between two camps on a 0–100 opinion scale (positions 50 − G/2 and 50 + G/2).
+    // dG/dt = G·(0.06·b·(1 − G/100) − 0.04·(1 − b) − 0.04·listen). Binary framing pushes apart (up to the extremes);
     // complexity and listening pull together. Illustrative only.
-    init: () => ({ gap: 20 }),
+    init: () => ({ gap: 10 }),
     step(s, p, t, dt) {
-      const push = 0.06 * p.binary * (1 - s.gap / 200), pull = 0.04 * (1 - p.binary) + 0.04 * p.listen;
+      const push = 0.06 * p.binary * (1 - s.gap / 100), pull = 0.04 * (1 - p.binary) + 0.04 * p.listen;
       s.gap += s.gap * (push - pull) * dt;
       return { push, pull };
     },
     series: [
-      { id: "a", label: L("Camp A", "Tabor A"), get: (s) => -s.gap / 2, wiki: true },
-      { id: "b", label: L("Camp B", "Tabor B"), get: (s) => s.gap / 2, wiki: true },
+      { id: "a", label: L("Camp A", "Tabor A"), get: (s) => 50 - s.gap / 2, wiki: true },
+      { id: "b", label: L("Camp B", "Tabor B"), get: (s) => 50 + s.gap / 2, wiki: true },
       { id: "gap", label: L("Distance between camps", "Razdalja med taboroma"), get: (s) => s.gap, axis: 2 },
     ],
     tryThis: [
-      L("Default (strongly binary, no listening): the gap grows from 20 to 47 in half a year and 87 in a year. Nobody has to change their mind about facts; the two-sided frame does the work.", "Privzeto (močno črno-belo, brez poslušanja): razdalja zraste z 20 na 47 v pol leta in na 87 v letu. Nihče ne spremeni mnenja o dejstvih; delo opravi dvostranski okvir."),
-      L("Complexify (binary 0.3) and add listening 0.5: the gap shrinks to 4 within the year.", "Zapleti (črno-belo 0,3) in dodaj poslušanje 0,5: razdalja se v letu skrči na 4."),
-      L("Keep the binary frame at 0.8 but add listening 0.5: the gap still grows, only more slowly (39 after a year). Listening helps, but the frame matters as much.", "Črno-belo pusti pri 0,8, dodaj poslušanje 0,5: razdalja še vedno raste, le počasneje (39 po letu). Poslušanje pomaga, a okvir je enako pomemben."),
+      L("Default (strongly binary, no listening): the gap grows from 10 to 23 in half a year and 44 in a year, with the camps at 28 and 72. Nobody has to change their mind about facts; the two-sided frame does the work.", "Privzeto (močno črno-belo, brez poslušanja): razdalja zraste z 10 na 23 v pol leta in na 44 v letu, tabora sta pri 28 in 72. Nihče ne spremeni mnenja o dejstvih; delo opravi dvostranski okvir."),
+      L("Complexify (binary 0.3) and add listening 0.5: the gap shrinks to 2 within the year.", "Zapleti (črno-belo 0,3) in dodaj poslušanje 0,5: razdalja se v letu skrči na 2."),
+      L("Keep the binary frame at 0.8 but add listening 0.5: the gap still grows, only more slowly (20 after a year instead of 44). Listening helps, but the frame matters as much.", "Črno-belo pusti pri 0,8, dodaj poslušanje 0,5: razdalja še vedno raste, le počasneje (20 po letu namesto 44). Poslušanje pomaga, a okvir je enako pomemben."),
       L("Find the tipping point: around binary 0.4 (with no listening) the push and the pull balance. Below it, camps converge.", "Poišči prelomno točko: okoli 0,4 črno-belega (brez poslušanja) se potisk in privlak izravnata. Pod njo se tabora zbližujeta."),
     ],
     scenarios: { baseline: {}, complex: { binary: 0.3, listen: 0.5 } },

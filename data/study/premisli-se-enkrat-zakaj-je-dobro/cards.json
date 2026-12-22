@@ -302,6 +302,104 @@
    "a": "She listened to him and treated him as a human being instead of condemning him."
   },
   {
+   "id": "chapters/08-charged#1",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "What did pairs in Coleman's lab read before the conversation, and what worked better?",
+   "a": "An article about another contested issue, framed either as a clash of two sides or with many perspectives; the complex article led to more productive conversations and more joint statements."
+  },
+  {
+   "id": "chapters/08-charged#2",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "What is complexifying?",
+   "a": "Presenting a contested issue with a range of views, caveats, contingencies and mixed emotions instead of two opposing sides."
+  },
+  {
+   "id": "chapters/08-charged#3",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "What six groups does the Six Americas research describe?",
+   "a": "Alarmed, concerned, cautious, disengaged, doubtful and dismissive."
+  },
+  {
+   "id": "chapters/08-charged#4",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "What's the difference between a skeptic and a denier?",
+   "a": "The skeptic doubts and weighs evidence; the denier rejects evidence in advance."
+  },
+  {
+   "id": "chapters/08-charged#5",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "Why is it better to ask about someone's view than to imagine it?",
+   "a": "Because imagining it doesn't improve the accuracy of our understanding, while asking does."
+  },
+  {
+   "id": "chapters/09-textbook#1",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "What does Erin McCarthy do with old textbooks?",
+   "a": "Students compare how events are described in old and new textbooks, discover that knowledge has changed, and write updated chapters themselves."
+  },
+  {
+   "id": "chapters/09-textbook#2",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "What is the dumbstruck effect?",
+   "a": "When a charismatic lecture inspires awe and a feeling of learning, but students stop thinking for themselves and learn less than with active learning."
+  },
+  {
+   "id": "chapters/09-textbook#3",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "What does Austin's butterfly show?",
+   "a": "That quality comes from revision: in six drafts with peer feedback, a first-grader turned a sketch into an accurate illustration."
+  },
+  {
+   "id": "chapters/09-textbook#4",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "What should feedback be like, according to Berger?",
+   "a": "Kind, specific and helpful."
+  },
+  {
+   "id": "chapters/10-culture#1",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "What did Amy Edmondson discover about hospital teams and errors?",
+   "a": "Better teams reported more errors, because people dared to speak up; it didn't mean they made more."
+  },
+  {
+   "id": "chapters/10-culture#2",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "What is psychological safety?",
+   "a": "The belief that you won't be punished or humiliated for voicing a concern, a question or a mistake."
+  },
+  {
+   "id": "chapters/10-culture#3",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "According to Grant, what was NASA's cultural problem with Columbia?",
+   "a": "People had to prove something was dangerous, not that it was safe; they stayed silent, and requests for checks weren't backed."
+  },
+  {
+   "id": "chapters/10-culture#4",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "Why does Grant propose \"better practices\" instead of \"best practices\"?",
+   "a": "Because \"best\" implies learning is over; \"better\" keeps improvement going."
+  },
+  {
+   "id": "chapters/10-culture#5",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "What did leaders do in the Gates Foundation's \"Mean Tweets\" experiment?",
+   "a": "On video they read employees' critical comments about themselves and responded with humour and self-reflection, which encouraged employees to speak up."
+  },
+  {
    "id": "concepts/argument-dilution#1",
    "page": "concepts/argument-dilution",
    "kind": "recall",
@@ -328,6 +426,34 @@
    "kind": "recall",
    "q": "With which audience is dilution strongest, and why?",
    "a": "With an involved audience that weighs the arguments; with an uninvolved audience the number of reasons can act as a shortcut."
+  },
+  {
+   "id": "concepts/binary-bias#1",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "What is binary bias?",
+   "a": "The tendency to compress a continuous range of views or evidence into two categories."
+  },
+  {
+   "id": "concepts/binary-bias#2",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "Which four tools of complexifying does the guide describe?",
+   "a": "Range of views, caveats, contingencies and mixed emotions."
+  },
+  {
+   "id": "concepts/binary-bias#3",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "In the \"polarize\" simulation, what happens if you add listening but keep a strong binary frame?",
+   "a": "The gap between the camps still grows, only more slowly (20 instead of 44 after a year); the frame matters as much as listening."
+  },
+  {
+   "id": "concepts/binary-bias#4",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "Why is polarization a reinforcing loop in the model?",
+   "a": "Because the gap changes in proportion to itself: a larger gap means faster further divergence, as long as the push is stronger than the pull."
   },
   {
    "id": "concepts/confident-humility#1",
@@ -412,6 +538,27 @@
    "kind": "recall",
    "q": "What is detaching your present self from your past self?",
    "a": "Being able to say \"I was wrong then\" without shame, because it means you've made progress."
+  },
+  {
+   "id": "concepts/dumbstruck-effect#1",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "recall",
+   "q": "What did Deslauriers and colleagues show in 2019?",
+   "a": "Students in active-learning classes learned more but felt they'd learned less than from a polished lecture."
+  },
+  {
+   "id": "concepts/dumbstruck-effect#2",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "recall",
+   "q": "What is the Dr. Fox effect?",
+   "a": "A charismatic actor lectured on meaningless content and an expert audience rated him highly; delivery can mask content."
+  },
+  {
+   "id": "concepts/dumbstruck-effect#3",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "recall",
+   "q": "Why is the feeling of learning a poor measure of learning?",
+   "a": "Because smooth, fluent material creates a feeling of understanding, while we read the effort of active learning as failure, even though it signals learning."
   },
   {
    "id": "concepts/four-modes#1",
@@ -512,6 +659,48 @@
    "a": "The mean squared difference between forecast probability and outcome; 0 is perfect, and always forecasting 50 % gives 0.25."
   },
   {
+   "id": "concepts/process-accountability#1",
+   "page": "concepts/process-accountability",
+   "kind": "recall",
+   "q": "What's the difference between process accountability and outcome accountability?",
+   "a": "With process you judge the quality of decision-making (reasoning, alternatives, data); with outcome only the result."
+  },
+  {
+   "id": "concepts/process-accountability#2",
+   "page": "concepts/process-accountability",
+   "kind": "recall",
+   "q": "Why is a good outcome after a bad process dangerous?",
+   "a": "Because it rewards and entrenches a bad process; the success was luck that needs rethinking."
+  },
+  {
+   "id": "concepts/process-accountability#3",
+   "page": "concepts/process-accountability",
+   "kind": "recall",
+   "q": "What is outcome bias?",
+   "a": "Judging the same decision good or bad depending on an outcome that was partly due to chance."
+  },
+  {
+   "id": "concepts/psychological-safety#1",
+   "page": "concepts/psychological-safety",
+   "kind": "recall",
+   "q": "Which four zones does Edmondson describe in terms of psychological safety and accountability?",
+   "a": "Comfort zone (high safety, low accountability), learning zone (both high), apathy zone (both low) and anxiety zone (low safety, high accountability)."
+  },
+  {
+   "id": "concepts/psychological-safety#2",
+   "page": "concepts/psychological-safety",
+   "kind": "recall",
+   "q": "Why doesn't psychological safety mean less criticism?",
+   "a": "Because the learning zone has more criticism: people criticize because it's safe; a team without disagreement is in the comfort or apathy zone."
+  },
+  {
+   "id": "concepts/psychological-safety#3",
+   "page": "concepts/psychological-safety",
+   "kind": "recall",
+   "q": "What happens in the anxiety zone?",
+   "a": "Pressure for results is high, but people hide mistakes and stay silent."
+  },
+  {
    "id": "concepts/quality-listening#1",
    "page": "concepts/quality-listening",
    "kind": "recall",
@@ -603,6 +792,20 @@
    "a": "Whether anyone in it has convinced you to change your mind in the past year."
   },
   {
+   "id": "practices/multiple-drafts#1",
+   "page": "practices/multiple-drafts",
+   "kind": "recall",
+   "q": "How many drafts did Austin make, and what changed?",
+   "a": "Six; a child's sketch became an accurate illustration of the butterfly."
+  },
+  {
+   "id": "practices/multiple-drafts#2",
+   "page": "practices/multiple-drafts",
+   "kind": "recall",
+   "q": "Why is a first draft a \"hypothesis\", according to Grant?",
+   "a": "Because it isn't the final product but a first version you test with feedback and revise."
+  },
+  {
    "id": "practices/rethinking-log#1",
    "page": "practices/rethinking-log",
    "kind": "recall",
@@ -615,6 +818,20 @@
    "kind": "recall",
    "q": "What does it mean if you haven't updated a single belief in the log in a year?",
    "a": "You're probably not looking for disconfirming evidence, or the beliefs are too vague to be refuted."
+  },
+  {
+   "id": "studies/difficult-conversations-lab#1",
+   "page": "studies/difficult-conversations-lab",
+   "kind": "recall",
+   "q": "Why is it interesting that the article read before the conversation was about a different issue?",
+   "a": "Because it shows that a complex presentation sets up a general mindset that carries over to another dispute (priming)."
+  },
+  {
+   "id": "studies/difficult-conversations-lab#2",
+   "page": "studies/difficult-conversations-lab",
+   "kind": "recall",
+   "q": "What are \"attractors\" in Coleman's theory of conflict?",
+   "a": "Stable patterns that intractable conflicts get stuck in; small changes can't pull them out, it takes a change of frame."
   },
   {
    "id": "studies/expert-negotiators#1",
@@ -1004,6 +1221,104 @@
    "a": "Poslušala ga je in ga obravnavala kot človeka, namesto da bi ga obsojala."
   },
   {
+   "id": "chapters/08-charged#1",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "Kaj so v Colemanovem laboratoriju prebrali pari pred pogovorom in kaj je delovalo bolje?",
+   "a": "Članek o drugi sporni temi: bodisi kot spor dveh plati bodisi z več pogledi; kompleksni članek je vodil v produktivnejše pogovore in več skupnih izjav."
+  },
+  {
+   "id": "chapters/08-charged#2",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "Kaj je zapletanje (complexifying)?",
+   "a": "Predstavitev sporne teme z razponom pogledov, pridržki, pogoji in mešanimi čustvi namesto dveh nasprotnih plati."
+  },
+  {
+   "id": "chapters/08-charged#3",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "Katerih šest skupin opisuje raziskava Šest Amerik?",
+   "a": "Zaskrbljeni, zmerno zaskrbljeni, previdni, nezainteresirani, dvomljivi in zavračajoči."
+  },
+  {
+   "id": "chapters/08-charged#4",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "Kakšna je razlika med skeptikom in zanikovalcem?",
+   "a": "Skeptik dvomi in pretehta dokaze; zanikovalec dokaze zavrne vnaprej."
+  },
+  {
+   "id": "chapters/08-charged#5",
+   "page": "chapters/08-charged",
+   "kind": "recall",
+   "q": "Zakaj je bolje vprašati za pogled drugega kot si ga predstavljati?",
+   "a": "Ker si predstavljanje ne izboljša točnosti razumevanja, spraševanje pa jo."
+  },
+  {
+   "id": "chapters/09-textbook#1",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "Kaj počne Erin McCarthy s starimi učbeniki?",
+   "a": "Učenci primerjajo, kako so dogodki opisani v starih in novih učbenikih, odkrijejo, da se je znanje spremenilo, in sami napišejo posodobljena poglavja."
+  },
+  {
+   "id": "chapters/09-textbook#2",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "Kaj je učinek osuplosti?",
+   "a": "Ko karizmatično predavanje vzbudi strahospoštovanje in občutek učenja, a študenti nehajo misliti sami in se naučijo manj kot pri aktivnem učenju."
+  },
+  {
+   "id": "chapters/09-textbook#3",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "Kaj pokaže Austinov metulj?",
+   "a": "Da kakovost nastane z revizijo: prvošolec je v šestih osnutkih s povratno informacijo vrstnikov iz skice naredil natančno ilustracijo."
+  },
+  {
+   "id": "chapters/09-textbook#4",
+   "page": "chapters/09-textbook",
+   "kind": "recall",
+   "q": "Kakšna mora biti povratna informacija pri Bergerju?",
+   "a": "Prijazna, konkretna in koristna."
+  },
+  {
+   "id": "chapters/10-culture#1",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "Kaj je Amy Edmondson odkrila o bolnišničnih ekipah in napakah?",
+   "a": "Boljše ekipe so poročale več napak, ker so se ljudje upali govoriti; to ni pomenilo, da so jih več naredile."
+  },
+  {
+   "id": "chapters/10-culture#2",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "Kaj je psihološka varnost?",
+   "a": "Prepričanje, da te ne bodo kaznovali ali osramotili, če izraziš skrb, vprašanje ali napako."
+  },
+  {
+   "id": "chapters/10-culture#3",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "Kaj je bila po Grantu kulturna težava NASE pri Columbii?",
+   "a": "Dokazati je bilo treba, da je nekaj nevarno, ne pa, da je varno; ljudje so molčali in zahteve za preverjanje niso bile podprte."
+  },
+  {
+   "id": "chapters/10-culture#4",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "Zakaj Grant predlaga »boljše prakse« namesto »najboljših praks«?",
+   "a": "Ker »najboljša« namiguje, da je učenje končano; »boljša« ohranja nenehno izboljševanje."
+  },
+  {
+   "id": "chapters/10-culture#5",
+   "page": "chapters/10-culture",
+   "kind": "recall",
+   "q": "Kaj so pri fundaciji Gates naredili vodje v poskusu »zlobni tviti«?",
+   "a": "Na posnetku so brali kritične pripombe zaposlenih o sebi in se nanje odzvali s humorjem in samorefleksijo, kar je spodbudilo zaposlene, da spregovorijo."
+  },
+  {
    "id": "concepts/argument-dilution#1",
    "page": "concepts/argument-dilution",
    "kind": "recall",
@@ -1030,6 +1345,34 @@
    "kind": "recall",
    "q": "Pri katerem občinstvu je razredčenje najmočnejše in zakaj?",
    "a": "Pri vpletenem občinstvu, ki se mu da argumente pretehtati; pri nevpletenem lahko število razlogov deluje kot bližnjica."
+  },
+  {
+   "id": "concepts/binary-bias#1",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "Kaj je črno-bela pristranost?",
+   "a": "Nagnjenost, da zvezni razpon pogledov ali dokazov stisnemo v dve kategoriji."
+  },
+  {
+   "id": "concepts/binary-bias#2",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "Katera štiri orodja zapletanja opiše vodič?",
+   "a": "Razpon pogledov, pridržki, pogoji in mešana čustva."
+  },
+  {
+   "id": "concepts/binary-bias#3",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "Kaj se v simulaciji »polarize« zgodi, če dodaš poslušanje, a ohraniš močan črno-bel okvir?",
+   "a": "Razdalja med taboroma še vedno raste, le počasneje (20 namesto 44 po letu); okvir je enako pomemben kot poslušanje."
+  },
+  {
+   "id": "concepts/binary-bias#4",
+   "page": "concepts/binary-bias",
+   "kind": "recall",
+   "q": "Zakaj je polarizacija v modelu krepilna zanka?",
+   "a": "Ker se razdalja spreminja sorazmerno sama s sabo: večja razdalja pomeni hitrejše nadaljnje razhajanje, dokler je potisk močnejši od privlaka."
   },
   {
    "id": "concepts/confident-humility#1",
@@ -1114,6 +1457,27 @@
    "kind": "recall",
    "q": "Kaj je odmik sedanjega sebe od preteklega?",
    "a": "Zmožnost reči »takrat sem se motil« brez sramu, ker to pomeni, da si napredoval."
+  },
+  {
+   "id": "concepts/dumbstruck-effect#1",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "recall",
+   "q": "Kaj so pokazali Deslauriers in sodelavci leta 2019?",
+   "a": "Študenti pri aktivnem učenju so se naučili več, a so ocenili, da so se naučili manj kot pri gladkem predavanju."
+  },
+  {
+   "id": "concepts/dumbstruck-effect#2",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "recall",
+   "q": "Kaj je učinek dr. Foxa?",
+   "a": "Karizmatičen igralec je predaval nesmiselno vsebino in strokovno občinstvo ga je ocenilo zelo dobro; nastop lahko zakrije vsebino."
+  },
+  {
+   "id": "concepts/dumbstruck-effect#3",
+   "page": "concepts/dumbstruck-effect",
+   "kind": "recall",
+   "q": "Zakaj je občutek učenja slabo merilo učenja?",
+   "a": "Ker gladka, tekoča snov ustvari občutek razumevanja, napor pri aktivnem učenju pa razlagamo kot neuspeh, čeprav je znak učenja."
   },
   {
    "id": "concepts/four-modes#1",
@@ -1214,6 +1578,48 @@
    "a": "Povprečje kvadratov razlik med napovedano verjetnostjo in izidom; 0 je popolno, 0,25 dobiš z vedno enako napovedjo 50 %."
   },
   {
+   "id": "concepts/process-accountability#1",
+   "page": "concepts/process-accountability",
+   "kind": "recall",
+   "q": "Kakšna je razlika med odgovornostjo za proces in odgovornostjo za izid?",
+   "a": "Pri procesu ocenjuješ kakovost odločanja (razmislek, alternative, podatke), pri izidu le rezultat."
+  },
+  {
+   "id": "concepts/process-accountability#2",
+   "page": "concepts/process-accountability",
+   "kind": "recall",
+   "q": "Zakaj je dober izid po slabem procesu nevaren?",
+   "a": "Ker nagradi in utrdi slab proces; uspeh je bil sreča, ki jo je treba premisliti."
+  },
+  {
+   "id": "concepts/process-accountability#3",
+   "page": "concepts/process-accountability",
+   "kind": "recall",
+   "q": "Kaj je pristranost izida?",
+   "a": "Ko isto odločitev ocenimo kot dobro ali slabo glede na izid, ki je bil deloma naključen."
+  },
+  {
+   "id": "concepts/psychological-safety#1",
+   "page": "concepts/psychological-safety",
+   "kind": "recall",
+   "q": "Katere štiri cone opisuje Edmondsonova glede na psihološko varnost in odgovornost?",
+   "a": "Cona udobja (visoka varnost, nizka odgovornost), cona učenja (obe visoki), cona apatije (obe nizki) in cona tesnobe (nizka varnost, visoka odgovornost)."
+  },
+  {
+   "id": "concepts/psychological-safety#2",
+   "page": "concepts/psychological-safety",
+   "kind": "recall",
+   "q": "Zakaj psihološka varnost ne pomeni manj kritike?",
+   "a": "Ker je v coni učenja kritike več: ljudje kritizirajo, ker je varno; ekipa brez nestrinjanja je v coni udobja ali apatije."
+  },
+  {
+   "id": "concepts/psychological-safety#3",
+   "page": "concepts/psychological-safety",
+   "kind": "recall",
+   "q": "Kaj se zgodi v coni tesnobe?",
+   "a": "Pritisk na rezultate je velik, a ljudje skrivajo napake in molčijo."
+  },
+  {
    "id": "concepts/quality-listening#1",
    "page": "concepts/quality-listening",
    "kind": "recall",
@@ -1305,6 +1711,20 @@
    "a": "Ali te je kdo iz nje v zadnjem letu prepričal, da spremeniš mnenje."
   },
   {
+   "id": "practices/multiple-drafts#1",
+   "page": "practices/multiple-drafts",
+   "kind": "recall",
+   "q": "Koliko osnutkov je naredil Austin in kaj se je spremenilo?",
+   "a": "Šest; iz otroške skice je nastala natančna ilustracija metulja."
+  },
+  {
+   "id": "practices/multiple-drafts#2",
+   "page": "practices/multiple-drafts",
+   "kind": "recall",
+   "q": "Zakaj je po Grantu prvi osnutek »hipoteza«?",
+   "a": "Ker ni končni izdelek, ampak prva različica, ki jo preizkusiš s povratno informacijo in popraviš."
+  },
+  {
    "id": "practices/rethinking-log#1",
    "page": "practices/rethinking-log",
    "kind": "recall",
@@ -1317,6 +1737,20 @@
    "kind": "recall",
    "q": "Kaj pomeni, če v letu dni nisi posodobil nobenega prepričanja v dnevniku?",
    "a": "Verjetno ne iščeš nasprotnih dokazov ali so prepričanja preveč nejasna, da bi jih bilo mogoče ovreči."
+  },
+  {
+   "id": "studies/difficult-conversations-lab#1",
+   "page": "studies/difficult-conversations-lab",
+   "kind": "recall",
+   "q": "Zakaj je zanimivo, da je bil članek pred pogovorom o drugi temi?",
+   "a": "Ker kaže, da kompleksna predstavitev vzpostavi splošno miselno držo, ki se prenese tudi na drug spor (pripravljanje)."
+  },
+  {
+   "id": "studies/difficult-conversations-lab#2",
+   "page": "studies/difficult-conversations-lab",
+   "kind": "recall",
+   "q": "Kaj so »privlačniki« v Colemanovi teoriji konfliktov?",
+   "a": "Stabilni vzorci, v katere se ujamejo nerešljivi konflikti; iz njih jih ne izvlečejo majhne spremembe, potrebna je sprememba okvira."
   },
   {
    "id": "studies/expert-negotiators#1",

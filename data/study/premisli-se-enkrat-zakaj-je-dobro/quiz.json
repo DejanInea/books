@@ -1053,6 +1053,357 @@
     }
    ],
    "a": 0
+  },
+  {
+   "chapter": 8,
+   "page": "studies/difficult-conversations-lab",
+   "q": {
+    "en": "In Coleman's Difficult Conversations Lab, which pairs more often wrote a joint statement?",
+    "sl": "Kateri pari so v Colemanovem laboratoriju za težke pogovore pogosteje napisali skupno izjavo?"
+   },
+   "o": [
+    {
+     "en": "Those who read a two-sided article",
+     "sl": "Tisti, ki so prebrali dvostranski članek"
+    },
+    {
+     "en": "Those who read a complex, multi-perspective article",
+     "sl": "Tisti, ki so prebrali kompleksen članek z več pogledi"
+    },
+    {
+     "en": "Those who read nothing",
+     "sl": "Tisti, ki niso prebrali ničesar"
+    },
+    {
+     "en": "There was no difference",
+     "sl": "Razlike ni bilo"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/binary-bias",
+   "q": {
+    "en": "What is binary bias?",
+    "sl": "Kaj je črno-bela pristranost?"
+   },
+   "o": [
+    {
+     "en": "Preferring computer data",
+     "sl": "Dajanje prednosti računalniškim podatkom"
+    },
+    {
+     "en": "Compressing a spectrum of views into two categories",
+     "sl": "Stiskanje razpona pogledov v dve kategoriji"
+    },
+    {
+     "en": "Always taking the middle position",
+     "sl": "Vedno zavzemanje srednjega stališča"
+    },
+    {
+     "en": "Favoring your own group",
+     "sl": "Dajanje prednosti lastni skupini"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 8,
+   "page": "chapters/08-charged",
+   "q": {
+    "en": "What distinguishes a skeptic from a denier, according to Grant?",
+    "sl": "Po čem se po Grantu skeptik razlikuje od zanikovalca?"
+   },
+   "o": [
+    {
+     "en": "The skeptic weighs evidence; the denier rejects it in advance",
+     "sl": "Skeptik pretehta dokaze, zanikovalec jih zavrne vnaprej"
+    },
+    {
+     "en": "The denier is better informed",
+     "sl": "Zanikovalec je bolje obveščen"
+    },
+    {
+     "en": "Nothing; they're synonyms",
+     "sl": "Nič, sta sopomenki"
+    },
+    {
+     "en": "The skeptic never changes their mind",
+     "sl": "Skeptik nikoli ne spremeni mnenja"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 8,
+   "page": "chapters/08-charged",
+   "q": {
+    "en": "How do people tend to react when scientists add caveats and contingencies?",
+    "sl": "Kako se ljudje običajno odzovejo, ko znanstveniki dodajo pridržke in pogoje?"
+   },
+   "o": [
+    {
+     "en": "They trust them much less",
+     "sl": "Precej manj jim zaupajo"
+    },
+    {
+     "en": "They stop reading",
+     "sl": "Nehajo brati"
+    },
+    {
+     "en": "They don't trust them less, often more",
+     "sl": "Ne zaupajo jim manj, pogosto celo bolj"
+    },
+    {
+     "en": "They become more polarized",
+     "sl": "Postanejo bolj polarizirani"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/binary-bias",
+   "q": {
+    "en": "In the 'polarize' simulation, what happens when you add listening but keep a strongly binary frame?",
+    "sl": "Kaj se v simulaciji »polarize« zgodi, ko dodaš poslušanje, a ohraniš močno črno-bel okvir?"
+   },
+   "o": [
+    {
+     "en": "The camps converge",
+     "sl": "Tabora se zbližata"
+    },
+    {
+     "en": "The gap still grows, only more slowly",
+     "sl": "Razdalja še vedno raste, le počasneje"
+    },
+    {
+     "en": "Nothing changes",
+     "sl": "Nič se ne spremeni"
+    },
+    {
+     "en": "The camps swap sides",
+     "sl": "Tabora zamenjata strani"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/dumbstruck-effect",
+   "q": {
+    "en": "What is the dumbstruck effect?",
+    "sl": "Kaj je učinek osuplosti?"
+   },
+   "o": [
+    {
+     "en": "Students learn more from charismatic lecturers",
+     "sl": "Študenti se več naučijo od karizmatičnih predavateljev"
+    },
+    {
+     "en": "Awe of a lecturer makes us stop thinking for ourselves, so we learn less than we feel",
+     "sl": "Strahospoštovanje do predavatelja nas ustavi, da ne mislimo sami, zato se naučimo manj, kot se nam zdi"
+    },
+    {
+     "en": "Students forget lectures overnight",
+     "sl": "Študenti predavanja pozabijo čez noč"
+    },
+    {
+     "en": "Silence in class",
+     "sl": "Tišina v razredu"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/dumbstruck-effect",
+   "q": {
+    "en": "In the Harvard physics study (Deslauriers et al.), how did active-learning students feel about their learning?",
+    "sl": "Kako so študenti pri aktivnem učenju v raziskavi fizike na Harvardu (Deslauriers idr.) ocenili svoje učenje?"
+   },
+   "o": [
+    {
+     "en": "They felt they learned more and did",
+     "sl": "Menili so, da so se naučili več, in so se"
+    },
+    {
+     "en": "They felt they learned less, but actually learned more",
+     "sl": "Menili so, da so se naučili manj, v resnici pa več"
+    },
+    {
+     "en": "They felt they learned less and did",
+     "sl": "Menili so, da so se naučili manj, in so se"
+    },
+    {
+     "en": "They couldn't tell",
+     "sl": "Niso znali oceniti"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "practices/multiple-drafts",
+   "q": {
+    "en": "What does Austin's butterfly illustrate?",
+    "sl": "Kaj ponazarja Austinov metulj?"
+   },
+   "o": [
+    {
+     "en": "Natural talent in art",
+     "sl": "Prirojen talent za umetnost"
+    },
+    {
+     "en": "Quality emerges through drafts and peer feedback",
+     "sl": "Kakovost nastane z osnutki in povratno informacijo vrstnikov"
+    },
+    {
+     "en": "Children should copy photos",
+     "sl": "Otroci naj precrtavajo fotografije"
+    },
+    {
+     "en": "Teachers should grade harshly",
+     "sl": "Učitelji naj strogo ocenjujejo"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "chapters/09-textbook",
+   "q": {
+    "en": "What does Erin McCarthy have her students do with old textbooks?",
+    "sl": "Kaj Erin McCarthy počne s starimi učbeniki?"
+   },
+   "o": [
+    {
+     "en": "Memorize them",
+     "sl": "Učenci se jih naučijo na pamet"
+    },
+    {
+     "en": "Compare them with current ones and rewrite chapters",
+     "sl": "Primerjajo jih z novimi in na novo napišejo poglavja"
+    },
+    {
+     "en": "Throw them away",
+     "sl": "Zavržejo jih"
+    },
+    {
+     "en": "Sell them",
+     "sl": "Prodajo jih"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/psychological-safety",
+   "q": {
+    "en": "What did Amy Edmondson find about better hospital teams?",
+    "sl": "Kaj je Amy Edmondson ugotovila o boljših bolnišničnih ekipah?"
+   },
+   "o": [
+    {
+     "en": "They made no errors",
+     "sl": "Niso delale napak"
+    },
+    {
+     "en": "They reported more errors",
+     "sl": "Poročale so več napak"
+    },
+    {
+     "en": "They hid their errors",
+     "sl": "Skrivale so napake"
+    },
+    {
+     "en": "They had more conflict",
+     "sl": "Imele so več konfliktov"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/psychological-safety",
+   "q": {
+    "en": "Which zone combines high psychological safety with high accountability?",
+    "sl": "Katera cona združuje visoko psihološko varnost in visoko odgovornost?"
+   },
+   "o": [
+    {
+     "en": "Comfort zone",
+     "sl": "Cona udobja"
+    },
+    {
+     "en": "Anxiety zone",
+     "sl": "Cona tesnobe"
+    },
+    {
+     "en": "Learning zone",
+     "sl": "Cona učenja"
+    },
+    {
+     "en": "Apathy zone",
+     "sl": "Cona apatije"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 10,
+   "page": "concepts/process-accountability",
+   "q": {
+    "en": "Under process accountability, how should a bad outcome after a well-reasoned decision be treated?",
+    "sl": "Kako naj se pri odgovornosti za proces obravnava slab izid po dobro premišljeni odločitvi?"
+   },
+   "o": [
+    {
+     "en": "As a failure to punish",
+     "sl": "Kot neuspeh, ki ga je treba kaznovati"
+    },
+    {
+     "en": "As an experiment to learn from",
+     "sl": "Kot poskus, iz katerega se učiš"
+    },
+    {
+     "en": "As proof the process was wrong",
+     "sl": "Kot dokaz, da je bil proces napačen"
+    },
+    {
+     "en": "It should be hidden",
+     "sl": "Treba ga je skriti"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 10,
+   "page": "chapters/10-culture",
+   "q": {
+    "en": "What was NASA's cultural problem before Columbia, according to Grant?",
+    "sl": "Kaj je bila po Grantu kulturna težava NASE pred nesrečo Columbie?"
+   },
+   "o": [
+    {
+     "en": "Engineers had to prove something was dangerous rather than safe",
+     "sl": "Inženirji so morali dokazati, da je nekaj nevarno, namesto da je varno"
+    },
+    {
+     "en": "There were too many meetings",
+     "sl": "Sestankov je bilo preveč"
+    },
+    {
+     "en": "The budget was too small",
+     "sl": "Proračun je bil premajhen"
+    },
+    {
+     "en": "Astronauts weren't trained",
+     "sl": "Astronavti niso bili usposobljeni"
+    }
+   ],
+   "a": 0
   }
  ]
 }

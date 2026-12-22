@@ -268,3 +268,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 5–7 (SL + EN): Ples z nasprotniki, Slaba kri na igrišču, Šepetalci o cepivih in blagi zasliševalci; pojmi razprava kot ples, razredčenje argumentov, omajanje stereotipov, motivacijski intervju, kakovostno poslušanje; raziskave Rackhamovi pogajalci (številke iz ozadja, ⚠️), navijači Red Soxov in Yankeejev.
 - Orodji v `think-tools.js`: `dilution` (Andersonov model povprečenja, najboljša izbira razlogov; številke v besedilu preverjene) in `mi` (vadnica motivacijskega intervjuja: 8 situacij, vrste odzivov, razmerje odsevov in vprašanj); preverjeni v jsdom.
 - Kviz: 39 vprašanj; 100 kartic; 29 točk za preverjanje (⚠️).
+
+## [2026-12-22] enrich | Premisli še enkrat: faza 4, III. del (pogl. 8–10)
+- Poglavja 8–10 (SL + EN): Nabiti pogovori, Na novo napisan učbenik, Tako pa še nikoli nismo delali; pojmi črno-bela pristranost in zapletanje (s simulacijo `polarize` in dvema grafoma), učinek osuplosti, psihološka varnost in odgovornost, odgovornost za proces; raziskava laboratorij za težke pogovore (Coleman); praksa več osnutkov (Austinov metulj).
+- Model `polarize` popravljen na lestvico 0–100 (tabora pri 50 ± G/2), ker grafi negativnih vrednosti ne prikažejo; dinamika je enaka, razdalje so polovične; številke v besedilu ponovno preverjene.
+- Kviz: 52 vprašanj; 131 kartic; 40 točk za preverjanje (⚠️).
