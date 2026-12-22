@@ -1,6 +1,7 @@
 // Interactive tools for the study section: calculators and games that are not stock-and-flow models.
 // Embedded in a wiki page exactly like a simulation:  > [!sim] bayes   (sim.js hands them over to TOOLS).
 // A tool: { title: {en, sl}, mount(el, lang) }.
+import { SPEAK_TOOLS } from "./speak-tools.js";
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const pct = (x, d = 1) => (x * 100).toFixed(x * 100 < 1 && x > 0 ? 2 : d).replace(/\.0+$/, "") + " %";
 const slider = (id, label, min, max, step, value, unit = "") =>
@@ -711,4 +712,5 @@ export const TOOLS = {
   dilemma: { title: { en: PD_T.en.title, sl: PD_T.sl.title }, mount: mountDilemma },
   regression: { title: { en: REG_T.en.title, sl: REG_T.sl.title }, mount: mountRegression },
   confounder: { title: { en: CONF_T.en.title, sl: CONF_T.sl.title }, mount: mountConfounder },
+  ...SPEAK_TOOLS,
 };

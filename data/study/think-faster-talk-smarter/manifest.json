@@ -1,0 +1,131 @@
+{
+ "book": "think-faster-talk-smarter",
+ "pages": {
+  "chapters/00-introduction": {
+   "en": {
+    "title": "Introduction",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Uvod",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "chapters/01-calm": {
+   "en": {
+    "title": "Ch. 1 Calm: Tame the Anxiety Beast",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "1. pogl. Umiri se: ukroti zver tesnobe",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/abcs-of-anxiety": {
+   "en": {
+    "title": "The ABCs of speaking anxiety",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tesnoba po ABC",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/anxiety-management-plan": {
+   "en": {
+    "title": "Anxiety Management Plan (AMP)",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Načrt za obvladovanje tesnobe (AMP)",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/anxiety-reappraisal": {
+   "en": {
+    "title": "Reframing anxiety as excitement",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tesnoba kot vznemirjenje",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/filler-words": {
+   "en": {
+    "title": "Filler words and the breath",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Mašila in dih",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/spontaneous-speaking": {
+   "en": {
+    "title": "Spontaneous speaking",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Spontano govorjenje",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "concepts/spotlight-effect": {
+   "en": {
+    "title": "The spotlight effect",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Učinek žarometa",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "Think Faster, Talk Smarter: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Think Faster, Talk Smarter: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   }
+  }
+ }
+}

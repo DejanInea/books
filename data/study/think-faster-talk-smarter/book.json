@@ -1,0 +1,83 @@
+{
+  "id": "think-faster-talk-smarter",
+  "title": { "en": "Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot", "sl": "Think Faster, Talk Smarter (Misli hitreje, govori pametneje)" },
+  "author": "Matt Abrahams",
+  "year": 2023,
+  "cover": "https://covers.openlibrary.org/b/id/14590000-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    { "title": { "en": "Front matter", "sl": "Uvodni del" }, "chapters": ["00-introduction"] },
+    { "title": { "en": "Part I: The method, seven steps to better spontaneous speaking", "sl": "I. del: Metoda, sedem korakov do boljšega spontanega govorjenja" }, "chapters": ["01-calm", "02-unlock", "03-redefine", "04-listen", "05-structure", "06-focus", "07-hone"] },
+    { "title": { "en": "Part II: Talking smarter in specific situations", "sl": "II. del: Pametnejši govor v konkretnih situacijah" }, "chapters": ["08-small-talk", "09-toasts", "10-pitch", "11-q-and-a", "12-feedback", "13-apologies", "14-conflict"] },
+    { "title": { "en": "Back matter", "sl": "Zaključni del" }, "chapters": ["15-epilogue"] }
+  ],
+  "chapters": {
+    "00-introduction": { "n": 0, "title": { "en": "Introduction", "sl": "Uvod" }, "pages": [
+      ["concepts/spontaneous-speaking", "Spontaneous speaking", "Spontano govorjenje"]
+    ]},
+    "01-calm": { "n": 1, "title": { "en": "Calm: Tame the Anxiety Beast", "sl": "Umiri se: ukroti zver tesnobe" }, "pages": [
+      ["concepts/abcs-of-anxiety", "The ABCs of speaking anxiety", "Tesnoba po ABC"],
+      ["concepts/anxiety-reappraisal", "Reframing anxiety as excitement", "Tesnoba kot vznemirjenje"],
+      ["concepts/spotlight-effect", "The spotlight effect", "Učinek žarometa"],
+      ["concepts/filler-words", "Filler words and the breath", "Mašila in dih", "fillers"],
+      ["concepts/anxiety-management-plan", "Anxiety Management Plan (AMP)", "Načrt za obvladovanje tesnobe (AMP)", "amp"]
+    ]},
+    "02-unlock": { "n": 2, "title": { "en": "Unlock: Maximize Mediocrity", "sl": "Odkleni: maksimiraj povprečnost" }, "pages": [
+      ["concepts/maximize-mediocrity", "Maximize mediocrity", "Maksimiraj povprečnost"],
+      ["concepts/dare-to-be-dull", "Dare to be dull", "Drzni si biti dolgočasen"],
+      ["concepts/missed-takes", "Mistakes as missed takes", "Napake kot zgrešeni posnetki"]
+    ]},
+    "03-redefine": { "n": 3, "title": { "en": "Redefine: Mind Your Mindset", "sl": "Preokviri: pazi na miselnost" }, "pages": [
+      ["concepts/threat-vs-opportunity", "Threat or opportunity", "Grožnja ali priložnost"],
+      ["concepts/yes-and", "Yes, and …", "Da, in …"]
+    ]},
+    "04-listen": { "n": 4, "title": { "en": "Listen: Don't Just Do Something … Stand There!", "sl": "Poslušaj: ne naredi kar nekaj … obstani!" }, "pages": [
+      ["concepts/pace-space-grace", "Pace, space, grace", "Tempo, prostor, milost"],
+      ["concepts/deep-listening", "Deep listening: what, how, why", "Globoko poslušanje: kaj, kako, zakaj"],
+      ["concepts/paraphrasing", "Paraphrasing", "Parafraziranje"]
+    ]},
+    "05-structure": { "n": 5, "title": { "en": "Structure: Structure Your Spontaneity", "sl": "Strukturiraj: daj spontanosti zgradbo" }, "pages": [
+      ["concepts/structure-sets-you-free", "Structure sets you free", "Struktura osvobaja", "spot"],
+      ["structures/what-so-what-now-what", "What? So what? Now what?", "Kaj? In kaj potem? Kaj zdaj?", "builder"],
+      ["structures/problem-solution-benefit", "Problem, solution, benefit", "Problem, rešitev, korist"]
+    ]},
+    "06-focus": { "n": 6, "title": { "en": "Focus: The F-Word of Spontaneous Speaking", "sl": "Fokus: beseda na F spontanega govorjenja" }, "pages": [
+      ["concepts/focus-prac", "Precision, relevance, accessibility, concision", "Natančnost, relevantnost, dostopnost, jedrnatost", "concise"],
+      ["concepts/curse-of-knowledge", "The curse of knowledge", "Prekletstvo znanja"]
+    ]},
+    "07-hone": { "n": 7, "title": { "en": "Hone: Project Your Unique Presence", "sl": "Izpili: pokaži svojo edinstveno navzočnost" }, "pages": [
+      ["concepts/presence", "Authentic presence", "Pristna navzočnost"]
+    ]},
+    "08-small-talk": { "n": 8, "title": { "en": "Application #1: Going Big on Small Talk", "sl": "Uporaba 1: Velike stvari v malem pogovoru" }, "pages": [] },
+    "09-toasts": { "n": 9, "title": { "en": "Application #2: Toasts That Tantalize (and Tributes and Introductions, Too)", "sl": "Uporaba 2: Napitnice, ki navdušijo (pa še poklonitve in predstavitve)" }, "pages": [
+      ["structures/toast-what", "WHAT: the toast structure", "WHAT: zgradba napitnice"]
+    ]},
+    "10-pitch": { "n": 10, "title": { "en": "Application #3: Make That (Im)perfect Pitch", "sl": "Uporaba 3: (Ne)popolna predstavitev ideje" }, "pages": [
+      ["structures/pitch-starters", "Four sentence starters for a pitch", "Štirje začetki stavkov za predstavitev ideje"]
+    ]},
+    "11-q-and-a": { "n": 11, "title": { "en": "Application #4: Rocking the Q&A", "sl": "Uporaba 4: Blesti v vprašanjih in odgovorih" }, "pages": [
+      ["structures/qa-add", "ADD: answering questions", "ADD: odgovarjanje na vprašanja"]
+    ]},
+    "12-feedback": { "n": 12, "title": { "en": "Application #5: Feedback That Doesn't Flop", "sl": "Uporaba 5: Povratna informacija, ki ne pogori" }, "pages": [
+      ["structures/feedback-4i", "The 4 I's of feedback", "4 I povratne informacije"]
+    ]},
+    "13-apologies": { "n": 13, "title": { "en": "Application #6: The Secrets to Saying We're Sorry", "sl": "Uporaba 6: Skrivnosti opravičila" }, "pages": [
+      ["structures/apology-aaa", "AAA: the apology structure", "AAA: zgradba opravičila"]
+    ]},
+    "14-conflict": { "n": 14, "title": { "en": "Application #7: Staying Calm, Focused, and Clear When Conflict Strikes", "sl": "Uporaba 7: Mirno, osredotočeno in jasno, ko udari konflikt" }, "pages": [
+      ["concepts/conflict-deescalation", "Speaking in conflict", "Govorjenje v konfliktu"]
+    ]},
+    "15-epilogue": { "n": 15, "title": { "en": "Epilogue and appendices", "sl": "Epilog in dodatki" }, "pages": [
+      ["structures/structure-library", "Structure library (Appendix 1)", "Knjižnica struktur (dodatek 1)"]
+    ]}
+  },
+  "sims": [
+    ["amp", "concepts/anxiety-management-plan"],
+    ["fillers", "concepts/filler-words"],
+    ["spot", "concepts/structure-sets-you-free"],
+    ["builder", "structures/what-so-what-now-what"],
+    ["concise", "concepts/focus-prac"]
+  ]
+}

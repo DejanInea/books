@@ -1,0 +1,159 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/00-introduction",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Introduction",
+    "sl": "Uvod"
+   }
+  },
+  {
+   "id": "chapters/01-calm",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 Calm: Tame the Anxiety Beast",
+    "sl": "1. pogl. Umiri se: ukroti zver tesnobe"
+   }
+  },
+  {
+   "id": "concepts/abcs-of-anxiety",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "The ABCs of speaking anxiety",
+    "sl": "Tesnoba po ABC"
+   }
+  },
+  {
+   "id": "concepts/anxiety-management-plan",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Anxiety Management Plan (AMP)",
+    "sl": "Načrt za obvladovanje tesnobe (AMP)"
+   }
+  },
+  {
+   "id": "concepts/anxiety-reappraisal",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Reframing anxiety as excitement",
+    "sl": "Tesnoba kot vznemirjenje"
+   }
+  },
+  {
+   "id": "concepts/filler-words",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Filler words and the breath",
+    "sl": "Mašila in dih"
+   }
+  },
+  {
+   "id": "concepts/spontaneous-speaking",
+   "type": "concept",
+   "chapter": 0,
+   "title": {
+    "en": "Spontaneous speaking",
+    "sl": "Spontano govorjenje"
+   }
+  },
+  {
+   "id": "concepts/spotlight-effect",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "The spotlight effect",
+    "sl": "Učinek žarometa"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Think Faster, Talk Smarter: overview",
+    "sl": "Think Faster, Talk Smarter: pregled"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/00-introduction",
+   "chapters/01-calm"
+  ],
+  [
+   "chapters/00-introduction",
+   "concepts/spontaneous-speaking"
+  ],
+  [
+   "chapters/01-calm",
+   "concepts/abcs-of-anxiety"
+  ],
+  [
+   "chapters/01-calm",
+   "concepts/anxiety-reappraisal"
+  ],
+  [
+   "chapters/01-calm",
+   "concepts/spotlight-effect"
+  ],
+  [
+   "chapters/01-calm",
+   "concepts/filler-words"
+  ],
+  [
+   "chapters/01-calm",
+   "concepts/anxiety-management-plan"
+  ],
+  [
+   "concepts/abcs-of-anxiety",
+   "concepts/anxiety-management-plan"
+  ],
+  [
+   "concepts/abcs-of-anxiety",
+   "concepts/anxiety-reappraisal"
+  ],
+  [
+   "concepts/anxiety-management-plan",
+   "concepts/spotlight-effect"
+  ],
+  [
+   "concepts/anxiety-management-plan",
+   "concepts/filler-words"
+  ],
+  [
+   "concepts/abcs-of-anxiety",
+   "concepts/spontaneous-speaking"
+  ],
+  [
+   "chapters/00-introduction",
+   "index"
+  ],
+  [
+   "chapters/01-calm",
+   "index"
+  ],
+  [
+   "concepts/spontaneous-speaking",
+   "index"
+  ],
+  [
+   "concepts/abcs-of-anxiety",
+   "index"
+  ],
+  [
+   "concepts/anxiety-management-plan",
+   "index"
+  ],
+  [
+   "concepts/filler-words",
+   "index"
+  ]
+ ]
+}

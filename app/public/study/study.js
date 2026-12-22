@@ -16,7 +16,7 @@ const REPO = "https://github.com/DejanInea/books/blob/main/";
 const I18N = {
   sl: {
     study: "Študij", library: "← Knjižnica", guides: "Študijski vodiči", guidesIntro: "Izberi knjigo. Vsak vodič ima poglavja, pojme, interaktivna orodja, kartice in kviz v slovenščini in angleščini.", openGuide: "Odpri vodič", nPages: "strani", nTools: "orodij", allGuides: "Vsi vodiči", overview: "Pregled", glossary: "Slovarček", cheatSheet: "Plonk listek", conceptMap: "Pojmovni zemljevid",
-    sims: "Simulacije", progress: "Napredek", chaptersRead: "poglavij označenih kot prebrano", pagesRead: "strani označenih",
+    sims: "Simulacije", simTools: "Orodja za vajo", progress: "Napredek", chaptersRead: "poglavij označenih kot prebrano", pagesRead: "strani označenih",
     soon: "v pripravi", markRead: "Označi kot prebrano", isRead: "✓ Prebrano", myNotes: "Moji zapiski",
     notesPh: "Tvoje misli, primeri iz tvojega življenja, vprašanja … (shrani se samodejno v tem brskalniku)",
     notesTitle: "Moji zapiski in napredek", exportJson: "Izvozi JSON", exportMd: "Izvozi Markdown", importJson: "Uvozi JSON",
@@ -28,7 +28,7 @@ const I18N = {
     leverage: "Raziskovalec točk vzvoda", levIntro: "Dvanajst mest za poseg v sistem, od najšibkejšega (12) do najmočnejšega (1). Klikni točko za razlago in primere.",
     levDomain: "Primeri iz področja", levWhat: "Kaj je", levWhy: "Zakaj je na tem mestu", levOpen: "Odpri stran", levQuiz: "Vaja: katera točka vzvoda je to?",
     levQuizIntro: "Za vsak poseg izberi številko točke vzvoda. Nekateri imajo več dobrih odgovorov.", levRight: "Pravilno", levAlso: "Pravilno; dober odgovor je tudi", levWrong: "Ne čisto. Najboljši odgovor:", levOk: "Tudi pravilno. Najboljši odgovor:", levNext: "Naslednje", levScore: "Rezultat", levAgain: "Še enkrat", levWeak: "šibkejši vzvod", levStrong: "močnejši vzvod",
-    type_glossary: "slovarček", "type_cheat-sheet": "plonk listek", type_bias: "napaka mišljenja", type_tool: "orodje",
+    type_glossary: "slovarček", "type_cheat-sheet": "plonk listek", type_bias: "napaka mišljenja", type_tool: "orodje", type_structure: "struktura",
     cards: "Kartice", cardsIntro: "Ponavljanje po Leitnerjevem sistemu: kartica, ki jo znaš, gre v višji predal in pride nazaj kasneje; ko je ne znaš, gre nazaj v prvi predal.",
     deck: "Kup", deckAll: "vse", deckRecall: "vprašanja za priklic", deckTerms: "izrazi iz slovarčka", due: "za danes", boxes: "Predali", box: "predal",
     showAnswer: "Pokaži odgovor", knew: "Znal sem", didnt: "Nisem znal", noneDue: "Za danes ni več kartic v tem kupu. Pridi jutri ali izberi drug kup.", practiceAll: "Vadi vse vseeno", resetCards: "Ponastavi napredek kartic", resetAsk: "Ponastavim napredek vseh kartic te knjige?", fromPage: "S strani",
@@ -38,7 +38,7 @@ const I18N = {
   },
   en: {
     study: "Study", library: "← Library", guides: "Study guides", guidesIntro: "Pick a book. Each guide has chapters, concepts, interactive tools, flashcards and a quiz in Slovenian and English.", openGuide: "Open guide", nPages: "pages", nTools: "tools", allGuides: "All guides", overview: "Overview", glossary: "Glossary", cheatSheet: "Cheat sheet", conceptMap: "Concept map",
-    sims: "Simulations", progress: "Progress", chaptersRead: "chapters marked read", pagesRead: "pages marked",
+    sims: "Simulations", simTools: "Practice tools", progress: "Progress", chaptersRead: "chapters marked read", pagesRead: "pages marked",
     soon: "in preparation", markRead: "Mark as read", isRead: "✓ Read", myNotes: "My notes",
     notesPh: "Your thoughts, examples from your own life, questions … (saved automatically in this browser)",
     notesTitle: "My notes and progress", exportJson: "Export JSON", exportMd: "Export Markdown", importJson: "Import JSON",
@@ -50,7 +50,7 @@ const I18N = {
     leverage: "Leverage points explorer", levIntro: "Twelve places to intervene in a system, from the weakest (12) to the strongest (1). Click a point for an explanation and examples.",
     levDomain: "Examples from", levWhat: "What it is", levWhy: "Why it sits here", levOpen: "Open page", levQuiz: "Exercise: which leverage point is this?",
     levQuizIntro: "For each intervention, pick the number of the leverage point. Some have more than one good answer.", levRight: "Right", levAlso: "Right; also a good answer:", levWrong: "Not quite. Best answer:", levOk: "Also right. Best answer:", levNext: "Next", levScore: "Score", levAgain: "Try again", levWeak: "weaker leverage", levStrong: "stronger leverage",
-    type_glossary: "glossary", "type_cheat-sheet": "cheat sheet", type_bias: "thinking error", type_tool: "tool",
+    type_glossary: "glossary", "type_cheat-sheet": "cheat sheet", type_bias: "thinking error", type_tool: "tool", type_structure: "structure",
     cards: "Flashcards", cardsIntro: "Leitner-box review: a card you know moves up a box and comes back later; a card you miss goes back to box 1.",
     deck: "Deck", deckAll: "all", deckRecall: "recall questions", deckTerms: "glossary terms", due: "due today", boxes: "Boxes", box: "box",
     showAnswer: "Show answer", knew: "I knew it", didnt: "I didn't", noneDue: "No more cards due today in this deck. Come back tomorrow or pick another deck.", practiceAll: "Practise all anyway", resetCards: "Reset flashcard progress", resetAsk: "Reset progress for all flashcards of this book?", fromPage: "From page",
@@ -178,7 +178,7 @@ async function renderLanding(id) {
             </div>
             ${ch.pages.length ? `<ul class="pages">${ch.pages.map(([p]) => pageLi(p)).join("")}</ul>` : ""}
           </div>`; }).join("")}`).join("")}
-      <h3 class="part">${t("sims")}</h3>
+      <h3 class="part">${t(simsLabel(book))}</h3>
       <div class="sim-grid">${book.sims.map(([sid, p]) => MODELS[sid] || TOOLS[sid]
         ? `<a class="sim-card" href="#/b/${id}/sim/${sid}"><b>${esc(simTitle(sid))}</b><span class="muted">${esc(pageTitle(man, book, p))}</span></a>`
         : `<span class="sim-card todo"><b>${esc(pageTitle(man, book, p))}</b><span class="muted">${t("soon")}</span></span>`).join("")}</div>
@@ -233,10 +233,12 @@ async function renderPage(id, p) {
   window.scrollTo(0, 0);
 }
 
+// A guide whose sims are all practice tools (no stock-and-flow models) calls them tools, not simulations.
+const simsLabel = (book) => ((book.sims || []).length && book.sims.every(([s]) => TOOLS[s] && !MODELS[s]) ? "simTools" : "sims");
 async function renderSim(id, sid) {
   const { book, manifest: man } = await bookData(id);
   const p = (book.sims.find(([s]) => s === sid) || [])[1];
-  view().innerHTML = `<nav class="crumbs"><a href="#/b/${id}">${esc(L(book.title))}</a> › ${t("sims")}</nav>
+  view().innerHTML = `<nav class="crumbs"><a href="#/b/${id}">${esc(L(book.title))}</a> › ${t(simsLabel(book))}</nav>
     <div class="sim-embed"></div>
     ${p ? `<p>${t("simFor")}: ${has(man, p, "en") || has(man, p, "sl") ? `<a href="#/b/${id}/p/${p}">${esc(pageTitle(man, book, p))}</a>` : esc(pageTitle(man, book, p))}</p>` : ""}`;
   mountSim(view().querySelector(".sim-embed"), sid, lang);
@@ -391,7 +393,7 @@ async function renderQuiz(id) {
 }
 
 // ---------- concept map (data/study/<book>/graph.json): force layout in SVG, no library ----------
-const TYPE_COLORS = { chapter: "#555e66", concept: "#2f6f8f", zoo: "#3d7a4a", trap: "#c0632d", "leverage-point": "#7a5c99", wisdom: "#8a6d1f", overview: "#333", glossary: "#888", "cheat-sheet": "#888", bias: "#b03a48", tool: "#3d7a4a" };
+const TYPE_COLORS = { chapter: "#555e66", concept: "#2f6f8f", zoo: "#3d7a4a", trap: "#c0632d", "leverage-point": "#7a5c99", wisdom: "#8a6d1f", overview: "#333", glossary: "#888", "cheat-sheet": "#888", bias: "#b03a48", tool: "#3d7a4a", structure: "#7a5c99" };
 const mapLayouts = {};
 function layoutGraph(g) {
   const N = g.nodes.length, idx = Object.fromEntries(g.nodes.map((n, i) => [n.id, i]));

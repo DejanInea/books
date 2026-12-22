@@ -1,0 +1,384 @@
+{
+ "en": [
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Why is spontaneous speaking scarier than a formal talk for many people?",
+   "a": "Because there is no time to prepare and no script or outline to fall back on."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What is the \"plumbing reversal\"?",
+   "a": "The body's stress response: palms, normally dry, start sweating, while the mouth, normally moist, goes dry."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What does Irma's story illustrate?",
+   "a": "That a single humiliating impromptu-speaking experience can trigger a vicious cycle of avoidance that constrains a whole life (her choice of career)."
+  },
+  {
+   "id": "chapters/00-introduction#4",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Why \"life isn't a TED Talk\"?",
+   "a": "Because TED Talks and famous speakers' appearances are scripted, rehearsed and sometimes edited; spontaneous replies shouldn't be judged by rehearsed standards but aim at connection."
+  },
+  {
+   "id": "chapters/00-introduction#5",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What is the book's central paradox?",
+   "a": "That you must prepare to be spontaneous: the skills that free us in the moment are built in advance through practice."
+  },
+  {
+   "id": "chapters/00-introduction#6",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Name the seven steps of the method.",
+   "a": "Calm, Unlock, Redefine, Listen, Structure, Focus, Hone."
+  },
+  {
+   "id": "chapters/01-calm#1",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "What is the goal of managing anxiety, according to Abrahams?",
+   "a": "Not to eliminate anxiety but to keep it from hampering us; moderate stress is even helpful."
+  },
+  {
+   "id": "chapters/01-calm#2",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "What are the two prongs of managing anxiety?",
+   "a": "The symptoms that arise in the moment, and the underlying sources of anxiety; chapter 1 deals mainly with symptoms."
+  },
+  {
+   "id": "chapters/01-calm#3",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "What do the letters ABC stand for?",
+   "a": "Affective symptoms (feelings), behavioural or physiological ones (body), and cognitive ones (thoughts)."
+  },
+  {
+   "id": "chapters/01-calm#4",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "What inhale-to-exhale ratio does he recommend?",
+   "a": "Exhale twice as long as you inhale, e.g. in for 3, out for 6."
+  },
+  {
+   "id": "chapters/01-calm#5",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Why does holding something cold help?",
+   "a": "Because hands regulate body temperature; cooling down reduces blushing and sweating."
+  },
+  {
+   "id": "chapters/01-calm#6",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "How do you get rid of fillers between sentences?",
+   "a": "Land each sentence so you're out of breath at its end; since you can't speak while inhaling, an inhale and a pause replace the filler."
+  },
+  {
+   "id": "chapters/01-calm#7",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "What do you do when you blank out?",
+   "a": "Repeat what you just said (go back to go forward), or ask a generic question you prepared in advance."
+  },
+  {
+   "id": "chapters/01-calm#8",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "What is an AMP and how many techniques should it hold?",
+   "a": "A personal Anxiety Management Plan of 3–5 chosen techniques, often with an acronym for easy recall."
+  },
+  {
+   "id": "chapters/01-calm#9",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "What do the sample acronyms BOOM and ARC stand for?",
+   "a": "BOOM: be present-oriented, observe your movements, oxygenate (long exhale), mantra. ARC: acknowledge anxiety is normal, rationalize, cool yourself down."
+  },
+  {
+   "id": "concepts/abcs-of-anxiety#1",
+   "page": "concepts/abcs-of-anxiety",
+   "kind": "recall",
+   "q": "Which ABC group do a dry mouth, a blank mind and a feeling of vulnerability belong to?",
+   "a": "Dry mouth: behavioural/physiological (B). Blank mind: cognitive (C). Vulnerability: affective (A)."
+  },
+  {
+   "id": "concepts/abcs-of-anxiety#2",
+   "page": "concepts/abcs-of-anxiety",
+   "kind": "recall",
+   "q": "Why does it matter to sort symptoms into groups?",
+   "a": "Because each group needs different techniques; a personal plan should cover the symptoms that bother you most."
+  },
+  {
+   "id": "concepts/anxiety-management-plan#1",
+   "page": "concepts/anxiety-management-plan",
+   "kind": "recall",
+   "q": "Why should an AMP contain only 3–5 techniques?",
+   "a": "Because under stress you can't recall a longer list; the chosen techniques should target the symptoms that bother you most."
+  },
+  {
+   "id": "concepts/anxiety-management-plan#2",
+   "page": "concepts/anxiety-management-plan",
+   "kind": "recall",
+   "q": "What goes in a \"spontaneous speaking kit\"?",
+   "a": "For example a cold bottle of water, a lozenge and a card with your mantra, all to hand before the event."
+  },
+  {
+   "id": "concepts/anxiety-reappraisal#1",
+   "page": "concepts/anxiety-reappraisal",
+   "kind": "recall",
+   "q": "What did Alison Wood Brooks show?",
+   "a": "That people who say \"I am excited\" out loud before speaking perform better, feel more excited, and see speaking as an opportunity."
+  },
+  {
+   "id": "concepts/anxiety-reappraisal#2",
+   "page": "concepts/anxiety-reappraisal",
+   "kind": "recall",
+   "q": "Why is it easier to move from anxiety to excitement than to calm?",
+   "a": "Because anxiety and excitement are both high-arousal states; only the label (valence) has to change, not the level of arousal."
+  },
+  {
+   "id": "concepts/filler-words#1",
+   "page": "concepts/filler-words",
+   "kind": "recall",
+   "q": "Why can't a filler come out if you \"land\" your sentence?",
+   "a": "Because speaking is exit-only: once you're out of air at the end of a sentence, the next step is to inhale, and you can't speak while inhaling."
+  },
+  {
+   "id": "concepts/filler-words#2",
+   "page": "concepts/filler-words",
+   "kind": "recall",
+   "q": "What is the technique's side effect?",
+   "a": "It builds a short pause into your speech that lets listeners catch up and reflect."
+  },
+  {
+   "id": "concepts/spontaneous-speaking#1",
+   "page": "concepts/spontaneous-speaking",
+   "kind": "recall",
+   "q": "What musical metaphor does Abrahams use for spontaneous speaking?",
+   "a": "Jazz: improvising in a shared groove within a known structure, as opposed to a classical pianist who memorises every note."
+  },
+  {
+   "id": "concepts/spontaneous-speaking#2",
+   "page": "concepts/spontaneous-speaking",
+   "kind": "recall",
+   "q": "Why does memorising hurt spontaneous speaking?",
+   "a": "Because you focus on recalling the text, freeze up and miss what's happening around you, so you can't adapt."
+  },
+  {
+   "id": "concepts/spotlight-effect#1",
+   "page": "concepts/spotlight-effect",
+   "kind": "recall",
+   "q": "What is the spotlight effect?",
+   "a": "The tendency to overestimate how much others notice our mistakes, appearance or nerves, since they're mostly busy with themselves."
+  },
+  {
+   "id": "concepts/spotlight-effect#2",
+   "page": "concepts/spotlight-effect",
+   "kind": "recall",
+   "q": "Which two questions make up getting rational?",
+   "a": "What are the odds I'll fail (and so that I won't), and what's the worst that can happen."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Zakaj je spontano govorjenje za mnoge strašnejše od formalnega nastopa?",
+   "a": "Ker ni časa za pripravo ter ni scenarija ali orisa, na katerega bi se oprli."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kaj je »obrat vodovoda« (*plumbing reversal*)?",
+   "a": "Telesni odziv na stres: dlani, ki so običajno suhe, se potijo, usta, ki so običajno vlažna, pa se izsušijo."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kaj ponazarja zgodba o Irmi?",
+   "a": "Da lahko ena sama ponižujoča izkušnja z improviziranim govorom sproži začaran krog izogibanja, ki omeji celo življenje (izbira poklica)."
+  },
+  {
+   "id": "chapters/00-introduction#4",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Zakaj »življenje ni govor TED«?",
+   "a": "Ker so govori TED in nastopi znanih govorcev napisani, vadeni in včasih zmontirani; spontanih odzivov ne smemo meriti z merili za vadene nastope, ampak ciljati na povezavo."
+  },
+  {
+   "id": "chapters/00-introduction#5",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kakšen je osrednji paradoks knjige?",
+   "a": "Da se je na spontanost treba pripraviti: veščine, ki nas v trenutku osvobodijo, gojimo vnaprej z vajo."
+  },
+  {
+   "id": "chapters/00-introduction#6",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Naštej sedem korakov metode.",
+   "a": "Umiri se (Calm), odkleni (Unlock), preokviri (Redefine), poslušaj (Listen), strukturiraj (Structure), fokus (Focus), izpili (Hone)."
+  },
+  {
+   "id": "chapters/01-calm#1",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kaj je cilj obvladovanja tesnobe po Abrahamsu?",
+   "a": "Ne odpraviti tesnobe, ampak preprečiti, da bi nas ovirala; zmeren stres je celo koristen."
+  },
+  {
+   "id": "chapters/01-calm#2",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kateri sta dve smeri obvladovanja tesnobe?",
+   "a": "Simptomi, ki se pojavijo v trenutku, in viri tesnobe; 1. poglavje obravnava predvsem simptome."
+  },
+  {
+   "id": "chapters/01-calm#3",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kaj pomenijo črke ABC?",
+   "a": "Afektivni simptomi (občutki), vedenjski oziroma fiziološki (telo) in kognitivni (misli)."
+  },
+  {
+   "id": "chapters/01-calm#4",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kakšno razmerje med vdihom in izdihom priporoča?",
+   "a": "Izdih naj bo dvakrat daljši od vdiha, npr. vdih 3, izdih 6."
+  },
+  {
+   "id": "chapters/01-calm#5",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Zakaj hladen predmet v roki pomaga?",
+   "a": "Ker roke uravnavajo telesno temperaturo; ohladitev zmanjša zardevanje in potenje."
+  },
+  {
+   "id": "chapters/01-calm#6",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kako se znebiš mašil med stavki?",
+   "a": "Stavke »pristaneš« tako, da ti na koncu zmanjka zraka; ker na vdihu ne moreš govoriti, namesto mašila pride vdih in premor."
+  },
+  {
+   "id": "chapters/01-calm#7",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kaj narediš, ko izgubiš nit?",
+   "a": "Ponoviš, kar si pravkar rekel (nazaj, da greš naprej), ali postaviš splošno vprašanje, ki si ga pripravil vnaprej."
+  },
+  {
+   "id": "chapters/01-calm#8",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kaj je AMP in koliko tehnik naj ima?",
+   "a": "Osebni načrt za obvladovanje tesnobe (Anxiety Management Plan) iz 3–5 izbranih tehnik, pogosto s kratico za lažji priklic."
+  },
+  {
+   "id": "chapters/01-calm#9",
+   "page": "chapters/01-calm",
+   "kind": "recall",
+   "q": "Kaj pomenita vzorčni kratici BOOM in ARC?",
+   "a": "BOOM: bodi v sedanjosti, opazuj gibe, oksigeniraj (dolg izdih), mantra. ARC: priznaj, da je tesnoba normalna, razumsko presodi, ohladi se."
+  },
+  {
+   "id": "concepts/abcs-of-anxiety#1",
+   "page": "concepts/abcs-of-anxiety",
+   "kind": "recall",
+   "q": "V katero skupino ABC sodi suha usta, v katero praznina v glavi in v katero občutek ranljivosti?",
+   "a": "Suha usta: vedenjski/fiziološki (B). Praznina v glavi: kognitivni (C). Ranljivost: afektivni (A)."
+  },
+  {
+   "id": "concepts/abcs-of-anxiety#2",
+   "page": "concepts/abcs-of-anxiety",
+   "kind": "recall",
+   "q": "Zakaj je pomembno ločiti simptome po skupinah?",
+   "a": "Ker vsaka skupina potrebuje druge tehnike; osebni načrt naj pokrije simptome, ki te najbolj motijo."
+  },
+  {
+   "id": "concepts/anxiety-management-plan#1",
+   "page": "concepts/anxiety-management-plan",
+   "kind": "recall",
+   "q": "Zakaj naj AMP vsebuje le 3–5 tehnik?",
+   "a": "Ker si pod stresom daljšega seznama ne zapomniš; izbrane tehnike naj ciljajo simptome, ki te najbolj motijo."
+  },
+  {
+   "id": "concepts/anxiety-management-plan#2",
+   "page": "concepts/anxiety-management-plan",
+   "kind": "recall",
+   "q": "Kaj naj vsebuje »komplet za spontano govorjenje«?",
+   "a": "Na primer hladno steklenico vode, pastilo in kartico z mantro, vse pri roki pred dogodkom."
+  },
+  {
+   "id": "concepts/anxiety-reappraisal#1",
+   "page": "concepts/anxiety-reappraisal",
+   "kind": "recall",
+   "q": "Kaj je pokazala Alison Wood Brooks?",
+   "a": "Da ljudje, ki pred nastopom na glas rečejo »Vznemirjen sem«, nastopijo bolje, se počutijo bolj vznemirjeno in nastop vidijo kot priložnost."
+  },
+  {
+   "id": "concepts/anxiety-reappraisal#2",
+   "page": "concepts/anxiety-reappraisal",
+   "kind": "recall",
+   "q": "Zakaj je lažje preiti iz tesnobe v vznemirjenje kot v mir?",
+   "a": "Ker sta tesnoba in vznemirjenje obe stanji visokega vzburjenja; spremeniti je treba le oznako (valenco), ne pa ravni vzburjenja."
+  },
+  {
+   "id": "concepts/filler-words#1",
+   "page": "concepts/filler-words",
+   "kind": "recall",
+   "q": "Zakaj mašila ne moreš izgovoriti, če stavek »pristaneš«?",
+   "a": "Ker je govor dogodek »samo izhod«: ko ti na koncu stavka zmanjka zraka, je naslednji korak vdih, med vdihom pa ne moreš govoriti."
+  },
+  {
+   "id": "concepts/filler-words#2",
+   "page": "concepts/filler-words",
+   "kind": "recall",
+   "q": "Kakšen je stranski učinek tehnike?",
+   "a": "V govor se vgradi kratek premor, ki poslušalcem da čas, da dohitijo in premislijo."
+  },
+  {
+   "id": "concepts/spontaneous-speaking#1",
+   "page": "concepts/spontaneous-speaking",
+   "kind": "recall",
+   "q": "S katero glasbeno prispodobo Abrahams opiše spontan govor?",
+   "a": "Z jazzom: improvizacija v skupnem »groovu« znotraj znane strukture, v nasprotju s klasičnim pianistom, ki si na pamet zapomni vsako noto."
+  },
+  {
+   "id": "concepts/spontaneous-speaking#2",
+   "page": "concepts/spontaneous-speaking",
+   "kind": "recall",
+   "q": "Zakaj memoriranje pri spontanem govoru škodi?",
+   "a": "Ker se osredotočiš na priklic besedila, zmrzneš in ne zaznaš, kaj se dogaja okoli tebe, zato se ne moreš prilagoditi."
+  },
+  {
+   "id": "concepts/spotlight-effect#1",
+   "page": "concepts/spotlight-effect",
+   "kind": "recall",
+   "q": "Kaj je učinek žarometa?",
+   "a": "Težnja, da precenjujemo, koliko drugi opazijo naše napake, videz ali živčnost, ker so v resnici večinoma zaposleni s sabo."
+  },
+  {
+   "id": "concepts/spotlight-effect#2",
+   "page": "concepts/spotlight-effect",
+   "kind": "recall",
+   "q": "Kateri dve vprašanji postavi razumska presoja?",
+   "a": "Kakšna je verjetnost, da mi spodleti (in torej, da mi ne), ter kaj je najhujše, kar se lahko zgodi."
+  }
+ ]
+}

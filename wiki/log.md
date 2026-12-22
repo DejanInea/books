@@ -195,3 +195,10 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Dodana na čakalno listo (status `want`), angleški izvirnik (Simon Element, 2023, ISBN 9781668010327, 256 str.); slovenskega prevoda ni bilo mogoče najti. Teme: uspeh-delo-ucenje, psihologija-custva.
 - Obogatitev: naslovnica, ključne besede, olKey. Nove strani: `books/think-faster-talk-smarter`, `authors/matt-abrahams`.
 - Začet načrt študijskega vodiča (veja `book/think-faster`).
+
+## [2026-12-22] enrich | Think Faster, Talk Smarter (Abrahams): faza 1, ogrodje, uvod, pogl. 1, orodja za vajo
+- Nov študijski razdelek `study/think-faster-talk-smarter/` (veja `book/think-faster`). Načrt ~46 strani v `data/study/…/book.json`: uvod, 7 korakov metode (I. del), 7 uporab (II. del), epilog; nova vrsta strani `structures/` (strukture govora, npr. *Kaj? In kaj potem? Kaj zdaj?*).
+- Raziskava: kazalo, uvod in 1. poglavje prebrani v predogledu založbe Macmillan (razširjena izdaja s 7 koraki in 7 uporabami; ameriški opisi prve izdaje navajajo 6 + 6); ostalo iz avtorjevih intervjujev (Stanford GSB, Next Big Idea Club) in povzetkov. Strukture WHAT, ADD, Problem–rešitev–korist potrjene; 4 I in AAA nepotrjeni (⚠️).
+- Nove strani (SL + EN): pregled, uvod, 1. pogl. (Umiri se), pojmi spontano govorjenje, tesnoba po ABC, tesnoba kot vznemirjenje, učinek žarometa, mašila in dih, načrt AMP.
+- Spletna stran: 5 orodij za vajo v `app/public/study/speak-tools.js` (načrt AMP z ritmom dihanja 3 : 6, števec mašil z mikrofonom, vaja govorjenja na mestu, sestavljalnik strukture, vaja jedrnatosti); vrsta strani »struktura«; vodič brez simulacij jih imenuje »Orodja za vajo«. Kviz: 10 vprašanj.
+- Odprto (⚠️): odgovor na vprašanje o čebuli, Stephaniin AMP, katera izdaja je v rokah uporabnika.
