@@ -255,8 +255,182 @@ function mountPlay(el, lang) {
   els(); plan();
 }
 
+// ---------- 4. Brainwriting (chapter 8) ----------
+// Generate alone → pool anonymously → rate alone → discuss the top ideas. One device, passed around.
+export function seededShuffle(arr, seed = 1) {
+  const a = arr.slice(); let s = seed >>> 0 || 1;
+  const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+// ratings: { rater: { ideaId: 1..5 } } → ideas sorted by mean rating (desc), with n and spread (sd).
+export function rankIdeas(ideas, ratings) {
+  return ideas.map((idea) => {
+    const xs = Object.values(ratings || {}).map((r) => r[idea.id]).filter((x) => Number.isFinite(x));
+    const n = xs.length, mean = n ? xs.reduce((a, b) => a + b, 0) / n : 0;
+    const sd = n > 1 ? Math.sqrt(xs.reduce((a, b) => a + (b - mean) ** 2, 0) / (n - 1)) : 0;
+    return { ...idea, n, mean, sd };
+  }).sort((a, b) => b.mean - a.mean || b.n - a.n);
+}
+const BW_T = {
+  en: { title: "Brainwriting: generate alone, judge alone, then talk", q: "Problem or question", qPh: "e.g. How could we cut onboarding time in half?", people: "Participants (comma-separated)",
+    steps: ["1 Generate", "2 Pool", "3 Rate", "4 Discuss"], who: "Who is at the keyboard?", idea: "One idea per entry", add: "Add idea", hidden: "ideas so far (hidden from others)", next: "Next step", back: "Back", reset: "Start over",
+    pool: "All ideas, shuffled and anonymous. Nobody knows whose idea is whose.", rateHelp: "Rate each idea 1–5 on your own. Hand the device to the next person when done.", done: "rated", top: "Ranked by average rating", spread: "spread",
+    split: "High spread: the group disagrees. Discuss this one first.", none: "No ideas yet.", min: "min", timer: "Timer",
+    tryThis: ["Write the question at the top, list participants, and give everyone 5–10 minutes alone to write ideas (pass the device around).", "Step 2 shows the pool shuffled: no names, no seniority, no loudest voice.", "In step 3 everyone rates privately. Only then (step 4) does the group talk, starting with the top ideas and the ones with the biggest disagreement.", "Compare with a normal meeting: count how many ideas came from the quietest person."] },
+  sl: { title: "Možgansko pisanje: sam ustvari, sam oceni, nato se pogovorite", q: "Problem ali vprašanje", qPh: "npr. Kako bi prepolovili čas uvajanja novih sodelavcev?", people: "Udeleženci (ločeni z vejico)",
+    steps: ["1 Ustvari", "2 Zberi", "3 Oceni", "4 Pogovor"], who: "Kdo je za tipkovnico?", idea: "Ena ideja na vnos", add: "Dodaj idejo", hidden: "idej do zdaj (skrite pred drugimi)", next: "Naslednji korak", back: "Nazaj", reset: "Začni znova",
+    pool: "Vse ideje, premešane in anonimne. Nihče ne ve, čigava je katera.", rateHelp: "Vsako idejo sam oceni od 1 do 5. Ko končaš, napravo daj naslednjemu.", done: "ocenil", top: "Razvrščeno po povprečni oceni", spread: "razpršenost",
+    split: "Velika razpršenost: skupina se ne strinja. O tej se pogovorite najprej.", none: "Še ni idej.", min: "min", timer: "Časovnik",
+    tryThis: ["Na vrh napiši vprašanje, naštej udeležence in vsakemu daj 5–10 minut, da sam zapiše ideje (napravo si podajate).", "2. korak pokaže premešane ideje: brez imen, brez položaja, brez najglasnejšega.", "V 3. koraku vsak oceni zase. Šele nato (4. korak) se skupina pogovori, najprej o najboljših idejah in o tistih z največ nestrinjanja.", "Primerjaj z običajnim sestankom: preštej, koliko idej je prišlo od najtišje osebe."] },
+};
+function mountBrainwriting(el, lang) {
+  const tx = BW_T[lang] || BW_T.en;
+  const st = store.get("brainwriting", { q: "", people: "", step: 0, ideas: [], ratings: {}, seed: 7, who: "" });
+  el.classList.add("simw", "toolw", "hp-bw");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns"><button class="small ghost" data-reset>${tx.reset}</button></span></div>
+    <label class="small">${tx.q} <input data-q placeholder="${esc(tx.qPh)}" maxlength="120" style="width:100%"></label>
+    <label class="small">${tx.people} <input data-people placeholder="Ana, Bor, Cene, Dina" maxlength="200" style="width:100%"></label>
+    <div class="hp-row small" data-steps></div>
+    <div data-body></div>
+    ${tryBox(lang, tx.tryThis)}`;
+  const $ = (s) => el.querySelector(s);
+  const save = () => store.set("brainwriting", st);
+  const people = () => st.people.split(",").map((s) => s.trim()).filter(Boolean);
+  $("[data-q]").value = st.q; $("[data-people]").value = st.people;
+  $("[data-q]").oninput = (e) => { st.q = e.target.value; save(); };
+  $("[data-people]").onchange = (e) => { st.people = e.target.value; save(); draw(); };
+  let tmr = null;
+  const draw = () => {
+    clearInterval(tmr);
+    $("[data-steps]").innerHTML = tx.steps.map((s, i) => `<button class="small${i === st.step ? "" : " ghost"}" data-step="${i}">${s}</button>`).join("");
+    el.querySelectorAll("[data-step]").forEach((b) => (b.onclick = () => { st.step = Number(b.dataset.step); if (st.step === 1) st.seed = (st.seed * 31 + st.ideas.length) % 100000 || 7; save(); draw(); }));
+    const ps = people(), body = $("[data-body]");
+    const whoSel = () => `<label class="small">${tx.who} <select data-who>${ps.map((p) => `<option${p === st.who ? " selected" : ""}>${esc(p)}</option>`).join("")}</select></label>`;
+    if (st.step === 0) {
+      const mine = st.ideas.filter((i) => i.by === (st.who || ps[0])).length;
+      body.innerHTML = `${whoSel()}
+        <div class="hp-row"><input data-idea placeholder="${esc(tx.idea)}" maxlength="160" style="flex:1"><button data-addidea>${tx.add}</button></div>
+        <p class="small muted"><b>${mine}</b> ${tx.hidden} · ${st.ideas.length} ∑</p>
+        <p class="small">${tx.timer}: <button class="small ghost" data-t="5">5 ${tx.min}</button> <button class="small ghost" data-t="10">10 ${tx.min}</button> <b data-clock></b></p>
+        <button data-next>${tx.next}</button>`;
+      if (!st.who && ps.length) st.who = ps[0];
+      const add = () => { const v = $("[data-idea]").value.trim(); if (!v) return; st.ideas.push({ id: "i" + Date.now().toString(36) + st.ideas.length, text: v, by: st.who || "?" }); save(); draw(); $("[data-idea]")?.focus(); };
+      $("[data-addidea]").onclick = add;
+      $("[data-idea]").onkeydown = (e) => { if (e.key === "Enter") add(); };
+      el.querySelectorAll("[data-t]").forEach((b) => (b.onclick = () => {
+        clearInterval(tmr); let left = Number(b.dataset.t) * 60;
+        tmr = setInterval(() => { left--; const c = $("[data-clock]"); if (!c || left < 0) return clearInterval(tmr); c.textContent = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`; }, 1000);
+      }));
+    } else if (st.step === 1) {
+      const pool = seededShuffle(st.ideas, st.seed);
+      body.innerHTML = `<p class="small muted">${tx.pool}</p>${pool.length ? pool.map((i, k) => `<div class="hp-idea"><b>${k + 1}</b><span>${esc(i.text)}</span></div>`).join("") : `<p class="muted small">${tx.none}</p>`}<button data-next>${tx.next}</button>`;
+    } else if (st.step === 2) {
+      const who = st.who || ps[0] || "?", mine = st.ratings[who] || {};
+      const pool = seededShuffle(st.ideas, st.seed);
+      body.innerHTML = `${whoSel()}<p class="small muted">${tx.rateHelp}</p>
+        ${pool.map((i, k) => `<div class="hp-idea"><b>${k + 1}</b><span>${esc(i.text)}</span>${[1, 2, 3, 4, 5].map((v) => `<button class="small${mine[i.id] === v ? "" : " ghost"}" data-rate="${i.id}" data-v="${v}">${v}</button>`).join("")}</div>`).join("")}
+        <p class="small muted">${ps.map((p) => `${esc(p)}: ${Object.keys(st.ratings[p] || {}).length}/${st.ideas.length} ${tx.done}`).join(" · ")}</p>
+        <button data-next>${tx.next}</button>`;
+      el.querySelectorAll("[data-rate]").forEach((b) => (b.onclick = () => { (st.ratings[who] = st.ratings[who] || {})[b.dataset.rate] = Number(b.dataset.v); save(); draw(); }));
+    } else {
+      const ranked = rankIdeas(st.ideas, st.ratings);
+      body.innerHTML = `<h4 class="small">${tx.top}</h4>${ranked.length ? ranked.map((i, k) => `<div class="hp-idea"><b>${k + 1}</b><span>${esc(i.text)}${i.sd >= 1.2 ? `<br><i class="small">${esc(tx.split)}</i>` : ""}</span><span class="small">⌀ <b>${i.mean.toFixed(1)}</b> · n ${i.n} · ${tx.spread} ${i.sd.toFixed(1)}</span></div>`).join("") : `<p class="muted small">${tx.none}</p>`}
+        <button class="ghost" data-back>${tx.back}</button>`;
+    }
+    $("[data-who]") && ($("[data-who]").onchange = (e) => { st.who = e.target.value; save(); draw(); });
+    $("[data-next]") && ($("[data-next]").onclick = () => { st.step = Math.min(3, st.step + 1); if (st.step === 1) st.seed = (st.seed * 31 + st.ideas.length) % 100000 || 7; if (st.step === 2) st.who = ps[0] || st.who; save(); draw(); });
+    $("[data-back]") && ($("[data-back]").onclick = () => { st.step = 2; save(); draw(); });
+  };
+  $("[data-reset]").onclick = () => { Object.assign(st, { step: 0, ideas: [], ratings: {}, who: people()[0] || "" }); save(); draw(); };
+  draw();
+}
+
+// ---------- 5. Slope over level (chapter 9) ----------
+// Each candidate has scores over successive periods (0–100). Optional difficulty multiplier per period.
+// trend(): least-squares line through the (adjusted) scores → level (mean), slope per period, last, projection.
+export function trend(ys) {
+  const pts = ys.map((y, x) => [x, y]).filter(([, y]) => Number.isFinite(y));
+  const n = pts.length;
+  if (!n) return { n: 0 };
+  const mx = pts.reduce((a, [x]) => a + x, 0) / n, my = pts.reduce((a, [, y]) => a + y, 0) / n;
+  const sxx = pts.reduce((a, [x]) => a + (x - mx) ** 2, 0);
+  const slope = sxx ? pts.reduce((a, [x, y]) => a + (x - mx) * (y - my), 0) / sxx : 0;
+  const intercept = my - slope * mx, lastX = pts[n - 1][0];
+  return { n, level: my, slope, intercept, last: pts[n - 1][1], proj: (h) => intercept + slope * (lastX + h) };
+}
+export const adjust = (score, difficulty = 1) => Math.min(100, score * (Number(difficulty) || 1));
+const SL_T = {
+  en: { title: "Slope over level: who is climbing?", periods: "Periods", diff: "Difficulty (1 = normal, 1.1 = 10 % harder)", cand: "Candidate", add: "+ candidate", horizon: "Look ahead (periods)",
+    level: "Level (average)", slope: "Slope (per period)", last: "Latest", proj: "Projected", byLevel: "Ranked by level", bySlope: "Ranked by projection", adj: "Scores adjusted for difficulty",
+    sample: [["Early star", [90, 88, 87, 86]], ["Late bloomer", [60, 70, 80, 90]], ["Steady", [75, 76, 75, 76]]],
+    tryThis: ["The default example: the early star has the highest average, the late bloomer the steepest climb. Who would you hire?", "Compare the two rankings: by level the early star wins, by projection the late bloomer. Even at look-ahead 0 (the fitted latest score) the climber is ahead.", "Raise the difficulty of the last periods (harder courses, a tougher job): a 'flat' record under rising difficulty is actually a climb.", "Grant: 'Early failure followed by later success is a mark of hidden potential.' Compare with a single snapshot score."] },
+  sl: { title: "Naklon pred ravnjo: kdo se vzpenja?", periods: "Obdobja", diff: "Težavnost (1 = običajno, 1,1 = 10 % težje)", cand: "Kandidat", add: "+ kandidat", horizon: "Pogled naprej (obdobja)",
+    level: "Raven (povprečje)", slope: "Naklon (na obdobje)", last: "Zadnji", proj: "Napoved", byLevel: "Razvrstitev po ravni", bySlope: "Razvrstitev po napovedi", adj: "Rezultati, prilagojeni težavnosti",
+    sample: [["Zgodnja zvezda", [90, 88, 87, 86]], ["Pozni cvet", [60, 70, 80, 90]], ["Stalen", [75, 76, 75, 76]]],
+    tryThis: ["Privzeti primer: zgodnja zvezda ima najvišje povprečje, pozni cvet najstrmejši vzpon. Koga bi zaposlil?", "Primerjaj razvrstitvi: po ravni zmaga zgodnja zvezda, po napovedi pozni cvet. Tudi pri pogledu naprej 0 (izravnani zadnji rezultat) je spredaj tisti, ki se vzpenja.", "Zvišaj težavnost zadnjih obdobij (težji predmeti, zahtevnejša služba): »raven« rezultat ob naraščajoči težavnosti je v resnici vzpon.", "Grant: »Zgodnji neuspeh, ki mu sledi poznejši uspeh, je znak skritega potenciala.« Primerjaj z enkratnim posnetkom."] },
+};
+const COLORS = ["#2f6f8f", "#c0632d", "#3d7a4a", "#8a6d1f", "#7a3d7a", "#555"];
+function mountSlope(el, lang) {
+  const tx = SL_T[lang] || SL_T.en;
+  const st = store.get("slope", null) || { periods: 4, horizon: 2, diff: [1, 1, 1, 1], cands: tx.sample.map(([name, s]) => ({ name, s })) };
+  el.classList.add("simw", "toolw", "hp-slope");
+  el.innerHTML = `
+    <div class="sim-head"><b>${esc(tx.title)}</b><span class="sim-btns"><button class="small" data-add>${tx.add}</button></span></div>
+    <div class="hp-row small"><label>${tx.periods} <input type="number" min="2" max="10" data-periods style="width:4em"></label>
+      <label>${tx.horizon} <input type="number" min="0" max="10" data-horizon style="width:4em"></label></div>
+    <div data-grid></div><svg class="hp-svg" data-svg viewBox="0 0 600 260"></svg><div data-out></div>
+    ${tryBox(lang, tx.tryThis)}`;
+  const $ = (s) => el.querySelector(s);
+  const save = () => store.set("slope", st);
+  $("[data-periods]").value = st.periods; $("[data-horizon]").value = st.horizon;
+  const fix = () => { st.diff = Array.from({ length: st.periods }, (_, i) => st.diff[i] ?? 1); st.cands.forEach((c) => (c.s = Array.from({ length: st.periods }, (_, i) => c.s[i] ?? null))); };
+  const grid = () => {
+    fix();
+    const cols = Array.from({ length: st.periods }, (_, i) => i);
+    $("[data-grid]").innerHTML = `<table class="hp-plan small"><tr><th>${tx.cand}</th>${cols.map((i) => `<th>${i + 1}</th>`).join("")}<th></th></tr>
+      <tr><td class="muted">${tx.diff}</td>${cols.map((i) => `<td><input type="number" step="0.05" min="0.5" max="2" data-diff="${i}" value="${st.diff[i]}" style="width:4.2em"></td>`).join("")}<td></td></tr>
+      ${st.cands.map((c, k) => `<tr><td><input data-name="${k}" value="${esc(c.name)}" maxlength="24" style="width:9em;border-left:4px solid ${COLORS[k % COLORS.length]}"></td>${cols.map((i) => `<td><input type="number" min="0" max="100" data-c="${k}" data-p="${i}" value="${c.s[i] ?? ""}" style="width:4.2em"></td>`).join("")}<td><button class="small ghost" data-del="${k}">×</button></td></tr>`).join("")}</table>`;
+    el.querySelectorAll("[data-diff]").forEach((i) => (i.oninput = () => { st.diff[Number(i.dataset.diff)] = Number(i.value) || 1; save(); out(); }));
+    el.querySelectorAll("[data-name]").forEach((i) => (i.oninput = () => { st.cands[Number(i.dataset.name)].name = i.value; save(); out(); }));
+    el.querySelectorAll("[data-c]").forEach((i) => (i.oninput = () => { st.cands[Number(i.dataset.c)].s[Number(i.dataset.p)] = i.value === "" ? null : Math.max(0, Math.min(100, Number(i.value))); save(); out(); }));
+    el.querySelectorAll("[data-del]").forEach((b) => (b.onclick = () => { st.cands.splice(Number(b.dataset.del), 1); save(); grid(); out(); }));
+  };
+  const out = () => {
+    const rows = st.cands.map((c, k) => {
+      const adj = c.s.map((y, i) => (y === null || y === "" ? NaN : adjust(Number(y), st.diff[i])));
+      return { k, name: c.name || `#${k + 1}`, adj, t: trend(adj) };
+    }).filter((r) => r.t.n);
+    const f = (x) => x.toFixed(1).replace(".", lang === "sl" ? "," : ".");
+    const H = Number(st.horizon) || 0;
+    const byLevel = rows.slice().sort((a, b) => b.t.level - a.t.level), cap = (r) => Math.min(100, r.t.proj(H)), byProj = rows.slice().sort((a, b) => cap(b) - cap(a) || b.t.slope - a.t.slope);
+    $("[data-out]").innerHTML = !rows.length ? "" : `
+      <table class="hp-plan small"><tr><th>${tx.cand}</th><th>${tx.level}</th><th>${tx.slope}</th><th>${tx.last}</th><th>${tx.proj} (+${H})</th></tr>
+      ${rows.map((r) => `<tr><td>${esc(r.name)}</td><td>${f(r.t.level)}</td><td>${r.t.slope >= 0 ? "+" : ""}${f(r.t.slope)}</td><td>${f(r.t.last)}</td><td>${f(cap(r))}</td></tr>`).join("")}</table>
+      <div class="hp-row small"><div><b>${tx.byLevel}</b><ol>${byLevel.map((r) => `<li>${esc(r.name)}</li>`).join("")}</ol></div><div><b>${tx.bySlope}</b><ol>${byProj.map((r) => `<li>${esc(r.name)}</li>`).join("")}</ol></div></div>
+      ${st.diff.some((d) => d !== 1) ? `<p class="muted small">${tx.adj}</p>` : ""}`;
+    // chart: x = period (plus horizon), y = 0..100
+    const P = st.periods, W = 600, Hh = 260, L = 34, R = 10, T = 10, B = 24, xs = (x) => L + (x * (W - L - R)) / Math.max(1, P - 1 + H), ys = (y) => T + ((100 - Math.max(0, Math.min(100, y))) * (Hh - T - B)) / 100;
+    let svg = [0, 25, 50, 75, 100].map((y) => `<line x1="${L}" x2="${W - R}" y1="${ys(y)}" y2="${ys(y)}" stroke="currentColor" stroke-opacity=".12"/><text x="4" y="${ys(y) + 4}">${y}</text>`).join("");
+    svg += Array.from({ length: P + H }, (_, i) => `<text x="${xs(i) - 3}" y="${Hh - 6}">${i + 1}</text>`).join("");
+    rows.forEach((r) => {
+      const c = COLORS[r.k % COLORS.length], pts = r.adj.map((y, i) => (Number.isFinite(y) ? `${xs(i)},${ys(y)}` : null)).filter(Boolean);
+      svg += `<polyline fill="none" stroke="${c}" stroke-width="2.5" points="${pts.join(" ")}"/>`;
+      svg += `<line x1="${xs(0)}" y1="${ys(r.t.intercept)}" x2="${xs(P - 1 + H)}" y2="${ys(r.t.proj(H))}" stroke="${c}" stroke-dasharray="5 4" stroke-opacity=".8"/>`;
+    });
+    $("[data-svg]").innerHTML = svg;
+  };
+  $("[data-periods]").oninput = (e) => { st.periods = Math.max(2, Math.min(10, Number(e.target.value) || 2)); save(); grid(); out(); };
+  $("[data-horizon]").oninput = (e) => { st.horizon = Math.max(0, Math.min(10, Number(e.target.value) || 0)); save(); out(); };
+  $("[data-add]").onclick = () => { st.cands.push({ name: "", s: [] }); save(); grid(); out(); };
+  grid(); out();
+}
+
 export const POTENTIAL_TOOLS = {
   discomfort: { title: { en: DIS_T.en.title, sl: DIS_T.sl.title }, mount: mountDiscomfort },
   committee: { title: { en: COM_T.en.title, sl: COM_T.sl.title }, mount: mountCommittee },
   play: { title: { en: PLAY_T.en.title, sl: PLAY_T.sl.title }, mount: mountPlay },
+  brainwriting: { title: { en: BW_T.en.title, sl: BW_T.sl.title }, mount: mountBrainwriting },
+  slope: { title: { en: SL_T.en.title, sl: SL_T.sl.title }, mount: mountSlope },
 };

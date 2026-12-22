@@ -64,6 +64,33 @@
    }
   },
   {
+   "id": "chapters/07-schools",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 Every Child Gets Ahead",
+    "sl": "7. pogl. Vsak otrok napreduje"
+   }
+  },
+  {
+   "id": "chapters/08-teams",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Ch. 8 Mining for Gold",
+    "sl": "8. pogl. Iskanje zlata"
+   }
+  },
+  {
+   "id": "chapters/09-selection",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Ch. 9 Diamonds in the Rough",
+    "sl": "9. pogl. Nebrušeni diamanti"
+   }
+  },
+  {
    "id": "concepts/backtracking",
    "type": "concept",
    "chapter": 5,
@@ -79,6 +106,15 @@
    "title": {
     "en": "Character skills",
     "sl": "Veščine značaja"
+   }
+  },
+  {
+   "id": "concepts/collective-intelligence",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Collective intelligence and the babble effect",
+    "sl": "Kolektivna inteligenca in učinek blebetanja"
    }
   },
   {
@@ -127,6 +163,15 @@
    }
   },
   {
+   "id": "concepts/finland-schools",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "How Finland's schools grow potential",
+    "sl": "Kako finske šole razvijajo potencial"
+   }
+  },
+  {
    "id": "concepts/harmonious-passion",
    "type": "concept",
    "chapter": 4,
@@ -154,12 +199,39 @@
    }
   },
   {
+   "id": "concepts/lattice",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Lattices instead of ladders",
+    "sl": "Mreža namesto lestve"
+   }
+  },
+  {
+   "id": "concepts/looping",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Looping: the same teacher for several years",
+    "sl": "Kroženje: isti učitelj več let"
+   }
+  },
+  {
    "id": "concepts/scaffolding",
    "type": "concept",
    "chapter": 0,
    "title": {
     "en": "Scaffolding",
     "sl": "Opore (scaffolding)"
+   }
+  },
+  {
+   "id": "concepts/slope-over-level",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Slope over level",
+    "sl": "Naklon pred ravnjo"
    }
   },
   {
@@ -187,6 +259,24 @@
    "title": {
     "en": "Ask for advice, not feedback",
     "sl": "Prosi za nasvet, ne za povratno informacijo"
+   }
+  },
+  {
+   "id": "practices/better-selection",
+   "type": "practice",
+   "chapter": 9,
+   "title": {
+    "en": "Selection that finds potential",
+    "sl": "Izbor, ki najde potencial"
+   }
+  },
+  {
+   "id": "practices/brainwriting",
+   "type": "practice",
+   "chapter": 8,
+   "title": {
+    "en": "Brainwriting instead of brainstorming",
+    "sl": "Možgansko pisanje namesto možganske nevihte"
    }
   },
   {
@@ -241,6 +331,15 @@
    "title": {
     "en": "Experts as teachers of beginners (Northwestern)",
     "sl": "Strokovnjaki kot učitelji začetnikov (Northwestern)"
+   }
+  },
+  {
+   "id": "studies/inventor-gap",
+   "type": "study",
+   "chapter": 7,
+   "title": {
+    "en": "Lost Einsteins: the inventor gap",
+    "sl": "Izgubljeni Einsteini: vrzel med izumitelji"
    }
   },
   {
@@ -356,6 +455,50 @@
    "practices/advice-not-feedback"
   ],
   [
+   "chapters/07-schools",
+   "studies/inventor-gap"
+  ],
+  [
+   "chapters/07-schools",
+   "concepts/finland-schools"
+  ],
+  [
+   "chapters/07-schools",
+   "studies/tennessee-star"
+  ],
+  [
+   "chapters/07-schools",
+   "concepts/looping"
+  ],
+  [
+   "chapters/07-schools",
+   "index"
+  ],
+  [
+   "chapters/08-teams",
+   "concepts/collective-intelligence"
+  ],
+  [
+   "chapters/08-teams",
+   "practices/brainwriting"
+  ],
+  [
+   "chapters/08-teams",
+   "concepts/lattice"
+  ],
+  [
+   "chapters/09-selection",
+   "concepts/slope-over-level"
+  ],
+  [
+   "chapters/09-selection",
+   "practices/better-selection"
+  ],
+  [
+   "chapters/09-selection",
+   "index"
+  ],
+  [
    "concepts/backtracking",
    "concepts/discomfort"
   ],
@@ -392,6 +535,22 @@
    "concepts/human-sponge"
   ],
   [
+   "concepts/collective-intelligence",
+   "practices/brainwriting"
+  ],
+  [
+   "concepts/collective-intelligence",
+   "concepts/lattice"
+  ],
+  [
+   "concepts/character-skills",
+   "concepts/collective-intelligence"
+  ],
+  [
+   "concepts/collective-intelligence",
+   "concepts/human-sponge"
+  ],
+  [
    "concepts/deliberate-play",
    "concepts/harmonious-passion"
   ],
@@ -425,11 +584,27 @@
   ],
   [
    "concepts/distance-traveled",
+   "concepts/slope-over-level"
+  ],
+  [
+   "concepts/distance-traveled",
    "studies/tennessee-star"
   ],
   [
    "concepts/expectations",
    "concepts/tutor-coach-effect"
+  ],
+  [
+   "concepts/expectations",
+   "concepts/slope-over-level"
+  ],
+  [
+   "concepts/finland-schools",
+   "concepts/looping"
+  ],
+  [
+   "concepts/deliberate-play",
+   "concepts/finland-schools"
   ],
   [
    "concepts/harmonious-passion",
@@ -456,6 +631,26 @@
    "concepts/imperfectionism"
   ],
   [
+   "concepts/lattice",
+   "practices/brainwriting"
+  ],
+  [
+   "concepts/discomfort",
+   "concepts/looping"
+  ],
+  [
+   "concepts/looping",
+   "concepts/tutor-coach-effect"
+  ],
+  [
+   "concepts/expectations",
+   "concepts/looping"
+  ],
+  [
+   "concepts/looping",
+   "studies/tennessee-star"
+  ],
+  [
    "concepts/deliberate-play",
    "concepts/scaffolding"
   ],
@@ -466,6 +661,18 @@
   [
    "concepts/scaffolding",
    "concepts/tutor-coach-effect"
+  ],
+  [
+   "concepts/looping",
+   "concepts/scaffolding"
+  ],
+  [
+   "concepts/slope-over-level",
+   "practices/better-selection"
+  ],
+  [
+   "concepts/slope-over-level",
+   "index"
   ],
   [
    "concepts/tutor-coach-effect",
@@ -497,6 +704,10 @@
   ],
   [
    "chapters/06-defying-gravity",
+   "index"
+  ],
+  [
+   "chapters/08-teams",
    "index"
   ],
   [
@@ -536,6 +747,22 @@
    "practices/judging-committee"
   ],
   [
+   "practices/better-selection",
+   "practices/brainwriting"
+  ],
+  [
+   "concepts/expectations",
+   "practices/better-selection"
+  ],
+  [
+   "practices/brainwriting",
+   "practices/judging-committee"
+  ],
+  [
+   "index",
+   "practices/brainwriting"
+  ],
+  [
    "practices/drop-pins",
    "studies/experts-as-teachers"
   ],
@@ -562,6 +789,14 @@
   [
    "studies/experts-as-teachers",
    "studies/tennessee-star"
+  ],
+  [
+   "studies/inventor-gap",
+   "studies/tennessee-star"
+  ],
+  [
+   "concepts/finland-schools",
+   "studies/inventor-gap"
   ],
   [
    "index",

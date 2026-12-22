@@ -191,6 +191,105 @@
    "text": "The context of the \"good ancestors\" quote (p. 150)."
   },
   {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "source: summaries, ⚠️ details",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "source: summaries, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "source: summaries, ⚠️ details",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "The details of the looping studies (North Carolina, Indiana, effect size)."
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "The British study on enjoying school at 6 and 16."
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "The gift of books at birth: what exactly Grant describes."
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "source: summaries, ⚠️ details",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "source: TIME Charter, p. 198, ⚠️ exact wording",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "source: summaries, ⚠️ figures",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "source: TIME Charter, p. 196, ⚠️ exact wording",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "The details of the Chile rescue: who proposed what (Gallo, the young engineer)."
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "The Dow figures (575 ideas, $110 million a year)."
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "The exact quotes on pp. 196 and 198."
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "source: TIME Charter, p. 221, ⚠️ exact wording",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "source: summaries, ⚠️ details",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "The exact p. 221 quote and which call-centre company Grant describes."
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "Sigal Barsade's role in PhD admissions."
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "The exact figures of the experience meta-analysis (44 studies, more than 11,000 people)."
+  },
+  {
    "page": "concepts/character-skills",
    "chapter": 0,
    "text": "source: a reader's notes; ⚠️ check the details",
@@ -209,6 +308,24 @@
    "inline": true
   },
   {
+   "page": "concepts/lattice",
+   "chapter": 8,
+   "text": "source: summaries, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "concepts/lattice",
+   "chapter": 8,
+   "text": "source: summaries, ⚠️ figures",
+   "inline": true
+  },
+  {
+   "page": "concepts/looping",
+   "chapter": 7,
+   "text": "source: summaries, ⚠️ details",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Whether a Slovenian translation exists and how it renders the chapter titles."
@@ -223,6 +340,12 @@
    "page": "practices/advice-not-feedback",
    "chapter": 2,
    "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "practices/better-selection",
+   "chapter": 9,
+   "text": "source: summaries of the book and the \"Actions for Impact\" list; ⚠️ check the list",
    "inline": true
   },
   {
@@ -264,6 +387,12 @@
    "page": "studies/experts-as-teachers",
    "chapter": 5,
    "text": "source: summaries; ⚠️ check the effect size",
+   "inline": true
+  },
+  {
+   "page": "studies/inventor-gap",
+   "chapter": 7,
+   "text": "⚠️ check which ones Grant cites",
    "inline": true
   }
  ],
@@ -459,6 +588,105 @@
    "text": "Kontekst citata o »dobrih prednikih« (str. 150)."
   },
   {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "vir: povzetki, ⚠️ podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "vir: povzetki, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "vir: povzetki, ⚠️ podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "Podrobnosti raziskav o kroženju (Severna Karolina, Indiana, velikost učinka)."
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "Britanska raziskava o užitku v šoli pri 6 in 16 letih."
+  },
+  {
+   "page": "chapters/07-schools",
+   "chapter": 7,
+   "text": "Darilo knjig ob rojstvu: kaj natančno Grant opiše."
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "vir: povzetki, ⚠️ podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "vir: TIME Charter, str. 198, ⚠️ dobesedno",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "vir: povzetki, ⚠️ številke",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "vir: TIME Charter, str. 196, ⚠️ dobesedno",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "Podrobnosti reševanja v Čilu: kdo je predlagal kaj (Gallo, mladi inženir)."
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "Številke za Dow (575 idej, 110 milijonov dolarjev na leto)."
+  },
+  {
+   "page": "chapters/08-teams",
+   "chapter": 8,
+   "text": "Dobesedna citata s str. 196 in 198."
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "vir: TIME Charter, str. 221, ⚠️ dobesedno",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "vir: povzetki, ⚠️ podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "Dobesedni citat s str. 221 in katero podjetje s klicnim centrom Grant opiše."
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "Vloga Sigal Barsade pri sprejemu doktorskih študentov."
+  },
+  {
+   "page": "chapters/09-selection",
+   "chapter": 9,
+   "text": "Natančni podatki metaanalize o izkušnjah (44 študij, več kot 11.000 ljudi)."
+  },
+  {
    "page": "concepts/character-skills",
    "chapter": 0,
    "text": "vir: zapiski bralca; ⚠️ preveri podrobnosti",
@@ -477,6 +705,24 @@
    "inline": true
   },
   {
+   "page": "concepts/lattice",
+   "chapter": 8,
+   "text": "vir: povzetki, ⚠️",
+   "inline": true
+  },
+  {
+   "page": "concepts/lattice",
+   "chapter": 8,
+   "text": "vir: povzetki, ⚠️ številke",
+   "inline": true
+  },
+  {
+   "page": "concepts/looping",
+   "chapter": 7,
+   "text": "vir: povzetki, ⚠️ podrobnosti",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Ali obstaja slovenski prevod knjige in kako so v njem prevedeni naslovi poglavij."
@@ -491,6 +737,12 @@
    "page": "practices/advice-not-feedback",
    "chapter": 2,
    "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "practices/better-selection",
+   "chapter": 9,
+   "text": "vir: povzetki knjige in seznam »Koraki za učinek«; ⚠️ seznam preveri",
    "inline": true
   },
   {
@@ -532,6 +784,12 @@
    "page": "studies/experts-as-teachers",
    "chapter": 5,
    "text": "vir: povzetki; ⚠️ velikost učinka preveri",
+   "inline": true
+  },
+  {
+   "page": "studies/inventor-gap",
+   "chapter": 7,
+   "text": "⚠️ preveri, katere Grant navaja",
    "inline": true
   }
  ]

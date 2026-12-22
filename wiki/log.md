@@ -241,3 +241,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 4–6 (SL + EN): Preobrazba vsakdanjega garanja (z uvodom v II. del), Iz zastoja, Kljubovanje težnosti; pojmi harmonična in obsesivna strast, namerna igra, korak nazaj, ovinki, učinek tutorja in trenerja, Pigmalion/Golem/outsider; praksa »označi točke«; raziskavi razprava o namerni vadbi (Ericsson proti Macnamari) in strokovnjaki kot učitelji (Northwestern).
 - Simulaciji `passion` in `dip` vstavljeni z grafi (passion:baseline/harmonious, dip:baseline/noBetter); novo orodje `play` (načrt namerne igre: elementi, številka za premagati, prepleten urnik z odmori, časovnik, rekordi), preverjeno v jsdom.
 - Kviz: 32 vprašanj; 102 kartici; 48 točk za preverjanje (⚠️).
+
+## [2026-12-22] enrich | Hidden Potential: faza 4, III. del (pogl. 7–9)
+- Poglavja 7–9 (SL + EN): Vsak otrok napreduje (z uvodom v III. del), Iskanje zlata, Nebrušeni diamanti; raziskava izgubljeni Einsteini (Chetty); pojmi finske šole (s kritiko upada na PISA), kroženje, kolektivna inteligenca in učinek blebetanja, mreža namesto lestve, naklon pred ravnjo; praksi možgansko pisanje in izbor, ki najde potencial.
+- Novi orodji: `brainwriting` (ena naprava, ki si jo podajate: sam ustvari, anonimno zberi, sam oceni, pogovor z oznako nestrinjanja) in `slope` (raven, naklon in napoved po metodi najmanjših kvadratov, prilagoditev težavnosti, dve razvrstitvi, graf SVG); preverjeni v jsdom.
+- Kviz: 46 vprašanj; 138 kartic; 71 točk za preverjanje (⚠️).

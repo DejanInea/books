@@ -99,6 +99,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/07-schools": {
+   "en": {
+    "title": "Ch. 7 Every Child Gets Ahead",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "7. pogl. Vsak otrok napreduje",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
+  "chapters/08-teams": {
+   "en": {
+    "title": "Ch. 8 Mining for Gold",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "8. pogl. Iskanje zlata",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "chapters/09-selection": {
+   "en": {
+    "title": "Ch. 9 Diamonds in the Rough",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "9. pogl. Nebrušeni diamanti",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
   "concepts/backtracking": {
    "en": {
     "title": "Backtracking: worse before better",
@@ -125,6 +167,20 @@
     "type": "concept",
     "chapter": 0,
     "confidence": "high"
+   }
+  },
+  "concepts/collective-intelligence": {
+   "en": {
+    "title": "Collective intelligence and the babble effect",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kolektivna inteligenca in učinek blebetanja",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
    }
   },
   "concepts/deliberate-play": {
@@ -197,6 +253,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/finland-schools": {
+   "en": {
+    "title": "How Finland's schools grow potential",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kako finske šole razvijajo potencial",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
   "concepts/harmonious-passion": {
    "en": {
     "title": "Harmonious and obsessive passion",
@@ -239,6 +309,34 @@
     "confidence": "medium"
    }
   },
+  "concepts/lattice": {
+   "en": {
+    "title": "Lattices instead of ladders",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Mreža namesto lestve",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "concepts/looping": {
+   "en": {
+    "title": "Looping: the same teacher for several years",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kroženje: isti učitelj več let",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
   "concepts/scaffolding": {
    "en": {
     "title": "Scaffolding",
@@ -251,6 +349,20 @@
     "type": "concept",
     "chapter": 0,
     "confidence": "high"
+   }
+  },
+  "concepts/slope-over-level": {
+   "en": {
+    "title": "Slope over level",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Naklon pred ravnjo",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
    }
   },
   "concepts/tutor-coach-effect": {
@@ -292,6 +404,34 @@
     "title": "Prosi za nasvet, ne za povratno informacijo",
     "type": "practice",
     "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "practices/better-selection": {
+   "en": {
+    "title": "Selection that finds potential",
+    "type": "practice",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Izbor, ki najde potencial",
+    "type": "practice",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
+  "practices/brainwriting": {
+   "en": {
+    "title": "Brainwriting instead of brainstorming",
+    "type": "practice",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Možgansko pisanje namesto možganske nevihte",
+    "type": "practice",
+    "chapter": 8,
     "confidence": "medium"
    }
   },
@@ -376,6 +516,20 @@
     "title": "Strokovnjaki kot učitelji začetnikov (Northwestern)",
     "type": "study",
     "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "studies/inventor-gap": {
+   "en": {
+    "title": "Lost Einsteins: the inventor gap",
+    "type": "study",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Izgubljeni Einsteini: vrzel med izumitelji",
+    "type": "study",
+    "chapter": 7,
     "confidence": "medium"
    }
   },

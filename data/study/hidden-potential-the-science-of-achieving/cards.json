@@ -232,6 +232,90 @@
    "a": "In a threat we think we can't handle the task; in a challenge that we can learn it. The same arousal leads to different physical responses and outcomes."
   },
   {
+   "id": "chapters/07-schools#1",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "What did Chetty find about gifted poor children and inventions?",
+   "a": "That children from poor families with high maths scores are no more likely to invent than rich children with below-average scores; exposure decides."
+  },
+  {
+   "id": "chapters/07-schools#2",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "What is looping and who benefits most?",
+   "a": "The same teacher stays with a class for several years; weaker students and less experienced teachers benefit most."
+  },
+  {
+   "id": "chapters/07-schools#3",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "What does Schein's iceberg illustrate in the case of Finland?",
+   "a": "That visible practices (short lessons, recess) are only the tip; beneath them are values and assumptions about children's potential."
+  },
+  {
+   "id": "chapters/07-schools#4",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "According to the British study, what does enjoying school at age six predict?",
+   "a": "School results at sixteen."
+  },
+  {
+   "id": "chapters/08-teams#1",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "According to Woolley et al., what predicts a group's collective intelligence?",
+   "a": "Prosocial skills (social sensitivity, even turn-taking), not members' average or highest IQ."
+  },
+  {
+   "id": "chapters/08-teams#2",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "What is the babble effect?",
+   "a": "We pick as leaders those who talk the most, not those with the best ideas."
+  },
+  {
+   "id": "chapters/08-teams#3",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "What are the four phases of brainwriting?",
+   "a": "Everyone generates ideas alone, shares them anonymously, rates them alone, then the group discusses the best ones."
+  },
+  {
+   "id": "chapters/08-teams#4",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "What separates a lattice from a ladder?",
+   "a": "In a ladder an idea must pass every level of the hierarchy and anyone can stop it; in a lattice it has several paths to decision-makers."
+  },
+  {
+   "id": "chapters/09-selection#1",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "How many times did NASA reject José Hernández before accepting him?",
+   "a": "Eleven times; he was accepted on his twelfth application."
+  },
+  {
+   "id": "chapters/09-selection#2",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "What did the meta-analysis on prior work experience show?",
+   "a": "That years of experience barely predict performance in a new job."
+  },
+  {
+   "id": "chapters/09-selection#3",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "What is the Peter Principle?",
+   "a": "We promote people based on performance in their current job until they reach a role they're not suited for; the best salespeople become average managers."
+  },
+  {
+   "id": "chapters/09-selection#4",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "What does \"degree of difficulty\" mean when evaluating candidates?",
+   "a": "You weight achievements by circumstances: the same grade earned against bigger obstacles is worth more."
+  },
+  {
    "id": "concepts/backtracking#1",
    "page": "concepts/backtracking",
    "kind": "recall",
@@ -279,6 +363,27 @@
    "kind": "recall",
    "q": "What did the entrepreneur experiment in the Part I introduction show?",
    "a": "Five days of personal-initiative training raised profits by 30 % over two years, nearly three times the effect of classic business training."
+  },
+  {
+   "id": "concepts/collective-intelligence#1",
+   "page": "concepts/collective-intelligence",
+   "kind": "recall",
+   "q": "What is the c factor?",
+   "a": "A group's general ability to perform well on varied tasks, analogous to the g factor in individuals."
+  },
+  {
+   "id": "concepts/collective-intelligence#2",
+   "page": "concepts/collective-intelligence",
+   "kind": "recall",
+   "q": "According to Woolley et al., which factor doesn't predict collective intelligence?",
+   "a": "Members' average or highest IQ (nor group satisfaction or cohesion)."
+  },
+  {
+   "id": "concepts/collective-intelligence#3",
+   "page": "concepts/collective-intelligence",
+   "kind": "recall",
+   "q": "With which teams are introverted leaders more effective, and why?",
+   "a": "With proactive teams, because they listen and take up members' initiatives."
   },
   {
    "id": "concepts/deliberate-play#1",
@@ -400,6 +505,27 @@
    "a": "When we experience them as a challenge (to prove them wrong), not as a threat or a verdict on ourselves."
   },
   {
+   "id": "concepts/finland-schools#1",
+   "page": "concepts/finland-schools",
+   "kind": "recall",
+   "q": "What are the three layers of Schein's iceberg?",
+   "a": "Artefacts (visible), espoused values and underlying assumptions (invisible)."
+  },
+  {
+   "id": "concepts/finland-schools#2",
+   "page": "concepts/finland-schools",
+   "kind": "recall",
+   "q": "Why isn't copying Finland's visible practices enough?",
+   "a": "Because they're only the tip of the iceberg; without the assumptions beneath them (trust, belief in every child) the practices don't produce the same results."
+  },
+  {
+   "id": "concepts/finland-schools#3",
+   "page": "concepts/finland-schools",
+   "kind": "recall",
+   "q": "Name two criticisms of Grant's Finland story.",
+   "a": "PISA scores have fallen since 2006; the rise may be due to the older school, not the reforms; Finland was homogeneous with high trust, which makes transfer harder."
+  },
+  {
    "id": "concepts/harmonious-passion#1",
    "page": "concepts/harmonious-passion",
    "kind": "recall",
@@ -463,6 +589,48 @@
    "a": "Choosing the first option that's good enough rather than searching for the best (Herbert Simon)."
   },
   {
+   "id": "concepts/lattice#1",
+   "page": "concepts/lattice",
+   "kind": "recall",
+   "q": "Why does a ladder lose many ideas?",
+   "a": "Because an idea must pass every level; if each level passes on only some ideas, the probabilities multiply and few ideas reach the top."
+  },
+  {
+   "id": "concepts/lattice#2",
+   "page": "concepts/lattice",
+   "kind": "recall",
+   "q": "What do the Chile and Dow examples have in common?",
+   "a": "Ideas could come from anyone, by several paths, bypassing the hierarchy, and the best ones didn't come from the most senior people."
+  },
+  {
+   "id": "concepts/lattice#3",
+   "page": "concepts/lattice",
+   "kind": "recall",
+   "q": "What is hierarchy still useful for?",
+   "a": "Execution and clear accountability; the lattice matters most for ideas and warnings."
+  },
+  {
+   "id": "concepts/looping#1",
+   "page": "concepts/looping",
+   "kind": "recall",
+   "q": "Which students and teachers benefit most from looping?",
+   "a": "Lower-scoring (and minority) students and less experienced teachers."
+  },
+  {
+   "id": "concepts/looping#2",
+   "page": "concepts/looping",
+   "kind": "recall",
+   "q": "Give three reasons why looping works.",
+   "a": "Less lost time at the start of the year; the teacher knows the students and tailors teaching; trust in the relationship; long-term accountability; the teacher learns."
+  },
+  {
+   "id": "concepts/looping#3",
+   "page": "concepts/looping",
+   "kind": "recall",
+   "q": "What is the main risk of looping?",
+   "a": "A bad teacher–student match is prolonged, and the teacher may lock a student into their first-year picture."
+  },
+  {
    "id": "concepts/scaffolding#1",
    "page": "concepts/scaffolding",
    "kind": "recall",
@@ -489,6 +657,27 @@
    "kind": "recall",
    "q": "How does Grant turn around \"where there's a will, there's a way\"?",
    "a": "When people can't see a path, they stop dreaming of the destination; we ignite the will by showing the way."
+  },
+  {
+   "id": "concepts/slope-over-level#1",
+   "page": "concepts/slope-over-level",
+   "kind": "recall",
+   "q": "What's the difference between level and slope?",
+   "a": "Level is the current or average score (where you are); slope is the rate of improvement (how fast you're moving)."
+  },
+  {
+   "id": "concepts/slope-over-level#2",
+   "page": "concepts/slope-over-level",
+   "kind": "recall",
+   "q": "Why does reading a slope call for caution about regression to the mean?",
+   "a": "Because an exceptionally bad initial score often improves by chance alone; so you need several points, not just two."
+  },
+  {
+   "id": "concepts/slope-over-level#3",
+   "page": "concepts/slope-over-level",
+   "kind": "recall",
+   "q": "For which roles does level matter more than slope?",
+   "a": "Roles where skill is needed immediately and standards are clear (surgeon, pilot)."
   },
   {
    "id": "concepts/tutor-coach-effect#1",
@@ -531,6 +720,48 @@
    "kind": "recall",
    "q": "What is the fourth step in taking advice and why does it matter?",
    "a": "Closing the loop: telling them what you changed; it's a thank-you and an invitation for the next piece of advice."
+  },
+  {
+   "id": "practices/better-selection#1",
+   "page": "practices/better-selection",
+   "kind": "recall",
+   "q": "Why is a work sample better than questions about the past?",
+   "a": "Because the candidate shows what they can do instead of talking about it; it measures actual ability."
+  },
+  {
+   "id": "practices/better-selection#2",
+   "page": "practices/better-selection",
+   "kind": "recall",
+   "q": "How can a work sample measure slope?",
+   "a": "Give the candidate a short piece of advice and see how fast and how well they use it."
+  },
+  {
+   "id": "practices/better-selection#3",
+   "page": "practices/better-selection",
+   "kind": "recall",
+   "q": "What is credentialism and why does Grant criticise it?",
+   "a": "Requiring degrees as a condition; a degree is only a proxy for skill and screens out people who have the skill without a degree."
+  },
+  {
+   "id": "practices/brainwriting#1",
+   "page": "practices/brainwriting",
+   "kind": "recall",
+   "q": "What is production blocking and how does brainwriting remove it?",
+   "a": "When one person talks in a group, others can't and forget their ideas; in brainwriting everyone writes at once."
+  },
+  {
+   "id": "practices/brainwriting#2",
+   "page": "practices/brainwriting",
+   "kind": "recall",
+   "q": "Why does it matter that we also rate alone?",
+   "a": "To avoid anchoring and the effects of status and babble; independent ratings that are averaged are more accurate."
+  },
+  {
+   "id": "practices/brainwriting#3",
+   "page": "practices/brainwriting",
+   "kind": "recall",
+   "q": "Which ideas should the group discuss first?",
+   "a": "The highest-rated ones and those with the biggest spread in ratings (where the group disagrees)."
   },
   {
    "id": "practices/drop-pins#1",
@@ -657,6 +888,27 @@
    "kind": "recall",
    "q": "What is the practical lesson for a learner?",
    "a": "The best expert isn't necessarily the best guide; look for people who still remember the route, and for several guides."
+  },
+  {
+   "id": "studies/inventor-gap#1",
+   "page": "studies/inventor-gap",
+   "kind": "recall",
+   "q": "According to Chetty, how much more likely is a child from the top 1 % of families to become an inventor?",
+   "a": "About ten times more likely than a child from the bottom half."
+  },
+  {
+   "id": "studies/inventor-gap#2",
+   "page": "studies/inventor-gap",
+   "kind": "recall",
+   "q": "What does \"exposure\" mean in Chetty's study?",
+   "a": "Children who grow up around inventors are more likely to invent, in the same field; girls are more likely to invent around female inventors."
+  },
+  {
+   "id": "studies/inventor-gap#3",
+   "page": "studies/inventor-gap",
+   "kind": "recall",
+   "q": "Who are the \"lost Einsteins\"?",
+   "a": "Children with high potential who never become inventors because they lack opportunity and role models."
   },
   {
    "id": "studies/learning-styles#1",
@@ -948,6 +1200,90 @@
    "a": "Pri grožnji mislimo, da naloge ne zmoremo; pri izzivu, da se je lahko naučimo. Ista vznemirjenost vodi v drugačne telesne odzive in izide."
   },
   {
+   "id": "chapters/07-schools#1",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "Kaj je Chetty ugotovil o nadarjenih revnih otrocih in izumih?",
+   "a": "Da otroci iz revnih družin z visokimi rezultati pri matematiki ne izumljajo pogosteje kot bogati otroci s podpovprečnimi rezultati; odloča izpostavljenost."
+  },
+  {
+   "id": "chapters/07-schools#2",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "Kaj je kroženje (looping) in komu najbolj koristi?",
+   "a": "Isti učitelj ostane z razredom več let; najbolj koristi šibkejšim učencem in manj izkušenim učiteljem."
+  },
+  {
+   "id": "chapters/07-schools#3",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "Kaj ponazarja Scheinova ledena gora v primeru Finske?",
+   "a": "Da so vidne prakse (kratke ure, odmori) le vrh; pod njimi so vrednote in predpostavke o potencialu otrok."
+  },
+  {
+   "id": "chapters/07-schools#4",
+   "page": "chapters/07-schools",
+   "kind": "recall",
+   "q": "Kaj napove užitek v šoli pri šestih letih po britanski raziskavi?",
+   "a": "Šolske rezultate pri šestnajstih."
+  },
+  {
+   "id": "chapters/08-teams#1",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "Kaj po raziskavah Woolley in sod. napove kolektivno inteligenco skupine?",
+   "a": "Prosocialne veščine (socialna občutljivost, enakomerno izmenjevanje pri besedi), ne povprečni ali najvišji IQ članov."
+  },
+  {
+   "id": "chapters/08-teams#2",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "Kaj je učinek blebetanja?",
+   "a": "Za vodje izberemo tiste, ki največ govorijo, ne tiste z najboljšimi idejami."
+  },
+  {
+   "id": "chapters/08-teams#3",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "Katere so štiri faze možganskega pisanja?",
+   "a": "Vsak sam ustvari ideje, jih anonimno deli, vsak sam oceni, nato se skupina pogovori o najboljših."
+  },
+  {
+   "id": "chapters/08-teams#4",
+   "page": "chapters/08-teams",
+   "kind": "recall",
+   "q": "Kaj loči mrežo od lestve?",
+   "a": "V lestvi mora ideja skozi vsak nivo hierarhije in jo lahko vsak ustavi; v mreži ima več poti do odločevalcev."
+  },
+  {
+   "id": "chapters/09-selection#1",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "Kolikokrat je NASA zavrnila Joséja Hernándeza, preden so ga sprejeli?",
+   "a": "Enajstkrat; sprejeli so ga ob dvanajsti prijavi."
+  },
+  {
+   "id": "chapters/09-selection#2",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "Kaj je pokazala metaanaliza o prejšnjih delovnih izkušnjah?",
+   "a": "Da leta izkušenj skoraj ne napovedujejo uspešnosti na novem delovnem mestu."
+  },
+  {
+   "id": "chapters/09-selection#3",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "Kaj je Petrovo načelo?",
+   "a": "Ljudi napredujemo po uspešnosti na trenutnem delu, dokler ne pridejo na mesto, za katero niso primerni; najboljši prodajalci postanejo povprečni vodje."
+  },
+  {
+   "id": "chapters/09-selection#4",
+   "page": "chapters/09-selection",
+   "kind": "recall",
+   "q": "Kaj pomeni »stopnja težavnosti« pri ocenjevanju kandidatov?",
+   "a": "Dosežke utežiš z okoliščinami: ista ocena, dosežena ob večjih ovirah, je več vredna."
+  },
+  {
    "id": "concepts/backtracking#1",
    "page": "concepts/backtracking",
    "kind": "recall",
@@ -995,6 +1331,27 @@
    "kind": "recall",
    "q": "Kaj je pokazal poskus s podjetniki v uvodu v I. del?",
    "a": "Pet dni urjenja osebne pobude je dobičke povečalo za 30 % v dveh letih, skoraj trikrat bolj kot klasično poslovno usposabljanje."
+  },
+  {
+   "id": "concepts/collective-intelligence#1",
+   "page": "concepts/collective-intelligence",
+   "kind": "recall",
+   "q": "Kaj je faktor c?",
+   "a": "Splošna sposobnost skupine, da dobro opravi različne naloge, analogna faktorju g pri posamezniku."
+  },
+  {
+   "id": "concepts/collective-intelligence#2",
+   "page": "concepts/collective-intelligence",
+   "kind": "recall",
+   "q": "Kateri dejavnik po Woolley in sod. ne napove kolektivne inteligence?",
+   "a": "Povprečni ali najvišji IQ članov (pa tudi zadovoljstvo in kohezivnost skupine)."
+  },
+  {
+   "id": "concepts/collective-intelligence#3",
+   "page": "concepts/collective-intelligence",
+   "kind": "recall",
+   "q": "S katerimi ekipami so introvertirani vodje uspešnejši in zakaj?",
+   "a": "S proaktivnimi ekipami, ker poslušajo in sprejmejo pobude članov."
   },
   {
    "id": "concepts/deliberate-play#1",
@@ -1116,6 +1473,27 @@
    "a": "Ko jih doživimo kot izziv (dokazati nasprotno), ne kot grožnjo ali oceno sebe."
   },
   {
+   "id": "concepts/finland-schools#1",
+   "page": "concepts/finland-schools",
+   "kind": "recall",
+   "q": "Katere so tri plasti Scheinove ledene gore?",
+   "a": "Artefakti (vidno), izražene vrednote in temeljne predpostavke (nevidno)."
+  },
+  {
+   "id": "concepts/finland-schools#2",
+   "page": "concepts/finland-schools",
+   "kind": "recall",
+   "q": "Zakaj prepis vidnih finskih praks ne zadošča?",
+   "a": "Ker so le vrh ledene gore; brez predpostavk pod njimi (zaupanje, vera v vsakega otroka) prakse ne dajo istih rezultatov."
+  },
+  {
+   "id": "concepts/finland-schools#3",
+   "page": "concepts/finland-schools",
+   "kind": "recall",
+   "q": "Navedi dve kritiki Grantove zgodbe o Finski.",
+   "a": "Rezultati na PISA so od 2006 upadli; vzpon je morda posledica starejše šole, ne reform; Finska je bila homogena in z visokim zaupanjem, kar otežuje prenos."
+  },
+  {
    "id": "concepts/harmonious-passion#1",
    "page": "concepts/harmonious-passion",
    "kind": "recall",
@@ -1179,6 +1557,48 @@
    "a": "Izbira prve možnosti, ki je dovolj dobra, namesto iskanja najboljše (Herbert Simon)."
   },
   {
+   "id": "concepts/lattice#1",
+   "page": "concepts/lattice",
+   "kind": "recall",
+   "q": "Zakaj lestev izgubi veliko idej?",
+   "a": "Ker mora ideja skozi vsak nivo; če vsak nivo prepusti le del idej, se verjetnosti množijo in do vrha pride malo idej."
+  },
+  {
+   "id": "concepts/lattice#2",
+   "page": "concepts/lattice",
+   "kind": "recall",
+   "q": "Kaj je skupno primeroma Čila in Dowa?",
+   "a": "Ideje so lahko prišle od kogarkoli, po več poteh, mimo hierarhije, in najboljše niso prišle od najvišjih."
+  },
+  {
+   "id": "concepts/lattice#3",
+   "page": "concepts/lattice",
+   "kind": "recall",
+   "q": "Za kaj je hierarhija še vedno koristna?",
+   "a": "Za izvedbo in jasno odgovornost; mreža je najpomembnejša za ideje in opozorila."
+  },
+  {
+   "id": "concepts/looping#1",
+   "page": "concepts/looping",
+   "kind": "recall",
+   "q": "Kateri učenci in učitelji imajo od kroženja največ koristi?",
+   "a": "Učenci s slabšimi rezultati (in iz manjšin) ter manj izkušeni učitelji."
+  },
+  {
+   "id": "concepts/looping#2",
+   "page": "concepts/looping",
+   "kind": "recall",
+   "q": "Navedi tri razloge, zakaj kroženje deluje.",
+   "a": "Manj izgubljenega časa na začetku leta; učitelj pozna učence in prilagodi pouk; zaupanje v odnosu; dolgoročna odgovornost; učitelj se uči."
+  },
+  {
+   "id": "concepts/looping#3",
+   "page": "concepts/looping",
+   "kind": "recall",
+   "q": "Kakšno je glavno tveganje kroženja?",
+   "a": "Slabo ujemanje učitelja in učenca se podaljša, učitelj pa lahko učenca zaklene v sliko iz prvega leta."
+  },
+  {
    "id": "concepts/scaffolding#1",
    "page": "concepts/scaffolding",
    "kind": "recall",
@@ -1205,6 +1625,27 @@
    "kind": "recall",
    "q": "Kako Grant obrne rek »kjer je volja, je pot«?",
    "a": "Ljudje, ki ne vidijo poti, nehajo sanjati o cilju; voljo vžgemo tako, da pokažemo pot."
+  },
+  {
+   "id": "concepts/slope-over-level#1",
+   "page": "concepts/slope-over-level",
+   "kind": "recall",
+   "q": "Kaj je razlika med ravnjo in naklonom?",
+   "a": "Raven je trenutni ali povprečni rezultat (kje si); naklon je hitrost izboljševanja (kako hitro se premikaš)."
+  },
+  {
+   "id": "concepts/slope-over-level#2",
+   "page": "concepts/slope-over-level",
+   "kind": "recall",
+   "q": "Zakaj je pri branju naklona potrebna previdnost glede regresije k povprečju?",
+   "a": "Ker se izjemno slab začetni rezultat pogosto izboljša že po naključju; zato potrebuješ več točk, ne le dve."
+  },
+  {
+   "id": "concepts/slope-over-level#3",
+   "page": "concepts/slope-over-level",
+   "kind": "recall",
+   "q": "Pri katerih vlogah je raven pomembnejša od naklona?",
+   "a": "Pri vlogah, kjer je znanje potrebno takoj in so standardi jasni (kirurg, pilot)."
   },
   {
    "id": "concepts/tutor-coach-effect#1",
@@ -1247,6 +1688,48 @@
    "kind": "recall",
    "q": "Kaj je četrti korak pri sprejemanju nasveta in zakaj je pomemben?",
    "a": "Zapreti zanko: povedati, kaj si spremenil; to je zahvala in povabilo k naslednjemu nasvetu."
+  },
+  {
+   "id": "practices/better-selection#1",
+   "page": "practices/better-selection",
+   "kind": "recall",
+   "q": "Zakaj je delovni vzorec boljši od vprašanj o preteklosti?",
+   "a": "Ker kandidat pokaže, kaj zna, namesto da o tem govori; meri dejansko sposobnost."
+  },
+  {
+   "id": "practices/better-selection#2",
+   "page": "practices/better-selection",
+   "kind": "recall",
+   "q": "Kako lahko z delovnim vzorcem izmeriš naklon?",
+   "a": "Kandidatu daš kratek nasvet in pogledaš, kako hitro in kako dobro ga uporabi."
+  },
+  {
+   "id": "practices/better-selection#3",
+   "page": "practices/better-selection",
+   "kind": "recall",
+   "q": "Kaj pomeni »kredencializem« in zakaj ga Grant kritizira?",
+   "a": "Zahteva po diplomah kot pogoju; diploma je le približek za veščino in izloči ljudi z veščino brez diplome."
+  },
+  {
+   "id": "practices/brainwriting#1",
+   "page": "practices/brainwriting",
+   "kind": "recall",
+   "q": "Kaj je blokada pri izražanju in kako jo odpravi možgansko pisanje?",
+   "a": "Ko v skupini govori eden, drugi ne morejo in pozabijo svoje ideje; pri možganskem pisanju vsi pišejo hkrati."
+  },
+  {
+   "id": "practices/brainwriting#2",
+   "page": "practices/brainwriting",
+   "kind": "recall",
+   "q": "Zakaj je pomembno, da tudi ocenjujemo vsak zase?",
+   "a": "Da se izognemo sidranju, učinku položaja in blebetanja; neodvisne ocene, ki jih povprečimo, so natančnejše."
+  },
+  {
+   "id": "practices/brainwriting#3",
+   "page": "practices/brainwriting",
+   "kind": "recall",
+   "q": "O katerih idejah naj se skupina pogovori najprej?",
+   "a": "O najbolje ocenjenih in o tistih z največjo razpršenostjo ocen (kjer se skupina ne strinja)."
   },
   {
    "id": "practices/drop-pins#1",
@@ -1373,6 +1856,27 @@
    "kind": "recall",
    "q": "Kakšen je praktičen nauk za učenca?",
    "a": "Najboljši strokovnjak ni nujno najboljši vodnik; išči ljudi, ki se poti še spominjajo, in več vodnikov."
+  },
+  {
+   "id": "studies/inventor-gap#1",
+   "page": "studies/inventor-gap",
+   "kind": "recall",
+   "q": "Kolikokrat večja je po Chettyju verjetnost, da postane izumitelj otrok iz najbogatejšega odstotka družin?",
+   "a": "Približno desetkrat večja kot pri otroku iz spodnje polovice."
+  },
+  {
+   "id": "studies/inventor-gap#2",
+   "page": "studies/inventor-gap",
+   "kind": "recall",
+   "q": "Kaj pomeni »izpostavljenost« v Chettyjevi raziskavi?",
+   "a": "Otroci, ki odraščajo ob izumiteljih, pogosteje izumljajo, in to na istem področju; deklice pogosteje izumljajo ob izumiteljicah."
+  },
+  {
+   "id": "studies/inventor-gap#3",
+   "page": "studies/inventor-gap",
+   "kind": "recall",
+   "q": "Kaj so »izgubljeni Einsteini«?",
+   "a": "Otroci z visokim potencialom, ki nikoli ne postanejo izumitelji, ker nimajo priložnosti in vzornikov."
   },
   {
    "id": "studies/learning-styles#1",

@@ -864,6 +864,384 @@
     }
    ],
    "a": 1
+  },
+  {
+   "chapter": 7,
+   "page": "studies/inventor-gap",
+   "q": {
+    "en": "According to Chetty's research, what best explains who becomes an inventor?",
+    "sl": "Kaj po Chettyjevi raziskavi najbolje pojasni, kdo postane izumitelj?"
+   },
+   "o": [
+    {
+     "en": "Maths scores in 3rd grade",
+     "sl": "Rezultati pri matematiki v 3. razredu"
+    },
+    {
+     "en": "Exposure to inventors while growing up",
+     "sl": "Izpostavljenost izumiteljem v otroštvu"
+    },
+    {
+     "en": "Number of siblings",
+     "sl": "Število bratov in sester"
+    },
+    {
+     "en": "School size",
+     "sl": "Velikost šole"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/looping",
+   "q": {
+    "en": "Who benefits most from looping?",
+    "sl": "Komu kroženje najbolj koristi?"
+   },
+   "o": [
+    {
+     "en": "Top students and veteran teachers",
+     "sl": "Najboljšim učencem in izkušenim učiteljem"
+    },
+    {
+     "en": "Lower-scoring students and less experienced teachers",
+     "sl": "Učencem s slabšimi rezultati in manj izkušenim učiteljem"
+    },
+    {
+     "en": "Only private schools",
+     "sl": "Le zasebnim šolam"
+    },
+    {
+     "en": "Nobody: it has no effect",
+     "sl": "Nikomur: nima učinka"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/finland-schools",
+   "q": {
+    "en": "What does Schein's iceberg suggest about copying Finland's school practices?",
+    "sl": "Kaj Scheinova ledena gora pove o prepisovanju finskih šolskih praks?"
+   },
+   "o": [
+    {
+     "en": "Copying visible practices is enough",
+     "sl": "Prepis vidnih praks zadošča"
+    },
+    {
+     "en": "Visible practices rest on deeper values and assumptions",
+     "sl": "Vidne prakse temeljijo na globljih vrednotah in predpostavkah"
+    },
+    {
+     "en": "Finland has no culture",
+     "sl": "Finska nima kulture"
+    },
+    {
+     "en": "Only funding matters",
+     "sl": "Šteje le denar"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 7,
+   "page": "concepts/finland-schools",
+   "q": {
+    "en": "Which is a fair criticism of the 'Finnish miracle' story?",
+    "sl": "Katera kritika zgodbe o »finskem čudežu« je upravičena?"
+   },
+   "o": [
+    {
+     "en": "Finland never scored well",
+     "sl": "Finska nikoli ni dosegala dobrih rezultatov"
+    },
+    {
+     "en": "Finland's PISA scores have declined since 2006",
+     "sl": "Finski rezultati na PISA so od 2006 upadli"
+    },
+    {
+     "en": "Finnish teachers have no training",
+     "sl": "Finski učitelji nimajo izobrazbe"
+    },
+    {
+     "en": "Finland has no recess",
+     "sl": "Finska nima odmorov"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/collective-intelligence",
+   "q": {
+    "en": "What best predicts a group's collective intelligence?",
+    "sl": "Kaj najbolje napove kolektivno inteligenco skupine?"
+   },
+   "o": [
+    {
+     "en": "The highest IQ in the group",
+     "sl": "Najvišji IQ v skupini"
+    },
+    {
+     "en": "Prosocial skills such as social sensitivity and even turn-taking",
+     "sl": "Prosocialne veščine, kot sta socialna občutljivost in enakomerno izmenjevanje"
+    },
+    {
+     "en": "Group size",
+     "sl": "Velikost skupine"
+    },
+    {
+     "en": "Group satisfaction",
+     "sl": "Zadovoljstvo skupine"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/collective-intelligence",
+   "q": {
+    "en": "What is the babble effect?",
+    "sl": "Kaj je učinek blebetanja?"
+   },
+   "o": [
+    {
+     "en": "Talkative people are chosen as leaders regardless of idea quality",
+     "sl": "Zgovorni ljudje so izbrani za vodje ne glede na kakovost idej"
+    },
+    {
+     "en": "Groups talk too little",
+     "sl": "Skupine govorijo premalo"
+    },
+    {
+     "en": "Brainwriting creates noise",
+     "sl": "Možgansko pisanje ustvarja hrup"
+    },
+    {
+     "en": "Leaders interrupt others",
+     "sl": "Vodje prekinjajo druge"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 8,
+   "page": "practices/brainwriting",
+   "q": {
+    "en": "What is the correct order of brainwriting?",
+    "sl": "Kateri je pravilni vrstni red možganskega pisanja?"
+   },
+   "o": [
+    {
+     "en": "Discuss → write → vote",
+     "sl": "Pogovor → pisanje → glasovanje"
+    },
+    {
+     "en": "Generate alone → share anonymously → rate alone → discuss",
+     "sl": "Sam ustvari → anonimno deli → sam oceni → pogovor"
+    },
+    {
+     "en": "Leader proposes → team rates",
+     "sl": "Vodja predlaga → ekipa oceni"
+    },
+    {
+     "en": "Brainstorm aloud → write summary",
+     "sl": "Glasna nevihta → povzetek"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 8,
+   "page": "concepts/lattice",
+   "q": {
+    "en": "Why does a ladder (hierarchy) lose ideas?",
+    "sl": "Zakaj lestev (hierarhija) izgubi ideje?"
+   },
+   "o": [
+    {
+     "en": "Ideas must pass every level, and anyone can stop them",
+     "sl": "Ideja mora skozi vsak nivo in jo lahko vsak ustavi"
+    },
+    {
+     "en": "There are too many ideas",
+     "sl": "Idej je preveč"
+    },
+    {
+     "en": "Leaders never read",
+     "sl": "Vodje nikoli ne berejo"
+    },
+    {
+     "en": "Ladders have no leaders",
+     "sl": "Lestve nimajo vodij"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 8,
+   "page": "chapters/08-teams",
+   "q": {
+    "en": "In the 2010 Chile rescue, where did key ideas come from?",
+    "sl": "Od kod so pri reševanju v Čilu leta 2010 prišle ključne ideje?"
+   },
+   "o": [
+    {
+     "en": "Only the most senior experts",
+     "sl": "Le od najvišjih strokovnjakov"
+    },
+    {
+     "en": "From people outside and below the hierarchy",
+     "sl": "Od ljudi zunaj in pod hierarhijo"
+    },
+    {
+     "en": "From the miners' families only",
+     "sl": "Le od družin rudarjev"
+    },
+    {
+     "en": "From a foreign government",
+     "sl": "Od tuje vlade"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "chapters/09-selection",
+   "q": {
+    "en": "How many times was José Hernández rejected by NASA before being accepted?",
+    "sl": "Kolikokrat je NASA zavrnila Joséja Hernándeza, preden so ga sprejeli?"
+   },
+   "o": [
+    {
+     "en": "Twice",
+     "sl": "Dvakrat"
+    },
+    {
+     "en": "Five times",
+     "sl": "Petkrat"
+    },
+    {
+     "en": "Eleven times",
+     "sl": "Enajstkrat"
+    },
+    {
+     "en": "Never",
+     "sl": "Nikoli"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/slope-over-level",
+   "q": {
+    "en": "'Slope over level' means looking at…",
+    "sl": "»Naklon pred ravnjo« pomeni, da gledaš…"
+   },
+   "o": [
+    {
+     "en": "…the highest score ever achieved",
+     "sl": "…najvišji kdajkoli doseženi rezultat"
+    },
+    {
+     "en": "…the rate of improvement rather than the current level",
+     "sl": "…hitrost izboljševanja namesto trenutne ravni"
+    },
+    {
+     "en": "…only the latest score",
+     "sl": "…le zadnji rezultat"
+    },
+    {
+     "en": "…years of experience",
+     "sl": "…leta izkušenj"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "chapters/09-selection",
+   "q": {
+    "en": "What did the meta-analysis on prior work experience find?",
+    "sl": "Kaj je ugotovila metaanaliza o prejšnjih delovnih izkušnjah?"
+   },
+   "o": [
+    {
+     "en": "It strongly predicts performance",
+     "sl": "Močno napove uspešnost"
+    },
+    {
+     "en": "It barely predicts performance",
+     "sl": "Skoraj ne napove uspešnosti"
+    },
+    {
+     "en": "It predicts performance only for managers",
+     "sl": "Napove uspešnost le pri vodjih"
+    },
+    {
+     "en": "It predicts turnover only",
+     "sl": "Napove le odhode"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "practices/better-selection",
+   "q": {
+    "en": "Which practice does Grant recommend for interviews?",
+    "sl": "Katero prakso Grant priporoča pri razgovorih?"
+   },
+   "o": [
+    {
+     "en": "Trick questions",
+     "sl": "Zvijačna vprašanja"
+    },
+    {
+     "en": "Do-overs and work samples",
+     "sl": "Ponovni poskusi in delovni vzorci"
+    },
+    {
+     "en": "Longer unstructured chats",
+     "sl": "Daljši nestrukturirani pogovori"
+    },
+    {
+     "en": "Only checking degrees",
+     "sl": "Le preverjanje diplom"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 9,
+   "page": "concepts/slope-over-level",
+   "q": {
+    "en": "Why should you be careful reading a big improvement from a very low start?",
+    "sl": "Zakaj moraš biti previden pri velikem izboljšanju z zelo nizkega začetka?"
+   },
+   "o": [
+    {
+     "en": "Regression to the mean can explain part of it",
+     "sl": "Del lahko pojasni regresija k povprečju"
+    },
+    {
+     "en": "Improvements are always fake",
+     "sl": "Izboljšanja so vedno lažna"
+    },
+    {
+     "en": "Low starts never improve",
+     "sl": "Nizki začetki se nikoli ne izboljšajo"
+    },
+    {
+     "en": "Slopes can't be computed",
+     "sl": "Naklona ni mogoče izračunati"
+    }
+   ],
+   "a": 0
   }
  ]
 }
