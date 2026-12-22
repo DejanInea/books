@@ -101,9 +101,62 @@
    "text": "How listening to your own intuition is described."
   },
   {
+   "page": "chapters/05-structure",
+   "chapter": 5,
+   "text": "Which structures besides *What? So what? Now what?* and *Problem, solution, benefit* appear in chapter 5."
+  },
+  {
+   "page": "chapters/05-structure",
+   "chapter": 5,
+   "text": "Whether Abrahams cites research on remembering structured information."
+  },
+  {
+   "page": "chapters/06-focus",
+   "chapter": 6,
+   "text": "⚠️ from summaries and interviews; check in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-focus",
+   "chapter": 6,
+   "text": "The concision exercises in chapter 6."
+  },
+  {
+   "page": "chapters/06-focus",
+   "chapter": 6,
+   "text": "Whether Abrahams cites research on the curse of knowledge (e.g. the tappers study)."
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "Step seven is in the contents of the Macmillan preview, but US descriptions of the first edition (2023) speak of six steps. If your edition has six steps, this chapter isn't in it."
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "⚠️ whether it's in this chapter",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "The whole content of chapter 7 (components of presence, examples, exercises)."
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "Whether \"connection, not perfection\" is in this chapter."
+  },
+  {
    "page": "concepts/abcs-of-anxiety",
    "chapter": 1,
    "text": "⚠️ check the source in the note",
+   "inline": true
+  },
+  {
+   "page": "concepts/curse-of-knowledge",
+   "chapter": 6,
+   "text": "⚠️",
    "inline": true
   },
   {
@@ -157,6 +210,12 @@
    "page": "index",
    "chapter": null,
    "text": "background ⚠️ check whether he mentions it",
+   "inline": true
+  },
+  {
+   "page": "structures/what-so-what-now-what",
+   "chapter": 5,
+   "text": "⚠️ check in Part II",
    "inline": true
   }
  ],
@@ -262,9 +321,62 @@
    "text": "Kako je opisano poslušanje lastne intuicije."
   },
   {
+   "page": "chapters/05-structure",
+   "chapter": 5,
+   "text": "Katere strukture poleg *Kaj? In kaj potem? Kaj zdaj?* in *Problem, rešitev, korist* so v 5. poglavju."
+  },
+  {
+   "page": "chapters/05-structure",
+   "chapter": 5,
+   "text": "Ali Abrahams navaja raziskave o pomnjenju strukturiranih informacij."
+  },
+  {
+   "page": "chapters/06-focus",
+   "chapter": 6,
+   "text": "⚠️ po povzetkih in intervjujih; preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-focus",
+   "chapter": 6,
+   "text": "Vaje za jedrnatost v 6. poglavju."
+  },
+  {
+   "page": "chapters/06-focus",
+   "chapter": 6,
+   "text": "Ali Abrahams navaja raziskave o prekletstvu znanja (npr. tapkanje melodij)."
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "Sedmi korak je v kazalu predogleda založbe Macmillan, ameriški opisi prve izdaje (2023) pa govorijo o šestih korakih. Če ima tvoja izdaja šest korakov, tega poglavja v njej ni."
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "⚠️ ali je v tem poglavju",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "Celotna vsebina 7. poglavja (sestavine navzočnosti, primeri, vaje)."
+  },
+  {
+   "page": "chapters/07-hone",
+   "chapter": 7,
+   "text": "Ali je »povezava, ne popolnost« v tem poglavju."
+  },
+  {
    "page": "concepts/abcs-of-anxiety",
    "chapter": 1,
    "text": "⚠️ preveri vir v opombi",
+   "inline": true
+  },
+  {
+   "page": "concepts/curse-of-knowledge",
+   "chapter": 6,
+   "text": "⚠️",
    "inline": true
   },
   {
@@ -318,6 +430,12 @@
    "page": "index",
    "chapter": null,
    "text": "ozadje ⚠️ preveri, ali jo omenja",
+   "inline": true
+  },
+  {
+   "page": "structures/what-so-what-now-what",
+   "chapter": 5,
+   "text": "⚠️ preveri v II. delu",
    "inline": true
   }
  ]

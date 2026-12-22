@@ -211,6 +211,83 @@
    "a": "Time to think, a check on understanding, and the other person's sense of being heard."
   },
   {
+   "id": "chapters/05-structure#1",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "Why does \"structure set you free\"?",
+   "a": "Because, like a chord progression in jazz, it gives a frame within which you can improvise: it unloads memory, keeps you from losing the thread, and shows the listener the way."
+  },
+  {
+   "id": "chapters/05-structure#2",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "What is a structure, according to Abrahams?",
+   "a": "A logical connection of ideas with a beginning, a middle and an end, not a list of disconnected points."
+  },
+  {
+   "id": "chapters/05-structure#3",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "Why do \"bullets kill\"?",
+   "a": "Because they're disconnected points with no direction; the listener doesn't know how they relate or when it will end."
+  },
+  {
+   "id": "chapters/05-structure#4",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "What do the three parts of \"What? So what? Now what?\" mean?",
+   "a": "What: the idea or fact. So what: why it matters to the listener. Now what: the next step or action."
+  },
+  {
+   "id": "chapters/05-structure#5",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "How do you prepare to be spontaneous without memorising?",
+   "a": "Anticipate likely questions and practise answering them in a structure, not word for word."
+  },
+  {
+   "id": "chapters/06-focus#1",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "What does \"Tell me the time, don't build me the clock\" mean?",
+   "a": "Answer the question directly, without unnecessary background, explanation and tangents."
+  },
+  {
+   "id": "chapters/06-focus#2",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "What are the four pillars of focus?",
+   "a": "Precision, relevance, accessibility and concision."
+  },
+  {
+   "id": "chapters/06-focus#3",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "What is the curse of knowledge?",
+   "a": "Once we know something, it's hard to imagine not knowing it; so we skip steps, use jargon and overestimate what's obvious."
+  },
+  {
+   "id": "chapters/06-focus#4",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "Why must relevance be shown explicitly?",
+   "a": "Because listeners often don't connect what's said to their own interests; the speaker has to say why it matters to them."
+  },
+  {
+   "id": "chapters/07-hone#1",
+   "page": "chapters/07-hone",
+   "kind": "recall",
+   "q": "According to the introduction, what is the method's seventh step?",
+   "a": "To communicate responses authentically, without over-worrying about foibles and fillers; to show humanness, which deepens connection and demonstrates empathy."
+  },
+  {
+   "id": "chapters/07-hone#2",
+   "page": "chapters/07-hone",
+   "kind": "recall",
+   "q": "Why can over-correcting fillers backfire?",
+   "a": "Because excessive self-control sounds inauthentic and pulls us back into self-judgment, which consumes mental bandwidth."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -253,6 +330,20 @@
    "a": "Because anxiety and excitement are both high-arousal states; only the label (valence) has to change, not the level of arousal."
   },
   {
+   "id": "concepts/curse-of-knowledge#1",
+   "page": "concepts/curse-of-knowledge",
+   "kind": "recall",
+   "q": "What did the tappers study show?",
+   "a": "That tappers vastly overestimated how easily listeners would recognise the tune (predicted 50 %, actual 2.5 %), because they heard the melody in their own heads."
+  },
+  {
+   "id": "concepts/curse-of-knowledge#2",
+   "page": "concepts/curse-of-knowledge",
+   "kind": "recall",
+   "q": "How does the curse of knowledge hurt spontaneous speaking?",
+   "a": "We skip steps, use jargon and acronyms, and overestimate what's obvious to the listener; the message becomes inaccessible."
+  },
+  {
    "id": "concepts/dare-to-be-dull#1",
    "page": "concepts/dare-to-be-dull",
    "kind": "recall",
@@ -293,6 +384,20 @@
    "kind": "recall",
    "q": "What is the technique's side effect?",
    "a": "It builds a short pause into your speech that lets listeners catch up and reflect."
+  },
+  {
+   "id": "concepts/focus-prac#1",
+   "page": "concepts/focus-prac",
+   "kind": "recall",
+   "q": "How do you check accessibility?",
+   "a": "Ask whether a newcomer would understand; remove acronyms and jargon and add a concrete example."
+  },
+  {
+   "id": "concepts/focus-prac#2",
+   "page": "concepts/focus-prac",
+   "kind": "recall",
+   "q": "What are hedges and why delete them?",
+   "a": "Phrases like \"I think\", \"basically\", \"kind of\"; they add words without meaning and weaken the clarity and confidence of the message."
   },
   {
    "id": "concepts/maximize-mediocrity#1",
@@ -351,6 +456,20 @@
    "a": "It lets you restate the question's core without the hostile tone, lowering tension and giving you a neutral question to answer."
   },
   {
+   "id": "concepts/presence#1",
+   "page": "concepts/presence",
+   "kind": "recall",
+   "q": "What does \"connection, not perfection\" mean?",
+   "a": "That the goal of spontaneous speaking is contact with the listener, not flawless delivery; minor slips don't hurt the connection."
+  },
+  {
+   "id": "concepts/presence#2",
+   "page": "concepts/presence",
+   "kind": "recall",
+   "q": "Why does authenticity come at the end of the method?",
+   "a": "Because authenticity without structure and focus isn't clear; once the message is in order, you can afford your own style and imperfection."
+  },
+  {
    "id": "concepts/spontaneous-speaking#1",
    "page": "concepts/spontaneous-speaking",
    "kind": "recall",
@@ -379,6 +498,20 @@
    "a": "What are the odds I'll fail (and so that I won't), and what's the worst that can happen."
   },
   {
+   "id": "concepts/structure-sets-you-free#1",
+   "page": "concepts/structure-sets-you-free",
+   "kind": "recall",
+   "q": "Why does structure help you end an answer?",
+   "a": "Because it has a last step (e.g. \"Now what?\") after which you can stop; without it an answer has no natural end and drags on."
+  },
+  {
+   "id": "concepts/structure-sets-you-free#2",
+   "page": "concepts/structure-sets-you-free",
+   "kind": "recall",
+   "q": "Which metaphor shows that a framework enables improvisation?",
+   "a": "Jazz: musicians improvise within pre-set musical structures."
+  },
+  {
    "id": "concepts/threat-vs-opportunity#1",
    "page": "concepts/threat-vs-opportunity",
    "kind": "recall",
@@ -405,6 +538,41 @@
    "kind": "recall",
    "q": "Does \"yes, and\" mean you have to agree?",
    "a": "No. \"Yes\" acknowledges the offer; you can build disagreement forward (\"I understand the concern, and I suggest…\")."
+  },
+  {
+   "id": "structures/problem-solution-benefit#1",
+   "page": "structures/problem-solution-benefit",
+   "kind": "recall",
+   "q": "What can replace the problem in \"problem, solution, benefit\"?",
+   "a": "An opportunity, when there's nothing to fix but something to gain."
+  },
+  {
+   "id": "structures/problem-solution-benefit#2",
+   "page": "structures/problem-solution-benefit",
+   "kind": "recall",
+   "q": "How should the problem be described?",
+   "a": "As the listener sees it, in their words and with their consequences."
+  },
+  {
+   "id": "structures/what-so-what-now-what#1",
+   "page": "structures/what-so-what-now-what",
+   "kind": "recall",
+   "q": "What goes in the \"So what?\" step?",
+   "a": "Why it matters to this listener: a consequence, benefit or risk."
+  },
+  {
+   "id": "structures/what-so-what-now-what#2",
+   "page": "structures/what-so-what-now-what",
+   "kind": "recall",
+   "q": "What should the \"Now what?\" step be like?",
+   "a": "A concrete next step, proposal or question; ideally measurable."
+  },
+  {
+   "id": "structures/what-so-what-now-what#3",
+   "page": "structures/what-so-what-now-what",
+   "kind": "recall",
+   "q": "What is the most common mistake with this structure?",
+   "a": "Skipping \"So what?\" and handing the listener a fact without meaning."
   }
  ],
  "sl": [
@@ -619,6 +787,83 @@
    "a": "Čas za razmislek, preverjanje razumevanja in občutek sogovornika, da je slišan."
   },
   {
+   "id": "chapters/05-structure#1",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "Zakaj »struktura osvobaja«?",
+   "a": "Ker kot harmonska shema v jazzu da okvir, znotraj katerega lahko improviziraš: razbremeni spomin, prepreči izgubo niti in poslušalcu pokaže pot."
+  },
+  {
+   "id": "chapters/05-structure#2",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "Kaj je struktura po Abrahamsu?",
+   "a": "Logična povezava idej z začetkom, sredino in koncem, ne seznam nepovezanih točk."
+  },
+  {
+   "id": "chapters/05-structure#3",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "Zakaj »alineje ubijajo«?",
+   "a": "Ker so nepovezane točke brez smeri; poslušalec ne ve, kako so povezane in kdaj bo konec."
+  },
+  {
+   "id": "chapters/05-structure#4",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "Kaj pomenijo trije deli strukture »Kaj? In kaj potem? Kaj zdaj?«?",
+   "a": "Kaj: ideja ali dejstvo. In kaj potem: zakaj je pomembno za poslušalca. Kaj zdaj: naslednji korak ali dejanje."
+  },
+  {
+   "id": "chapters/05-structure#5",
+   "page": "chapters/05-structure",
+   "kind": "recall",
+   "q": "Kako se pripraviš na spontanost, ne da bi se učil na pamet?",
+   "a": "Predvidiš verjetna vprašanja in vadiš odgovore v strukturi, ne pa dobesednega besedila."
+  },
+  {
+   "id": "chapters/06-focus#1",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "Kaj pomeni »Povej mi, koliko je ura, ne sestavljaj mi ure«?",
+   "a": "Odgovori na vprašanje neposredno, brez nepotrebnega ozadja, pojasnil in stranpoti."
+  },
+  {
+   "id": "chapters/06-focus#2",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "Kateri so štirje stebri fokusa?",
+   "a": "Natančnost, relevantnost, dostopnost in jedrnatost."
+  },
+  {
+   "id": "chapters/06-focus#3",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "Kaj je prekletstvo znanja?",
+   "a": "Ko nekaj vemo, si težko predstavljamo, kako je, če tega ne veš; zato preskakujemo korake, uporabljamo žargon in precenjujemo, kaj je očitno."
+  },
+  {
+   "id": "chapters/06-focus#4",
+   "page": "chapters/06-focus",
+   "kind": "recall",
+   "q": "Zakaj je treba relevantnost izrecno pokazati?",
+   "a": "Ker poslušalec povezave med povedanim in svojimi interesi pogosto ne naredi sam; govorec mora povedati, zakaj je to pomembno zanj."
+  },
+  {
+   "id": "chapters/07-hone#1",
+   "page": "chapters/07-hone",
+   "kind": "recall",
+   "q": "Kaj je po uvodu sedmi korak metode?",
+   "a": "Odzive sporočiti pristno, brez pretirane skrbi zaradi spodrsljajev in mašil; pokazati človečnost, ki poglobi povezavo in izkaže empatijo."
+  },
+  {
+   "id": "chapters/07-hone#2",
+   "page": "chapters/07-hone",
+   "kind": "recall",
+   "q": "Zakaj je pretirano popravljanje mašil lahko škodljivo?",
+   "a": "Ker pretirana samokontrola zveni nepristno in nas vrne v samoocenjevanje, ki porablja miselne zmogljivosti."
+  },
+  {
    "id": "concepts/abcs-of-anxiety#1",
    "page": "concepts/abcs-of-anxiety",
    "kind": "recall",
@@ -661,6 +906,20 @@
    "a": "Ker sta tesnoba in vznemirjenje obe stanji visokega vzburjenja; spremeniti je treba le oznako (valenco), ne pa ravni vzburjenja."
   },
   {
+   "id": "concepts/curse-of-knowledge#1",
+   "page": "concepts/curse-of-knowledge",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus s tapkanjem melodij?",
+   "a": "Da so tapkajoči močno precenili, kako lahko bodo poslušalci prepoznali melodijo (napovedali 50 %, dejansko 2,5 %), ker so sami v glavi slišali melodijo."
+  },
+  {
+   "id": "concepts/curse-of-knowledge#2",
+   "page": "concepts/curse-of-knowledge",
+   "kind": "recall",
+   "q": "Kako prekletstvo znanja škoduje spontanemu govoru?",
+   "a": "Preskakujemo korake, uporabljamo žargon in kratice ter precenjujemo, kaj je poslušalcu očitno; sporočilo postane nedostopno."
+  },
+  {
    "id": "concepts/dare-to-be-dull#1",
    "page": "concepts/dare-to-be-dull",
    "kind": "recall",
@@ -701,6 +960,20 @@
    "kind": "recall",
    "q": "Kakšen je stranski učinek tehnike?",
    "a": "V govor se vgradi kratek premor, ki poslušalcem da čas, da dohitijo in premislijo."
+  },
+  {
+   "id": "concepts/focus-prac#1",
+   "page": "concepts/focus-prac",
+   "kind": "recall",
+   "q": "Kako preveriš dostopnost?",
+   "a": "Vprašaš se, ali bi novinec razumel; odstraniš kratice in žargon ter dodaš konkreten primer."
+  },
+  {
+   "id": "concepts/focus-prac#2",
+   "page": "concepts/focus-prac",
+   "kind": "recall",
+   "q": "Kaj so omahovanja in zakaj jih brisati?",
+   "a": "Fraze, kot so »mislim, da«, »v bistvu«, »nekako«; dodajo besede brez pomena in zmanjšajo jasnost ter samozavest sporočila."
   },
   {
    "id": "concepts/maximize-mediocrity#1",
@@ -759,6 +1032,20 @@
    "a": "Omogoči ti, da povzameš jedro vprašanja brez napadalnega tona, kar zniža napetost in ti da nevtralno vprašanje, na katerega odgovoriš."
   },
   {
+   "id": "concepts/presence#1",
+   "page": "concepts/presence",
+   "kind": "recall",
+   "q": "Kaj pomeni »povezava, ne popolnost«?",
+   "a": "Da je cilj spontanega govora stik s poslušalcem, ne brezhibna izvedba; manjši spodrsljaji ne škodijo povezavi."
+  },
+  {
+   "id": "concepts/presence#2",
+   "page": "concepts/presence",
+   "kind": "recall",
+   "q": "Zakaj pristnost pride na konec metode?",
+   "a": "Ker pristnost brez strukture in fokusa ni jasna; ko je sporočilo urejeno, si lahko privoščiš lasten slog in nepopolnost."
+  },
+  {
    "id": "concepts/spontaneous-speaking#1",
    "page": "concepts/spontaneous-speaking",
    "kind": "recall",
@@ -787,6 +1074,20 @@
    "a": "Kakšna je verjetnost, da mi spodleti (in torej, da mi ne), ter kaj je najhujše, kar se lahko zgodi."
   },
   {
+   "id": "concepts/structure-sets-you-free#1",
+   "page": "concepts/structure-sets-you-free",
+   "kind": "recall",
+   "q": "Zakaj struktura pomaga končati odgovor?",
+   "a": "Ker ima zadnji korak (npr. »Kaj zdaj?«), po katerem lahko nehaš; brez nje odgovor nima naravnega konca in se razvleče."
+  },
+  {
+   "id": "concepts/structure-sets-you-free#2",
+   "page": "concepts/structure-sets-you-free",
+   "kind": "recall",
+   "q": "Katera prispodoba ponazori, da okvir omogoča improvizacijo?",
+   "a": "Jazz: glasbeniki improvizirajo znotraj vnaprej znanih glasbenih struktur."
+  },
+  {
    "id": "concepts/threat-vs-opportunity#1",
    "page": "concepts/threat-vs-opportunity",
    "kind": "recall",
@@ -813,6 +1114,41 @@
    "kind": "recall",
    "q": "Ali »da, in« pomeni, da se moraš strinjati?",
    "a": "Ne. »Da« pomeni priznanje ponudbe; nestrinjanje lahko gradiš naprej (»Razumem skrb, in predlagam …«)."
+  },
+  {
+   "id": "structures/problem-solution-benefit#1",
+   "page": "structures/problem-solution-benefit",
+   "kind": "recall",
+   "q": "S čim lahko v strukturi »problem, rešitev, korist« nadomestiš problem?",
+   "a": "S priložnostjo, ko ni česa popravljati, je pa kaj pridobiti."
+  },
+  {
+   "id": "structures/problem-solution-benefit#2",
+   "page": "structures/problem-solution-benefit",
+   "kind": "recall",
+   "q": "Kako mora biti opisan problem?",
+   "a": "Tako, kot ga vidi poslušalec, z njegovimi besedami in posledicami."
+  },
+  {
+   "id": "structures/what-so-what-now-what#1",
+   "page": "structures/what-so-what-now-what",
+   "kind": "recall",
+   "q": "Kaj sodi v korak »In kaj potem?«?",
+   "a": "Zakaj je stvar pomembna za tega poslušalca: posledica, korist ali tveganje."
+  },
+  {
+   "id": "structures/what-so-what-now-what#2",
+   "page": "structures/what-so-what-now-what",
+   "kind": "recall",
+   "q": "Kakšen naj bo korak »Kaj zdaj?«?",
+   "a": "Konkreten naslednji korak, predlog ali vprašanje; po možnosti merljiv."
+  },
+  {
+   "id": "structures/what-so-what-now-what#3",
+   "page": "structures/what-so-what-now-what",
+   "kind": "recall",
+   "q": "Katera je najpogostejša napaka pri tej strukturi?",
+   "a": "Preskočiti »In kaj potem?« in poslušalcu podati dejstvo brez pomena."
   }
  ]
 }

@@ -46,6 +46,33 @@
    }
   },
   {
+   "id": "chapters/05-structure",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 Structure: Structure Your Spontaneity",
+    "sl": "5. pogl. Strukturiraj: daj spontanosti zgradbo"
+   }
+  },
+  {
+   "id": "chapters/06-focus",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Focus: The F-Word of Spontaneous Speaking",
+    "sl": "6. pogl. Fokus: beseda na F spontanega govorjenja"
+   }
+  },
+  {
+   "id": "chapters/07-hone",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 Hone: Project Your Unique Presence",
+    "sl": "7. pogl. Izpili: pokaži svojo edinstveno navzočnost"
+   }
+  },
+  {
    "id": "concepts/abcs-of-anxiety",
    "type": "concept",
    "chapter": 1,
@@ -73,6 +100,15 @@
    }
   },
   {
+   "id": "concepts/curse-of-knowledge",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "The curse of knowledge",
+    "sl": "Prekletstvo znanja"
+   }
+  },
+  {
    "id": "concepts/dare-to-be-dull",
    "type": "concept",
    "chapter": 2,
@@ -97,6 +133,15 @@
    "title": {
     "en": "Filler words and the breath",
     "sl": "Mašila in dih"
+   }
+  },
+  {
+   "id": "concepts/focus-prac",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Precision, relevance, accessibility, concision",
+    "sl": "Natančnost, relevantnost, dostopnost, jedrnatost"
    }
   },
   {
@@ -136,6 +181,15 @@
    }
   },
   {
+   "id": "concepts/presence",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Authentic presence",
+    "sl": "Pristna navzočnost"
+   }
+  },
+  {
    "id": "concepts/spontaneous-speaking",
    "type": "concept",
    "chapter": 0,
@@ -151,6 +205,15 @@
    "title": {
     "en": "The spotlight effect",
     "sl": "Učinek žarometa"
+   }
+  },
+  {
+   "id": "concepts/structure-sets-you-free",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Structure sets you free",
+    "sl": "Struktura osvobaja"
    }
   },
   {
@@ -179,6 +242,24 @@
     "en": "Think Faster, Talk Smarter: overview",
     "sl": "Think Faster, Talk Smarter: pregled"
    }
+  },
+  {
+   "id": "structures/problem-solution-benefit",
+   "type": "structure",
+   "chapter": 5,
+   "title": {
+    "en": "Problem, solution, benefit",
+    "sl": "Problem, rešitev, korist"
+   }
+  },
+  {
+   "id": "structures/what-so-what-now-what",
+   "type": "structure",
+   "chapter": 5,
+   "title": {
+    "en": "What? So what? Now what?",
+    "sl": "Kaj? In kaj potem? Kaj zdaj?"
+   }
   }
  ],
  "links": [
@@ -200,7 +281,23 @@
   ],
   [
    "chapters/00-introduction",
+   "chapters/05-structure"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/06-focus"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/07-hone"
+  ],
+  [
+   "chapters/00-introduction",
    "concepts/spontaneous-speaking"
+  ],
+  [
+   "chapters/00-introduction",
+   "structures/problem-solution-benefit"
   ],
   [
    "chapters/01-calm",
@@ -275,6 +372,62 @@
    "concepts/threat-vs-opportunity"
   ],
   [
+   "chapters/04-listen",
+   "chapters/05-structure"
+  ],
+  [
+   "chapters/01-calm",
+   "chapters/05-structure"
+  ],
+  [
+   "chapters/05-structure",
+   "concepts/structure-sets-you-free"
+  ],
+  [
+   "chapters/05-structure",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "chapters/05-structure",
+   "structures/problem-solution-benefit"
+  ],
+  [
+   "chapters/05-structure",
+   "chapters/06-focus"
+  ],
+  [
+   "chapters/06-focus",
+   "concepts/focus-prac"
+  ],
+  [
+   "chapters/06-focus",
+   "concepts/curse-of-knowledge"
+  ],
+  [
+   "chapters/06-focus",
+   "index"
+  ],
+  [
+   "chapters/06-focus",
+   "chapters/07-hone"
+  ],
+  [
+   "chapters/02-unlock",
+   "chapters/07-hone"
+  ],
+  [
+   "chapters/07-hone",
+   "concepts/filler-words"
+  ],
+  [
+   "chapters/01-calm",
+   "chapters/07-hone"
+  ],
+  [
+   "chapters/07-hone",
+   "concepts/presence"
+  ],
+  [
    "concepts/abcs-of-anxiety",
    "concepts/anxiety-management-plan"
   ],
@@ -293,6 +446,18 @@
   [
    "concepts/anxiety-reappraisal",
    "concepts/threat-vs-opportunity"
+  ],
+  [
+   "concepts/curse-of-knowledge",
+   "index"
+  ],
+  [
+   "concepts/curse-of-knowledge",
+   "concepts/focus-prac"
+  ],
+  [
+   "concepts/curse-of-knowledge",
+   "concepts/dare-to-be-dull"
   ],
   [
    "concepts/dare-to-be-dull",
@@ -319,6 +484,22 @@
    "concepts/yes-and"
   ],
   [
+   "concepts/filler-words",
+   "concepts/presence"
+  ],
+  [
+   "chapters/00-introduction",
+   "concepts/focus-prac"
+  ],
+  [
+   "concepts/focus-prac",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "concepts/maximize-mediocrity",
+   "concepts/structure-sets-you-free"
+  ],
+  [
    "concepts/maximize-mediocrity",
    "concepts/missed-takes"
   ],
@@ -339,6 +520,14 @@
    "concepts/paraphrasing"
   ],
   [
+   "chapters/00-introduction",
+   "concepts/presence"
+  ],
+  [
+   "concepts/maximize-mediocrity",
+   "concepts/presence"
+  ],
+  [
    "concepts/abcs-of-anxiety",
    "concepts/spontaneous-speaking"
   ],
@@ -351,11 +540,23 @@
    "concepts/threat-vs-opportunity"
   ],
   [
+   "concepts/spontaneous-speaking",
+   "concepts/structure-sets-you-free"
+  ],
+  [
+   "concepts/structure-sets-you-free",
+   "structures/what-so-what-now-what"
+  ],
+  [
    "chapters/04-listen",
    "concepts/yes-and"
   ],
   [
    "chapters/00-introduction",
+   "index"
+  ],
+  [
+   "chapters/07-hone",
    "index"
   ],
   [
@@ -375,6 +576,10 @@
    "index"
   ],
   [
+   "chapters/05-structure",
+   "index"
+  ],
+  [
    "concepts/spontaneous-speaking",
    "index"
   ],
@@ -391,12 +596,32 @@
    "index"
   ],
   [
+   "concepts/structure-sets-you-free",
+   "index"
+  ],
+  [
+   "concepts/focus-prac",
+   "index"
+  ],
+  [
    "concepts/anxiety-management-plan",
    "index"
   ],
   [
    "concepts/filler-words",
    "index"
+  ],
+  [
+   "index",
+   "structures/what-so-what-now-what"
+  ],
+  [
+   "concepts/deep-listening",
+   "structures/problem-solution-benefit"
+  ],
+  [
+   "structures/problem-solution-benefit",
+   "structures/what-so-what-now-what"
   ]
  ]
 }

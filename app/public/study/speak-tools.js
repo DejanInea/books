@@ -290,15 +290,15 @@ function mountSpot(el, lang) {
     const card = $("[data-card]");
     card.innerHTML = `<div class="small muted">${esc(L(sit.label, lang))}</div><p class="spot-q">${esc(prompt)}</p>
       ${st.scaffold ? `<div class="spot-sc"><b>${esc(L(s.name, lang))}</b>: ${s.slots.map(([lab]) => `<span class="slot">${esc(L(lab, lang))}</span>`).join(" → ")}</div>` : ""}
-      <div class="spot-timer"><span data-phase></span> <b data-left></b><div class="bar"><i data-bar></i></div></div><div data-after></div>`;
+      <div class="spot-timer"><span data-ph></span> <b data-left></b><div class="bar"><i data-bar></i></div></div><div data-after></div>`;
     let phase = st.prep ? "think" : "speak", left = st.prep || st.talk, total = left;
-    const paint = () => { $("[data-phase]").textContent = phase === "think" ? tx.think : tx.speak; $("[data-left]").textContent = left + " " + tx.sec; $("[data-bar]").style.width = (100 * (1 - left / total)) + "%"; card.dataset.phase = phase; };
+    const paint = () => { $("[data-ph]").textContent = phase === "think" ? tx.think : tx.speak; $("[data-left]").textContent = left + " " + tx.sec; $("[data-bar]").style.width = (100 * (1 - left / total)) + "%"; card.dataset.phase = phase; };
     paint();
     timer = setInterval(() => {
       if (!el.isConnected) return clearInterval(timer);
       if (--left > 0) return paint();
       if (phase === "think") { phase = "speak"; left = total = st.talk; return paint(); }
-      clearInterval(timer); card.dataset.phase = "done"; $("[data-phase]").textContent = tx.done; $("[data-left]").textContent = ""; $("[data-bar]").style.width = "100%";
+      clearInterval(timer); card.dataset.phase = "done"; $("[data-ph]").textContent = tx.done; $("[data-left]").textContent = ""; $("[data-bar]").style.width = "100%";
       st.n++; store.set("spot", st); $("[data-n]").textContent = st.n;
       $("[data-after]").innerHTML = `<div class="spot-checks">${tx.checks.map((c) => `<label class="chk"><input type="checkbox"> ${esc(c)}</label>`).join("<br>")}</div><button class="small ghost" data-again>${tx.again}</button>`;
       $("[data-again]").onclick = () => run(current.sitKey, current.prompt);

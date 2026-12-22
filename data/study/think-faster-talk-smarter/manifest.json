@@ -71,6 +71,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/05-structure": {
+   "en": {
+    "title": "Ch. 5 Structure: Structure Your Spontaneity",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "5. pogl. Strukturiraj: daj spontanosti zgradbo",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "chapters/06-focus": {
+   "en": {
+    "title": "Ch. 6 Focus: The F-Word of Spontaneous Speaking",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "6. pogl. Fokus: beseda na F spontanega govorjenja",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "chapters/07-hone": {
+   "en": {
+    "title": "Ch. 7 Hone: Project Your Unique Presence",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "7. pogl. Izpili: pokaži svojo edinstveno navzočnost",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "low"
+   }
+  },
   "concepts/abcs-of-anxiety": {
    "en": {
     "title": "The ABCs of speaking anxiety",
@@ -113,6 +155,20 @@
     "confidence": "high"
    }
   },
+  "concepts/curse-of-knowledge": {
+   "en": {
+    "title": "The curse of knowledge",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Prekletstvo znanja",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
   "concepts/dare-to-be-dull": {
    "en": {
     "title": "Dare to be dull",
@@ -152,6 +208,20 @@
     "title": "Mašila in dih",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/focus-prac": {
+   "en": {
+    "title": "Precision, relevance, accessibility, concision",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Natančnost, relevantnost, dostopnost, jedrnatost",
+    "type": "concept",
+    "chapter": 6,
     "confidence": "high"
    }
   },
@@ -211,6 +281,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/presence": {
+   "en": {
+    "title": "Authentic presence",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Pristna navzočnost",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "low"
+   }
+  },
   "concepts/spontaneous-speaking": {
    "en": {
     "title": "Spontaneous speaking",
@@ -237,6 +321,20 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   }
+  },
+  "concepts/structure-sets-you-free": {
+   "en": {
+    "title": "Structure sets you free",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Struktura osvobaja",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
    }
   },
   "concepts/threat-vs-opportunity": {
@@ -278,6 +376,34 @@
     "title": "Think Faster, Talk Smarter: pregled",
     "type": "overview",
     "chapter": null,
+    "confidence": "high"
+   }
+  },
+  "structures/problem-solution-benefit": {
+   "en": {
+    "title": "Problem, solution, benefit",
+    "type": "structure",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Problem, rešitev, korist",
+    "type": "structure",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "structures/what-so-what-now-what": {
+   "en": {
+    "title": "What? So what? Now what?",
+    "type": "structure",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Kaj? In kaj potem? Kaj zdaj?",
+    "type": "structure",
+    "chapter": 5,
     "confidence": "high"
    }
   }

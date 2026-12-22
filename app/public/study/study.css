@@ -252,7 +252,7 @@ svg.dag .dag-a.cut { stroke: var(--muted); stroke-dasharray: 3 3; }
 .fil-stats, .con-stats { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; align-items: baseline; margin: .5rem 0; }
 .fil-stats > div, .con-stats > div { flex-basis: 100%; }
 .fil-live { min-height: 2.5rem; padding: .5rem .7rem; background: var(--accent-2); border-radius: 8px; font-size: .92rem; line-height: 1.6; margin-bottom: .5rem; }
-.fil-live mark { background: #f3c6b0; color: inherit; border-radius: 3px; padding: 0 .15rem; }
+.fil-live mark { background: rgba(192, 99, 45, .35); color: inherit; font-weight: 600; border-radius: 3px; padding: 0 .15rem; }
 .outline p { margin: .3rem 0; }
 .slot { display: inline-block; font-size: .78rem; font-weight: 600; padding: .05rem .45rem; border-radius: 99px; background: var(--accent-2); color: var(--accent); }
 .spot-card { border: 1px solid var(--line); border-left: 5px solid var(--line); border-radius: var(--radius); padding: .8rem 1rem; background: var(--card); }

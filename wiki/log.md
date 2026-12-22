@@ -208,3 +208,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Popravek načrta: »zgrešeni posnetki« premaknjeni v 3. pogl., ker jih uvod (vir) postavi v 3. korak; povzetki drugih avtorjev jih dajejo v 2. (⚠️).
 - Kviz: 19 vprašanj; 58 kartic. Analiza navaja trdnost podlage (izziv vs. grožnja: trdno; miselnost rasti: majhni učinki v meta-analizah).
 - Odprto (⚠️): primeri avtopilota (Stroop, Langer), »izziv 5 dolarjev«, Dweck in »še«, vaje za poslušanje.
+
+## [2026-12-22] enrich | Think Faster, Talk Smarter: faza 3, pogl. 5–7 (struktura, fokus, izpili)
+- Nove strani (SL + EN): pogl. 5 (Strukturiraj), 6 (Fokus), 7 (Izpili, le v razširjeni izdaji, nizka zanesljivost); pojmi struktura osvobaja, štirje stebri fokusa, prekletstvo znanja, pristna navzočnost; strukturi *Kaj? In kaj potem? Kaj zdaj?* in *Problem, rešitev, korist* z zgledi v slovenščini.
+- Orodja preizkušena v brskalniku (headless Edge): popravljena napaka v vaji govorjenja na mestu (oznaka faze je prepisala kartico z nalogo) in berljivost označenih mašil v temnem načinu. Številke v zgledu jedrnatosti preverjene s funkcijo orodja (54 → 16 besed SL, 67 → 18 EN).
+- Kviz: 27 vprašanj; 82 kartic.
+- Odprto (⚠️): dodatne strukture v 5. pogl., vaje za jedrnatost, celotna vsebina 7. pogl.

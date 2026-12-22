@@ -513,6 +513,222 @@
     }
    ],
    "a": 2
+  },
+  {
+   "chapter": 5,
+   "page": "concepts/structure-sets-you-free",
+   "q": {
+    "en": "Which art form does Abrahams use to show that structure enables improvisation?",
+    "sl": "S katero umetnostjo Abrahams pokaže, da struktura omogoča improvizacijo?"
+   },
+   "o": [
+    {
+     "en": "Ballet",
+     "sl": "Balet"
+    },
+    {
+     "en": "Jazz",
+     "sl": "Jazz"
+    },
+    {
+     "en": "Sculpture",
+     "sl": "Kiparstvo"
+    },
+    {
+     "en": "Opera",
+     "sl": "Opera"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 5,
+   "page": "chapters/05-structure",
+   "q": {
+    "en": "Why do \"bullets kill\"?",
+    "sl": "Zakaj »alineje ubijajo«?"
+   },
+   "o": [
+    {
+     "en": "They are too short",
+     "sl": "Ker so prekratke"
+    },
+    {
+     "en": "They are disconnected points with no direction or ending",
+     "sl": "Ker so nepovezane točke brez smeri in konca"
+    },
+    {
+     "en": "Listeners dislike numbers",
+     "sl": "Ker poslušalci ne marajo številk"
+    },
+    {
+     "en": "They take too long to prepare",
+     "sl": "Ker vzamejo preveč priprave"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 5,
+   "page": "structures/what-so-what-now-what",
+   "q": {
+    "en": "In \"What? So what? Now what?\", the \"So what?\" step is…",
+    "sl": "V strukturi »Kaj? In kaj potem? Kaj zdaj?« je korak »In kaj potem?« …"
+   },
+   "o": [
+    {
+     "en": "why it matters to the listener",
+     "sl": "zakaj je stvar pomembna za poslušalca"
+    },
+    {
+     "en": "a summary of the facts",
+     "sl": "povzetek dejstev"
+    },
+    {
+     "en": "the next action",
+     "sl": "naslednje dejanje"
+    },
+    {
+     "en": "an apology",
+     "sl": "opravičilo"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 5,
+   "page": "structures/problem-solution-benefit",
+   "q": {
+    "en": "In \"Problem, solution, benefit\", what can replace the problem?",
+    "sl": "S čim lahko v strukturi »Problem, rešitev, korist« nadomestiš problem?"
+   },
+   "o": [
+    {
+     "en": "A joke",
+     "sl": "S šalo"
+    },
+    {
+     "en": "A statistic",
+     "sl": "S statistiko"
+    },
+    {
+     "en": "An opportunity",
+     "sl": "S priložnostjo"
+    },
+    {
+     "en": "A question",
+     "sl": "Z vprašanjem"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 6,
+   "page": "chapters/06-focus",
+   "q": {
+    "en": "\"Tell me the time, don't build me the clock\" warns against…",
+    "sl": "»Povej mi, koliko je ura, ne sestavljaj mi ure« svari pred …"
+   },
+   "o": [
+    {
+     "en": "speaking too slowly",
+     "sl": "prepočasnim govorjenjem"
+    },
+    {
+     "en": "giving unnecessary background instead of the answer",
+     "sl": "nepotrebnim ozadjem namesto odgovora"
+    },
+    {
+     "en": "being late",
+     "sl": "zamujanjem"
+    },
+    {
+     "en": "using numbers",
+     "sl": "uporabo številk"
+    }
+   ],
+   "a": 1
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/focus-prac",
+   "q": {
+    "en": "Which is NOT one of the four pillars of focus?",
+    "sl": "Kateri od naštetih NI eden od štirih stebrov fokusa?"
+   },
+   "o": [
+    {
+     "en": "Precision",
+     "sl": "Natančnost"
+    },
+    {
+     "en": "Relevance",
+     "sl": "Relevantnost"
+    },
+    {
+     "en": "Volume",
+     "sl": "Glasnost"
+    },
+    {
+     "en": "Concision",
+     "sl": "Jedrnatost"
+    }
+   ],
+   "a": 2
+  },
+  {
+   "chapter": 6,
+   "page": "concepts/curse-of-knowledge",
+   "q": {
+    "en": "In Newton's \"tappers\" study, what share of songs did listeners actually recognise?",
+    "sl": "Kolikšen delež pesmi so poslušalci v Newtonini raziskavi s tapkanjem dejansko prepoznali?"
+   },
+   "o": [
+    {
+     "en": "About 2.5 %",
+     "sl": "Približno 2,5 %"
+    },
+    {
+     "en": "About 50 %",
+     "sl": "Približno 50 %"
+    },
+    {
+     "en": "About 25 %",
+     "sl": "Približno 25 %"
+    },
+    {
+     "en": "Nearly all",
+     "sl": "Skoraj vse"
+    }
+   ],
+   "a": 0
+  },
+  {
+   "chapter": 7,
+   "page": "chapters/07-hone",
+   "q": {
+    "en": "According to the introduction, step 7 (Hone) asks you to…",
+    "sl": "Po uvodu sedmi korak (Izpili) zahteva, da …"
+   },
+   "o": [
+    {
+     "en": "eliminate every filler word",
+     "sl": "odpraviš vsako mašilo"
+    },
+    {
+     "en": "respond authentically without over-worrying about foibles and fillers",
+     "sl": "odgovarjaš pristno, brez pretirane skrbi zaradi spodrsljajev in mašil"
+    },
+    {
+     "en": "memorise your best answers",
+     "sl": "se naučiš najboljših odgovorov na pamet"
+    },
+    {
+     "en": "copy a famous speaker's style",
+     "sl": "posnemaš slog znanega govorca"
+    }
+   ],
+   "a": 1
   }
  ]
 }
