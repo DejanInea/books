@@ -225,3 +225,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Pregled: povezave na knjižnico struktur in slovarček, zanesljivost po delih (visoka: zgradba, uvod, 1. pogl.; srednja: 2.–6. pogl., uporabe 1–4; nizka: 7. pogl., uporabe 5–7, epilog).
 - Popravki: naslovi strani v `book.json` usklajeni s stranmi; vse vrstične ⚠️ oznake dobile opis (prej 7 praznih vnosov na seznamu za preverjanje).
 - Končno stanje: 46 strani v obeh jezikih, 144 kartic, 39 vprašanj v kvizu, 67 točk za preverjanje, 5 orodij za vajo, 0 manjkajočih strani.
+
+## [2026-12-22] enrich | Hidden Potential: faza 1, ogrodje in prolog
+- Nov študijski vodič `wiki/study/hidden-potential-the-science-of-achieving/` (SL + EN): pregled, prolog, pojmi prepotovana razdalja, veščine značaja, opore; raziskavi tennesseejski poskus z vrtci (Chetty) in Bloomovih 120.
+- Viri: predogled založbe Viking (kazalo in celoten prolog), odlomek PRH, intervjuji (Wharton Magazine, Greater Good), povzetek TIME Charter s številkami strani, zapiski bralcev.
+- Novi modeli v `models.js`: `headstart` (prednost na startu ali hitrost učenja), `dip` (boljša metoda: najprej slabše), `passion` (obsesivna ali harmonična vadba); številke preverjene s skripto. Nove vrste strani: `practice` (praksa), `study` (raziskava); oznaka »Simulacije in orodja za vajo« za mešane vodiče.
+- Kviz: 6 vprašanj; 25 kartic. Preverjanje v brskalniku odloženo (headless Edge se po posodobitvi ne odziva).

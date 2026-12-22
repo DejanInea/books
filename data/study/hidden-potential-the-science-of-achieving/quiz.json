@@ -1,0 +1,23 @@
+{
+  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
+  "items": [
+    { "chapter": 0, "page": "concepts/distance-traveled",
+      "q": { "en": "According to Grant, what is the true measure of potential?", "sl": "Kaj je po Grantu prava mera potenciala?" },
+      "o": [ { "en": "The height of the peak you reach", "sl": "Višina vrha, ki ga dosežeš" }, { "en": "How far you've climbed to get there", "sl": "Kako daleč si se povzpel, da si prišel tja" }, { "en": "Your score on day one", "sl": "Rezultat prvi dan" }, { "en": "How hard you work", "sl": "Kako trdo delaš" } ], "a": 1 },
+    { "chapter": 0, "page": "studies/bloom-talent",
+      "q": { "en": "Why did some students master a new concept in fewer practice sessions?", "sl": "Zakaj so nekateri učenci nov pojem obvladali po manj vajah?" },
+      "o": [ { "en": "They were faster learners", "sl": "Hitreje so se učili" }, { "en": "They had higher IQs", "sl": "Imeli so višji IQ" }, { "en": "They started with more prior knowledge", "sl": "Začeli so z več predznanja" }, { "en": "They practised longer each time", "sl": "Vsakič so vadili dlje" } ], "a": 2 },
+    { "chapter": 0, "page": "studies/tennessee-star",
+      "q": { "en": "In Chetty's Tennessee data, what happened to the test-score advantage from an experienced kindergarten teacher?", "sl": "Kaj se je v Chettyjevih podatkih zgodilo s prednostjo na testih, ki jo je dala izkušena vzgojiteljica?" },
+      "o": [ { "en": "It grew every year", "sl": "Vsako leto je rasla" }, { "en": "It faded as peers caught up, but income effects appeared in adulthood", "sl": "Zbledela je, ko so vrstniki ujeli, učinek na dohodek pa se je pokazal v odrasli dobi" }, { "en": "It stayed constant until college", "sl": "Do fakultete je ostala enaka" }, { "en": "There was none", "sl": "Prednosti ni bilo" } ], "a": 1 },
+    { "chapter": 0, "page": "concepts/character-skills",
+      "q": { "en": "Which set lists the four character skills rated in Chetty's study?", "sl": "Kateri nabor navaja štiri veščine značaja iz Chettyjeve raziskave?" },
+      "o": [ { "en": "Smart, fast, creative, curious", "sl": "Pameten, hiter, ustvarjalen, radoveden" }, { "en": "Proactive, prosocial, disciplined, determined", "sl": "Proaktiven, prosocialen, discipliniran, odločen" }, { "en": "Open, conscientious, extraverted, agreeable", "sl": "Odprt, vesten, ekstravertiran, prijazen" }, { "en": "Gritty, humble, honest, kind", "sl": "Vztrajen, skromen, pošten, prijazen" } ], "a": 1 },
+    { "chapter": 0, "page": "concepts/scaffolding",
+      "q": { "en": "What makes scaffolding different from ordinary support?", "sl": "V čem se opora (scaffolding) razlikuje od običajne podpore?" },
+      "o": [ { "en": "It is permanent", "sl": "Je trajna" }, { "en": "It comes only from parents", "sl": "Prihaja le od staršev" }, { "en": "It is temporary and withdrawn once the learner can direct their own learning", "sl": "Je začasna in se umakne, ko učenec zmore voditi lastno učenje" }, { "en": "It replaces practice", "sl": "Nadomesti vadbo" } ], "a": 2 },
+    { "chapter": 0, "page": "chapters/00-prologue",
+      "q": { "en": "How did Maurice Ashley start teaching chess?", "sl": "Kako je Maurice Ashley začel učiti šah?" },
+      "o": [ { "en": "With the standard openings", "sl": "S standardnimi otvoritvami" }, { "en": "With the endgame: ways to checkmate", "sl": "S koncem partije: načini matiranja" }, { "en": "With a test to pick the most talented", "sl": "S testom za izbiro najbolj nadarjenih" }, { "en": "With famous grandmaster games", "sl": "S slavnimi partijami velemojstrov" } ], "a": 1 }
+  ]
+}

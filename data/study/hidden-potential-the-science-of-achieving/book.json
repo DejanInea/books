@@ -1,0 +1,77 @@
+{
+  "id": "hidden-potential-the-science-of-achieving",
+  "title": { "en": "Hidden Potential: The Science of Achieving Greater Things", "sl": "Hidden Potential (Skriti potencial: znanost doseganja večjih stvari)" },
+  "author": "Adam Grant",
+  "year": 2023,
+  "cover": "https://covers.openlibrary.org/b/isbn/9780593653142-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    { "title": { "en": "Prologue", "sl": "Prolog" }, "chapters": ["00-prologue"] },
+    { "title": { "en": "Part I: Skills of Character (Getting Better at Getting Better)", "sl": "I. del: Veščine značaja (kako postati boljši v izboljševanju)" }, "chapters": ["01-discomfort", "02-sponges", "03-imperfectionists"] },
+    { "title": { "en": "Part II: Structures for Motivation (Scaffolding to Overcome Obstacles)", "sl": "II. del: Strukture za motivacijo (opore za premagovanje ovir)" }, "chapters": ["04-daily-grind", "05-unstuck", "06-defying-gravity"] },
+    { "title": { "en": "Part III: Systems of Opportunity (Opening Doors and Windows)", "sl": "III. del: Sistemi priložnosti (odpiranje vrat in oken)" }, "chapters": ["07-schools", "08-teams", "09-selection"] },
+    { "title": { "en": "Epilogue and Actions for Impact", "sl": "Epilog in koraki za učinek" }, "chapters": ["10-epilogue"] }
+  ],
+  "chapters": {
+    "00-prologue": { "n": 0, "title": { "en": "Prologue: Growing Roses from Concrete", "sl": "Prolog: Vrtnice, ki zrastejo iz betona" }, "pages": [
+      ["concepts/distance-traveled", "Distance traveled", "Prepotovana razdalja", "headstart"],
+      ["concepts/character-skills", "Character skills", "Veščine značaja"],
+      ["concepts/scaffolding", "Scaffolding", "Opore (scaffolding)"],
+      ["studies/tennessee-star", "The Tennessee kindergarten experiment (Chetty)", "Tennesseejski poskus z vrtci (Chetty)"],
+      ["studies/bloom-talent", "Where exceptional talent comes from (Bloom's 120)", "Od kod izjemni talent (Bloomovih 120)"]
+    ]},
+    "01-discomfort": { "n": 1, "title": { "en": "Creatures of Discomfort: Embracing the Unbearable Awkwardness of Learning", "sl": "Bitja nelagodja: sprejeti neznosno nerodnost učenja" }, "pages": [
+      ["concepts/discomfort", "Embrace, seek and amplify discomfort", "Sprejmi, išči in okrepi nelagodje"],
+      ["practices/mistake-quota", "A mistake quota", "Kvota napak", "discomfort"],
+      ["studies/learning-styles", "The learning-styles myth", "Mit o učnih stilih"]
+    ]},
+    "02-sponges": { "n": 2, "title": { "en": "Human Sponges: Building the Capacity to Absorb and Adapt", "sl": "Človeške gobe: kako zgraditi sposobnost vpijanja in prilagajanja" }, "pages": [
+      ["concepts/human-sponge", "The human sponge", "Človeška goba"],
+      ["practices/advice-not-feedback", "Ask for advice, not feedback", "Prosi za nasvet, ne za povratno informacijo"]
+    ]},
+    "03-imperfectionists": { "n": 3, "title": { "en": "The Imperfectionists: Finding the Sweet Spot between Flawed and Flawless", "sl": "Neperfekcionisti: prava mera med pomanjkljivim in brezhibnim" }, "pages": [
+      ["concepts/imperfectionism", "Imperfectionism", "Neperfekcionizem"],
+      ["practices/judging-committee", "A judging committee", "Ocenjevalna komisija", "committee"]
+    ]},
+    "04-daily-grind": { "n": 4, "title": { "en": "Transforming the Daily Grind: Infusing Passion into Practice", "sl": "Preobrazba vsakdanjega garanja: strast v vadbi" }, "pages": [
+      ["concepts/harmonious-passion", "Harmonious and obsessive passion", "Harmonična in obsesivna strast", "passion"],
+      ["concepts/deliberate-play", "Deliberate play", "Namerna igra", "play"],
+      ["studies/deliberate-practice-debate", "The deliberate-practice debate", "Razprava o namerni vadbi"]
+    ]},
+    "05-unstuck": { "n": 5, "title": { "en": "Getting Unstuck: The Roundabout Path to Forward Progress", "sl": "Iz zastoja: ovinkasta pot do napredka" }, "pages": [
+      ["concepts/backtracking", "Backtracking: worse before better", "Korak nazaj: najprej slabše, nato bolje", "dip"],
+      ["practices/drop-pins", "Many guides who drop pins", "Več vodnikov, ki označijo točke na poti"],
+      ["studies/experts-as-teachers", "Experts as teachers of beginners (Northwestern)", "Strokovnjaki kot učitelji začetnikov (Northwestern)"],
+      ["concepts/detours", "Detours: progress elsewhere", "Ovinki: napredek drugje"]
+    ]},
+    "06-defying-gravity": { "n": 6, "title": { "en": "Defying Gravity: The Art of Flying by Our Bootstraps", "sl": "Kljubovanje težnosti: umetnost letenja z lastnimi močmi" }, "pages": [
+      ["concepts/tutor-coach-effect", "The tutor effect and the coach effect", "Učinek tutorja in učinek trenerja"],
+      ["concepts/expectations", "Pygmalion, Golem and the underdog", "Pigmalion, Golem in outsider"]
+    ]},
+    "07-schools": { "n": 7, "title": { "en": "Every Child Gets Ahead: Designing Schools to Bring Out the Best in Students", "sl": "Vsak otrok napreduje: šole, ki v učencih prebudijo najboljše" }, "pages": [
+      ["studies/inventor-gap", "Lost Einsteins: the inventor gap", "Izgubljeni Einsteini: vrzel med izumitelji"],
+      ["concepts/finland-schools", "How Finland's schools grow potential", "Kako finske šole razvijajo potencial"],
+      ["concepts/looping", "Looping: the same teacher for several years", "Kroženje: isti učitelj več let"]
+    ]},
+    "08-teams": { "n": 8, "title": { "en": "Mining for Gold: Unearthing Collective Intelligence in Teams", "sl": "Iskanje zlata: kako v ekipah odkopati kolektivno inteligenco" }, "pages": [
+      ["concepts/collective-intelligence", "Collective intelligence and the babble effect", "Kolektivna inteligenca in učinek blebetanja"],
+      ["practices/brainwriting", "Brainwriting instead of brainstorming", "Možgansko pisanje namesto možganske nevihte", "brainwriting"],
+      ["concepts/lattice", "Lattices instead of ladders", "Mreža namesto lestve"]
+    ]},
+    "09-selection": { "n": 9, "title": { "en": "Diamonds in the Rough: Discovering Uncut Gems in Job Interviews and College Admissions", "sl": "Nebrušeni diamanti: kako odkriti skrite dragulje na zaposlitvenih razgovorih in pri sprejemu na univerze" }, "pages": [
+      ["concepts/slope-over-level", "Slope over level", "Naklon pred ravnjo", "slope"],
+      ["practices/better-selection", "Selection that finds potential", "Izbor, ki najde potencial"]
+    ]},
+    "10-epilogue": { "n": 10, "title": { "en": "Epilogue: Going the Distance, and Actions for Impact", "sl": "Epilog: Prehoditi vso pot, in koraki za učinek" }, "pages": [
+      ["concepts/impostor-thoughts", "Impostor thoughts as a sign of potential", "Občutek sleparja kot znak potenciala"],
+      ["practices/actions-for-impact", "Actions for impact", "Koraki za učinek"]
+    ]}
+  },
+  "sims": [
+    ["headstart", "concepts/distance-traveled"],
+    ["dip", "concepts/backtracking"],
+    ["passion", "concepts/harmonious-passion"]
+  ]
+}

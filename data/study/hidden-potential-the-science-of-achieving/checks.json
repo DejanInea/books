@@ -1,0 +1,52 @@
+{
+ "en": [
+  {
+   "page": "concepts/character-skills",
+   "chapter": 0,
+   "text": "source: a reader's notes; ⚠️ check the details",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "Whether a Slovenian translation exists and how it renders the chapter titles."
+  },
+  {
+   "page": "studies/bloom-talent",
+   "chapter": 0,
+   "text": "⚠️ figures from memory of the paper",
+   "inline": true
+  },
+  {
+   "page": "studies/bloom-talent",
+   "chapter": 0,
+   "text": "general knowledge, ⚠️ on the Koedinger figures",
+   "inline": true
+  }
+ ],
+ "sl": [
+  {
+   "page": "concepts/character-skills",
+   "chapter": 0,
+   "text": "vir: zapiski bralca; ⚠️ preveri podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "Ali obstaja slovenski prevod knjige in kako so v njem prevedeni naslovi poglavij."
+  },
+  {
+   "page": "studies/bloom-talent",
+   "chapter": 0,
+   "text": "⚠️ številke so po spominu na objavo",
+   "inline": true
+  },
+  {
+   "page": "studies/bloom-talent",
+   "chapter": 0,
+   "text": "splošno poznavanje, ⚠️ pri številkah Koedingerjeve študije",
+   "inline": true
+  }
+ ]
+}

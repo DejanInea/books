@@ -1,0 +1,103 @@
+{
+ "book": "hidden-potential-the-science-of-achieving",
+ "pages": {
+  "chapters/00-prologue": {
+   "en": {
+    "title": "Prologue: Growing Roses from Concrete",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prolog: Vrtnice, ki zrastejo iz betona",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "concepts/character-skills": {
+   "en": {
+    "title": "Character skills",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Veščine značaja",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "concepts/distance-traveled": {
+   "en": {
+    "title": "Distance traveled",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prepotovana razdalja",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "concepts/scaffolding": {
+   "en": {
+    "title": "Scaffolding",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Opore (scaffolding)",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "Hidden Potential: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Hidden Potential: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   }
+  },
+  "studies/bloom-talent": {
+   "en": {
+    "title": "Where exceptional talent comes from (Bloom's 120)",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Od kod izjemni talent (Bloomovih 120)",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "studies/tennessee-star": {
+   "en": {
+    "title": "The Tennessee kindergarten experiment (Chetty)",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tennesseejski poskus z vrtci (Chetty)",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  }
+ }
+}

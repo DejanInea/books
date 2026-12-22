@@ -1,0 +1,356 @@
+{
+ "en": [
+  {
+   "id": "chapters/00-prologue#1",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "What is the prologue's central claim about potential?",
+   "a": "That potential depends not on where you start but on how far you travel (distance traveled); starting points are poor predictors."
+  },
+  {
+   "id": "chapters/00-prologue#2",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "How did Maurice Ashley teach chess, and why?",
+   "a": "Backward: different ways to checkmate first, openings later. Once students saw a route to victory, they had the will to learn; boring rules would have killed their interest."
+  },
+  {
+   "id": "chapters/00-prologue#3",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "What separates ambition from aspiration (Agnes Callard)?",
+   "a": "Ambition is the outcome you want to attain; aspiration is the person you hope to become."
+  },
+  {
+   "id": "chapters/00-prologue#4",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Why did some students master a new concept in fewer sessions?",
+   "a": "Because they started with more prior knowledge (related material, parents, teaching themselves), not because they learned faster; the learning rate was similar for everyone."
+  },
+  {
+   "id": "chapters/00-prologue#5",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "What did Ashley remind the team of when they fell behind at nationals?",
+   "a": "Discipline, a skill they had practised for two years; he didn't talk strategy."
+  },
+  {
+   "id": "concepts/character-skills#1",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "How does Grant distinguish character from personality?",
+   "a": "Personality is default tendencies (how we usually think, feel, act); character is the learned capacity to put values before instincts and live by your principles."
+  },
+  {
+   "id": "concepts/character-skills#2",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "Which four character skills were rated in Chetty's study?",
+   "a": "Proactive, prosocial, disciplined and determined."
+  },
+  {
+   "id": "concepts/character-skills#3",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "How much more did 4th-grade behaviour ratings predict income than math and reading tests?",
+   "a": "2.4 times as much."
+  },
+  {
+   "id": "concepts/character-skills#4",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "What did the entrepreneur experiment in the Part I introduction show?",
+   "a": "Five days of personal-initiative training raised profits by 30 % over two years, nearly three times the effect of classic business training."
+  },
+  {
+   "id": "concepts/distance-traveled#1",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "What is the \"cardinal error\" in assessing potential?",
+   "a": "Focusing on starting points, the abilities visible right away; whoever judges people by day one overlooks their potential."
+  },
+  {
+   "id": "concepts/distance-traveled#2",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "What are \"level\" and \"slope\", and which reveals potential better?",
+   "a": "Level is where you are now (a snapshot), slope is how fast you're growing (the direction over time). Slope reveals potential better."
+  },
+  {
+   "id": "concepts/distance-traveled#3",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "Why does the gap between an early star and a late bloomer shrink even at the same learning rate?",
+   "a": "Because skill approaches a ceiling: whoever is ahead has less room to grow, so the other's deficit shrinks (in domains with a ceiling)."
+  },
+  {
+   "id": "concepts/distance-traveled#4",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "What does \"freaks of nurture\" mean?",
+   "a": "That people who make major strides are mostly the product of opportunity, motivation and learning, not innate exceptional ability."
+  },
+  {
+   "id": "concepts/scaffolding#1",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "What is scaffolding in learning, and how does it differ from ordinary support?",
+   "a": "Focused, temporary help that's withdrawn once the learner takes responsibility; nurture is an ongoing investment, while scaffolding aims to make itself unnecessary."
+  },
+  {
+   "id": "concepts/scaffolding#2",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "What are the four features of scaffolding from the Part II introduction?",
+   "a": "It comes from other people, it's tailored to a specific obstacle, it arrives at a pivotal moment, and it's temporary."
+  },
+  {
+   "id": "concepts/scaffolding#3",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "What did the Tetris experiment show?",
+   "a": "People who played Tetris after upsetting clips had half as many intrusive memories over the following week (instead of 6–7)."
+  },
+  {
+   "id": "concepts/scaffolding#4",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "How does Grant turn around \"where there's a will, there's a way\"?",
+   "a": "When people can't see a path, they stop dreaming of the destination; we ignite the will by showing the way."
+  },
+  {
+   "id": "studies/bloom-talent#1",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "What did Bloom's study of 120 exceptional people find about prodigies?",
+   "a": "Only a handful had been prodigies; they stood out for motivation, often sparked by a teacher who made learning fun."
+  },
+  {
+   "id": "studies/bloom-talent#2",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "How many practice sessions does the book say it typically takes to master a new concept?",
+   "a": "Seven or eight."
+  },
+  {
+   "id": "studies/bloom-talent#3",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "Why do some students need fewer sessions?",
+   "a": "Because they start with more knowledge, not because they learn faster; the rate of progress is similar."
+  },
+  {
+   "id": "studies/bloom-talent#4",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "What is the main methodological weakness of Bloom's study?",
+   "a": "Retrospective interviews with no comparison group: survivorship bias; we don't know how many similar children didn't succeed."
+  },
+  {
+   "id": "studies/tennessee-star#1",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "What was the original goal of the Tennessee experiment?",
+   "a": "To test whether smaller classes were better for learning."
+  },
+  {
+   "id": "studies/tennessee-star#2",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "What happened to the higher test scores of students with experienced kindergarten teachers?",
+   "a": "Their peers caught up within a few years; the test advantage faded, while the income advantage appeared in adulthood."
+  },
+  {
+   "id": "studies/tennessee-star#3",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "According to Chetty, what is an above-average kindergarten teacher worth for a class of 20?",
+   "a": "About $320,000 in additional lifetime income."
+  },
+  {
+   "id": "studies/tennessee-star#4",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "Which part of the study's conclusion is least solid?",
+   "a": "That the effect is due to the teacher's experience specifically and runs through character skills; those ratings exist only for part of the students and are subjective."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/00-prologue#1",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kaj je osrednja trditev prologa o potencialu?",
+   "a": "Da potencial ni odvisen od tega, kje začneš, ampak od tega, kako daleč prideš (prepotovana razdalja); izhodišča so slab napovednik."
+  },
+  {
+   "id": "chapters/00-prologue#2",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kako je Maurice Ashley učil šah in zakaj?",
+   "a": "Od konca: najprej različne načine matiranja, šele nato otvoritve. Ko so učenci videli pot do zmage, so dobili voljo za učenje; dolgočasna pravila bi jim vzela zanimanje."
+  },
+  {
+   "id": "chapters/00-prologue#3",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kaj loči ambicijo od aspiracije (Agnes Callard)?",
+   "a": "Ambicija je izid, ki ga želiš doseči; aspiracija je oseba, kakršna želiš postati."
+  },
+  {
+   "id": "chapters/00-prologue#4",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Zakaj so nekateri učenci obvladali nov pojem po manj vajah?",
+   "a": "Ker so začeli z več predznanja (sorodna snov, starši, samostojno učenje), ne ker bi se učili hitreje; hitrost učenja je bila pri vseh podobna."
+  },
+  {
+   "id": "chapters/00-prologue#5",
+   "page": "chapters/00-prologue",
+   "kind": "recall",
+   "q": "Kaj je Ashley poudaril ekipi, ko je zaostajala na državnem prvenstvu?",
+   "a": "Disciplino, veščino, ki so jo vadili dve leti; o strategiji ni govoril."
+  },
+  {
+   "id": "concepts/character-skills#1",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "Kako Grant loči značaj od osebnosti?",
+   "a": "Osebnost so privzete težnje (kako običajno mislimo, čutimo, ravnamo); značaj je naučena sposobnost postaviti vrednote pred nagone in živeti po svojih načelih."
+  },
+  {
+   "id": "concepts/character-skills#2",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "Katere štiri veščine značaja so ocenjevali v Chettyjevi raziskavi?",
+   "a": "Proaktivnost, prosocialnost, disciplino in odločnost."
+  },
+  {
+   "id": "concepts/character-skills#3",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "Koliko bolj so ocene vedenja v 4. razredu napovedale dohodek kot testi iz matematike in branja?",
+   "a": "2,4-krat toliko."
+  },
+  {
+   "id": "concepts/character-skills#4",
+   "page": "concepts/character-skills",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus s podjetniki v uvodu v I. del?",
+   "a": "Pet dni urjenja osebne pobude je dobičke povečalo za 30 % v dveh letih, skoraj trikrat bolj kot klasično poslovno usposabljanje."
+  },
+  {
+   "id": "concepts/distance-traveled#1",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "Kaj je »kardinalna napaka« pri presoji potenciala?",
+   "a": "Osredotočenje na izhodišča, na sposobnosti, ki so vidne takoj; kdor ljudi sodi po prvem dnevu, njihov potencial spregleda."
+  },
+  {
+   "id": "concepts/distance-traveled#2",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "Kaj sta »raven« in »naklon« in katera bolje razkrije potencial?",
+   "a": "Raven je, kje si zdaj (posnetek), naklon je, kako hitro rasteš (smer skozi čas). Potencial bolje razkrije naklon."
+  },
+  {
+   "id": "concepts/distance-traveled#3",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "Zakaj se pri enaki hitrosti učenja vrzel med zgodnjo zvezdo in poznim cvetom vseeno oži?",
+   "a": "Ker se znanje približuje stropu: kdor je spredaj, ima manj prostora za rast, zato se zaostanek drugega zmanjšuje (na področjih s stropom)."
+  },
+  {
+   "id": "concepts/distance-traveled#4",
+   "page": "concepts/distance-traveled",
+   "kind": "recall",
+   "q": "Kaj pomeni »čudaki vzgoje« (freaks of nurture)?",
+   "a": "Da so ljudje z velikim napredkom večinoma rezultat priložnosti, motivacije in učenja, ne prirojenih izjemnih sposobnosti."
+  },
+  {
+   "id": "concepts/scaffolding#1",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "Kaj je opora (scaffolding) v učenju in v čem se razlikuje od običajne podpore?",
+   "a": "Usmerjena, začasna pomoč, ki se umakne, ko učenec prevzame odgovornost; običajna vzgoja je stalna naložba, opora pa ima cilj, da je ne potrebuješ več."
+  },
+  {
+   "id": "concepts/scaffolding#2",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "Katere so štiri lastnosti opore iz uvoda v II. del?",
+   "a": "Prihaja od drugih ljudi, je prilagojena konkretni oviri, pride v ključnem trenutku in je začasna."
+  },
+  {
+   "id": "concepts/scaffolding#3",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus s tetrisom?",
+   "a": "Ljudje, ki so po vznemirljivih posnetkih igrali tetris, so imeli v naslednjem tednu pol manj vsiljivih spominov (namesto 6–7)."
+  },
+  {
+   "id": "concepts/scaffolding#4",
+   "page": "concepts/scaffolding",
+   "kind": "recall",
+   "q": "Kako Grant obrne rek »kjer je volja, je pot«?",
+   "a": "Ljudje, ki ne vidijo poti, nehajo sanjati o cilju; voljo vžgemo tako, da pokažemo pot."
+  },
+  {
+   "id": "studies/bloom-talent#1",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "Kaj je Bloomova raziskava 120 izjemnih ljudi ugotovila o čudežnih otrocih?",
+   "a": "Da je bila čudežnih otrok le peščica; izstopali so po motivaciji, ki jo je pogosto prižgal učitelj, ki je učenje naredil zabavno."
+  },
+  {
+   "id": "studies/bloom-talent#2",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "Koliko vaj je po knjigi tipično potrebnih za obvladanje novega pojma?",
+   "a": "Sedem do osem."
+  },
+  {
+   "id": "studies/bloom-talent#3",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "Zakaj nekateri učenci potrebujejo manj vaj?",
+   "a": "Ker začnejo z več znanja, ne ker bi se učili hitreje; hitrost napredka je podobna."
+  },
+  {
+   "id": "studies/bloom-talent#4",
+   "page": "studies/bloom-talent",
+   "kind": "recall",
+   "q": "Katera je glavna metodološka slabost Bloomove raziskave?",
+   "a": "Retrospektivni intervjuji brez primerjalne skupine: pristranskost preživelih, ne vemo, koliko podobnih otrok ni uspelo."
+  },
+  {
+   "id": "studies/tennessee-star#1",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "Kaj je bil prvotni namen tennesseejskega poskusa?",
+   "a": "Preveriti, ali so manjši razredi boljši za učenje."
+  },
+  {
+   "id": "studies/tennessee-star#2",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo z boljšimi testnimi rezultati učencev izkušenih vzgojiteljic?",
+   "a": "Vrstniki so jih v nekaj letih ujeli; prednost na testih je zbledela, prednost pri dohodku pa se je pokazala v odrasli dobi."
+  },
+  {
+   "id": "studies/tennessee-star#3",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "Koliko je po Chettyju vredna nadpovprečna vzgojiteljica za razred z 20 otroki?",
+   "a": "Okoli 320.000 $ dodatnega dohodka skozi življenje."
+  },
+  {
+   "id": "studies/tennessee-star#4",
+   "page": "studies/tennessee-star",
+   "kind": "recall",
+   "q": "Kateri del sklepa raziskave je najmanj trden?",
+   "a": "Da je učinek posledica prav izkušenosti učitelja in da gre prek veščin značaja; ocene teh veščin so na voljo le za del učencev in so subjektivne."
+  }
+ ]
+}

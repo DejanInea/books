@@ -457,6 +457,120 @@ export const MODELS = {
     },
   },
 
+  // ---------- "Hidden Potential" (Adam Grant). Illustrative learning curves, not data from the book. ----------
+
+  headstart: {
+    title: L("Head start or learning rate: who ends up ahead?", "Prednost na startu ali hitrost učenja: kdo bo na koncu spredaj?"),
+    time: L("years", "leta"), duration: 30, dt: 0.05,
+    params: [
+      { id: "aStart", label: L("A: skill at the start (head start)", "A: znanje na začetku (prednost)"), min: 0, max: 90, step: 5, value: 60 },
+      { id: "aRate", label: L("A: learning rate (share of the remaining gap closed per year)", "A: hitrost učenja (delež preostale vrzeli, zaprt v enem letu)"), min: 0.01, max: 0.3, step: 0.01, value: 0.05 },
+      { id: "bStart", label: L("B: skill at the start", "B: znanje na začetku"), min: 0, max: 90, step: 5, value: 10 },
+      { id: "bRate", label: L("B: learning rate", "B: hitrost učenja"), min: 0.01, max: 0.3, step: 0.01, value: 0.15 },
+    ],
+    // Skill approaches a ceiling of 100: d(skill)/dt = rate × (100 − skill). The rate stands for opportunity,
+    // motivation and character skills; the start for prior knowledge and exposure.
+    init: (p) => ({ a: p.aStart, b: p.bStart }),
+    step(s, p, t, dt) {
+      const ga = p.aRate * (100 - s.a), gb = p.bRate * (100 - s.b);
+      s.a += ga * dt; s.b += gb * dt;
+      return { ga, gb };
+    },
+    series: [
+      { id: "a", label: L("A: early star", "A: zgodnja zvezda"), get: (s) => s.a, wiki: true },
+      { id: "b", label: L("B: late bloomer", "B: pozni cvet"), get: (s) => s.b, wiki: true },
+      { id: "ga", label: L("A: growth per year (slope)", "A: rast na leto (naklon)"), get: (s, f) => f.ga, axis: 2 },
+      { id: "gb", label: L("B: growth per year (slope)", "B: rast na leto (naklon)"), get: (s, f) => f.gb, axis: 2 },
+    ],
+    tryThis: [
+      L("Default: A starts 50 points ahead but learns at a third of B's rate. B overtakes A after about 8 years. On day one, A looks like the obvious pick.", "Privzeto: A začne 50 točk spredaj, a se uči s tretjino hitrosti B. B prehiti A po približno 8 letih. Prvi dan je A očitna izbira."),
+      L("Give both the same rate (0.10): B never overtakes, but the gap shrinks year by year, as the kindergarten test advantage faded in Chetty's data.", "Obema daj enako hitrost (0,10): B ne prehiti, vrzel pa se iz leta v leto oži, tako kot je zbledela prednost pri testih iz vrtca v Chettyjevih podatkih."),
+      L("Set B's start to 0 and its rate to 0.30: distance travelled beats starting point within a few years.", "B nastavi začetek na 0 in hitrost na 0,30: prepotovana razdalja v nekaj letih premaga izhodišče."),
+      L("Watch the dashed slope lines: early on, B's growth per year is already far higher. Judging by slope instead of level would have spotted B at once (ch. 9).", "Opazuj črtkani črti naklona: B že na začetku raste veliko hitreje. Kdor bi sodil po naklonu namesto po ravni, bi B opazil takoj (9. pogl.)."),
+    ],
+    scenarios: { baseline: {}, sameRate: { aRate: 0.1, bRate: 0.1 } },
+    dominance(s, f) {
+      const lead = s.a >= s.b ? "A" : "B", fast = f.gb > f.ga ? "B" : "A";
+      if (lead !== fast && Math.abs(s.a - s.b) > 0.5) return L(`${lead} is ahead on level, but ${fast} is growing faster: a snapshot picks ${lead}, the trajectory picks ${fast}.`, `${lead} je spredaj po ravni, ${fast} pa raste hitreje: posnetek trenutka izbere ${lead}, smer izbere ${fast}.`);
+      return L(`${lead} is ahead and growing at least as fast.`, `${lead} je spredaj in raste vsaj enako hitro.`);
+    },
+  },
+
+  dip: {
+    title: L("A better method: worse before better", "Boljša metoda: najprej slabše, nato bolje"),
+    time: L("weeks", "tedni"), duration: 52, dt: 0.05,
+    params: [
+      { id: "switchAt", label: L("Week you switch to the new method", "Teden, ko preklopiš na novo metodo"), min: 0, max: 40, step: 1, value: 10 },
+      { id: "dip", label: L("Initial drop when you switch (%)", "Začetni padec ob preklopu (%)"), min: 0, max: 60, step: 5, value: 30 },
+      { id: "ceiling", label: L("Ceiling of the new method (old one: 60)", "Strop nove metode (stara: 60)"), min: 50, max: 100, step: 5, value: 90 },
+      { id: "rate", label: L("Learning rate with the new method (/week)", "Hitrost učenja z novo metodo (/teden)"), min: 0.02, max: 0.3, step: 0.01, value: 0.08 },
+    ],
+    // Both start at 40 with the old method (ceiling 60, rate 0.15/week). "Switch" drops by dip % at switchAt,
+    // then approaches the new ceiling. Shape after Gray & Lindstedt's "plateau, dip, leap"; numbers illustrative.
+    init: () => ({ keep: 40, sw: 40, switched: false }),
+    step(s, p, t, dt) {
+      s.keep += 0.15 * (60 - s.keep) * dt;
+      if (!s.switched && t >= p.switchAt) { s.sw *= 1 - p.dip / 100; s.switched = true; }
+      const g = s.switched ? p.rate * (p.ceiling - s.sw) : 0.15 * (60 - s.sw);
+      s.sw += g * dt;
+      return { g };
+    },
+    series: [
+      { id: "keep", label: L("Stay with the old method", "Ostani pri stari metodi"), get: (s) => s.keep, wiki: true },
+      { id: "sw", label: L("Switch to a better method", "Preklopi na boljšo metodo"), get: (s) => s.sw, wiki: true },
+    ],
+    tryThis: [
+      L("Default: switching costs you about 16 points at first and you trail the old method for about 6 weeks (until week 16). Judged at week 15, the switch looks like a mistake.", "Privzeto: preklop te sprva stane okoli 16 točk in staro metodo zaostajaš približno 6 tednov (do 16. tedna). Če bi sodil v 15. tednu, bi preklop videti kot napaka."),
+      L("Set the ceiling of the new method to 60: a change of method that isn't better only costs you. The dip pays off only if there is a higher peak behind it.", "Nastavi strop nove metode na 60: menjava metode, ki ni boljša, samo stane. Padec se izplača le, če je za njim višji vrh."),
+      L("Switch at week 0 instead of 10: the dip is smaller in absolute terms, because there's less to lose. Early backtracking is cheap.", "Preklopi v tednu 0 namesto 10: padec je v absolutnem smislu manjši, ker je manj za izgubiti. Zgodnji korak nazaj je poceni."),
+      L("Raise the drop to 60 %: the valley gets deep and long (you catch up only around week 20). This is where people quit and conclude they've peaked (ch. 5).", "Dvigni padec na 60 %: dolina postane globoka in dolga (ujameš se šele okoli 20. tedna). Tu ljudje odnehajo in sklenejo, da so dosegli vrh (5. pogl.)."),
+    ],
+    scenarios: { baseline: {}, noBetter: { ceiling: 60 } },
+    dominance(s, f, p) {
+      if (!s.switched) return L("Both still on the old method: the plateau.", "Oba še pri stari metodi: plato.");
+      if (s.sw < s.keep) return L("In the dip: the new method is still worse. Progress is invisible at this snapshot.", "V dolini: nova metoda je še slabša. Na tem posnetku napredka ni videti.");
+      return L("Past the crossover: the new method is ahead and still climbing.", "Za presečiščem: nova metoda je spredaj in še raste.");
+    },
+  },
+
+  passion: {
+    title: L("Obsessive or harmonious practice: hours, fatigue, skill", "Obsesivna ali harmonična vadba: ure, utrujenost, znanje"),
+    time: L("days", "dnevi"), duration: 180, dt: 0.1,
+    params: [
+      { id: "hours", label: L("Practice hours per practice day", "Ure vadbe na dan vadbe"), min: 1, max: 12, step: 0.5, value: 10 },
+      { id: "rest", label: L("Rest days per week", "Dnevi počitka na teden"), min: 0, max: 3, step: 1, value: 0 },
+      { id: "play", label: L("Deliberate play (0 = grind, 1 = fully playful)", "Namerna igra (0 = garanje, 1 = povsem igrivo)"), min: 0, max: 1, step: 0.1, value: 0 },
+    ],
+    // Fatigue F (0–1) drifts toward a level that grows with the square of average daily hours and falls with
+    // rest and play; learning = effective hours × (1 − F) × remaining room. Illustrative only.
+    init: () => ({ skill: 10, fatigue: 0 }),
+    step(s, p, t, dt) {
+      const hAvg = p.hours * (7 - p.rest) / 7;
+      const target = Math.min(1, (0.012 * hAvg * hAvg) / ((1 + 0.5 * p.rest) * (1 + p.play)));
+      s.fatigue += 0.05 * (target - s.fatigue) * dt;
+      const eff = hAvg * (1 - s.fatigue);
+      s.skill += 0.004 * eff * (100 - s.skill) * dt;
+      return { eff };
+    },
+    series: [
+      { id: "skill", label: L("Skill", "Znanje"), get: (s) => s.skill, wiki: true },
+      { id: "fat", label: L("Fatigue / burnout (%)", "Utrujenost / izgorelost (%)"), get: (s) => 100 * s.fatigue, wiki: true },
+      { id: "eff", label: L("Effective practice (h/day)", "Učinkovita vadba (h/dan)"), get: (s, f) => f.eff, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (obsessive: 10 hours a day, no rest): fast gains for a few weeks, then fatigue climbs and effective practice collapses towards zero.", "Privzeto (obsesivno: 10 ur na dan, brez počitka): nekaj tednov hiter napredek, nato utrujenost naraste in učinkovita vadba se sesede proti nič."),
+      L("Try 4 hours and 1 rest day (roughly Yo-Yo Ma's 3–6 hours): a slower start, but skill keeps climbing and overtakes the obsessive run.", "Poskusi 4 ure in 1 dan počitka (približno 3–6 ur Yo-Yo Maja): počasnejši začetek, a znanje raste naprej in prehiti obsesivni tek."),
+      L("Keep 10 hours but set deliberate play to 1: the same hours tire you much less (fatigue levels off around 60 % instead of 100 %). Play doesn't replace practice, it makes it sustainable.", "Ohrani 10 ur, namerno igro pa nastavi na 1: iste ure te utrudijo veliko manj (utrujenost se ustali pri okoli 60 % namesto 100 %). Igra ne nadomesti vadbe, naredi jo vzdržno."),
+      L("Notice the delay: fatigue builds slowly, so the obsessive plan looks best for almost two months (the harmonious one overtakes it around day 59). Short-term evidence rewards the wrong strategy.", "Opazi zamik: utrujenost narašča počasi, zato je obsesivni načrt skoraj dva meseca videti najboljši (harmonični ga prehiti okoli 59. dne). Kratkoročni dokazi nagradijo napačno strategijo."),
+    ],
+    scenarios: { baseline: {}, harmonious: { hours: 4, rest: 1 } },
+    dominance(s, f, p) {
+      if (s.fatigue > 0.6) return L("Burnout dominates: extra hours add fatigue faster than skill.", "Prevladuje izgorelost: dodatne ure dodajajo več utrujenosti kot znanja.");
+      if (s.fatigue > 0.3) return L("Fatigue is eating into practice: each hour counts for less.", "Utrujenost jé vadbo: vsaka ura šteje manj.");
+      return L("Sustainable: fatigue is low, and practice turns into skill.", "Vzdržno: utrujenost je nizka, vadba se spreminja v znanje.");
+    },
+  },
+
 };
 
 export function defaults(model) {

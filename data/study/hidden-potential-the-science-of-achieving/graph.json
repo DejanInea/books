@@ -1,0 +1,125 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/00-prologue",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Prologue: Growing Roses from Concrete",
+    "sl": "Prolog: Vrtnice, ki zrastejo iz betona"
+   }
+  },
+  {
+   "id": "concepts/character-skills",
+   "type": "concept",
+   "chapter": 0,
+   "title": {
+    "en": "Character skills",
+    "sl": "Veščine značaja"
+   }
+  },
+  {
+   "id": "concepts/distance-traveled",
+   "type": "concept",
+   "chapter": 0,
+   "title": {
+    "en": "Distance traveled",
+    "sl": "Prepotovana razdalja"
+   }
+  },
+  {
+   "id": "concepts/scaffolding",
+   "type": "concept",
+   "chapter": 0,
+   "title": {
+    "en": "Scaffolding",
+    "sl": "Opore (scaffolding)"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Hidden Potential: overview",
+    "sl": "Hidden Potential: pregled"
+   }
+  },
+  {
+   "id": "studies/bloom-talent",
+   "type": "study",
+   "chapter": 0,
+   "title": {
+    "en": "Where exceptional talent comes from (Bloom's 120)",
+    "sl": "Od kod izjemni talent (Bloomovih 120)"
+   }
+  },
+  {
+   "id": "studies/tennessee-star",
+   "type": "study",
+   "chapter": 0,
+   "title": {
+    "en": "The Tennessee kindergarten experiment (Chetty)",
+    "sl": "Tennesseejski poskus z vrtci (Chetty)"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/00-prologue",
+   "concepts/distance-traveled"
+  ],
+  [
+   "chapters/00-prologue",
+   "studies/bloom-talent"
+  ],
+  [
+   "chapters/00-prologue",
+   "studies/tennessee-star"
+  ],
+  [
+   "chapters/00-prologue",
+   "concepts/character-skills"
+  ],
+  [
+   "chapters/00-prologue",
+   "concepts/scaffolding"
+  ],
+  [
+   "concepts/character-skills",
+   "studies/tennessee-star"
+  ],
+  [
+   "concepts/distance-traveled",
+   "studies/bloom-talent"
+  ],
+  [
+   "concepts/distance-traveled",
+   "studies/tennessee-star"
+  ],
+  [
+   "chapters/00-prologue",
+   "index"
+  ],
+  [
+   "concepts/distance-traveled",
+   "index"
+  ],
+  [
+   "index",
+   "studies/bloom-talent"
+  ],
+  [
+   "concepts/character-skills",
+   "index"
+  ],
+  [
+   "index",
+   "studies/tennessee-star"
+  ],
+  [
+   "concepts/scaffolding",
+   "index"
+  ]
+ ]
+}
