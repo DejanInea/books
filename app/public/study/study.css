@@ -308,3 +308,15 @@ svg.dag .dag-a.cut { stroke: var(--muted); stroke-dasharray: 3 3; }
 .gt-chart { width: 100%; max-width: 560px; height: auto; display: block; margin: .5em 0; }
 .gt-dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; margin-right: .4em; vertical-align: middle; }
 .gt-tft label input[type=range] { vertical-align: middle; }
+/* Thinking, Fast and Slow tools */
+.tfs-q { margin: .5em 0; padding-bottom: .4em; border-bottom: 1px solid var(--line, #ddd); }
+.tfs-plots { display: flex; gap: 1em; flex-wrap: wrap; }
+.tfs-plots figure { margin: .4em 0; flex: 1 1 220px; max-width: 300px; }
+.tfs-svg { width: 100%; height: auto; display: block; }
+.tfs-svg .ax { stroke: currentColor; stroke-opacity: .35; stroke-width: 1; }
+.tfs-svg .dash { stroke-dasharray: 4 3; }
+.tfs-svg .ln { fill: none; stroke: var(--accent, #2a7ab0); stroke-width: 2; }
+.tfs-svg .lb { font-size: 10px; fill: currentColor; opacity: .7; }
+.tfs-four td, .tfs-four th { padding: .2em .4em; vertical-align: top; text-align: left; }
+.tfs-chk-list li { margin: .35em 0; }
+.tfs-chk-list label { margin-right: .8em; white-space: nowrap; }

@@ -3,7 +3,7 @@
 Viri: [[sources/seznam-knjig]] · [[sources/llm-wiki]] · Dnevnik: [[log]] · Shema: `CLAUDE.md` · Aplikacija: http://localhost:5178
 
 <!-- auto:index -->
-_Samodejno posodobljeno 2026-12-22 · 48 knjig · 39 avtorjev · 11 tem_
+_Samodejno posodobljeno 2026-12-23 · 49 knjig · 40 avtorjev · 11 tem_
 
 ## Teme
 
@@ -14,8 +14,8 @@ _Samodejno posodobljeno 2026-12-22 · 48 knjig · 39 avtorjev · 11 tem_
 - [[topics/izvor-zivljenja-biologija]] (4)
 - [[topics/mozgani-nevroznanost]] (9)
 - [[topics/odnosi-manipulacija]] (6)
-- [[topics/psihologija-custva]] (9)
-- [[topics/razmisljanje-racionalnost]] (5)
+- [[topics/psihologija-custva]] (10)
+- [[topics/razmisljanje-racionalnost]] (6)
 - [[topics/sistemsko-razmisljanje]] (4)
 - [[topics/uspeh-delo-ucenje]] (11)
 
@@ -35,7 +35,7 @@ _Samodejno posodobljeno 2026-12-22 · 48 knjig · 39 avtorjev · 11 tem_
 
 - [[books/emocije-razumevanje-custev-v-psihoterapiji|Emocije - Razumevanje čustev v psihoterapiji]] — Zoran Milivojević · V branju
 - [[books/neuromancer|Neuromancer]] — William Gibson · V branju
-### Čakalna lista (14)
+### Čakalna lista (15)
 
 - [[books/1984|1984]] — George Orwell · Čakalna lista
 - [[books/daemon|Daemon]] — Daniel Suarez · Čakalna lista
@@ -50,6 +50,7 @@ _Samodejno posodobljeno 2026-12-22 · 48 knjig · 39 avtorjev · 11 tem_
 - [[books/the-great-transformation-the-political-and|The Great Transformation: The Political and Economic Origins of Our Time]] — Karl Polanyi · Čakalna lista
 - [[books/the-vital-question-energy-evolution-and|The Vital Question: Energy, Evolution, and the Origins of Complex Life]] — Nick Lane · Čakalna lista
 - [[books/think-faster-talk-smarter|Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot]] — Matt Abrahams · Čakalna lista
+- [[books/thinking-fast-and-slow|Thinking, Fast and Slow]] — Daniel Kahneman · Čakalna lista
 - [[books/zanos-psihologija-optimalnega-izkustva|Zanos: psihologija optimalnega izkustva]] — Mihaly Csikszentmihalyi · Čakalna lista
 ### Prebrano (32)
 

@@ -1,0 +1,243 @@
+{
+ "book": "thinking-fast-and-slow",
+ "pages": {
+  "biases/wysiati": {
+   "en": {
+    "title": "WYSIATI and the halo effect",
+    "type": "bias",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "WYSIATI in učinek haloja",
+    "type": "bias",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "chapters/00-introduction": {
+   "en": {
+    "title": "Introduction",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uvod",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
+   }
+  },
+  "chapters/01-characters": {
+   "en": {
+    "title": "Ch. 1 The Characters of the Story",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "1. pogl. Junaka zgodbe",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "chapters/02-attention-effort": {
+   "en": {
+    "title": "Ch. 2 Attention and Effort",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "2. pogl. Pozornost in napor",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "chapters/03-lazy-controller": {
+   "en": {
+    "title": "Ch. 3 The Lazy Controller",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Leni nadzornik",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "chapters/04-associative-machine": {
+   "en": {
+    "title": "Ch. 4 The Associative Machine",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "4. pogl. Asociativni stroj",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "low"
+   }
+  },
+  "chapters/05-cognitive-ease": {
+   "en": {
+    "title": "Ch. 5 Cognitive Ease",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "5. pogl. Kognitivna lahkotnost",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "chapters/06-norms-surprises": {
+   "en": {
+    "title": "Ch. 6 Norms, Surprises, and Causes",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "6. pogl. Norme, presenečenja in vzroki",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "chapters/07-jumping-conclusions": {
+   "en": {
+    "title": "Ch. 7 A Machine for Jumping to Conclusions",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "7. pogl. Stroj za prenagljene sklepe",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "chapters/08-how-judgments": {
+   "en": {
+    "title": "Ch. 8 How Judgments Happen",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "8. pogl. Kako nastanejo sodbe",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "chapters/09-easier-question": {
+   "en": {
+    "title": "Ch. 9 Answering an Easier Question",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "9. pogl. Odgovor na lažje vprašanje",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "high"
+   }
+  },
+  "concepts/cognitive-ease": {
+   "en": {
+    "title": "Cognitive ease",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kognitivna lahkotnost",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "concepts/lazy-controller": {
+   "en": {
+    "title": "The lazy controller and ego depletion",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Leni nadzornik in izčrpanje ega",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/priming": {
+   "en": {
+    "title": "Priming and the replication crisis",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Predhodno spodbujanje in kriza ponovljivosti",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/substitution": {
+   "en": {
+    "title": "Substitution and the affect heuristic",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zamenjava vprašanja in hevristika afekta",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   }
+  },
+  "concepts/two-systems": {
+   "en": {
+    "title": "System 1 and System 2",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Sistem 1 in sistem 2",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "Thinking, Fast and Slow: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Razmišljanje, hitro in počasi: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  }
+ }
+}

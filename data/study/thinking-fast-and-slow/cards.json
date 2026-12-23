@@ -1,0 +1,762 @@
+{
+ "en": [
+  {
+   "id": "biases/wysiati#1",
+   "page": "biases/wysiati",
+   "kind": "recall",
+   "q": "According to Kahneman, where does subjective confidence come from?",
+   "a": "From the coherence of the story System 1 builds, not from the quantity or quality of the evidence."
+  },
+  {
+   "id": "biases/wysiati#2",
+   "page": "biases/wysiati",
+   "kind": "recall",
+   "q": "What did the experiment with one-sided legal arguments show?",
+   "a": "Participants who heard only one side were more confident, even though they knew the other side was missing."
+  },
+  {
+   "id": "biases/wysiati#3",
+   "page": "biases/wysiati",
+   "kind": "recall",
+   "q": "Which three antidotes help against WYSIATI?",
+   "a": "Asking what you don't know; decorrelating errors with independent judgments; looking for the opposite story."
+  },
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What does Kahneman say is the main purpose of the book?",
+   "a": "To offer a vocabulary for recognizing and naming errors of judgment and choice, first in others and then in ourselves."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What does the Steve example (librarian or farmer) show?",
+   "a": "That we judge by resemblance to a stereotype (representativeness) and ignore base rates: there are far more male farmers than male librarians."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "How does Herbert Simon describe expert intuition?",
+   "a": "As recognition: the situation provides a cue, the cue gives access to memory, and memory provides the answer."
+  },
+  {
+   "id": "chapters/01-characters#1",
+   "page": "chapters/01-characters",
+   "kind": "recall",
+   "q": "How does Kahneman describe System 1 and System 2?",
+   "a": "System 1 operates automatically and quickly, with little effort and no sense of voluntary control; System 2 allocates attention to effortful mental activities and is linked to the experience of choice and concentration."
+  },
+  {
+   "id": "chapters/01-characters#2",
+   "page": "chapters/01-characters",
+   "kind": "recall",
+   "q": "What does the Müller-Lyer illusion show about cognitive illusions?",
+   "a": "That knowing about an illusion doesn't change the impression; we can learn when not to trust it, but we can't turn it off."
+  },
+  {
+   "id": "chapters/01-characters#3",
+   "page": "chapters/01-characters",
+   "kind": "recall",
+   "q": "Why does Kahneman call the systems \"fictions\"?",
+   "a": "Because they aren't parts of the brain but characters that make it easier to think about how the mind works."
+  },
+  {
+   "id": "chapters/02-attention-effort#1",
+   "page": "chapters/02-attention-effort",
+   "kind": "recall",
+   "q": "How did Kahneman measure mental effort?",
+   "a": "By pupil dilation: the pupil widens with each demanding operation and contracts when the task is done or the participant gives up."
+  },
+  {
+   "id": "chapters/02-attention-effort#2",
+   "page": "chapters/02-attention-effort",
+   "kind": "recall",
+   "q": "What does the invisible gorilla experiment show?",
+   "a": "That under attentional load we miss even obvious events, and that we're unaware of this blindness."
+  },
+  {
+   "id": "chapters/02-attention-effort#3",
+   "page": "chapters/02-attention-effort",
+   "kind": "recall",
+   "q": "What is the law of least effort?",
+   "a": "When there are several ways to a goal, people choose the least demanding one; effort has a cost for us."
+  },
+  {
+   "id": "chapters/03-lazy-controller#1",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "What is flow, and why is it in this chapter?",
+   "a": "A state of deep concentration without the effort of self-control; it shows that mental effort and self-control aren't the same."
+  },
+  {
+   "id": "chapters/03-lazy-controller#2",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "What's the right answer to the bat-and-ball question, and why is it hard?",
+   "a": "5 cents; the intuitive answer of 10 cents comes to mind at once and looks right, so System 2 doesn't check it."
+  },
+  {
+   "id": "chapters/03-lazy-controller#3",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "What happened to the research on ego depletion?",
+   "a": "A large multi-lab replication (2016) found an effect close to zero; the glucose explanation doesn't hold."
+  },
+  {
+   "id": "chapters/03-lazy-controller#4",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "How does Stanovich separate intelligence from rationality?",
+   "a": "Intelligence is the ability to solve problems; rationality is the willingness to check intuitions and think before answering."
+  },
+  {
+   "id": "chapters/04-associative-machine#1",
+   "page": "chapters/04-associative-machine",
+   "kind": "recall",
+   "q": "What is the \"Florida effect,\" and did it replicate?",
+   "a": "Students who assembled sentences with words about old age supposedly then walked more slowly; Doyen and colleagues (2012) didn't replicate it, except when the experimenters expected the result."
+  },
+  {
+   "id": "chapters/04-associative-machine#2",
+   "page": "chapters/04-associative-machine",
+   "kind": "recall",
+   "q": "Which form of priming is considered robust?",
+   "a": "Semantic priming: after the word \"eat\" we recognize related words (soup) faster."
+  },
+  {
+   "id": "chapters/04-associative-machine#3",
+   "page": "chapters/04-associative-machine",
+   "kind": "recall",
+   "q": "What did Kahneman admit about this chapter in 2017?",
+   "a": "That he had placed too much faith in underpowered studies and should have presented them to readers more cautiously."
+  },
+  {
+   "id": "chapters/05-cognitive-ease#1",
+   "page": "chapters/05-cognitive-ease",
+   "kind": "recall",
+   "q": "What causes cognitive ease, and what are its consequences?",
+   "a": "Repeated experience, clear display, a primed idea and good mood; things feel familiar, true, good and effortless."
+  },
+  {
+   "id": "chapters/05-cognitive-ease#2",
+   "page": "chapters/05-cognitive-ease",
+   "kind": "recall",
+   "q": "What is the illusion of truth?",
+   "a": "Repetition makes a statement more believable, because the familiar feels true."
+  },
+  {
+   "id": "chapters/05-cognitive-ease#3",
+   "page": "chapters/05-cognitive-ease",
+   "kind": "recall",
+   "q": "What is mere exposure?",
+   "a": "Frequently seen things feel more pleasant, even when we aren't aware of the exposure."
+  },
+  {
+   "id": "chapters/06-norms-surprises#1",
+   "page": "chapters/06-norms-surprises",
+   "kind": "recall",
+   "q": "What does norm theory say?",
+   "a": "That we compare events with norms recruited after the event; even a single event can create a new expectation."
+  },
+  {
+   "id": "chapters/06-norms-surprises#2",
+   "page": "chapters/06-norms-surprises",
+   "kind": "recall",
+   "q": "What does the bond example on the day of Saddam Hussein's capture show?",
+   "a": "That we supply a causal explanation for anything: the same news \"explained\" both the rise and the fall in prices."
+  },
+  {
+   "id": "chapters/06-norms-surprises#3",
+   "page": "chapters/06-norms-surprises",
+   "kind": "recall",
+   "q": "Why does System 1 handle statistics poorly?",
+   "a": "Because it thinks in causes and stories about individual cases, while statistics requires thinking about groups and probabilities."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#1",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "What does WYSIATI mean?",
+   "a": "\"What you see is all there is\": System 1 builds the best story from the available information and doesn't account for what's missing."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#2",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "What is the halo effect, and how does Asch's experiment show it?",
+   "a": "An overall impression colors judgments of individual traits; the same adjectives in a different order (positive first) create a much more likable person."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#3",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "How do you decorrelate errors in a group?",
+   "a": "Before the discussion, everyone writes down their own judgment, so the first speaker doesn't steer the others."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#4",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "Why were people who heard only one side more confident?",
+   "a": "Because their story was more coherent; confidence comes from coherence, not from the amount of evidence."
+  },
+  {
+   "id": "chapters/08-how-judgments#1",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "What did Todorov's research on candidates' faces show?",
+   "a": "That quick judgments of competence from faces predicted the winner in about 70 % of races."
+  },
+  {
+   "id": "chapters/08-how-judgments#2",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "Why does willingness to pay to save birds barely rise with the number of birds?",
+   "a": "Because System 1 judges by a prototype (the image of one oiled bird) and doesn't add up; this is scope neglect."
+  },
+  {
+   "id": "chapters/08-how-judgments#3",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "What is intensity matching, and why does it lead to errors?",
+   "a": "Mapping between scales of different kinds (e.g. early reading onto college success); the predictions are too extreme because they ignore regression."
+  },
+  {
+   "id": "chapters/08-how-judgments#4",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "What is the mental shotgun?",
+   "a": "System 1 computes more than needed (e.g. spelling when asked about rhyme), which slows or distorts the answer."
+  },
+  {
+   "id": "chapters/09-easier-question#1",
+   "page": "chapters/09-easier-question",
+   "kind": "recall",
+   "q": "What is substitution?",
+   "a": "When the target question is hard, System 1 answers an easier related question without noticing the swap."
+  },
+  {
+   "id": "chapters/09-easier-question#2",
+   "page": "chapters/09-easier-question",
+   "kind": "recall",
+   "q": "What did the study with the dating question show?",
+   "a": "When the dating question came first, the mood it evoked replaced the judgment of happiness; the correlation rose sharply."
+  },
+  {
+   "id": "chapters/09-easier-question#3",
+   "page": "chapters/09-easier-question",
+   "kind": "recall",
+   "q": "What is the affect heuristic?",
+   "a": "Judging risks and benefits by whether we like something; what we like seems beneficial and low-risk."
+  },
+  {
+   "id": "concepts/cognitive-ease#1",
+   "page": "concepts/cognitive-ease",
+   "kind": "recall",
+   "q": "Which four causes produce cognitive ease?",
+   "a": "Repeated experience, clear display, a primed idea and good mood."
+  },
+  {
+   "id": "concepts/cognitive-ease#2",
+   "page": "concepts/cognitive-ease",
+   "kind": "recall",
+   "q": "Why does repetition make us more likely to believe a statement?",
+   "a": "Because repetition creates ease, and ease feels like a sign of truth; people find it hard to tell familiarity from truth."
+  },
+  {
+   "id": "concepts/cognitive-ease#3",
+   "page": "concepts/cognitive-ease",
+   "kind": "recall",
+   "q": "What happened to the study on the hard-to-read font?",
+   "a": "A large replication (Meyer et al. 2015) found no effect on the Cognitive Reflection Test."
+  },
+  {
+   "id": "concepts/lazy-controller#1",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "Why does Kahneman call System 2 \"the lazy controller\"?",
+   "a": "Because it could check and correct System 1 but does so only when it must, since effort is unpleasant and limited."
+  },
+  {
+   "id": "concepts/lazy-controller#2",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "What does ego-depletion theory claim?",
+   "a": "That self-control uses up a limited resource, so after effortful resistance we give up sooner on the next task."
+  },
+  {
+   "id": "concepts/lazy-controller#3",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "Why is the Israeli judges study disputed?",
+   "a": "Because case order wasn't random (harder cases without a lawyer often came last) and because the effect is implausibly large."
+  },
+  {
+   "id": "concepts/lazy-controller#4",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "How do newer theories explain the feeling of effort?",
+   "a": "As a cost-benefit judgment about continuing, not as the depletion of a limited stock."
+  },
+  {
+   "id": "concepts/priming#1",
+   "page": "concepts/priming",
+   "kind": "recall",
+   "q": "Which kind of priming is robust and which is disputed?",
+   "a": "Semantic priming (faster recognition of related words) is robust; behavioral priming (a cue changes complex behavior) has mostly failed to replicate."
+  },
+  {
+   "id": "concepts/priming#2",
+   "page": "concepts/priming",
+   "kind": "recall",
+   "q": "What did Kahneman propose in his 2012 open letter?",
+   "a": "A daisy chain of independent replications of priming studies across labs to test the field's credibility."
+  },
+  {
+   "id": "concepts/priming#3",
+   "page": "concepts/priming",
+   "kind": "recall",
+   "q": "Which three methodological problems explain the failed replications?",
+   "a": "Small samples, analytic flexibility (p-hacking) and experimenter expectations."
+  },
+  {
+   "id": "concepts/substitution#1",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "What is attribute substitution?",
+   "a": "System 1 replaces a hard target question with an easier related one and answers it without noticing the swap."
+  },
+  {
+   "id": "concepts/substitution#2",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "Which heuristic question do we often answer when asked about life satisfaction?",
+   "a": "The question about our current mood."
+  },
+  {
+   "id": "concepts/substitution#3",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "How does the affect heuristic link risk and benefit?",
+   "a": "Negatively: what we like we judge as beneficial and low-risk, even though risk and benefit are really independent."
+  },
+  {
+   "id": "concepts/substitution#4",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "What is intensity matching in the substitution process?",
+   "a": "Mapping the answer to the heuristic question onto the target question's scale (e.g. anger → size of the penalty)."
+  },
+  {
+   "id": "concepts/two-systems#1",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "Which features best separate System 1 from System 2?",
+   "a": "System 1 operates automatically and effortlessly; System 2 is effortful and controlled."
+  },
+  {
+   "id": "concepts/two-systems#2",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "What does the Cognitive Reflection Test measure?",
+   "a": "How often System 2 checks System 1's intuitive answer before we accept it."
+  },
+  {
+   "id": "concepts/two-systems#3",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "What is Gigerenzer's critique?",
+   "a": "That heuristics are often not errors but ecologically rational rules that work well in the right environment."
+  },
+  {
+   "id": "concepts/two-systems#4",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "Who proposed the terms System 1 and System 2?",
+   "a": "Keith Stanovich and Richard West (2000)."
+  }
+ ],
+ "sl": [
+  {
+   "id": "biases/wysiati#1",
+   "page": "biases/wysiati",
+   "kind": "recall",
+   "q": "Iz česa po Kahnemanu izvira subjektivna samozavest?",
+   "a": "Iz koherence zgodbe, ki jo zgradi sistem 1, ne iz količine ali kakovosti dokazov."
+  },
+  {
+   "id": "biases/wysiati#2",
+   "page": "biases/wysiati",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus z enostranskimi pravnimi argumenti?",
+   "a": "Udeleženci, ki so slišali le eno stran, so bili bolj samozavestni, čeprav so vedeli, da druga stran manjka."
+  },
+  {
+   "id": "biases/wysiati#3",
+   "page": "biases/wysiati",
+   "kind": "recall",
+   "q": "Kateri trije protistrupi pomagajo proti WYSIATI?",
+   "a": "Vprašati, česa ne vem; odpraviti korelacijo napak z neodvisnimi presojami; iskati nasprotno zgodbo."
+  },
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kakšen je po Kahnemanu glavni namen knjige?",
+   "a": "Ponuditi besednjak, s katerim prepoznamo in poimenujemo napake pri presoji in odločanju, najprej pri drugih, nato pri sebi."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kaj pokaže primer Steva (knjižničar ali kmet)?",
+   "a": "Da presojamo po podobnosti s stereotipom (reprezentativnost) in prezremo osnovne verjetnosti: moških kmetov je veliko več kot moških knjižničarjev."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kako Herbert Simon opiše strokovno intuicijo?",
+   "a": "Kot prepoznavanje: okoliščine dajo namig, ta odpre spomin, spomin pa da odgovor."
+  },
+  {
+   "id": "chapters/01-characters#1",
+   "page": "chapters/01-characters",
+   "kind": "recall",
+   "q": "Kako Kahneman opiše sistem 1 in sistem 2?",
+   "a": "Sistem 1 deluje samodejno in hitro, z malo napora in brez občutka hotenega nadzora; sistem 2 nameni pozornost napornim miselnim dejavnostim in je povezan z izkušnjo izbire in zbranosti."
+  },
+  {
+   "id": "chapters/01-characters#2",
+   "page": "chapters/01-characters",
+   "kind": "recall",
+   "q": "Kaj pokaže Müller-Lyerjeva iluzija o kognitivnih iluzijah?",
+   "a": "Da znanje o iluziji ne spremeni vtisa; lahko se naučimo, kdaj vtisu ne zaupati, ne moremo pa ga izklopiti."
+  },
+  {
+   "id": "chapters/01-characters#3",
+   "page": "chapters/01-characters",
+   "kind": "recall",
+   "q": "Zakaj Kahneman sistema imenuje »fikciji«?",
+   "a": "Ker nista dela možganov, ampak lika, ki olajšata razmišljanje o tem, kako deluje um."
+  },
+  {
+   "id": "chapters/02-attention-effort#1",
+   "page": "chapters/02-attention-effort",
+   "kind": "recall",
+   "q": "Kako je Kahneman meril miselni napor?",
+   "a": "S širjenjem zenice: zenica se razširi z vsako zahtevno operacijo in skrči, ko je naloga končana ali ko udeleženec obupa."
+  },
+  {
+   "id": "chapters/02-attention-effort#2",
+   "page": "chapters/02-attention-effort",
+   "kind": "recall",
+   "q": "Kaj pokaže preizkus z nevidno gorilo?",
+   "a": "Da pod obremenitvijo pozornosti ne opazimo niti očitnih dogodkov in da se te slepote ne zavedamo."
+  },
+  {
+   "id": "chapters/02-attention-effort#3",
+   "page": "chapters/02-attention-effort",
+   "kind": "recall",
+   "q": "Kaj je zakon najmanjšega napora?",
+   "a": "Ko je do cilja več poti, ljudje izberejo najmanj naporno; napor ima za nas ceno."
+  },
+  {
+   "id": "chapters/03-lazy-controller#1",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "Kaj je tok in zakaj je v tem poglavju?",
+   "a": "Stanje globoke zbranosti brez napora samonadzora; pokaže, da miselni napor in samonadzor nista isto."
+  },
+  {
+   "id": "chapters/03-lazy-controller#2",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "Kakšen je pravilni odgovor pri vprašanju o loparju in žogici in zakaj je težko?",
+   "a": "5 centov; intuitivni odgovor 10 centov se ponudi takoj in je videti pravilen, zato ga sistem 2 ne preveri."
+  },
+  {
+   "id": "chapters/03-lazy-controller#3",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo z raziskavami izčrpanja ega?",
+   "a": "Velika večlaboratorijska ponovitev (2016) je pokazala učinek blizu nič; razlaga z glukozo ne drži."
+  },
+  {
+   "id": "chapters/03-lazy-controller#4",
+   "page": "chapters/03-lazy-controller",
+   "kind": "recall",
+   "q": "Kako Stanovich loči inteligenco od racionalnosti?",
+   "a": "Inteligenca je zmožnost reševanja nalog, racionalnost pa pripravljenost preveriti intuicijo in razmisliti, preden odgovoriš."
+  },
+  {
+   "id": "chapters/04-associative-machine#1",
+   "page": "chapters/04-associative-machine",
+   "kind": "recall",
+   "q": "Kaj je »učinek Floride« in ali se je ponovil?",
+   "a": "Študenti, ki so sestavljali stavke z besedami o starosti, naj bi nato hodili počasneje; Doyen in sodelavci (2012) učinka niso ponovili, razen ko so eksperimentatorji pričakovali rezultat."
+  },
+  {
+   "id": "chapters/04-associative-machine#2",
+   "page": "chapters/04-associative-machine",
+   "kind": "recall",
+   "q": "Katera oblika predhodnega spodbujanja velja za trdno?",
+   "a": "Semantično predhodno spodbujanje: po besedi »jesti« hitreje prepoznamo sorodne besede (juha)."
+  },
+  {
+   "id": "chapters/04-associative-machine#3",
+   "page": "chapters/04-associative-machine",
+   "kind": "recall",
+   "q": "Kaj je Kahneman leta 2017 priznal o tem poglavju?",
+   "a": "Da je preveč zaupal premalo močnim raziskavam in da bi jih moral bralcem predstaviti previdneje."
+  },
+  {
+   "id": "chapters/05-cognitive-ease#1",
+   "page": "chapters/05-cognitive-ease",
+   "kind": "recall",
+   "q": "Kaj povzroči kognitivno lahkotnost in kakšne so njene posledice?",
+   "a": "Ponovljena izkušnja, jasen prikaz, predhodno spodbujena zamisel in dobro razpoloženje; stvar se zdi znana, resnična, dobra in lahka."
+  },
+  {
+   "id": "chapters/05-cognitive-ease#2",
+   "page": "chapters/05-cognitive-ease",
+   "kind": "recall",
+   "q": "Kaj je iluzija resnice?",
+   "a": "Ponavljanje naredi trditev bolj verjetno, ker se znano zdi resnično."
+  },
+  {
+   "id": "chapters/05-cognitive-ease#3",
+   "page": "chapters/05-cognitive-ease",
+   "kind": "recall",
+   "q": "Kaj je golo izpostavljanje?",
+   "a": "Pogosto videne stvari se nam zdijo prijetnejše, tudi če se izpostavljenosti ne zavedamo."
+  },
+  {
+   "id": "chapters/06-norms-surprises#1",
+   "page": "chapters/06-norms-surprises",
+   "kind": "recall",
+   "q": "Kaj pravi teorija norm?",
+   "a": "Da dogodke primerjamo z normami, ki jih priklicemo po dogodku; tudi en sam dogodek lahko ustvari novo pričakovanje."
+  },
+  {
+   "id": "chapters/06-norms-surprises#2",
+   "page": "chapters/06-norms-surprises",
+   "kind": "recall",
+   "q": "Kaj pokaže primer z obveznicami na dan, ko je bil ujet Sadam Husein?",
+   "a": "Da ponudimo vzročno razlago za karkoli: ista novica je »pojasnila« tako rast kot padec cen."
+  },
+  {
+   "id": "chapters/06-norms-surprises#3",
+   "page": "chapters/06-norms-surprises",
+   "kind": "recall",
+   "q": "Zakaj sistem 1 slabo razume statistiko?",
+   "a": "Ker misli v vzrokih in zgodbah o posameznih primerih, statistika pa zahteva razmišljanje o skupinah in verjetnostih."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#1",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "Kaj pomeni WYSIATI?",
+   "a": "»What you see is all there is«: sistem 1 zgradi najboljšo zgodbo iz podatkov, ki so na voljo, in ne upošteva manjkajočih."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#2",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "Kaj je učinek haloja in kako ga pokaže Aschev poskus?",
+   "a": "Splošen vtis obarva presojo posameznih lastnosti; isti pridevniki v drugem vrstnem redu (najprej pozitivni) ustvarijo veliko bolj simpatično osebo."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#3",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "Kako odpraviti korelacijo napak v skupini?",
+   "a": "Pred razpravo naj vsak samostojno zapiše svojo presojo, da prvi govorec ne usmeri drugih."
+  },
+  {
+   "id": "chapters/07-jumping-conclusions#4",
+   "page": "chapters/07-jumping-conclusions",
+   "kind": "recall",
+   "q": "Zakaj so bili ljudje, ki so slišali le eno stran, bolj samozavestni?",
+   "a": "Ker je bila njihova zgodba bolj koherentna; samozavest izvira iz koherence, ne iz količine dokazov."
+  },
+  {
+   "id": "chapters/08-how-judgments#1",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "Kaj so pokazale Todorove raziskave obrazov kandidatov?",
+   "a": "Da hitre ocene kompetentnosti z obrazov napovejo zmagovalca v okoli 70 % volitev."
+  },
+  {
+   "id": "chapters/08-how-judgments#2",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "Zakaj pripravljenost plačati za rešitev ptic skoraj ne raste s številom ptic?",
+   "a": "Ker sistem 1 presoja po prototipu (podoba ene ptice v nafti) in ne sešteva; to je zanemarjanje obsega."
+  },
+  {
+   "id": "chapters/08-how-judgments#3",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "Kaj je ujemanje intenzivnosti in zakaj vodi v napake?",
+   "a": "Preslikava med lestvicami različnih vrst (npr. zgodnje branje v uspeh na univerzi); napovedi so preveč skrajne, ker ne upoštevajo regresije."
+  },
+  {
+   "id": "chapters/08-how-judgments#4",
+   "page": "chapters/08-how-judgments",
+   "kind": "recall",
+   "q": "Kaj je miselna šibrenica?",
+   "a": "Sistem 1 izračuna več, kot je treba (npr. črkovanje, ko sprašujemo o rimi), kar upočasni ali izkrivi odgovor."
+  },
+  {
+   "id": "chapters/09-easier-question#1",
+   "page": "chapters/09-easier-question",
+   "kind": "recall",
+   "q": "Kaj je zamenjava (substitucija) vprašanja?",
+   "a": "Ko je ciljno vprašanje težko, sistem 1 odgovori na lažje sorodno vprašanje, ne da bi opazil zamenjavo."
+  },
+  {
+   "id": "chapters/09-easier-question#2",
+   "page": "chapters/09-easier-question",
+   "kind": "recall",
+   "q": "Kaj je pokazala raziskava z vprašanjem o zmenkih?",
+   "a": "Ko je bilo vprašanje o zmenkih postavljeno prvo, je razpoloženje, ki ga je sprožilo, nadomestilo presojo sreče; korelacija se je močno povečala."
+  },
+  {
+   "id": "chapters/09-easier-question#3",
+   "page": "chapters/09-easier-question",
+   "kind": "recall",
+   "q": "Kaj je hevristika afekta?",
+   "a": "Presoja tveganj in koristi po tem, ali nam je nekaj všeč; kar nam je všeč, se zdi koristno in malo tvegano."
+  },
+  {
+   "id": "concepts/cognitive-ease#1",
+   "page": "concepts/cognitive-ease",
+   "kind": "recall",
+   "q": "Kateri štirje vzroki ustvarijo kognitivno lahkotnost?",
+   "a": "Ponovljena izkušnja, jasen prikaz, predhodno spodbujena zamisel in dobro razpoloženje."
+  },
+  {
+   "id": "concepts/cognitive-ease#2",
+   "page": "concepts/cognitive-ease",
+   "kind": "recall",
+   "q": "Zakaj ponavljanje poveča verjetnost, da trditvi verjamemo?",
+   "a": "Ker ponavljanje ustvari lahkotnost, ta pa se zdi znak resničnosti; ljudje težko ločijo znano od resničnega."
+  },
+  {
+   "id": "concepts/cognitive-ease#3",
+   "page": "concepts/cognitive-ease",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo z raziskavo o slabo berljivi pisavi?",
+   "a": "Velika ponovitev (Meyer in sod. 2015) učinka na test kognitivne refleksije ni našla."
+  },
+  {
+   "id": "concepts/lazy-controller#1",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "Zakaj Kahneman sistem 2 imenuje »leni nadzornik«?",
+   "a": "Ker bi lahko preveril in popravil sistem 1, a to stori le, ko mora, saj je napor neprijeten in omejen."
+  },
+  {
+   "id": "concepts/lazy-controller#2",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "Kaj trdi teorija izčrpanja ega?",
+   "a": "Da samonadzor porabi omejen vir, zato po napornem upiranju prej odnehamo pri naslednji nalogi."
+  },
+  {
+   "id": "concepts/lazy-controller#3",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "Zakaj je raziskava o izraelskih sodnikih sporna?",
+   "a": "Ker vrstni red primerov ni bil naključen (zahtevnejši primeri brez odvetnika so bili pogosto na koncu) in ker je učinek nerealno velik."
+  },
+  {
+   "id": "concepts/lazy-controller#4",
+   "page": "concepts/lazy-controller",
+   "kind": "recall",
+   "q": "Kako novejše teorije razlagajo občutek napora?",
+   "a": "Kot oceno stroškov in koristi nadaljevanja, ne kot porabo omejene zaloge."
+  },
+  {
+   "id": "concepts/priming#1",
+   "page": "concepts/priming",
+   "kind": "recall",
+   "q": "Katera vrsta predhodnega spodbujanja je trdna in katera sporna?",
+   "a": "Semantično (hitrejše prepoznavanje sorodnih besed) je trdno; vedenjsko (namig spremeni zapleteno vedenje) se večinoma ni ponovilo."
+  },
+  {
+   "id": "concepts/priming#2",
+   "page": "concepts/priming",
+   "kind": "recall",
+   "q": "Kaj je Kahneman predlagal v odprtem pismu leta 2012?",
+   "a": "Verigo neodvisnih ponovitev raziskav predhodnega spodbujanja med laboratoriji, da bi preverili verodostojnost področja."
+  },
+  {
+   "id": "concepts/priming#3",
+   "page": "concepts/priming",
+   "kind": "recall",
+   "q": "Katere tri metodološke težave pojasnijo neuspehe ponovitev?",
+   "a": "Majhni vzorci, prožnost analize (p-hacking) in pričakovanja eksperimentatorjev."
+  },
+  {
+   "id": "concepts/substitution#1",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "Kaj je zamenjava atributa?",
+   "a": "Sistem 1 težko ciljno vprašanje zamenja z lažjim povezanim vprašanjem in odgovori nanj, ne da bi zamenjavo opazil."
+  },
+  {
+   "id": "concepts/substitution#2",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "Na katero hevristično vprašanje pogosto odgovorimo, ko nas vprašajo o zadovoljstvu z življenjem?",
+   "a": "Na vprašanje o trenutnem razpoloženju."
+  },
+  {
+   "id": "concepts/substitution#3",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "Kako hevristika afekta poveže tveganje in korist?",
+   "a": "Negativno: kar nam je všeč, ocenimo kot koristno in malo tvegano, čeprav sta tveganje in korist v resnici neodvisna."
+  },
+  {
+   "id": "concepts/substitution#4",
+   "page": "concepts/substitution",
+   "kind": "recall",
+   "q": "Kaj je ujemanje intenzivnosti v procesu zamenjave?",
+   "a": "Preslikava odgovora na hevristično vprašanje na lestvico ciljnega (npr. jeza → višina kazni)."
+  },
+  {
+   "id": "concepts/two-systems#1",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "Kateri lastnosti najbolj ločita sistem 1 od sistema 2?",
+   "a": "Sistem 1 deluje samodejno in brez napora, sistem 2 je naporen in nadzorovan."
+  },
+  {
+   "id": "concepts/two-systems#2",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "Kaj meri test kognitivne refleksije?",
+   "a": "Kako pogosto sistem 2 preveri intuitivni odgovor sistema 1, preden ga sprejmemo."
+  },
+  {
+   "id": "concepts/two-systems#3",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "Kakšna je Gigerenzerjeva kritika?",
+   "a": "Da hevristike pogosto niso napake, ampak ekološko racionalna pravila, ki v pravem okolju delujejo dobro."
+  },
+  {
+   "id": "concepts/two-systems#4",
+   "page": "concepts/two-systems",
+   "kind": "recall",
+   "q": "Kdo je predlagal izraza sistem 1 in sistem 2?",
+   "a": "Keith Stanovich in Richard West (2000)."
+  }
+ ]
+}

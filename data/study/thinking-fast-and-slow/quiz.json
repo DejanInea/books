@@ -1,0 +1,545 @@
+{
+  "note": "Vprašanja izbirnega tipa o knjigi Razmišljanje, hitro in počasi, napisana za ta vodič. / Multiple-choice questions on Thinking, Fast and Slow, written for this guide.",
+  "items": [
+    {
+      "chapter": 0,
+      "page": "chapters/00-introduction",
+      "q": {
+        "en": "Why do most people guess that shy, tidy Steve is a librarian rather than a farmer?",
+        "sl": "Zakaj večina ugane, da je plahi, urejeni Steve knjižničar in ne kmet?"
+      },
+      "o": [
+        {
+          "en": "Librarians are more common than farmers",
+          "sl": "Ker je knjižničarjev več kot kmetov"
+        },
+        {
+          "en": "Farmers are rarely tidy",
+          "sl": "Ker kmetje redko so urejeni"
+        },
+        {
+          "en": "He resembles the stereotype, and the base rate of farmers is ignored",
+          "sl": "Ker je podoben stereotipu, osnovna verjetnost kmetov pa je prezrta"
+        },
+        {
+          "en": "They compute the probability correctly",
+          "sl": "Ker pravilno izračunajo verjetnost"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/two-systems",
+      "q": {
+        "en": "Which describes System 1?",
+        "sl": "Kaj opisuje sistem 1?"
+      },
+      "o": [
+        {
+          "en": "Automatic, fast, effortless, with no sense of voluntary control",
+          "sl": "Samodejen, hiter, brez napora in brez občutka hotenega nadzora"
+        },
+        {
+          "en": "Slow, effortful and deliberate",
+          "sl": "Počasen, naporen in premišljen"
+        },
+        {
+          "en": "A specific region of the brain",
+          "sl": "Določen del možganov"
+        },
+        {
+          "en": "The part of the mind that follows rules",
+          "sl": "Del uma, ki sledi pravilom"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-characters",
+      "q": {
+        "en": "What does the Müller-Lyer illusion teach about cognitive illusions?",
+        "sl": "Kaj nas Müller-Lyerjeva iluzija nauči o kognitivnih iluzijah?"
+      },
+      "o": [
+        {
+          "en": "They disappear once explained",
+          "sl": "Izginejo, ko jih razložimo"
+        },
+        {
+          "en": "They affect only children",
+          "sl": "Vplivajo le na otroke"
+        },
+        {
+          "en": "They come from System 2",
+          "sl": "Izvirajo iz sistema 2"
+        },
+        {
+          "en": "Knowing about them doesn't make them go away",
+          "sl": "Poznavanje iluzije je ne odpravi"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-attention-effort",
+      "q": {
+        "en": "What did Kahneman use as a measure of mental effort?",
+        "sl": "Kaj je Kahneman uporabil kot merilo miselnega napora?"
+      },
+      "o": [
+        {
+          "en": "Heart rate",
+          "sl": "Srčni utrip"
+        },
+        {
+          "en": "Pupil dilation",
+          "sl": "Širjenje zenice"
+        },
+        {
+          "en": "Reaction time only",
+          "sl": "Le reakcijski čas"
+        },
+        {
+          "en": "Self-reports",
+          "sl": "Samoporočila"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-attention-effort",
+      "q": {
+        "en": "What does the invisible gorilla experiment show?",
+        "sl": "Kaj pokaže preizkus z nevidno gorilo?"
+      },
+      "o": [
+        {
+          "en": "People notice everything when they concentrate",
+          "sl": "Ko smo zbrani, opazimo vse"
+        },
+        {
+          "en": "Gorillas are hard to see",
+          "sl": "Gorile je težko videti"
+        },
+        {
+          "en": "Under attentional load we miss obvious events and don't know we missed them",
+          "sl": "Pod obremenitvijo pozornosti spregledamo očitne dogodke in tega ne vemo"
+        },
+        {
+          "en": "Counting improves perception",
+          "sl": "Štetje izboljša zaznavo"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/two-systems",
+      "q": {
+        "en": "In the bat-and-ball problem, how much does the ball cost?",
+        "sl": "Koliko stane žogica v nalogi z loparjem in žogico?"
+      },
+      "o": [
+        {
+          "en": "5 cents",
+          "sl": "5 centov"
+        },
+        {
+          "en": "10 cents",
+          "sl": "10 centov"
+        },
+        {
+          "en": "1 dollar",
+          "sl": "1 dolar"
+        },
+        {
+          "en": "15 cents",
+          "sl": "15 centov"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/lazy-controller",
+      "q": {
+        "en": "What happened when ego depletion was tested in large multi-lab replications?",
+        "sl": "Kaj se je zgodilo, ko so izčrpanje ega preverili v velikih ponovitvah v več laboratorijih?"
+      },
+      "o": [
+        {
+          "en": "It was confirmed as large",
+          "sl": "Potrdili so velik učinek"
+        },
+        {
+          "en": "Glucose was shown to restore willpower",
+          "sl": "Pokazali so, da glukoza obnovi voljo"
+        },
+        {
+          "en": "It worked only in judges",
+          "sl": "Deloval je le pri sodnikih"
+        },
+        {
+          "en": "The effect was close to zero",
+          "sl": "Učinek je bil blizu nič"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 3,
+      "page": "chapters/03-lazy-controller",
+      "q": {
+        "en": "How does Stanovich distinguish rationality from intelligence?",
+        "sl": "Kako Stanovich loči racionalnost od inteligence?"
+      },
+      "o": [
+        {
+          "en": "Rationality is a higher IQ",
+          "sl": "Racionalnost je višji IQ"
+        },
+        {
+          "en": "Rationality is the willingness to check one's intuitions",
+          "sl": "Racionalnost je pripravljenost preveriti lastno intuicijo"
+        },
+        {
+          "en": "They are the same thing",
+          "sl": "Sta isto"
+        },
+        {
+          "en": "Rationality is good memory",
+          "sl": "Racionalnost je dober spomin"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/priming",
+      "q": {
+        "en": "Which kind of priming is robust?",
+        "sl": "Katera vrsta predhodnega spodbujanja je trdna?"
+      },
+      "o": [
+        {
+          "en": "The Florida effect on walking speed",
+          "sl": "Učinek Floride na hitrost hoje"
+        },
+        {
+          "en": "Money priming reducing helpfulness",
+          "sl": "Spodbujanje z denarjem, ki zmanjša pomoč"
+        },
+        {
+          "en": "Semantic priming, such as faster recognition of related words",
+          "sl": "Semantično, npr. hitrejše prepoznavanje sorodnih besed"
+        },
+        {
+          "en": "The pencil-in-the-teeth effect",
+          "sl": "Učinek svinčnika med zobmi"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/priming",
+      "q": {
+        "en": "What did Kahneman admit in 2017 about the priming chapter?",
+        "sl": "Kaj je Kahneman leta 2017 priznal o poglavju o predhodnem spodbujanju?"
+      },
+      "o": [
+        {
+          "en": "He had placed too much faith in underpowered studies",
+          "sl": "Preveč je zaupal premalo močnim raziskavam"
+        },
+        {
+          "en": "The studies were fabricated",
+          "sl": "Raziskave so bile ponarejene"
+        },
+        {
+          "en": "All studies replicated",
+          "sl": "Vse raziskave so se ponovile"
+        },
+        {
+          "en": "Priming does not exist at all",
+          "sl": "Predhodno spodbujanje sploh ne obstaja"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/cognitive-ease",
+      "q": {
+        "en": "What is the illusion of truth?",
+        "sl": "Kaj je iluzija resnice?"
+      },
+      "o": [
+        {
+          "en": "We remember true statements better",
+          "sl": "Resnične trditve si bolje zapomnimo"
+        },
+        {
+          "en": "False statements feel strange",
+          "sl": "Napačne trditve se zdijo čudne"
+        },
+        {
+          "en": "Experts are always believed",
+          "sl": "Strokovnjakom vedno verjamemo"
+        },
+        {
+          "en": "Repeated statements feel more true",
+          "sl": "Ponovljene trditve se zdijo bolj resnične"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/cognitive-ease",
+      "q": {
+        "en": "Which is NOT a cause of cognitive ease?",
+        "sl": "Kaj NI vzrok kognitivne lahkotnosti?"
+      },
+      "o": [
+        {
+          "en": "Repeated experience",
+          "sl": "Ponovljena izkušnja"
+        },
+        {
+          "en": "A hard-to-read font",
+          "sl": "Slabo berljiva pisava"
+        },
+        {
+          "en": "A primed idea",
+          "sl": "Predhodno spodbujena zamisel"
+        },
+        {
+          "en": "Good mood",
+          "sl": "Dobro razpoloženje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "chapters/06-norms-surprises",
+      "q": {
+        "en": "What does the Moses illusion show?",
+        "sl": "Kaj pokaže Mojzesova iluzija?"
+      },
+      "o": [
+        {
+          "en": "People know the Bible poorly",
+          "sl": "Ljudje slabo poznajo Sveto pismo"
+        },
+        {
+          "en": "We notice every error",
+          "sl": "Opazimo vsako napako"
+        },
+        {
+          "en": "A word that fits the context doesn't trigger an alarm, even if it's wrong",
+          "sl": "Beseda, ki se ujema s kontekstom, ne sproži alarma, četudi je napačna"
+        },
+        {
+          "en": "Questions are read slowly",
+          "sl": "Vprašanja beremo počasi"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 7,
+      "page": "biases/wysiati",
+      "q": {
+        "en": "What does WYSIATI stand for?",
+        "sl": "Kaj pomeni WYSIATI?"
+      },
+      "o": [
+        {
+          "en": "What you see is all there is",
+          "sl": "Kar vidiš, je vse, kar je"
+        },
+        {
+          "en": "What you seek is always there in time",
+          "sl": "Kar iščeš, je vedno pravočasno tam"
+        },
+        {
+          "en": "Why you should ignore all the information",
+          "sl": "Zakaj prezreti vse informacije"
+        },
+        {
+          "en": "We yield slowly in anxious times",
+          "sl": "Počasi popuščamo v tesnobnih časih"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "biases/wysiati",
+      "q": {
+        "en": "Where does subjective confidence come from, according to Kahneman?",
+        "sl": "Iz česa po Kahnemanu izvira subjektivna samozavest?"
+      },
+      "o": [
+        {
+          "en": "The amount of evidence",
+          "sl": "Iz količine dokazov"
+        },
+        {
+          "en": "The quality of evidence",
+          "sl": "Iz kakovosti dokazov"
+        },
+        {
+          "en": "Past accuracy",
+          "sl": "Iz pretekle natančnosti"
+        },
+        {
+          "en": "The coherence of the story",
+          "sl": "Iz koherence zgodbe"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 7,
+      "page": "chapters/07-jumping-conclusions",
+      "q": {
+        "en": "How did Kahneman reduce the halo effect when grading essays?",
+        "sl": "Kako je Kahneman zmanjšal učinek haloja pri ocenjevanju esejev?"
+      },
+      "o": [
+        {
+          "en": "He graded faster",
+          "sl": "Ocenjeval je hitreje"
+        },
+        {
+          "en": "He graded all students' first answers, then all second answers, hiding the scores",
+          "sl": "Ocenil je vsa prva vprašanja vseh študentov, nato vsa druga, ocene pa skril"
+        },
+        {
+          "en": "He read only the first essay",
+          "sl": "Prebral je le prvi esej"
+        },
+        {
+          "en": "He asked students to grade themselves",
+          "sl": "Študente je prosil, naj se ocenijo sami"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-how-judgments",
+      "q": {
+        "en": "What did quick competence ratings of candidates' faces predict?",
+        "sl": "Kaj so napovedale hitre ocene kompetentnosti z obrazov kandidatov?"
+      },
+      "o": [
+        {
+          "en": "Nothing",
+          "sl": "Nič"
+        },
+        {
+          "en": "Only the losers",
+          "sl": "Le poražence"
+        },
+        {
+          "en": "The winner in about 70 % of races",
+          "sl": "Zmagovalca v okoli 70 % volitev"
+        },
+        {
+          "en": "Turnout",
+          "sl": "Volilno udeležbo"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-how-judgments",
+      "q": {
+        "en": "Why does willingness to pay to save birds barely change with their number?",
+        "sl": "Zakaj se pripravljenost plačati za rešitev ptic skoraj ne spremeni s številom ptic?"
+      },
+      "o": [
+        {
+          "en": "System 1 judges by a prototype, not by sums",
+          "sl": "Sistem 1 presoja po prototipu, ne po vsotah"
+        },
+        {
+          "en": "People dislike birds",
+          "sl": "Ljudje ne marajo ptic"
+        },
+        {
+          "en": "Prices were fixed",
+          "sl": "Cene so bile določene"
+        },
+        {
+          "en": "People calculate carefully",
+          "sl": "Ljudje skrbno računajo"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/substitution",
+      "q": {
+        "en": "What is attribute substitution?",
+        "sl": "Kaj je zamenjava atributa?"
+      },
+      "o": [
+        {
+          "en": "Changing one's mind after evidence",
+          "sl": "Sprememba mnenja po dokazih"
+        },
+        {
+          "en": "Replacing System 2 with System 1 deliberately",
+          "sl": "Namerna zamenjava sistema 2 s sistemom 1"
+        },
+        {
+          "en": "Swapping answers between people",
+          "sl": "Izmenjava odgovorov med ljudmi"
+        },
+        {
+          "en": "Answering an easier question in place of a hard one without noticing",
+          "sl": "Odgovor na lažje vprašanje namesto na težko, ne da bi to opazili"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/substitution",
+      "q": {
+        "en": "According to the affect heuristic, if you like a technology, you tend to judge it as…",
+        "sl": "Kako po hevristiki afekta presodiš tehnologijo, ki ti je všeč?"
+      },
+      "o": [
+        {
+          "en": "High in risk and high in benefit",
+          "sl": "Kot zelo tvegano in zelo koristno"
+        },
+        {
+          "en": "High in benefit and low in risk",
+          "sl": "Kot zelo koristno in malo tvegano"
+        },
+        {
+          "en": "Low in benefit",
+          "sl": "Kot malo koristno"
+        },
+        {
+          "en": "Neutral",
+          "sl": "Nevtralno"
+        }
+      ],
+      "a": 1
+    }
+  ]
+}

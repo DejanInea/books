@@ -1,0 +1,76 @@
+{
+ "en": [
+  {
+   "page": "chapters/03-lazy-controller",
+   "chapter": 3,
+   "text": "⚠️ check the exact figures",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-associative-machine",
+   "chapter": 4,
+   "text": "⚠️ check the figures",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-cognitive-ease",
+   "chapter": 5,
+   "text": "⚠️ check the details",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-how-judgments",
+   "chapter": 8,
+   "text": "⚠️ check the percentage of predicted races",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-easier-question",
+   "chapter": 9,
+   "text": "⚠️ check the correlation",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "The Slovenian chapter titles and terms in this guide are our own translations; the UMco edition may word them differently. The book is on the waiting list, so the guide describes the content from the original and the known literature; check details marked ⚠️ while reading."
+  }
+ ],
+ "sl": [
+  {
+   "page": "chapters/03-lazy-controller",
+   "chapter": 3,
+   "text": "⚠️ preveri natančne številke",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-associative-machine",
+   "chapter": 4,
+   "text": "⚠️ preveri številke",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-cognitive-ease",
+   "chapter": 5,
+   "text": "⚠️ preveri podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-how-judgments",
+   "chapter": 8,
+   "text": "⚠️ preveri odstotek napovedanih volitev",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-easier-question",
+   "chapter": 9,
+   "text": "⚠️ preveri korelacijo",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "Slovenski naslovi poglavij in izrazi v tem vodiču so lastni prevodi; izdaja UMco jih ima lahko drugače. Knjiga je na čakalni listi, zato vodič piše o vsebini po izvirniku in znani literaturi; podrobnosti, označene z ⚠️, preveri ob branju."
+  }
+ ]
+}

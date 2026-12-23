@@ -5,6 +5,7 @@ import { SPEAK_TOOLS } from "./speak-tools.js";
 import { POTENTIAL_TOOLS } from "./potential-tools.js";
 import { THINK_TOOLS } from "./think-tools.js";
 import { GIVE_TOOLS } from "./give-tools.js";
+import { TFS_TOOLS } from "./tfs-tools.js";
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const pct = (x, d = 1) => (x * 100).toFixed(x * 100 < 1 && x > 0 ? 2 : d).replace(/\.0+$/, "") + " %";
 const slider = (id, label, min, max, step, value, unit = "") =>
@@ -719,4 +720,5 @@ export const TOOLS = {
   ...POTENTIAL_TOOLS,
   ...THINK_TOOLS,
   ...GIVE_TOOLS,
+  ...TFS_TOOLS,
 };

@@ -25,6 +25,7 @@ Praktična psihologija: kako razumeti in upravljati čustva, misli in bolečino.
 - [[books/the-laws-of-human-nature|The Laws of Human Nature]] — Robert Greene · Prebrano
 - [[books/zanos-psihologija-optimalnega-izkustva|Zanos: psihologija optimalnega izkustva]] — Mihaly Csikszentmihalyi · Čakalna lista
 - [[books/think-faster-talk-smarter|Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot]] — Matt Abrahams · Čakalna lista
+- [[books/thinking-fast-and-slow|Thinking, Fast and Slow]] — Daniel Kahneman · Čakalna lista
 <!-- /auto:books -->
 
 ## Priporočila

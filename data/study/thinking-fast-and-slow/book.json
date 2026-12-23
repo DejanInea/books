@@ -1,0 +1,655 @@
+{
+  "id": "thinking-fast-and-slow",
+  "title": {
+    "en": "Thinking, Fast and Slow",
+    "sl": "Razmišljanje, hitro in počasi"
+  },
+  "author": "Daniel Kahneman",
+  "year": 2011,
+  "cover": "https://covers.openlibrary.org/b/isbn/9780374275631-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    {
+      "title": {
+        "en": "Introduction",
+        "sl": "Uvod"
+      },
+      "chapters": [
+        "00-introduction"
+      ]
+    },
+    {
+      "title": {
+        "en": "Part I. Two Systems",
+        "sl": "I. del: Dva sistema"
+      },
+      "chapters": [
+        "01-characters",
+        "02-attention-effort",
+        "03-lazy-controller",
+        "04-associative-machine",
+        "05-cognitive-ease",
+        "06-norms-surprises",
+        "07-jumping-conclusions",
+        "08-how-judgments",
+        "09-easier-question"
+      ]
+    },
+    {
+      "title": {
+        "en": "Part II. Heuristics and Biases",
+        "sl": "II. del: Hevristike in pristranosti"
+      },
+      "chapters": [
+        "10-small-numbers",
+        "11-anchors",
+        "12-availability",
+        "13-availability-risk",
+        "14-tom-w",
+        "15-linda",
+        "16-causes-statistics",
+        "17-regression",
+        "18-taming-predictions"
+      ]
+    },
+    {
+      "title": {
+        "en": "Part III. Overconfidence",
+        "sl": "III. del: Pretirana samozavest"
+      },
+      "chapters": [
+        "19-illusion-understanding",
+        "20-illusion-validity",
+        "21-intuitions-formulas",
+        "22-expert-intuition",
+        "23-outside-view",
+        "24-engine-capitalism"
+      ]
+    },
+    {
+      "title": {
+        "en": "Part IV. Choices",
+        "sl": "IV. del: Izbire"
+      },
+      "chapters": [
+        "25-bernoulli",
+        "26-prospect-theory",
+        "27-endowment",
+        "28-bad-events",
+        "29-fourfold",
+        "30-rare-events",
+        "31-risk-policies",
+        "32-keeping-score",
+        "33-reversals",
+        "34-frames"
+      ]
+    },
+    {
+      "title": {
+        "en": "Part V. Two Selves",
+        "sl": "V. del: Dva jaza"
+      },
+      "chapters": [
+        "35-two-selves",
+        "36-life-story",
+        "37-well-being",
+        "38-thinking-life"
+      ]
+    },
+    {
+      "title": {
+        "en": "Conclusions",
+        "sl": "Sklepi"
+      },
+      "chapters": [
+        "39-conclusions"
+      ]
+    }
+  ],
+  "chapters": {
+    "00-introduction": {
+      "n": 0,
+      "title": {
+        "en": "Introduction",
+        "sl": "Uvod"
+      },
+      "pages": []
+    },
+    "01-characters": {
+      "n": 1,
+      "title": {
+        "en": "The Characters of the Story",
+        "sl": "Junaka zgodbe"
+      },
+      "pages": [
+        [
+          "concepts/two-systems",
+          "System 1 and System 2",
+          "Sistem 1 in sistem 2",
+          "crt"
+        ]
+      ]
+    },
+    "02-attention-effort": {
+      "n": 2,
+      "title": {
+        "en": "Attention and Effort",
+        "sl": "Pozornost in napor"
+      },
+      "pages": []
+    },
+    "03-lazy-controller": {
+      "n": 3,
+      "title": {
+        "en": "The Lazy Controller",
+        "sl": "Leni nadzornik"
+      },
+      "pages": [
+        [
+          "concepts/lazy-controller",
+          "The lazy controller and ego depletion",
+          "Leni nadzornik in izčrpanje ega"
+        ]
+      ]
+    },
+    "04-associative-machine": {
+      "n": 4,
+      "title": {
+        "en": "The Associative Machine",
+        "sl": "Asociativni stroj"
+      },
+      "pages": [
+        [
+          "concepts/priming",
+          "Priming and the replication crisis",
+          "Predhodno spodbujanje in kriza ponovljivosti"
+        ]
+      ]
+    },
+    "05-cognitive-ease": {
+      "n": 5,
+      "title": {
+        "en": "Cognitive Ease",
+        "sl": "Kognitivna lahkotnost"
+      },
+      "pages": [
+        [
+          "concepts/cognitive-ease",
+          "Cognitive ease",
+          "Kognitivna lahkotnost"
+        ]
+      ]
+    },
+    "06-norms-surprises": {
+      "n": 6,
+      "title": {
+        "en": "Norms, Surprises, and Causes",
+        "sl": "Norme, presenečenja in vzroki"
+      },
+      "pages": []
+    },
+    "07-jumping-conclusions": {
+      "n": 7,
+      "title": {
+        "en": "A Machine for Jumping to Conclusions",
+        "sl": "Stroj za prenagljene sklepe"
+      },
+      "pages": [
+        [
+          "biases/wysiati",
+          "WYSIATI and the halo effect",
+          "WYSIATI in učinek haloja"
+        ]
+      ]
+    },
+    "08-how-judgments": {
+      "n": 8,
+      "title": {
+        "en": "How Judgments Happen",
+        "sl": "Kako nastanejo sodbe"
+      },
+      "pages": []
+    },
+    "09-easier-question": {
+      "n": 9,
+      "title": {
+        "en": "Answering an Easier Question",
+        "sl": "Odgovor na lažje vprašanje"
+      },
+      "pages": [
+        [
+          "concepts/substitution",
+          "Substitution and the affect heuristic",
+          "Zamenjava vprašanja in hevristika afekta"
+        ]
+      ]
+    },
+    "10-small-numbers": {
+      "n": 10,
+      "title": {
+        "en": "The Law of Small Numbers",
+        "sl": "Zakon malih števil"
+      },
+      "pages": [
+        [
+          "biases/law-of-small-numbers",
+          "The law of small numbers",
+          "Zakon malih števil"
+        ]
+      ]
+    },
+    "11-anchors": {
+      "n": 11,
+      "title": {
+        "en": "Anchors",
+        "sl": "Sidra"
+      },
+      "pages": [
+        [
+          "biases/anchoring",
+          "Anchoring",
+          "Sidranje",
+          "anchor"
+        ]
+      ]
+    },
+    "12-availability": {
+      "n": 12,
+      "title": {
+        "en": "The Science of Availability",
+        "sl": "Znanost o razpoložljivosti"
+      },
+      "pages": [
+        [
+          "biases/availability",
+          "The availability heuristic",
+          "Hevristika razpoložljivosti"
+        ]
+      ]
+    },
+    "13-availability-risk": {
+      "n": 13,
+      "title": {
+        "en": "Availability, Emotion, and Risk",
+        "sl": "Razpoložljivost, čustva in tveganje"
+      },
+      "pages": [
+        [
+          "concepts/availability-cascade",
+          "Availability cascades and probability neglect",
+          "Kaskade razpoložljivosti in zanemarjanje verjetnosti"
+        ]
+      ]
+    },
+    "14-tom-w": {
+      "n": 14,
+      "title": {
+        "en": "Tom W's Specialty",
+        "sl": "Smer Toma W."
+      },
+      "pages": [
+        [
+          "biases/representativeness",
+          "Representativeness and base rates",
+          "Reprezentativnost in osnovne verjetnosti"
+        ]
+      ]
+    },
+    "15-linda": {
+      "n": 15,
+      "title": {
+        "en": "Linda: Less Is More",
+        "sl": "Linda: manj je več"
+      },
+      "pages": [
+        [
+          "biases/linda",
+          "The Linda problem: the conjunction fallacy",
+          "Problem Linde: konjunkcijska zmota",
+          "linda"
+        ]
+      ]
+    },
+    "16-causes-statistics": {
+      "n": 16,
+      "title": {
+        "en": "Causes Trump Statistics",
+        "sl": "Vzroki premagajo statistiko"
+      },
+      "pages": [
+        [
+          "studies/cab-problem",
+          "The cab problem and causal base rates",
+          "Problem taksijev in vzročne osnovne verjetnosti",
+          "bayes"
+        ]
+      ]
+    },
+    "17-regression": {
+      "n": 17,
+      "title": {
+        "en": "Regression to the Mean",
+        "sl": "Regresija k povprečju"
+      },
+      "pages": [
+        [
+          "concepts/regression-to-the-mean",
+          "Regression to the mean",
+          "Regresija k povprečju",
+          "regression"
+        ]
+      ]
+    },
+    "18-taming-predictions": {
+      "n": 18,
+      "title": {
+        "en": "Taming Intuitive Predictions",
+        "sl": "Krotenje intuitivnih napovedi"
+      },
+      "pages": [
+        [
+          "practices/corrected-prediction",
+          "Correcting intuitive predictions",
+          "Popravljanje intuitivnih napovedi"
+        ]
+      ]
+    },
+    "19-illusion-understanding": {
+      "n": 19,
+      "title": {
+        "en": "The Illusion of Understanding",
+        "sl": "Iluzija razumevanja"
+      },
+      "pages": [
+        [
+          "biases/hindsight-narrative",
+          "Narrative fallacy, hindsight and outcome bias",
+          "Narativna zmota, pristranost za nazaj in pristranost izida"
+        ]
+      ]
+    },
+    "20-illusion-validity": {
+      "n": 20,
+      "title": {
+        "en": "The Illusion of Validity",
+        "sl": "Iluzija veljavnosti"
+      },
+      "pages": [
+        [
+          "biases/illusion-of-validity",
+          "The illusion of validity and skill",
+          "Iluzija veljavnosti in spretnosti"
+        ]
+      ]
+    },
+    "21-intuitions-formulas": {
+      "n": 21,
+      "title": {
+        "en": "Intuitions vs. Formulas",
+        "sl": "Intuicija proti formulam"
+      },
+      "pages": [
+        [
+          "studies/meehl-formulas",
+          "Meehl: simple formulas beat experts",
+          "Meehl: preproste formule premagajo strokovnjake"
+        ]
+      ]
+    },
+    "22-expert-intuition": {
+      "n": 22,
+      "title": {
+        "en": "Expert Intuition: When Can We Trust It?",
+        "sl": "Intuicija strokovnjakov: kdaj ji lahko zaupamo?"
+      },
+      "pages": [
+        [
+          "concepts/expert-intuition",
+          "When expert intuition can be trusted",
+          "Kdaj lahko zaupamo intuiciji strokovnjakov"
+        ]
+      ]
+    },
+    "23-outside-view": {
+      "n": 23,
+      "title": {
+        "en": "The Outside View",
+        "sl": "Pogled od zunaj"
+      },
+      "pages": [
+        [
+          "practices/outside-view",
+          "The outside view and the planning fallacy",
+          "Pogled od zunaj in zmota načrtovanja",
+          "outside"
+        ]
+      ]
+    },
+    "24-engine-capitalism": {
+      "n": 24,
+      "title": {
+        "en": "The Engine of Capitalism",
+        "sl": "Motor kapitalizma"
+      },
+      "pages": [
+        [
+          "practices/premortem",
+          "Optimism and the premortem",
+          "Optimizem in predhodna obdukcija"
+        ]
+      ]
+    },
+    "25-bernoulli": {
+      "n": 25,
+      "title": {
+        "en": "Bernoulli's Errors",
+        "sl": "Bernoullijeve napake"
+      },
+      "pages": []
+    },
+    "26-prospect-theory": {
+      "n": 26,
+      "title": {
+        "en": "Prospect Theory",
+        "sl": "Teorija obetov"
+      },
+      "pages": [
+        [
+          "concepts/prospect-theory",
+          "Prospect theory",
+          "Teorija obetov",
+          "prospect"
+        ]
+      ]
+    },
+    "27-endowment": {
+      "n": 27,
+      "title": {
+        "en": "The Endowment Effect",
+        "sl": "Učinek lastništva"
+      },
+      "pages": [
+        [
+          "concepts/endowment-effect",
+          "The endowment effect",
+          "Učinek lastništva"
+        ]
+      ]
+    },
+    "28-bad-events": {
+      "n": 28,
+      "title": {
+        "en": "Bad Events",
+        "sl": "Slabi dogodki"
+      },
+      "pages": [
+        [
+          "concepts/loss-aversion",
+          "Loss aversion and negativity",
+          "Odpor do izgube in negativnost"
+        ]
+      ]
+    },
+    "29-fourfold": {
+      "n": 29,
+      "title": {
+        "en": "The Fourfold Pattern",
+        "sl": "Štiridelni vzorec"
+      },
+      "pages": [
+        [
+          "concepts/fourfold-pattern",
+          "The fourfold pattern",
+          "Štiridelni vzorec"
+        ]
+      ]
+    },
+    "30-rare-events": {
+      "n": 30,
+      "title": {
+        "en": "Rare Events",
+        "sl": "Redki dogodki"
+      },
+      "pages": [
+        [
+          "biases/rare-events",
+          "Overweighting rare events",
+          "Precenjevanje redkih dogodkov"
+        ]
+      ]
+    },
+    "31-risk-policies": {
+      "n": 31,
+      "title": {
+        "en": "Risk Policies",
+        "sl": "Politike tveganja"
+      },
+      "pages": [
+        [
+          "practices/risk-policies",
+          "Broad framing and risk policies",
+          "Široko okvirjanje in politike tveganja"
+        ]
+      ]
+    },
+    "32-keeping-score": {
+      "n": 32,
+      "title": {
+        "en": "Keeping Score",
+        "sl": "Vodenje računov"
+      },
+      "pages": [
+        [
+          "concepts/mental-accounting",
+          "Mental accounting, sunk costs and regret",
+          "Mentalno računovodstvo, utopljeni stroški in obžalovanje"
+        ]
+      ]
+    },
+    "33-reversals": {
+      "n": 33,
+      "title": {
+        "en": "Reversals",
+        "sl": "Obrati preferenc"
+      },
+      "pages": [
+        [
+          "concepts/preference-reversals",
+          "Preference reversals: joint and separate evaluation",
+          "Obrati preferenc: skupna in ločena presoja"
+        ]
+      ]
+    },
+    "34-frames": {
+      "n": 34,
+      "title": {
+        "en": "Frames and Reality",
+        "sl": "Okviri in resničnost"
+      },
+      "pages": [
+        [
+          "biases/framing",
+          "Framing effects",
+          "Učinki okvirjanja"
+        ]
+      ]
+    },
+    "35-two-selves": {
+      "n": 35,
+      "title": {
+        "en": "Two Selves",
+        "sl": "Dva jaza"
+      },
+      "pages": [
+        [
+          "concepts/two-selves",
+          "The experiencing and the remembering self",
+          "Doživljajoči in zapomnjeni jaz"
+        ]
+      ]
+    },
+    "36-life-story": {
+      "n": 36,
+      "title": {
+        "en": "Life as a Story",
+        "sl": "Življenje kot zgodba"
+      },
+      "pages": []
+    },
+    "37-well-being": {
+      "n": 37,
+      "title": {
+        "en": "Experienced Well-Being",
+        "sl": "Doživeto blagostanje"
+      },
+      "pages": [
+        [
+          "concepts/experienced-well-being",
+          "Experienced well-being and income",
+          "Doživeto blagostanje in dohodek"
+        ]
+      ]
+    },
+    "38-thinking-life": {
+      "n": 38,
+      "title": {
+        "en": "Thinking About Life",
+        "sl": "Razmišljanje o življenju"
+      },
+      "pages": [
+        [
+          "biases/focusing-illusion",
+          "The focusing illusion",
+          "Iluzija osredotočenja"
+        ]
+      ]
+    },
+    "39-conclusions": {
+      "n": 39,
+      "title": {
+        "en": "Conclusions",
+        "sl": "Sklepi"
+      },
+      "pages": [
+        [
+          "practices/decision-checklist",
+          "A bias check before big decisions",
+          "Preverba pristranosti pred velikimi odločitvami",
+          "checklist"
+        ]
+      ]
+    }
+  },
+  "sims": [
+    [
+      "intuition",
+      "concepts/expert-intuition"
+    ],
+    [
+      "peakend",
+      "concepts/two-selves"
+    ]
+  ]
+}

@@ -723,6 +723,91 @@ export const MODELS = {
     },
   },
 
+  peakend: {
+    title: L("Two selves: what you experience and what you remember", "Dva jaza: kaj doživiš in kaj si zapomniš"),
+    time: L("minutes", "minute"), duration: 30, dt: 0.05,
+    params: [
+      { id: "length", label: L("Length of the main procedure (min)", "Dolžina glavnega posega (min)"), min: 2, max: 20, step: 1, value: 8 },
+      { id: "peak", label: L("Worst pain (0–10)", "Najhujša bolečina (0–10)"), min: 1, max: 10, step: 0.5, value: 8 },
+      { id: "endPain", label: L("Pain at the end of the main procedure", "Bolečina ob koncu glavnega posega"), min: 0, max: 10, step: 0.5, value: 7 },
+      { id: "tail", label: L("Added minutes of milder pain at the end", "Dodane minute blažje bolečine na koncu"), min: 0, max: 10, step: 1, value: 0 },
+    ],
+    // Pain profile: linear rise to the peak at 60 % of the main procedure, linear to endPain at its end, then (if tail > 0)
+    // linear from endPain down to 1 over the tail; 0 afterwards. Experienced (total) = integral of pain.
+    // Remembered = peak-end average (max pain so far + pain at the moment the episode ends) / 2, frozen when it ends;
+    // duration is ignored (duration neglect). Illustrative only (after Redelmeier & Kahneman 1996).
+    init: (p) => ({ t: 0, pain: 0, peak: 0, total: 0, rem: 0, done: false }),
+    step(s, p, t, dt) {
+      const pk = Math.max(p.peak, p.endPain), up = 0.6 * p.length, nt = t + dt, end = p.length + p.tail;
+      let pain = 0;
+      if (nt <= up) pain = pk * nt / up;
+      else if (nt <= p.length) pain = pk + (p.endPain - pk) * (nt - up) / (p.length - up);
+      else if (nt <= end) pain = p.endPain + (Math.min(1, p.endPain) - p.endPain) * (nt - p.length) / p.tail;
+      if (!s.done) {
+        s.total += (s.pain + pain) / 2 * dt;
+        s.peak = Math.max(s.peak, pain);
+        s.rem = (s.peak + pain) / 2;
+        if (nt >= end) { s.done = true; s.rem = (s.peak + s.pain) / 2; }
+      }
+      s.pain = pain; s.t = nt;
+      return {};
+    },
+    series: [
+      { id: "pain", label: L("Pain right now (experiencing self)", "Bolečina v tem trenutku (doživljajoči jaz)"), get: (s) => s.pain, wiki: true },
+      { id: "remembered", label: L("Remembered pain (peak-end)", "Zapomnjena bolečina (vrh in konec)"), get: (s) => s.rem, wiki: true },
+      { id: "total", label: L("Total pain experienced (pain × minutes)", "Skupna doživeta bolečina (bolečina × minute)"), get: (s) => s.total, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (patient A: 8 minutes, ends near the worst moment): total pain 43.2, remembered pain 7.5.", "Privzeto (bolnik A: 8 minut, konča se blizu najhujšega trenutka): skupna bolečina 43,2, zapomnjena 7,5."),
+      L("Set the tail to 10 minutes (patient B): the same 8 minutes plus 10 minutes of fading pain. Total pain rises to 83.2, almost double, yet remembered pain falls to 4.5. The remembering self prefers the longer, worse episode.", "Rep nastavi na 10 minut (bolnik B): istih 8 minut in še 10 minut pojemajoče bolečine. Skupna bolečina zraste na 83,2, skoraj dvakrat, zapomnjena pa pade na 4,5. Zapomnjeni jaz izbere daljšo in hujšo epizodo."),
+      L("Keep the tail at 0 and double the length to 16 minutes: total pain doubles to 86.4, but remembered pain stays at 7.5. Duration doesn't enter memory (duration neglect).", "Rep pusti na 0 in podvoji dolžino na 16 minut: skupna bolečina se podvoji na 86,4, zapomnjena ostane 7,5. Trajanje ne vstopi v spomin (zanemarjanje trajanja)."),
+      L("Lower the pain at the end to 2 without a tail: total pain falls only to 35.2, but remembered pain drops to 5. How it ends counts as much as the worst moment.", "Bolečino ob koncu znižaj na 2 brez repa: skupna bolečina pade le na 35,2, zapomnjena pa na 5. Konec šteje toliko kot najhujši trenutek."),
+    ],
+    scenarios: { baseline: {}, tail: { tail: 10 } },
+    dominance(s, f, p) {
+      if (!s.done) return L("Episode in progress: the experiencing self feels each moment.", "Epizoda poteka: doživljajoči jaz čuti vsak trenutek.");
+      return L("Episode over: memory keeps the peak and the end and drops the duration.", "Epizoda je končana: spomin ohrani vrh in konec, trajanje pa izpusti.");
+    },
+  },
+
+  intuition: {
+    title: L("Expert intuition: skill and confidence", "Intuicija strokovnjakov: znanje in samozavest"),
+    time: L("years of practice", "leta prakse"), duration: 20, dt: 0.05,
+    params: [
+      { id: "validity", label: L("Validity of the environment (how predictable outcomes are)", "Veljavnost okolja (kako predvidljivi so izidi)"), min: 0, max: 1, step: 0.05, value: 0.9 },
+      { id: "feedback", label: L("Quality of feedback (fast and clear)", "Kakovost povratne informacije (hitra in jasna)"), min: 0, max: 1, step: 0.05, value: 0.8 },
+    ],
+    // Skill S (0–100, accuracy above chance) grows toward the ceiling 100·validity at rate 0.4·feedback.
+    // Confidence C grows with experience toward 90 at rate 0.15, and feedback pulls it toward S at rate 0.5·feedback.
+    // Overconfidence = max(0, C − S). Illustrative only (after Kahneman & Klein 2009).
+    init: () => ({ skill: 0, conf: 5 }),
+    step(s, p, t, dt) {
+      const learn = 0.4 * p.feedback * (100 * p.validity - s.skill);
+      const grow = 0.15 * (90 - s.conf), check = 0.5 * p.feedback * (s.skill - s.conf);
+      s.skill = Math.max(0, s.skill + learn * dt);
+      s.conf = Math.max(0, Math.min(100, s.conf + (grow + check) * dt));
+      return {};
+    },
+    series: [
+      { id: "skill", label: L("Skill (accuracy above chance)", "Znanje (natančnost nad naključjem)"), get: (s) => s.skill, wiki: true },
+      { id: "confidence", label: L("Subjective confidence", "Subjektivna samozavest"), get: (s) => s.conf, wiki: true },
+      { id: "gap", label: L("Overconfidence (confidence − skill)", "Pretirana samozavest (samozavest − znanje)"), get: (s) => Math.max(0, s.conf - s.skill) },
+    ],
+    tryThis: [
+      L("Default (firefighter or chess player: validity 0.9, feedback 0.8): skill and confidence rise together; after 5 years skill is 72 and confidence 63, and after 20 years both are at 90. Here intuition can be trusted.", "Privzeto (gasilec ali šahist: veljavnost 0,9, povratna informacija 0,8): znanje in samozavest rasteta skupaj; po 5 letih je znanje 72, samozavest 63, po 20 letih sta obe pri 90. Tu intuiciji lahko zaupamo."),
+      L("Stock picker (validity 0.1, feedback 0.2): skill never rises above 8, but confidence climbs to 57. After 20 years the gap is 49 points and still growing: the illusion of validity.", "Borzni analitik (veljavnost 0,1, povratna informacija 0,2): znanje nikoli ne preseže 8, samozavest pa zraste na 57. Po 20 letih je razlika 49 točk in še raste: iluzija veljavnosti."),
+      L("Predictable world, poor feedback (validity 0.9, feedback 0.15): skill can be learned, but slowly (23 after 5 years, 63 after 20), and in between confidence runs up to 23 points ahead. Better feedback is the lever.", "Predvidljiv svet, slaba povratna informacija (veljavnost 0,9, povratna informacija 0,15): znanje se da naučiti, a počasi (23 po 5 letih, 63 po 20), vmes pa samozavest prehiti znanje za do 23 točk. Vzvod je boljša povratna informacija."),
+      L("Unpredictable world, good feedback (validity 0.3, feedback 0.8): skill quickly hits its ceiling of 30, and confidence settles at 46. Feedback reveals the limits but doesn't remove them.", "Nepredvidljiv svet, dobra povratna informacija (veljavnost 0,3, povratna informacija 0,8): znanje hitro doseže strop 30, samozavest se ustali pri 46. Povratna informacija pokaže meje, ne odpravi pa jih."),
+    ],
+    scenarios: { baseline: {}, stockpicker: { validity: 0.1, feedback: 0.2 } },
+    dominance(s, f, p) {
+      const gap = s.conf - s.skill;
+      if (gap > 25) return L("Illusion of validity: confidence far exceeds skill.", "Iluzija veljavnosti: samozavest daleč presega znanje.");
+      if (gap > 8) return L("Overconfident: experience feels like expertise faster than it becomes expertise.", "Pretirano samozavestno: izkušnje se zdijo strokovnost hitreje, kot to postanejo.");
+      return L("Calibrated: confidence tracks real skill.", "Umerjeno: samozavest sledi pravemu znanju.");
+    },
+  },
+
 };
 
 export function defaults(model) {

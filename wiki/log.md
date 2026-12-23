@@ -301,3 +301,15 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - 8. pogl. Skrudžev preobrat in 9. pogl. Iz senc (SL + EN); pojem skupna identiteta in optimalna razločnost (raziskave kluba, prstnega odtisa in imena kot ozadje, ⚠️), praksa krog vzajemnosti, koraki za učinek (deset korakov po povzetku, ⚠️) z načrtom za 30 dni.
 - Slovarček s tabelo izrazov EN↔SL, plonk listek; poenoteni izrazi (prijaznost, prevarant, prevzem perspektive, preudarno dajanje); naslov orodja tft »Turnir velikodušnega mila za drago«; pravilni odgovori v kvizu enakomerno razporejeni.
 - Skupaj: 33 strani na jezik, 2 simulaciji, 5 orodij, 48 vprašanj v kvizu, 141 kartic, 48 točk za preverjanje (⚠️).
+
+## [2026-12-23] enrich | 1 knjig dopolnjenih
+
+- Thinking, Fast and Slow: cover, description, subjects, olKey
+
+## [2026-12-23] ingest | Thinking, Fast and Slow na čakalni listi
+- Dodana knjiga *Thinking, Fast and Slow* (Daniel Kahneman, FSG 2011, status: čakalna lista); slovenski prevod *Razmišljanje, hitro in počasi* (UMco 2016) zapisan v opombah. Obogatitev: naslovnica, opis, Open Library.
+
+## [2026-12-23] enrich | Razmišljanje, hitro in počasi: faza 1, uvod in I. del (dva sistema)
+- Ogrodje vodiča (`book.json` z 40 poglavji v petih delih), pregled; uvod in poglavja 1–9 (SL + EN); pojmi sistem 1 in 2, leni nadzornik (izčrpanje ega z opozorilom o ponovitvah), predhodno spodbujanje (kriza ponovljivosti), kognitivna lahkotnost, WYSIATI, zamenjava vprašanja.
+- Novo: modela `intuition` in `peakend` v `models.js`, šest orodij v `tfs-tools.js` (crt, anchor, linda, outside, prospect, checklist).
+- Kviz: 20 vprašanj; 54 kartic; 6 točk za preverjanje (⚠️).

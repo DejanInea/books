@@ -1,0 +1,239 @@
+{
+ "nodes": [
+  {
+   "id": "biases/wysiati",
+   "type": "bias",
+   "chapter": 7,
+   "title": {
+    "en": "WYSIATI and the halo effect",
+    "sl": "WYSIATI in učinek haloja"
+   }
+  },
+  {
+   "id": "chapters/00-introduction",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Introduction",
+    "sl": "Uvod"
+   }
+  },
+  {
+   "id": "chapters/01-characters",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 The Characters of the Story",
+    "sl": "1. pogl. Junaka zgodbe"
+   }
+  },
+  {
+   "id": "chapters/02-attention-effort",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 Attention and Effort",
+    "sl": "2. pogl. Pozornost in napor"
+   }
+  },
+  {
+   "id": "chapters/03-lazy-controller",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 The Lazy Controller",
+    "sl": "3. pogl. Leni nadzornik"
+   }
+  },
+  {
+   "id": "chapters/04-associative-machine",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 The Associative Machine",
+    "sl": "4. pogl. Asociativni stroj"
+   }
+  },
+  {
+   "id": "chapters/05-cognitive-ease",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 Cognitive Ease",
+    "sl": "5. pogl. Kognitivna lahkotnost"
+   }
+  },
+  {
+   "id": "chapters/06-norms-surprises",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Norms, Surprises, and Causes",
+    "sl": "6. pogl. Norme, presenečenja in vzroki"
+   }
+  },
+  {
+   "id": "chapters/07-jumping-conclusions",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 A Machine for Jumping to Conclusions",
+    "sl": "7. pogl. Stroj za prenagljene sklepe"
+   }
+  },
+  {
+   "id": "chapters/08-how-judgments",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Ch. 8 How Judgments Happen",
+    "sl": "8. pogl. Kako nastanejo sodbe"
+   }
+  },
+  {
+   "id": "chapters/09-easier-question",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Ch. 9 Answering an Easier Question",
+    "sl": "9. pogl. Odgovor na lažje vprašanje"
+   }
+  },
+  {
+   "id": "concepts/cognitive-ease",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Cognitive ease",
+    "sl": "Kognitivna lahkotnost"
+   }
+  },
+  {
+   "id": "concepts/lazy-controller",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "The lazy controller and ego depletion",
+    "sl": "Leni nadzornik in izčrpanje ega"
+   }
+  },
+  {
+   "id": "concepts/priming",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Priming and the replication crisis",
+    "sl": "Predhodno spodbujanje in kriza ponovljivosti"
+   }
+  },
+  {
+   "id": "concepts/substitution",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Substitution and the affect heuristic",
+    "sl": "Zamenjava vprašanja in hevristika afekta"
+   }
+  },
+  {
+   "id": "concepts/two-systems",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "System 1 and System 2",
+    "sl": "Sistem 1 in sistem 2"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Thinking, Fast and Slow: overview",
+    "sl": "Razmišljanje, hitro in počasi: pregled"
+   }
+  }
+ ],
+ "links": [
+  [
+   "biases/wysiati",
+   "chapters/07-jumping-conclusions"
+  ],
+  [
+   "chapters/01-characters",
+   "concepts/two-systems"
+  ],
+  [
+   "chapters/02-attention-effort",
+   "concepts/two-systems"
+  ],
+  [
+   "chapters/02-attention-effort",
+   "concepts/lazy-controller"
+  ],
+  [
+   "chapters/03-lazy-controller",
+   "concepts/lazy-controller"
+  ],
+  [
+   "chapters/03-lazy-controller",
+   "concepts/two-systems"
+  ],
+  [
+   "chapters/04-associative-machine",
+   "concepts/priming"
+  ],
+  [
+   "chapters/05-cognitive-ease",
+   "concepts/cognitive-ease"
+  ],
+  [
+   "chapters/08-how-judgments",
+   "concepts/substitution"
+  ],
+  [
+   "chapters/09-easier-question",
+   "concepts/substitution"
+  ],
+  [
+   "concepts/cognitive-ease",
+   "concepts/substitution"
+  ],
+  [
+   "concepts/lazy-controller",
+   "concepts/two-systems"
+  ],
+  [
+   "concepts/lazy-controller",
+   "concepts/priming"
+  ],
+  [
+   "concepts/substitution",
+   "concepts/two-systems"
+  ],
+  [
+   "chapters/00-introduction",
+   "index"
+  ],
+  [
+   "concepts/two-systems",
+   "index"
+  ],
+  [
+   "concepts/lazy-controller",
+   "index"
+  ],
+  [
+   "biases/wysiati",
+   "index"
+  ],
+  [
+   "concepts/substitution",
+   "index"
+  ],
+  [
+   "concepts/priming",
+   "index"
+  ]
+ ]
+}
