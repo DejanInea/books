@@ -22,8 +22,8 @@ updated: "2026-12-23"
 |---|---|---|
 | 2016 | **Ocampo in sod.** (Belmonte, *Cell*): ciklično OSKM pri miših s progerijo (pospešeno staranje) | daljše življenje (okoli 30 %), boljše celjenje |
 | 2020 | **Lu in sod.** (Sinclair, *Nature*): OSK v mrežnici | regeneracija vidnega živca, vrnitev vida ([[study/lifespan-why-we-ageand-why-we/studies/optic-nerve|vidni živec]]) |
-| 2022 | **Browder in sod.**: dolgotrajno ciklično OSKM pri normalnih miših | mlajši epigenetski profil, brez tumorjev ⚠️ |
-| 2022 | ustanovitev **Altos Labs** (okoli 3 milijarde dolarjev) in drugih podjetij | ⚠️ |
+| 2022 | **Browder in sod.**: dolgotrajno ciklično OSKM pri normalnih miših | mlajši epigenetski profil, brez tumorjev (⚠️ preveri) |
+| 2022 | ustanovitev **Altos Labs** (okoli 3 milijarde dolarjev) in drugih podjetij | (⚠️ preveri) |
 
 ## Tveganja
 

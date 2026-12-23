@@ -190,6 +190,41 @@
    "a": "Because when the base rate of disease is low, it brings many false positives and overtreatment."
   },
   {
+   "id": "chapters/08-shape-of-things#1",
+   "page": "chapters/08-shape-of-things",
+   "kind": "recall",
+   "q": "How does Sinclair answer the overpopulation objection?",
+   "a": "Birth rates fall with prosperity and population growth will level off; the real problem is consumption per person."
+  },
+  {
+   "id": "chapters/08-shape-of-things#2",
+   "page": "chapters/08-shape-of-things",
+   "kind": "recall",
+   "q": "Why can healthy old age be an economic gain?",
+   "a": "Because healthy older people work, create and spend less on treatment, provided pension and work systems adapt."
+  },
+  {
+   "id": "chapters/08-shape-of-things#3",
+   "page": "chapters/08-shape-of-things",
+   "kind": "recall",
+   "q": "What inequality risk does longevity bring?",
+   "a": "That the drugs will be available only to the rich, widening an already large gap in life expectancy."
+  },
+  {
+   "id": "chapters/09-path-forward#1",
+   "page": "chapters/09-path-forward",
+   "kind": "recall",
+   "q": "Why does Sinclair stress that aging should be recognised as a disease or a treatable condition?",
+   "a": "Because regulators approve drugs only for recognised diseases; without that there's no path to drugs against aging."
+  },
+  {
+   "id": "chapters/09-path-forward#2",
+   "page": "chapters/09-path-forward",
+   "kind": "recall",
+   "q": "Which social questions does Sinclair link to longevity in the conclusion?",
+   "a": "Research funding, access, pensions and work, consumption and the environment, and the right to a dignified death."
+  },
+  {
    "id": "concepts/aging-as-disease#1",
    "page": "concepts/aging-as-disease",
    "kind": "recall",
@@ -251,6 +286,20 @@
    "kind": "recall",
    "q": "Which layers make up the epigenome?",
    "a": "DNA methylation, chemical modifications of histones and the three-dimensional structure of chromatin."
+  },
+  {
+   "id": "concepts/ethics-and-equality#1",
+   "page": "concepts/ethics-and-equality",
+   "kind": "recall",
+   "q": "How large is the life-expectancy gap between the richest and poorest men in the US?",
+   "a": "About 15 years (Chetty et al., 2016)."
+  },
+  {
+   "id": "concepts/ethics-and-equality#2",
+   "page": "concepts/ethics-and-equality",
+   "kind": "recall",
+   "q": "Which Meadows trap describes the risk that longevity would widen inequality?",
+   "a": "Success to the successful: those who have more get the means for even more."
   },
   {
    "id": "concepts/gompertz-law#1",
@@ -365,6 +414,20 @@
    "a": "The idea that a noisy message can be restored if there's redundancy (a backup copy) and an observer who corrects errors."
   },
   {
+   "id": "concepts/longevity-economics#1",
+   "page": "concepts/longevity-economics",
+   "kind": "recall",
+   "q": "Why is slowing aging worth more than eliminating one disease?",
+   "a": "Because people saved from one disease soon die of another; slowing aging postpones all of them at once."
+  },
+  {
+   "id": "concepts/longevity-economics#2",
+   "page": "concepts/longevity-economics",
+   "kind": "recall",
+   "q": "What condition must hold for longevity to be an economic gain?",
+   "a": "Healthy years must be extended (compression of morbidity), not just years with disease."
+  },
+  {
    "id": "concepts/partial-reprogramming#1",
    "page": "concepts/partial-reprogramming",
    "kind": "recall",
@@ -384,6 +447,20 @@
    "kind": "recall",
    "q": "What are the main risks of reprogramming?",
    "a": "Tumours (teratomas), loss of cell identity, and the unsolved delivery of gene therapy to every cell."
+  },
+  {
+   "id": "concepts/population#1",
+   "page": "concepts/population",
+   "kind": "recall",
+   "q": "Why doesn't longer life for older people trigger exponential population growth?",
+   "a": "Because it reduces the outflow (deaths) among people who no longer have children and doesn't add a reinforcing loop of births."
+  },
+  {
+   "id": "concepts/population#2",
+   "page": "concepts/population",
+   "kind": "recall",
+   "q": "By how much would a stable population grow if life expectancy rose from 80 to 90 years?",
+   "a": "By about 12.5 %, gradually over several decades (with the same number of births)."
   },
   {
    "id": "concepts/precision-medicine#1",
@@ -440,6 +517,286 @@
    "kind": "recall",
    "q": "Why is the survival circuit both a cause and a lever?",
    "a": "Because the same circuit that loses information through repeated repairs can be switched on with mild stress or molecules to strengthen the defences."
+  },
+  {
+   "id": "critiques/scientific-criticism#1",
+   "page": "critiques/scientific-criticism",
+   "kind": "recall",
+   "q": "What did Burnett et al. (2011) show?",
+   "a": "That the lifespan effect of overexpressing Sir2 in worms and flies disappeared when genetic background was controlled."
+  },
+  {
+   "id": "critiques/scientific-criticism#2",
+   "page": "critiques/scientific-criticism",
+   "kind": "recall",
+   "q": "Which three levels is it useful to separate when reading the book?",
+   "a": "What was measured, how the author interprets it, and what he recommends."
+  },
+  {
+   "id": "critiques/scientific-criticism#3",
+   "page": "critiques/scientific-criticism",
+   "kind": "recall",
+   "q": "Why do conflicts of interest matter even though they don't mean the author is wrong?",
+   "a": "Because they raise the risk of selective presentation of evidence, so claims need stricter checking."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "term",
+   "q": "Hallmarks of aging (znaki staranja)",
+   "a": "a list of biological processes (López-Otín et al., 2013) that intensify with age and speed up aging; Sinclair explains them all as consequences of information loss."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/survival-circuit",
+   "kind": "term",
+   "q": "Survival circuit (krog preživetja)",
+   "a": "an ancient genetic system that under stress stops reproduction and redirects the cell to DNA repair; Sinclair derives it from a hypothetical primordial cell."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/information-theory",
+   "kind": "term",
+   "q": "Information theory of aging (informacijska teorija staranja)",
+   "a": "Sinclair's claim that aging is caused mainly by the loss of epigenetic information (how genes are read), not by mutations themselves."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/information-theory",
+   "kind": "term",
+   "q": "Epigenome (epigenom)",
+   "a": "all the chemical marks and structures (DNA methylation, histones) that determine which genes are switched on in a cell; Sinclair's \"reader\" for the DVD of the genome."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "term",
+   "q": "Sirtuins (sirtuini)",
+   "a": "a family of enzymes (SIRT1–7 in mammals) that remove acetyl groups, control the epigenome and help repair DNA; they need NAD⁺ to work."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "term",
+   "q": "NAD⁺ (NAD⁺)",
+   "a": "nicotinamide adenine dinucleotide, a metabolic molecule that sirtuins consume; it declines with age."
+  },
+  {
+   "id": "term#7",
+   "page": "studies/yeast-and-sir2",
+   "kind": "term",
+   "q": "Extrachromosomal rDNA circles (ERC) (izvenkromosomski krožci rDNK (ERC))",
+   "a": "circles of DNA that accumulate in aging yeast cells; Sinclair's first discovery of a cause of yeast aging."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "term",
+   "q": "Epigenetic landscape (epigenetska pokrajina)",
+   "a": "Waddington's image of a cell as a marble rolling into the valley of its identity; aging pushes the marbles over the ridges."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "term",
+   "q": "Exdifferentiation (izguba identitete celic)",
+   "a": "the phenomenon in which a cell with age loses some features of its type and starts expressing genes of other cell types."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "term",
+   "q": "Epigenetic clock (epigenetska ura)",
+   "a": "a model that estimates biological age from DNA methylation at selected sites (e.g. Horvath's clock, 2013)."
+  },
+  {
+   "id": "term#11",
+   "page": "studies/ice-mice",
+   "kind": "term",
+   "q": "ICE mice (miši ICE)",
+   "a": "mice in which an enzyme briefly induced DNA breaks without mutations; they aged faster, which Sinclair takes as evidence for the information theory."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/aging-as-disease",
+   "kind": "term",
+   "q": "Aging as a disease (staranje kot bolezen)",
+   "a": "Sinclair's position that aging is a disease (or a treatable condition), not a natural fate."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/gompertz-law",
+   "kind": "term",
+   "q": "Gompertz law (gompertzov zakon)",
+   "a": "the rule that the risk of death doubles about every 8 years from about age 30."
+  },
+  {
+   "id": "term#14",
+   "page": "concepts/healthspan",
+   "kind": "term",
+   "q": "Healthspan (zdrava leta)",
+   "a": "years of life free of serious disease or disability; the goal Sinclair puts ahead of mere length of life."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/healthspan",
+   "kind": "term",
+   "q": "Compression of morbidity (stiskanje obolevnosti)",
+   "a": "the idea (Fries, 1980) of compressing illness into a short period at the end of life."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/hormesis",
+   "kind": "term",
+   "q": "Hormesis (hormeza)",
+   "a": "the phenomenon in which a small stress (fasting, exercise, cold) strengthens defence systems and helps, while a large one harms."
+  },
+  {
+   "id": "term#17",
+   "page": "interventions/resveratrol",
+   "kind": "term",
+   "q": "Xenohormesis (ksenohormeza)",
+   "a": "the idea that molecules plants make under stress trigger defensive responses in us."
+  },
+  {
+   "id": "term#18",
+   "page": "interventions/eating-less",
+   "kind": "term",
+   "q": "Calorie restriction (kalorična restrikcija)",
+   "a": "a long-term reduction in energy intake (about 20–40 %) without malnutrition; it extends lifespan in many animal species."
+  },
+  {
+   "id": "term#19",
+   "page": "interventions/eating-less",
+   "kind": "term",
+   "q": "Time-restricted eating (časovno omejeno prehranjevanje)",
+   "a": "eating only within a limited window of the day, e.g. 8 hours."
+  },
+  {
+   "id": "term#20",
+   "page": "interventions/protein-and-mtor",
+   "kind": "term",
+   "q": "mTOR (mTOR)",
+   "a": "a nutrient sensor (especially of amino acids) that drives growth; inhibiting it (less protein, rapamycin) switches on repair and autophagy."
+  },
+  {
+   "id": "term#21",
+   "page": "interventions/protein-and-mtor",
+   "kind": "term",
+   "q": "AMPK (AMPK)",
+   "a": "an energy sensor that switches on when energy is low; exercise and metformin activate it."
+  },
+  {
+   "id": "term#22",
+   "page": "interventions/protein-and-mtor",
+   "kind": "term",
+   "q": "Autophagy (avtofagija)",
+   "a": "cellular \"self-eating\", by which a cell breaks down damaged parts and recycles them."
+  },
+  {
+   "id": "term#23",
+   "page": "interventions/rapamycin",
+   "kind": "term",
+   "q": "Rapamycin (rapamicin)",
+   "a": "an mTOR inhibitor from an Easter Island bacterium; in the ITP it extended mouse lifespan."
+  },
+  {
+   "id": "term#24",
+   "page": "interventions/rapamycin",
+   "kind": "term",
+   "q": "Interventions Testing Program (ITP)",
+   "a": "a US National Institute on Aging programme that tests molecules in genetically diverse mice in three labs."
+  },
+  {
+   "id": "term#25",
+   "page": "interventions/metformin",
+   "kind": "term",
+   "q": "Metformin (metformin)",
+   "a": "a type 2 diabetes drug derived from goat's rue; it works partly through AMPK; the TAME trial is meant to test its effect on aging."
+  },
+  {
+   "id": "term#26",
+   "page": "interventions/nad-boosters",
+   "kind": "term",
+   "q": "NMN and NR (NMN in NR)",
+   "a": "NAD⁺ precursors (nicotinamide mononucleotide, nicotinamide riboside) that raise its level in blood."
+  },
+  {
+   "id": "term#27",
+   "page": "interventions/resveratrol",
+   "kind": "term",
+   "q": "Resveratrol (resveratrol)",
+   "a": "a grape polyphenol said to activate SIRT1; disputed mechanism (Pfizer 2010, Hubbard 2013)."
+  },
+  {
+   "id": "term#28",
+   "page": "interventions/senolytics",
+   "kind": "term",
+   "q": "Senescent (zombie) cells (senescentne (zombi) celice)",
+   "a": "cells that no longer divide but don't die and secrete inflammatory substances."
+  },
+  {
+   "id": "term#29",
+   "page": "interventions/senolytics",
+   "kind": "term",
+   "q": "Senolytics (senolitiki)",
+   "a": "molecules that selectively kill senescent cells (e.g. dasatinib + quercetin, fisetin)."
+  },
+  {
+   "id": "term#30",
+   "page": "practices/evidence-ladder",
+   "kind": "term",
+   "q": "Evidence ladder (lestvica dokazov)",
+   "a": "a ranking of claims by level of evidence, from model organisms to human trials with hard outcomes (this guide's tool)."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/partial-reprogramming",
+   "kind": "term",
+   "q": "Yamanaka factors (OSKM) (yamanakovi dejavniki (OSKM))",
+   "a": "four transcription factors (Oct4, Sox2, Klf4, c-Myc) that turn a mature cell back into a pluripotent stem cell."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/partial-reprogramming",
+   "kind": "term",
+   "q": "Partial reprogramming (delno reprogramiranje)",
+   "a": "brief activation of the factors (OSK without c-Myc in Sinclair's work) that resets epigenetic age while keeping the cell's identity."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/precision-medicine",
+   "kind": "term",
+   "q": "Biomarker (biooznačevalec)",
+   "a": "a measurable property (blood pressure, glucose, epigenetic age) that predicts a state or outcome."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/precision-medicine",
+   "kind": "term",
+   "q": "Surrogate endpoint (nadomestni izid)",
+   "a": "a biomarker that regulators accept in place of a hard outcome (disease or death)."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/longevity-economics",
+   "kind": "term",
+   "q": "Longevity dividend (dividenda dolgoživosti)",
+   "a": "the economic and social benefit of slowing aging, larger than that of eliminating individual diseases."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/ethics-and-equality",
+   "kind": "term",
+   "q": "Success to the successful (uspeh uspešnim)",
+   "a": "the Meadows trap describing the risk that longevity would widen inequality."
+  },
+  {
+   "id": "term#37",
+   "page": "critiques/scientific-criticism",
+   "kind": "term",
+   "q": "Conflict of interest (navzkrižje interesov)",
+   "a": "the author's financial ties to companies developing molecules from the book; disclosed at the end of the book."
   },
   {
    "id": "interventions/eating-less#1",
@@ -636,6 +993,20 @@
    "kind": "recall",
    "q": "What does comparing rapamycin and exercise show?",
    "a": "That the strongest animal evidence (rapamycin) doesn't mean the strongest human evidence (exercise)."
+  },
+  {
+   "id": "practices/sinclair-regimen#1",
+   "page": "practices/sinclair-regimen",
+   "kind": "recall",
+   "q": "Which parts of Sinclair's regimen have the strongest evidence?",
+   "a": "Exercise, less sugar and refined carbohydrates, not smoking, and maintaining a healthy body weight."
+  },
+  {
+   "id": "practices/sinclair-regimen#2",
+   "page": "practices/sinclair-regimen",
+   "kind": "recall",
+   "q": "Why is combining metformin and exercise problematic?",
+   "a": "Because in trials metformin reduces the improvement in aerobic capacity and muscle mass after exercise."
   },
   {
    "id": "studies/ice-mice#1",
@@ -892,6 +1263,41 @@
    "a": "Ker pri nizki osnovni pogostnosti bolezni prinese veliko lažno pozitivnih izidov in prekomernega zdravljenja."
   },
   {
+   "id": "chapters/08-shape-of-things#1",
+   "page": "chapters/08-shape-of-things",
+   "kind": "recall",
+   "q": "Kako Sinclair odgovori na ugovor o prenaseljenosti?",
+   "a": "Rodnost pada z blaginjo, rast prebivalstva se bo umirila; resnični problem je poraba na prebivalca."
+  },
+  {
+   "id": "chapters/08-shape-of-things#2",
+   "page": "chapters/08-shape-of-things",
+   "kind": "recall",
+   "q": "Zakaj je zdrava starost lahko gospodarski dobiček?",
+   "a": "Ker zdravi starejši delajo, ustvarjajo in porabijo manj za zdravljenje, če se prilagodijo pokojninski in delovni sistemi."
+  },
+  {
+   "id": "chapters/08-shape-of-things#3",
+   "page": "chapters/08-shape-of-things",
+   "kind": "recall",
+   "q": "Kakšno tveganje za neenakost prinaša dolgoživost?",
+   "a": "Da bodo zdravila dostopna le bogatim, kar bi povečalo že tako veliko razliko v pričakovani življenjski dobi."
+  },
+  {
+   "id": "chapters/09-path-forward#1",
+   "page": "chapters/09-path-forward",
+   "kind": "recall",
+   "q": "Zakaj Sinclair poudarja, naj se staranje prizna kot bolezen ali stanje za zdravljenje?",
+   "a": "Ker regulatorji odobrijo le zdravila za priznane bolezni; brez tega ni poti do zdravil proti staranju."
+  },
+  {
+   "id": "chapters/09-path-forward#2",
+   "page": "chapters/09-path-forward",
+   "kind": "recall",
+   "q": "Katera družbena vprašanja Sinclair poveže z dolgoživostjo v sklepu?",
+   "a": "Financiranje raziskav, dostopnost, pokojnine in delo, porabo in okolje ter pravico do dostojne smrti."
+  },
+  {
    "id": "concepts/aging-as-disease#1",
    "page": "concepts/aging-as-disease",
    "kind": "recall",
@@ -953,6 +1359,20 @@
    "kind": "recall",
    "q": "Iz katerih plasti je sestavljen epigenom?",
    "a": "Metilacija DNK, kemične spremembe histonov in tridimenzionalna zgradba kromatina."
+  },
+  {
+   "id": "concepts/ethics-and-equality#1",
+   "page": "concepts/ethics-and-equality",
+   "kind": "recall",
+   "q": "Kolikšna je razlika v pričakovani življenjski dobi med najbogatejšimi in najrevnejšimi moškimi v ZDA?",
+   "a": "Okoli 15 let (Chetty in sod., 2016)."
+  },
+  {
+   "id": "concepts/ethics-and-equality#2",
+   "page": "concepts/ethics-and-equality",
+   "kind": "recall",
+   "q": "Katera Meadowsina past opisuje tveganje, da bi dolgoživost povečala neenakost?",
+   "a": "Uspeh uspešnim: tisti, ki imajo več, dobijo sredstva za še več."
   },
   {
    "id": "concepts/gompertz-law#1",
@@ -1067,6 +1487,20 @@
    "a": "Idejo, da je šumno sporočilo mogoče obnoviti, če obstaja redundanca (varnostna kopija) in opazovalec, ki popravlja napake."
   },
   {
+   "id": "concepts/longevity-economics#1",
+   "page": "concepts/longevity-economics",
+   "kind": "recall",
+   "q": "Zakaj je upočasnitev staranja vredna več kot odprava ene bolezni?",
+   "a": "Ker ljudje, ki se rešijo ene bolezni, kmalu umrejo za drugo; upočasnitev staranja odloži vse hkrati."
+  },
+  {
+   "id": "concepts/longevity-economics#2",
+   "page": "concepts/longevity-economics",
+   "kind": "recall",
+   "q": "Kateri pogoj mora veljati, da je dolgoživost gospodarski dobiček?",
+   "a": "Da se podaljšajo zdrava leta (stiskanje obolevnosti), ne le leta z boleznimi."
+  },
+  {
    "id": "concepts/partial-reprogramming#1",
    "page": "concepts/partial-reprogramming",
    "kind": "recall",
@@ -1086,6 +1520,20 @@
    "kind": "recall",
    "q": "Katera so glavna tveganja reprogramiranja?",
    "a": "Tumorji (teratomi), izguba identitete celic in nerešena dostava genske terapije v vse celice."
+  },
+  {
+   "id": "concepts/population#1",
+   "page": "concepts/population",
+   "kind": "recall",
+   "q": "Zakaj daljše življenje starejših ne sproži eksponentne rasti prebivalstva?",
+   "a": "Ker zmanjša odtok (smrti) pri ljudeh, ki nimajo več otrok, in ne doda krepilne zanke rojstev."
+  },
+  {
+   "id": "concepts/population#2",
+   "page": "concepts/population",
+   "kind": "recall",
+   "q": "Za koliko bi zraslo stabilno prebivalstvo, če se pričakovana življenjska doba z 80 dvigne na 90 let?",
+   "a": "Za okoli 12,5 %, postopoma v več desetletjih (pri enakem številu rojstev)."
   },
   {
    "id": "concepts/precision-medicine#1",
@@ -1142,6 +1590,286 @@
    "kind": "recall",
    "q": "Zakaj je krog preživetja hkrati vzrok in vzvod?",
    "a": "Ker isti krog, ki ob ponavljajočih se popravilih izgublja informacijo, lahko z blagim stresom ali molekulami vključimo in okrepimo obrambo."
+  },
+  {
+   "id": "critiques/scientific-criticism#1",
+   "page": "critiques/scientific-criticism",
+   "kind": "recall",
+   "q": "Kaj je pokazala študija Burnett in sod. (2011)?",
+   "a": "Da je učinek prekomernega izražanja Sir2 na življenjsko dobo črvov in muh izginil, ko so nadzorovali genetsko ozadje."
+  },
+  {
+   "id": "critiques/scientific-criticism#2",
+   "page": "critiques/scientific-criticism",
+   "kind": "recall",
+   "q": "Kateri trije ravni je koristno ločevati pri branju knjige?",
+   "a": "Kaj je bilo izmerjeno, kako to avtor razlaga in kaj priporoča."
+  },
+  {
+   "id": "critiques/scientific-criticism#3",
+   "page": "critiques/scientific-criticism",
+   "kind": "recall",
+   "q": "Zakaj so navzkrižja interesov pomembna, čeprav ne pomenijo, da se avtor moti?",
+   "a": "Ker povečajo tveganje za izbirno predstavljanje dokazov, zato je treba trditve preverjati strožje."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "term",
+   "q": "Znaki staranja (hallmarks of aging)",
+   "a": "seznam bioloških procesov (López-Otín in sod., 2013), ki se s starostjo okrepijo in pospešijo staranje; Sinclair jih vse razlaga kot posledico izgube informacije."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/survival-circuit",
+   "kind": "term",
+   "q": "Krog preživetja (survival circuit)",
+   "a": "prastari genski sistem, ki v stiski ustavi razmnoževanje in preusmeri celico v popravljanje DNK; Sinclair ga izpelje iz hipotetične prvobitne celice."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/information-theory",
+   "kind": "term",
+   "q": "Informacijska teorija staranja (information theory of aging)",
+   "a": "Sinclairjeva trditev, da staranje povzroča predvsem izguba epigenetske informacije (kako se geni berejo), ne mutacije same."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/information-theory",
+   "kind": "term",
+   "q": "Epigenom (epigenome)",
+   "a": "vse kemične oznake in strukture (metilacija DNK, histoni), ki določajo, kateri geni so v celici vklopljeni; Sinclairjev »bralnik« na DVD-ju genoma."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "term",
+   "q": "Sirtuini (sirtuins)",
+   "a": "družina encimov (pri sesalcih SIRT1–7), ki odstranjujejo acetilne skupine, nadzirajo epigenom in pomagajo pri popravljanju DNK; za delovanje potrebujejo NAD⁺."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "term",
+   "q": "NAD⁺ (NAD⁺)",
+   "a": "nikotinamid adenin dinukleotid, molekula presnove, ki jo sirtuini porabljajo; s starostjo upada."
+  },
+  {
+   "id": "term#7",
+   "page": "studies/yeast-and-sir2",
+   "kind": "term",
+   "q": "Izvenkromosomski krožci rDNK (ERC) (extrachromosomal rDNA circles (ERC))",
+   "a": "krožci DNK, ki se kopičijo v starajočih se kvasovkah; Sinclairjevo prvo odkritje vzroka staranja kvasovk."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "term",
+   "q": "Epigenetska pokrajina (epigenetic landscape)",
+   "a": "Waddingtonova podoba celice kot kroglice, ki se kotali v dolino svoje identitete; staranje kroglice potiska čez robove."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "term",
+   "q": "Izguba identitete celic (exdifferentiation)",
+   "a": "pojav, ko celica s starostjo izgubi del lastnosti svoje vrste in začne izražati gene drugih vrst celic."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "term",
+   "q": "Epigenetska ura (epigenetic clock)",
+   "a": "model, ki iz metilacije DNK na izbranih mestih oceni biološko starost (npr. Horvathova ura, 2013)."
+  },
+  {
+   "id": "term#11",
+   "page": "studies/ice-mice",
+   "kind": "term",
+   "q": "Miši ICE (ICE mice)",
+   "a": "miši, pri katerih so z encimom za kratek čas sprožili prelome DNK brez mutacij; pospešeno so se starale, kar Sinclair razlaga kot dokaz informacijske teorije."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/aging-as-disease",
+   "kind": "term",
+   "q": "Staranje kot bolezen (aging as a disease)",
+   "a": "Sinclairjevo stališče, da je staranje bolezen (ali stanje za zdravljenje), ne naravna usoda."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/gompertz-law",
+   "kind": "term",
+   "q": "Gompertzov zakon (Gompertz law)",
+   "a": "pravilo, da se tveganje smrti po približno 30. letu podvoji vsakih okoli 8 let."
+  },
+  {
+   "id": "term#14",
+   "page": "concepts/healthspan",
+   "kind": "term",
+   "q": "Zdrava leta (healthspan)",
+   "a": "leta življenja brez resne bolezni ali invalidnosti; cilj, ki ga Sinclair postavi pred golo dolžino življenja."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/healthspan",
+   "kind": "term",
+   "q": "Stiskanje obolevnosti (compression of morbidity)",
+   "a": "zamisel (Fries, 1980), da bi bolezni stisnili v kratko obdobje na koncu življenja."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/hormesis",
+   "kind": "term",
+   "q": "Hormeza (hormesis)",
+   "a": "pojav, ko majhen stres (post, vadba, mraz) okrepi obrambne sisteme in koristi, velik pa škodi."
+  },
+  {
+   "id": "term#17",
+   "page": "interventions/resveratrol",
+   "kind": "term",
+   "q": "Ksenohormeza (xenohormesis)",
+   "a": "zamisel, da molekule, ki jih rastline tvorijo pod stresom, v nas sprožijo obrambne odzive."
+  },
+  {
+   "id": "term#18",
+   "page": "interventions/eating-less",
+   "kind": "term",
+   "q": "Kalorična restrikcija (calorie restriction)",
+   "a": "dolgotrajno zmanjšanje vnosa energije (okoli 20–40 %) brez podhranjenosti; podaljša življenje številnih živalskih vrst."
+  },
+  {
+   "id": "term#19",
+   "page": "interventions/eating-less",
+   "kind": "term",
+   "q": "Časovno omejeno prehranjevanje (time-restricted eating)",
+   "a": "uživanje hrane le v omejenem časovnem oknu dneva, npr. 8 ur."
+  },
+  {
+   "id": "term#20",
+   "page": "interventions/protein-and-mtor",
+   "kind": "term",
+   "q": "mTOR (mTOR)",
+   "a": "senzor hranil (zlasti aminokislin), ki spodbuja rast; njegovo zaviranje (manj beljakovin, rapamicin) vklopi popravljanje in avtofagijo."
+  },
+  {
+   "id": "term#21",
+   "page": "interventions/protein-and-mtor",
+   "kind": "term",
+   "q": "AMPK (AMPK)",
+   "a": "senzor energije, ki se vklopi, ko je energije malo; aktivirata ga vadba in metformin."
+  },
+  {
+   "id": "term#22",
+   "page": "interventions/protein-and-mtor",
+   "kind": "term",
+   "q": "Avtofagija (autophagy)",
+   "a": "celično »samoprebavljanje«, s katerim celica razgradi poškodovane dele in jih reciklira."
+  },
+  {
+   "id": "term#23",
+   "page": "interventions/rapamycin",
+   "kind": "term",
+   "q": "Rapamicin (rapamycin)",
+   "a": "zaviralec mTOR iz bakterije z Velikonočnega otoka; v programu ITP je podaljšal življenje miši."
+  },
+  {
+   "id": "term#24",
+   "page": "interventions/rapamycin",
+   "kind": "term",
+   "q": "ITP (Interventions Testing Program)",
+   "a": "program ameriškega Nacionalnega inštituta za staranje, ki molekule preizkuša pri genetsko raznolikih miših v treh laboratorijih."
+  },
+  {
+   "id": "term#25",
+   "page": "interventions/metformin",
+   "kind": "term",
+   "q": "Metformin (metformin)",
+   "a": "zdravilo za sladkorno bolezen tipa 2 iz žajbljevolistnega kozjaka; deluje deloma prek AMPK; poskus TAME naj bi preveril učinek na staranje."
+  },
+  {
+   "id": "term#26",
+   "page": "interventions/nad-boosters",
+   "kind": "term",
+   "q": "NMN in NR (NMN and NR)",
+   "a": "predhodnika NAD⁺ (nikotinamid mononukleotid, nikotinamid ribozid), ki dvigneta njegovo raven v krvi."
+  },
+  {
+   "id": "term#27",
+   "page": "interventions/resveratrol",
+   "kind": "term",
+   "q": "Resveratrol (resveratrol)",
+   "a": "polifenol iz grozdja, ki naj bi aktiviral SIRT1; spor o mehanizmu (Pfizer 2010, Hubbard 2013)."
+  },
+  {
+   "id": "term#28",
+   "page": "interventions/senolytics",
+   "kind": "term",
+   "q": "Senescentne (zombi) celice (senescent (zombie) cells)",
+   "a": "celice, ki se ne delijo več, a ne umrejo in izločajo vnetne snovi."
+  },
+  {
+   "id": "term#29",
+   "page": "interventions/senolytics",
+   "kind": "term",
+   "q": "Senolitiki (senolytics)",
+   "a": "molekule, ki selektivno ubijejo senescentne celice (npr. dasatinib + kvercetin, fisetin)."
+  },
+  {
+   "id": "term#30",
+   "page": "practices/evidence-ladder",
+   "kind": "term",
+   "q": "Lestvica dokazov (evidence ladder)",
+   "a": "razvrstitev trditev po ravni dokazov, od modelnih organizmov do poskusov pri ljudeh s trdimi izidi (orodje tega vodiča)."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/partial-reprogramming",
+   "kind": "term",
+   "q": "Yamanakovi dejavniki (OSKM) (Yamanaka factors (OSKM))",
+   "a": "štirje transkripcijski dejavniki (Oct4, Sox2, Klf4, c-Myc), ki zrelo celico vrnejo v pluripotentno matično celico."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/partial-reprogramming",
+   "kind": "term",
+   "q": "Delno reprogramiranje (partial reprogramming)",
+   "a": "kratkotrajen vklop dejavnikov (pri Sinclairju OSK brez c-Myc), ki ponastavi epigenetsko starost, a ohrani identiteto celice."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/precision-medicine",
+   "kind": "term",
+   "q": "Biooznačevalec (biomarker)",
+   "a": "merljiva lastnost (krvni tlak, glukoza, epigenetska starost), ki napoveduje stanje ali izid."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/precision-medicine",
+   "kind": "term",
+   "q": "Nadomestni izid (surrogate endpoint)",
+   "a": "biooznačevalec, ki ga regulatorji sprejmejo namesto trdega izida (bolezni ali smrti)."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/longevity-economics",
+   "kind": "term",
+   "q": "Dividenda dolgoživosti (longevity dividend)",
+   "a": "gospodarska in družbena korist upočasnitve staranja, ki je večja od koristi odprave posameznih bolezni."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/ethics-and-equality",
+   "kind": "term",
+   "q": "Uspeh uspešnim (success to the successful)",
+   "a": "Meadowsina past, ki opiše tveganje, da bi dolgoživost povečala neenakost."
+  },
+  {
+   "id": "term#37",
+   "page": "critiques/scientific-criticism",
+   "kind": "term",
+   "q": "Navzkrižje interesov (conflict of interest)",
+   "a": "finančna povezanost avtorja s podjetji, ki razvijajo molekule iz knjige; razkrita na koncu knjige."
   },
   {
    "id": "interventions/eating-less#1",
@@ -1338,6 +2066,20 @@
    "kind": "recall",
    "q": "Kaj pove primerjava rapamicina in gibanja?",
    "a": "Da najmočnejši dokazi pri živalih (rapamicin) ne pomenijo najmočnejših dokazov pri ljudeh (gibanje)."
+  },
+  {
+   "id": "practices/sinclair-regimen#1",
+   "page": "practices/sinclair-regimen",
+   "kind": "recall",
+   "q": "Kateri deli Sinclairjevega režima imajo najmočnejše dokaze?",
+   "a": "Gibanje, manj sladkorja in rafiniranih ogljikovih hidratov, nekajenje in vzdrževanje zdrave telesne teže."
+  },
+  {
+   "id": "practices/sinclair-regimen#2",
+   "page": "practices/sinclair-regimen",
+   "kind": "recall",
+   "q": "Zakaj je kombinacija metformina in vadbe problematična?",
+   "a": "Ker metformin v poskusih zmanjša izboljšanje aerobne zmogljivosti in mišične mase po vadbi."
   },
   {
    "id": "studies/ice-mice#1",

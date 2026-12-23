@@ -12,16 +12,16 @@ updated: "2026-12-23"
 
 ## What Sinclair says
 
-Sirtuins need **NAD⁺** to work, and it declines with age ([[study/lifespan-why-we-ageand-why-we/concepts/sirtuins-and-nad.en|sirtuins and NAD]]). The precursors **NMN** (nicotinamide mononucleotide) and **NR** (nicotinamide riboside) are supposed to raise NAD⁺ and so "wake up" the survival circuit. Sinclair describes experiments in which old mice on NMN ran further and had better blood vessels (Das et al., 2018, *Cell*), and says he takes NMN himself and that his father takes it too and is said to have become very active again in old age ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill.en|ch. 5]]). ⚠️ Check the details of the father story and the dose.
+Sirtuins need **NAD⁺** to work, and it declines with age ([[study/lifespan-why-we-ageand-why-we/concepts/sirtuins-and-nad.en|sirtuins and NAD]]). The precursors **NMN** (nicotinamide mononucleotide) and **NR** (nicotinamide riboside) are supposed to raise NAD⁺ and so "wake up" the survival circuit. Sinclair describes experiments in which old mice on NMN ran further and had better blood vessels (Das et al., 2018, *Cell*), and says he takes NMN himself and that his father takes it too and is said to have become very active again in old age ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill.en|ch. 5]]). (⚠️ check the details of the father story and the dose).
 
 ## Evidence *(background)*
 
 | Level | What we know |
 |---|---|
 | mechanism | the NR-to-NAD⁺ pathway in yeast and humans was described by **Charles Brenner (2004)**, who later became one of the sharpest critics of Sinclair's book |
-| mice | improvements in metabolism, blood vessels, endurance; the ITP found no lifespan extension for NR ⚠️ |
+| mice | improvements in metabolism, blood vessels, endurance; the ITP found no lifespan extension for NR (⚠️ check) |
 | humans | small trials: NR and NMN reliably raise NAD⁺ in blood; **Yoshino et al. (2021, *Science*)**: NMN improved muscle insulin sensitivity in prediabetic women; most other clinical outcomes are modest or null |
-| regulation | in 2022 the FDA ruled that NMN couldn't be sold as a dietary supplement because it was being investigated as a drug; in 2025 it reversed the decision ⚠️ |
+| regulation | in 2022 the FDA ruled that NMN couldn't be sold as a dietary supplement because it was being investigated as a drug; in 2025 it reversed the decision (⚠️ check) |
 
 ## Analysis
 

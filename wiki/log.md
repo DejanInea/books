@@ -365,3 +365,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Strani: hormeza; ukrepi (manj hrane, beljakovine in mTOR, gibanje/mraz/vročina, rapamicin, metformin, spodbujevalci NAD, resveratrol, senolitiki); delno reprogramiranje, poskus z vidnim živcem (Lu in sod. 2020), precizna medicina in biooznačevalci; praksa »lestvica dokazov«.
 - Novo orodje `evidence` (`app/public/study/ls-tools.js`): ukrepi po petih ravneh dokazov z utežmi (Claudova ocena, ne zdravniški nasvet); najvišje gibanje (23), nobena molekula nima dokazov o trdih izidih pri ljudeh.
 - Protislovji: »Ali resveratrol aktivira sirtuine?« (Sinclair 2003 / Pfizer 2010 / Hubbard 2013) in »Ali višji NAD⁺ pomeni počasnejše staranje?«. 7. poglavje je po spominu (zanesljivost nizka, ⚠️).
+
+## [2026-12-23] enrich | Lifespan – faza 3 (III. del, pogl. 8–9, kritike, slovarček, plonk listek, kviz)
+- Poglavji 8–9 (SL+EN) in strani: prebivalstvo in viri, ekonomija daljšega življenja, etika/enakost/smrt, kaj počne Sinclair (z opozorilom »ni zdravniški nasvet«), znanstvene kritike knjige (Brenner 2023, Burnett 2011, Pfizer 2010, navzkrižje interesov).
+- Slovarček (37 izrazov + tabela EN↔SL), plonk listek, `quiz.json` (51 vprašanj izbirnega tipa, oba jezika). Vodič skupaj: 42 strani na jezik, 153 kartic, 55 točk za preverjanje, 2 modela + 1 orodje.
+- Neoznačene ⚠️ v straneh faz 2–3 spremenjene v »(⚠️ preveri)«, da jih zajame stran `checks`. 9. poglavje (zgradba sklepa) in 7. poglavje sta po spominu (zanesljivost nizka).

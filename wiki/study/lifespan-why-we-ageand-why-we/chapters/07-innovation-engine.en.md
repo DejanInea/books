@@ -17,12 +17,12 @@ updated: "2026-12-23"
 
 **Medicine is changing on several fronts at once.** Besides molecules and reprogramming, Sinclair describes technologies that together are supposed to extend healthy life:
 
-- **Precision medicine:** cheap genome reading, regular blood tests and wearable devices (sensors) are supposed to enable treatment tailored to the individual and early detection of disease ([[study/lifespan-why-we-ageand-why-we/concepts/precision-medicine.en|precision medicine]]). Sinclair describes tracking his own biomarkers regularly ⚠️.
-- **Early cancer detection** from blood (liquid biopsy) and rapid diagnosis of infections ⚠️.
-- **Replacement organs:** organs from pigs genetically modified for transplantation into humans (xenotransplantation), and tissue printing ⚠️.
-- **Gene editing** (CRISPR) as a tool to eliminate inherited diseases ⚠️.
+- **Precision medicine:** cheap genome reading, regular blood tests and wearable devices (sensors) are supposed to enable treatment tailored to the individual and early detection of disease ([[study/lifespan-why-we-ageand-why-we/concepts/precision-medicine.en|precision medicine]]). Sinclair describes tracking his own biomarkers regularly (⚠️ check).
+- **Early cancer detection** from blood (liquid biopsy) and rapid diagnosis of infections (⚠️ check).
+- **Replacement organs:** organs from pigs genetically modified for transplantation into humans (xenotransplantation), and tissue printing (⚠️ check).
+- **Gene editing** (CRISPR) as a tool to eliminate inherited diseases (⚠️ check).
 
-**The point.** Innovations add up: each alone adds a few years, but together they could change the course of aging. Sinclair sees this as an acceleration similar to Moore's law ⚠️.
+**The point.** Innovations add up: each alone adds a few years, but together they could change the course of aging. Sinclair sees this as an acceleration similar to Moore's law (⚠️ check).
 
 ## Key ideas
 

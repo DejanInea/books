@@ -33,7 +33,7 @@ Sinclair reads this as evidence for the **information theory of aging**: the cel
 
 **Why the eye.** The eye is an enclosed space (less immune response, local delivery), vision can be measured precisely, and retinal nerve cells don't otherwise regenerate in mammals. So it's the best first test. *(Claude's assessment)*
 
-**What the experiment doesn't prove.** That the same method works in other tissues, that it's safe long term, or that it extends lifespan. Life Biosciences (co-founded by Sinclair) has announced the first human trials for optic neuropathy ⚠️. *(background)*
+**What the experiment doesn't prove.** That the same method works in other tissues, that it's safe long term, or that it extends lifespan. Life Biosciences (co-founded by Sinclair) has announced the first human trials for optic neuropathy (⚠️ check). *(background)*
 
 ## Self-test questions
 

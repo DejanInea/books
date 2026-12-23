@@ -21,7 +21,7 @@ updated: "2026-12-23"
 
 **Vid se vrne.** V poskusu, objavljenem leta 2020 (Lu in sod., *Nature*), je OSK v očesnih živčnih celicah miši omogočil regeneracijo poškodovanega vidnega živca in vrnil vid starim mišim ter mišim z modelom glavkoma ([[study/lifespan-why-we-ageand-why-we/studies/optic-nerve|vidni živec]]). Učinek je zahteval encima TET, ki odstranjujeta metilne skupine, kar Sinclair razume kot dokaz, da celica »ve«, kakšna je bila mlada.
 
-**Pogled naprej.** Sinclair si predstavlja zdravljenje, pri katerem bi enkrat dobili gensko terapijo in nato občasno vzeli tableto doksiciklina, da bi se tkiva »ponastavila« ⚠️.
+**Pogled naprej.** Sinclair si predstavlja zdravljenje, pri katerem bi enkrat dobili gensko terapijo in nato občasno vzeli tableto doksiciklina, da bi se tkiva »ponastavila« (⚠️ preveri).
 
 ## Ključne ideje
 

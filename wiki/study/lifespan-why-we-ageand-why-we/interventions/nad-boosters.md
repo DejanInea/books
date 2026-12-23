@@ -12,16 +12,16 @@ updated: "2026-12-23"
 
 ## Kaj pravi Sinclair
 
-Sirtuini za delovanje potrebujejo **NAD⁺**, ki ga s starostjo upada ([[study/lifespan-why-we-ageand-why-we/concepts/sirtuins-and-nad|sirtuini in NAD]]). Predhodnika **NMN** (nikotinamid mononukleotid) in **NR** (nikotinamid ribozid) naj bi raven NAD⁺ dvignila in s tem »prebudila« obrambni sistem preživetja. Sinclair opisuje poskuse, v katerih so stare miši z NMN tekle dlje in imele boljše ožilje (Das in sod., 2018, *Cell*), in pove, da NMN jemlje sam ter da ga jemlje tudi njegov oče, ki naj bi v visoki starosti spet postal zelo dejaven ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill|5. pogl.]]). ⚠️ Preveri podrobnosti očetove zgodbe in odmerek.
+Sirtuini za delovanje potrebujejo **NAD⁺**, ki ga s starostjo upada ([[study/lifespan-why-we-ageand-why-we/concepts/sirtuins-and-nad|sirtuini in NAD]]). Predhodnika **NMN** (nikotinamid mononukleotid) in **NR** (nikotinamid ribozid) naj bi raven NAD⁺ dvignila in s tem »prebudila« obrambni sistem preživetja. Sinclair opisuje poskuse, v katerih so stare miši z NMN tekle dlje in imele boljše ožilje (Das in sod., 2018, *Cell*), in pove, da NMN jemlje sam ter da ga jemlje tudi njegov oče, ki naj bi v visoki starosti spet postal zelo dejaven ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill|5. pogl.]]). (⚠️ preveri podrobnosti očetove zgodbe in odmerek).
 
 ## Dokazi *(ozadje)*
 
 | Raven | Kaj vemo |
 |---|---|
 | mehanizem | pot NR do NAD⁺ v kvasovkah in ljudeh je opisal **Charles Brenner (2004)**, ki je pozneje postal eden najostrejših kritikov Sinclairjeve knjige |
-| miši | izboljšave presnove, ožilja, vzdržljivosti; ITP za NR ni pokazal podaljšanja življenja ⚠️ |
+| miši | izboljšave presnove, ožilja, vzdržljivosti; ITP za NR ni pokazal podaljšanja življenja (⚠️ preveri) |
 | ljudje | majhni poskusi: NR in NMN zanesljivo dvigneta NAD⁺ v krvi; **Yoshino in sod. (2021, *Science*)**: NMN je pri ženskah s predsladkorno boleznijo izboljšal občutljivost mišic na inzulin; večina drugih kliničnih izidov je skromnih ali ničnih |
-| regulativa | FDA je leta 2022 odločila, da NMN ne sme biti prodajan kot prehransko dopolnilo, ker se preiskuje kot zdravilo; leta 2025 je odločitev preklicala ⚠️ |
+| regulativa | FDA je leta 2022 odločila, da NMN ne sme biti prodajan kot prehransko dopolnilo, ker se preiskuje kot zdravilo; leta 2025 je odločitev preklicala (⚠️ preveri) |
 
 ## Analiza
 

@@ -33,7 +33,7 @@ Sinclair to razume kot dokaz za **informacijsko teorijo staranja**: celica ohran
 
 **Zakaj oko.** Oko je zaprt prostor (manj imunskega odziva, lokalna dostava), vid je mogoče natančno meriti, in živčne celice mrežnice se pri sesalcih sicer ne obnovijo. Zato je najboljši prvi preizkus. *(Claudova ocena)*
 
-**Kaj poskus ne dokazuje.** Da ista metoda deluje v drugih tkivih, da je varna dolgoročno, in da podaljša življenje. Podjetje Life Biosciences (Sinclair soustanovitelj) je napovedalo prve poskuse pri ljudeh za optično nevropatijo ⚠️. *(ozadje)*
+**Kaj poskus ne dokazuje.** Da ista metoda deluje v drugih tkivih, da je varna dolgoročno, in da podaljša življenje. Podjetje Life Biosciences (Sinclair soustanovitelj) je napovedalo prve poskuse pri ljudeh za optično nevropatijo (⚠️ preveri). *(ozadje)*
 
 ## Vprašanja za samopreverjanje
 

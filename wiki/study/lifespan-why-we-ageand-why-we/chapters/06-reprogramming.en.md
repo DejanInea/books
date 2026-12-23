@@ -21,7 +21,7 @@ updated: "2026-12-23"
 
 **Sight returns.** In an experiment published in 2020 (Lu et al., *Nature*), OSK in the eye's nerve cells let the damaged optic nerve of mice regenerate and restored sight to old mice and to mice with a glaucoma model ([[study/lifespan-why-we-ageand-why-we/studies/optic-nerve.en|optic nerve]]). The effect required the TET enzymes, which remove methyl groups, and Sinclair reads this as evidence that the cell "remembers" what it was like when young.
 
-**Looking ahead.** Sinclair imagines a treatment in which you get a gene therapy once and then occasionally take a doxycycline pill to "reset" your tissues ⚠️.
+**Looking ahead.** Sinclair imagines a treatment in which you get a gene therapy once and then occasionally take a doxycycline pill to "reset" your tissues (⚠️ check).
 
 ## Key ideas
 

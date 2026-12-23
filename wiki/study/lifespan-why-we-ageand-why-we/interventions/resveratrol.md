@@ -12,7 +12,7 @@ updated: "2026-12-23"
 
 ## Kaj pravi Sinclair
 
-**Resveratrol** je polifenol iz grozdnih lupin (in rdečega vina). Sinclairjev laboratorij je leta 2003 objavil, da aktivira encim SIRT1 in podaljša življenje kvasovk (**Howitz in sod., *Nature***); leta 2006 je sledila študija, da resveratrol varuje miši na mastni prehrani pred posledicami debelosti (**Baur in sod., *Nature***). Sinclair razlaga resveratrol kot **ksenohormetično** molekulo: rastline jo tvorijo pod stresom, mi pa iz nje »preberemo« signal pomanjkanja ([[study/lifespan-why-we-ageand-why-we/concepts/hormesis|hormeza]]). Pove, da ga jemlje zjutraj z jogurtom (zaradi topnosti v maščobi) ⚠️ ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill|5. pogl.]]).
+**Resveratrol** je polifenol iz grozdnih lupin (in rdečega vina). Sinclairjev laboratorij je leta 2003 objavil, da aktivira encim SIRT1 in podaljša življenje kvasovk (**Howitz in sod., *Nature***); leta 2006 je sledila študija, da resveratrol varuje miši na mastni prehrani pred posledicami debelosti (**Baur in sod., *Nature***). Sinclair razlaga resveratrol kot **ksenohormetično** molekulo: rastline jo tvorijo pod stresom, mi pa iz nje »preberemo« signal pomanjkanja ([[study/lifespan-why-we-ageand-why-we/concepts/hormesis|hormeza]]). Pove, da ga jemlje zjutraj z jogurtom (zaradi topnosti v maščobi) (⚠️ preveri) ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill|5. pogl.]]).
 
 ## Dokazi in zgodovina *(ozadje)*
 

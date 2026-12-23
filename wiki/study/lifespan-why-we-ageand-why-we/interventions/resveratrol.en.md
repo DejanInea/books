@@ -12,7 +12,7 @@ updated: "2026-12-23"
 
 ## What Sinclair says
 
-**Resveratrol** is a polyphenol from grape skins (and red wine). In 2003 Sinclair's lab reported that it activates the SIRT1 enzyme and extends yeast lifespan (**Howitz et al., *Nature***); in 2006 a study followed showing that resveratrol protects mice on a high-fat diet from the effects of obesity (**Baur et al., *Nature***). Sinclair explains resveratrol as a **xenohormetic** molecule: plants make it under stress, and we "read" a scarcity signal from it ([[study/lifespan-why-we-ageand-why-we/concepts/hormesis.en|hormesis]]). He says he takes it in the morning with yogurt (because it dissolves in fat) ⚠️ ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill.en|ch. 5]]).
+**Resveratrol** is a polyphenol from grape skins (and red wine). In 2003 Sinclair's lab reported that it activates the SIRT1 enzyme and extends yeast lifespan (**Howitz et al., *Nature***); in 2006 a study followed showing that resveratrol protects mice on a high-fat diet from the effects of obesity (**Baur et al., *Nature***). Sinclair explains resveratrol as a **xenohormetic** molecule: plants make it under stress, and we "read" a scarcity signal from it ([[study/lifespan-why-we-ageand-why-we/concepts/hormesis.en|hormesis]]). He says he takes it in the morning with yogurt (because it dissolves in fat) (⚠️ check) ([[study/lifespan-why-we-ageand-why-we/chapters/05-better-pill.en|ch. 5]]).
 
 ## Evidence and history *(background)*
 

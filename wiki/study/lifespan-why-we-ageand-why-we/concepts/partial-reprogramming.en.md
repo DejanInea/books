@@ -22,8 +22,8 @@ updated: "2026-12-23"
 |---|---|---|
 | 2016 | **Ocampo et al.** (Belmonte, *Cell*): cyclic OSKM in progeroid (fast-aging) mice | longer life (about 30 %), better healing |
 | 2020 | **Lu et al.** (Sinclair, *Nature*): OSK in the retina | optic nerve regeneration, sight restored ([[study/lifespan-why-we-ageand-why-we/studies/optic-nerve.en|optic nerve]]) |
-| 2022 | **Browder et al.**: long-term cyclic OSKM in normal mice | younger epigenetic profile, no tumours ⚠️ |
-| 2022 | founding of **Altos Labs** (about  billion) and other companies | ⚠️ |
+| 2022 | **Browder et al.**: long-term cyclic OSKM in normal mice | younger epigenetic profile, no tumours (⚠️ check) |
+| 2022 | founding of **Altos Labs** (about $3 billion) and other companies | (⚠️ check) |
 
 ## Risks
 

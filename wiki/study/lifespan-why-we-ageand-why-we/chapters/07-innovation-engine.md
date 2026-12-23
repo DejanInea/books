@@ -17,12 +17,12 @@ updated: "2026-12-23"
 
 **Medicina se spreminja hkrati na več frontah.** Poleg molekul in reprogramiranja Sinclair opisuje tehnologije, ki naj bi skupaj podaljšale zdravo življenje:
 
-- **Precizna medicina:** poceni branje genoma, redne krvne preiskave in nosljive naprave (senzorji) naj bi omogočili zdravljenje, prilagojeno posamezniku, in zgodnje odkrivanje bolezni ([[study/lifespan-why-we-ageand-why-we/concepts/precision-medicine|precizna medicina]]). Sinclair opiše, da sam redno spremlja svoje biooznačevalce ⚠️.
-- **Zgodnje odkrivanje raka** iz krvi (tekočinska biopsija) in hitra diagnostika okužb ⚠️.
-- **Nadomestni organi:** organi iz prašičev, gensko spremenjenih za presaditev v človeka (ksenotransplantacija), in tiskanje tkiv ⚠️.
-- **Urejanje genov** (CRISPR) kot orodje za odpravo dednih bolezni ⚠️.
+- **Precizna medicina:** poceni branje genoma, redne krvne preiskave in nosljive naprave (senzorji) naj bi omogočili zdravljenje, prilagojeno posamezniku, in zgodnje odkrivanje bolezni ([[study/lifespan-why-we-ageand-why-we/concepts/precision-medicine|precizna medicina]]). Sinclair opiše, da sam redno spremlja svoje biooznačevalce (⚠️ preveri).
+- **Zgodnje odkrivanje raka** iz krvi (tekočinska biopsija) in hitra diagnostika okužb (⚠️ preveri).
+- **Nadomestni organi:** organi iz prašičev, gensko spremenjenih za presaditev v človeka (ksenotransplantacija), in tiskanje tkiv (⚠️ preveri).
+- **Urejanje genov** (CRISPR) kot orodje za odpravo dednih bolezni (⚠️ preveri).
 
-**Bistvo.** Inovacije se seštevajo: vsaka sama doda nekaj let, skupaj pa bi lahko spremenile potek staranja. Sinclair to vidi kot pospešek, podoben Moorovemu zakonu ⚠️.
+**Bistvo.** Inovacije se seštevajo: vsaka sama doda nekaj let, skupaj pa bi lahko spremenile potek staranja. Sinclair to vidi kot pospešek, podoben Moorovemu zakonu (⚠️ preveri).
 
 ## Ključne ideje
 

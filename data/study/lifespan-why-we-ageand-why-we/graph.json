@@ -73,6 +73,33 @@
    }
   },
   {
+   "id": "chapters/08-shape-of-things",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Ch. 8 The Shape of Things to Come",
+    "sl": "8. pogl. Podoba prihodnosti"
+   }
+  },
+  {
+   "id": "chapters/09-path-forward",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Ch. 9 A Path Forward",
+    "sl": "9. pogl. Pot naprej"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/aging-as-disease",
    "type": "concept",
    "chapter": 3,
@@ -97,6 +124,15 @@
    "title": {
     "en": "The epigenetic landscape",
     "sl": "Epigenetska pokrajina"
+   }
+  },
+  {
+   "id": "concepts/ethics-and-equality",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Ethics, equality and death",
+    "sl": "Etika, enakost in smrt"
    }
   },
   {
@@ -145,12 +181,30 @@
    }
   },
   {
+   "id": "concepts/longevity-economics",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "The economics of longer lives",
+    "sl": "Ekonomija daljšega življenja"
+   }
+  },
+  {
    "id": "concepts/partial-reprogramming",
    "type": "concept",
    "chapter": 6,
    "title": {
     "en": "Partial reprogramming",
     "sl": "Delno reprogramiranje"
+   }
+  },
+  {
+   "id": "concepts/population",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Population and resources",
+    "sl": "Prebivalstvo in viri"
    }
   },
   {
@@ -178,6 +232,24 @@
    "title": {
     "en": "The survival circuit",
     "sl": "Krog preživetja"
+   }
+  },
+  {
+   "id": "critiques/scientific-criticism",
+   "type": "critique",
+   "chapter": 9,
+   "title": {
+    "en": "Scientific criticism of the book",
+    "sl": "Znanstvene kritike knjige"
+   }
+  },
+  {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
    }
   },
   {
@@ -271,6 +343,15 @@
    }
   },
   {
+   "id": "practices/sinclair-regimen",
+   "type": "practice",
+   "chapter": 9,
+   "title": {
+    "en": "What Sinclair does",
+    "sl": "Kaj počne Sinclair"
+   }
+  },
+  {
    "id": "studies/ice-mice",
    "type": "study",
    "chapter": 2,
@@ -326,6 +407,10 @@
   [
    "chapters/01-viva-primordium",
    "concepts/information-theory"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "critiques/scientific-criticism"
   ],
   [
    "chapters/01-viva-primordium",
@@ -400,6 +485,10 @@
    "chapters/05-better-pill"
   ],
   [
+   "chapters/04-longevity-now",
+   "practices/sinclair-regimen"
+  ],
+  [
    "chapters/05-better-pill",
    "interventions/protein-and-mtor"
   ],
@@ -426,6 +515,14 @@
   [
    "chapters/05-better-pill",
    "practices/evidence-ladder"
+  ],
+  [
+   "chapters/05-better-pill",
+   "critiques/scientific-criticism"
+  ],
+  [
+   "chapters/05-better-pill",
+   "practices/sinclair-regimen"
   ],
   [
    "chapters/06-reprogramming",
@@ -456,6 +553,138 @@
    "concepts/precision-medicine"
   ],
   [
+   "chapters/07-innovation-engine",
+   "chapters/08-shape-of-things"
+  ],
+  [
+   "chapters/08-shape-of-things",
+   "concepts/population"
+  ],
+  [
+   "chapters/08-shape-of-things",
+   "concepts/longevity-economics"
+  ],
+  [
+   "chapters/08-shape-of-things",
+   "chapters/09-path-forward"
+  ],
+  [
+   "chapters/09-path-forward",
+   "concepts/aging-as-disease"
+  ],
+  [
+   "chapters/09-path-forward",
+   "concepts/ethics-and-equality"
+  ],
+  [
+   "chapters/09-path-forward",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "chapters/09-path-forward",
+   "critiques/scientific-criticism"
+  ],
+  [
+   "chapters/09-path-forward",
+   "index"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/survival-circuit"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/information-theory"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/epigenetic-clocks"
+  ],
+  [
+   "cheat-sheet",
+   "studies/ice-mice"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/aging-as-disease"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/gompertz-law"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/hormesis"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/eating-less"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/exercise-cold-heat"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/rapamycin"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/metformin"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/nad-boosters"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/resveratrol"
+  ],
+  [
+   "cheat-sheet",
+   "interventions/senolytics"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/partial-reprogramming"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/population"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/longevity-economics"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/ethics-and-equality"
+  ],
+  [
+   "chapters/09-path-forward",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/evidence-ladder"
+  ],
+  [
+   "cheat-sheet",
+   "critiques/scientific-criticism"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/precision-medicine"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
    "concepts/aging-as-disease",
    "interventions/metformin"
   ],
@@ -466,6 +695,10 @@
   [
    "concepts/aging-as-disease",
    "concepts/healthspan"
+  ],
+  [
+   "concepts/aging-as-disease",
+   "concepts/ethics-and-equality"
   ],
   [
    "concepts/epigenetic-clocks",
@@ -486,6 +719,10 @@
   [
    "concepts/epigenetic-landscape",
    "concepts/partial-reprogramming"
+  ],
+  [
+   "concepts/ethics-and-equality",
+   "concepts/population"
   ],
   [
    "concepts/gompertz-law",
@@ -536,12 +773,24 @@
    "studies/ice-mice"
   ],
   [
+   "concepts/healthspan",
+   "concepts/longevity-economics"
+  ],
+  [
+   "concepts/gompertz-law",
+   "concepts/longevity-economics"
+  ],
+  [
    "concepts/partial-reprogramming",
    "studies/optic-nerve"
   ],
   [
    "concepts/epigenetic-clocks",
    "concepts/partial-reprogramming"
+  ],
+  [
+   "concepts/longevity-economics",
+   "concepts/population"
   ],
   [
    "concepts/precision-medicine",
@@ -570,6 +819,130 @@
   [
    "concepts/information-theory",
    "concepts/survival-circuit"
+  ],
+  [
+   "critiques/scientific-criticism",
+   "studies/yeast-and-sir2"
+  ],
+  [
+   "critiques/scientific-criticism",
+   "interventions/resveratrol"
+  ],
+  [
+   "critiques/scientific-criticism",
+   "interventions/nad-boosters"
+  ],
+  [
+   "concepts/information-theory",
+   "critiques/scientific-criticism"
+  ],
+  [
+   "critiques/scientific-criticism",
+   "index"
+  ],
+  [
+   "critiques/scientific-criticism",
+   "practices/evidence-ladder"
+  ],
+  [
+   "concepts/hallmarks-of-aging",
+   "glossary"
+  ],
+  [
+   "concepts/survival-circuit",
+   "glossary"
+  ],
+  [
+   "concepts/information-theory",
+   "glossary"
+  ],
+  [
+   "concepts/sirtuins-and-nad",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/yeast-and-sir2"
+  ],
+  [
+   "concepts/epigenetic-landscape",
+   "glossary"
+  ],
+  [
+   "concepts/epigenetic-clocks",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/ice-mice"
+  ],
+  [
+   "concepts/aging-as-disease",
+   "glossary"
+  ],
+  [
+   "concepts/gompertz-law",
+   "glossary"
+  ],
+  [
+   "concepts/healthspan",
+   "glossary"
+  ],
+  [
+   "concepts/hormesis",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "interventions/resveratrol"
+  ],
+  [
+   "glossary",
+   "interventions/eating-less"
+  ],
+  [
+   "glossary",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "glossary",
+   "interventions/rapamycin"
+  ],
+  [
+   "glossary",
+   "interventions/metformin"
+  ],
+  [
+   "glossary",
+   "interventions/nad-boosters"
+  ],
+  [
+   "glossary",
+   "interventions/senolytics"
+  ],
+  [
+   "glossary",
+   "practices/evidence-ladder"
+  ],
+  [
+   "concepts/partial-reprogramming",
+   "glossary"
+  ],
+  [
+   "concepts/precision-medicine",
+   "glossary"
+  ],
+  [
+   "concepts/longevity-economics",
+   "glossary"
+  ],
+  [
+   "concepts/ethics-and-equality",
+   "glossary"
+  ],
+  [
+   "critiques/scientific-criticism",
+   "glossary"
   ],
   [
    "chapters/00-introduction",
@@ -601,6 +974,10 @@
   ],
   [
    "chapters/07-innovation-engine",
+   "index"
+  ],
+  [
+   "chapters/08-shape-of-things",
    "index"
   ],
   [
@@ -636,6 +1013,14 @@
    "index"
   ],
   [
+   "concepts/population",
+   "index"
+  ],
+  [
+   "concepts/ethics-and-equality",
+   "index"
+  ],
+  [
    "interventions/eating-less",
    "interventions/protein-and-mtor"
   ],
@@ -650,6 +1035,10 @@
   [
    "interventions/exercise-cold-heat",
    "interventions/metformin"
+  ],
+  [
+   "interventions/exercise-cold-heat",
+   "practices/sinclair-regimen"
   ],
   [
    "interventions/metformin",
@@ -690,6 +1079,38 @@
   [
    "concepts/partial-reprogramming",
    "practices/evidence-ladder"
+  ],
+  [
+   "interventions/nad-boosters",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "interventions/resveratrol",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "interventions/metformin",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "interventions/eating-less",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "interventions/protein-and-mtor",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "concepts/precision-medicine",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "practices/evidence-ladder",
+   "practices/sinclair-regimen"
+  ],
+  [
+   "critiques/scientific-criticism",
+   "practices/sinclair-regimen"
   ],
   [
    "practices/evidence-ladder",

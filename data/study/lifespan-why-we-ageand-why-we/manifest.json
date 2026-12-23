@@ -113,6 +113,48 @@
     "confidence": "low"
    }
   },
+  "chapters/08-shape-of-things": {
+   "en": {
+    "title": "Ch. 8 The Shape of Things to Come",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "8. pogl. Podoba prihodnosti",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "chapters/09-path-forward": {
+   "en": {
+    "title": "Ch. 9 A Path Forward",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "9. pogl. Pot naprej",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "low"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "concepts/aging-as-disease": {
    "en": {
     "title": "Aging as a disease",
@@ -153,6 +195,20 @@
     "type": "concept",
     "chapter": 2,
     "confidence": "high"
+   }
+  },
+  "concepts/ethics-and-equality": {
+   "en": {
+    "title": "Ethics, equality and death",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Etika, enakost in smrt",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
    }
   },
   "concepts/gompertz-law": {
@@ -225,6 +281,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/longevity-economics": {
+   "en": {
+    "title": "The economics of longer lives",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Ekonomija daljšega življenja",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
   "concepts/partial-reprogramming": {
    "en": {
     "title": "Partial reprogramming",
@@ -237,6 +307,20 @@
     "type": "concept",
     "chapter": 6,
     "confidence": "high"
+   }
+  },
+  "concepts/population": {
+   "en": {
+    "title": "Population and resources",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Prebivalstvo in viri",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
    }
   },
   "concepts/precision-medicine": {
@@ -278,6 +362,34 @@
     "title": "Krog preživetja",
     "type": "concept",
     "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "critiques/scientific-criticism": {
+   "en": {
+    "title": "Scientific criticism of the book",
+    "type": "critique",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Znanstvene kritike knjige",
+    "type": "critique",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
     "confidence": "medium"
    }
   },
@@ -419,6 +531,20 @@
     "type": "practice",
     "chapter": 5,
     "confidence": "medium"
+   }
+  },
+  "practices/sinclair-regimen": {
+   "en": {
+    "title": "What Sinclair does",
+    "type": "practice",
+    "chapter": 9,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Kaj počne Sinclair",
+    "type": "practice",
+    "chapter": 9,
+    "confidence": "low"
    }
   },
   "studies/ice-mice": {

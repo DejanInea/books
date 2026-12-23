@@ -43,7 +43,7 @@ updated: "2026-12-23"
 
 **The book's strongest part for daily life.** The recommendations in this chapter largely match general health guidelines (exercise, less processed meat, no smoking, a moderate weight). The evidence is strongest for exercise, which also has human trial evidence ([[study/lifespan-why-we-ageand-why-we/practices/evidence-ladder.en|evidence ladder]]). *(Claude's assessment)*
 
-**Where Sinclair goes beyond the evidence.** The mechanistic explanations (switching on sirtuins) are often conjecture; that fasting extends human life isn't proven. Calorie restriction improves risk factors in humans (the CALERIE study), but its long-term effect on lifespan is unknown *(background)*. *(Claude's assessment)*
+**Where Sinclair goes beyond the evidence.** The mechanistic explanations (switching on sirtuins) are often conjecture; that fasting extends human life isn't proven. Calorie restriction improves risk factors in humans (the CALERIE study), but its long-term effect on lifespan hasn't been established *(background)*. *(Claude's assessment)*
 
 **Older people.** In older people the danger of too little protein (muscle loss, sarcopenia) is real; advice to eat less protein may not apply at every age *(background)*. *(Claude's assessment)*
 

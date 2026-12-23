@@ -1,0 +1,1382 @@
+{
+  "note": "Vprašanja izbirnega tipa o knjigi Lifespan, napisana za ta vodič. / Multiple-choice questions on Lifespan, written for this guide.",
+  "items": [
+    {
+      "chapter": 0,
+      "page": "concepts/hallmarks-of-aging",
+      "q": {
+        "en": "What does Sinclair claim is the single upstream cause behind the hallmarks of aging?",
+        "sl": "Kaj je po Sinclairju en sam vzrok, ki stoji za znaki staranja?"
+      },
+      "o": [
+        {
+          "en": "Accumulation of mutations",
+          "sl": "Kopičenje mutacij"
+        },
+        {
+          "en": "Loss of epigenetic information",
+          "sl": "Izguba epigenetske informacije"
+        },
+        {
+          "en": "Telomere shortening alone",
+          "sl": "Le krajšanje telomer"
+        },
+        {
+          "en": "Oxidative damage from free radicals",
+          "sl": "Oksidativne poškodbe zaradi prostih radikalov"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 0,
+      "page": "chapters/00-introduction",
+      "q": {
+        "en": "Whose life opens the book's introduction?",
+        "sl": "Čigavo življenje odpre uvod knjige?"
+      },
+      "o": [
+        {
+          "en": "Sinclair's grandmother",
+          "sl": "Sinclairjeve babice"
+        },
+        {
+          "en": "Shinya Yamanaka",
+          "sl": "Shinye Yamanake"
+        },
+        {
+          "en": "Benjamin Gompertz",
+          "sl": "Benjamina Gompertza"
+        },
+        {
+          "en": "Sinclair's first yeast-lab mentor",
+          "sl": "Sinclairjevega prvega mentorja v laboratoriju za kvasovke"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/survival-circuit",
+      "q": {
+        "en": "What does the survival circuit do when a cell is under stress?",
+        "sl": "Kaj naredi krog preživetja, ko je celica pod stresom?"
+      },
+      "o": [
+        {
+          "en": "Speeds up cell division",
+          "sl": "Pospeši delitev celic"
+        },
+        {
+          "en": "Triggers immediate cell death",
+          "sl": "Sproži takojšnjo smrt celice"
+        },
+        {
+          "en": "Switches off all genes",
+          "sl": "Izklopi vse gene"
+        },
+        {
+          "en": "Pauses reproduction and redirects resources to repair",
+          "sl": "Ustavi razmnoževanje in preusmeri vire v popravljanje"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/information-theory",
+      "q": {
+        "en": "In Sinclair's metaphor, what is the epigenome?",
+        "sl": "Kaj je epigenom v Sinclairjevi metafori?"
+      },
+      "o": [
+        {
+          "en": "The data stored on the disc",
+          "sl": "Podatki na plošči"
+        },
+        {
+          "en": "The disc's plastic case",
+          "sl": "Plastični ovitek plošče"
+        },
+        {
+          "en": "The reader of a DVD; scratches make it misread the data",
+          "sl": "Bralnik DVD-ja; praske povzročijo napačno branje"
+        },
+        {
+          "en": "A backup hard drive",
+          "sl": "Varnostni trdi disk"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/information-theory",
+      "q": {
+        "en": "In the epigenome model, what happens to epigenetic age at 60 after reprogramming at 50?",
+        "sl": "Kaj se v modelu epigenoma zgodi z epigenetsko starostjo pri 60 po reprogramiranju pri 50?"
+      },
+      "o": [
+        {
+          "en": "It stays at 60",
+          "sl": "Ostane 60"
+        },
+        {
+          "en": "It falls to about 41.6 years",
+          "sl": "Pade na okoli 41,6 leta"
+        },
+        {
+          "en": "It rises to 66.5",
+          "sl": "Zraste na 66,5"
+        },
+        {
+          "en": "It drops to zero",
+          "sl": "Pade na nič"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/sirtuins-and-nad",
+      "q": {
+        "en": "What do sirtuins need in order to work?",
+        "sl": "Kaj sirtuini potrebujejo za delovanje?"
+      },
+      "o": [
+        {
+          "en": "NAD⁺",
+          "sl": "NAD⁺"
+        },
+        {
+          "en": "Insulin",
+          "sl": "Inzulin"
+        },
+        {
+          "en": "Vitamin C",
+          "sl": "Vitamin C"
+        },
+        {
+          "en": "Cholesterol",
+          "sl": "Holesterol"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 1,
+      "page": "studies/yeast-and-sir2",
+      "q": {
+        "en": "What did Sinclair find accumulating in old yeast cells?",
+        "sl": "Kaj je Sinclair odkril, da se kopiči v starih kvasovkah?"
+      },
+      "o": [
+        {
+          "en": "Prions",
+          "sl": "Prioni"
+        },
+        {
+          "en": "Viruses",
+          "sl": "Virusi"
+        },
+        {
+          "en": "Fat droplets",
+          "sl": "Maščobne kapljice"
+        },
+        {
+          "en": "Extrachromosomal rDNA circles (ERCs)",
+          "sl": "Izvenkromosomski krožci rDNK (ERC)"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/epigenetic-landscape",
+      "q": {
+        "en": "In Waddington's landscape, what does aging do to the marbles (cells)?",
+        "sl": "Kaj staranje v Waddingtonovi pokrajini naredi s kroglicami (celicami)?"
+      },
+      "o": [
+        {
+          "en": "Pulls them back to the top of the hill",
+          "sl": "Jih potegne nazaj na vrh hriba"
+        },
+        {
+          "en": "Freezes them in place",
+          "sl": "Jih zamrzne na mestu"
+        },
+        {
+          "en": "Pushes them over the ridges, so cells lose their identity",
+          "sl": "Jih potiska čez robove, da celice izgubijo identiteto"
+        },
+        {
+          "en": "Makes them divide faster",
+          "sl": "Povzroči, da se hitreje delijo"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/epigenetic-clocks",
+      "q": {
+        "en": "What do epigenetic clocks such as Horvath's measure?",
+        "sl": "Kaj merijo epigenetske ure, kot je Horvathova?"
+      },
+      "o": [
+        {
+          "en": "Telomere length",
+          "sl": "Dolžino telomer"
+        },
+        {
+          "en": "DNA methylation at selected sites",
+          "sl": "Metilacijo DNK na izbranih mestih"
+        },
+        {
+          "en": "Number of mutations",
+          "sl": "Število mutacij"
+        },
+        {
+          "en": "Blood pressure over time",
+          "sl": "Krvni tlak skozi čas"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "studies/ice-mice",
+      "q": {
+        "en": "What did the ICE mice experiment do?",
+        "sl": "Kaj so naredili v poskusu z mišmi ICE?"
+      },
+      "o": [
+        {
+          "en": "Induced DNA breaks without mutations, and the mice aged faster",
+          "sl": "Sprožili prelome DNK brez mutacij in miši so se hitreje starale"
+        },
+        {
+          "en": "Removed all sirtuins",
+          "sl": "Odstranili vse sirtuine"
+        },
+        {
+          "en": "Fed mice resveratrol for life",
+          "sl": "Miši so vse življenje hranili z resveratrolom"
+        },
+        {
+          "en": "Transplanted young blood into old mice",
+          "sl": "Starim mišim presadili mlado kri"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/information-theory",
+      "q": {
+        "en": "Which contradiction does this guide flag about the information theory?",
+        "sl": "Katero protislovje ta vodič označi pri informacijski teoriji?"
+      },
+      "o": [
+        {
+          "en": "Yeast or worms as the best model",
+          "sl": "Kvasovke ali črvi kot najboljši model"
+        },
+        {
+          "en": "Cold or heat as the best stress",
+          "sl": "Mraz ali vročina kot najboljši stres"
+        },
+        {
+          "en": "Men or women aging faster",
+          "sl": "Ali se hitreje starajo moški ali ženske"
+        },
+        {
+          "en": "Mutations or epigenome as the main cause",
+          "sl": "Mutacije ali epigenom kot glavni vzrok"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/gompertz-law",
+      "q": {
+        "en": "According to the Gompertz law, how often does the risk of death roughly double after about age 30?",
+        "sl": "Kako pogosto se po Gompertzovem zakonu tveganje smrti po okoli 30. letu približno podvoji?"
+      },
+      "o": [
+        {
+          "en": "Every year",
+          "sl": "Vsako leto"
+        },
+        {
+          "en": "Every 25 years",
+          "sl": "Vsakih 25 let"
+        },
+        {
+          "en": "About every 8 years",
+          "sl": "Okoli vsakih 8 let"
+        },
+        {
+          "en": "It doesn't change with age",
+          "sl": "S starostjo se ne spreminja"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/gompertz-law",
+      "q": {
+        "en": "In the Gompertz model, which adds more life expectancy?",
+        "sl": "Kaj v Gompertzovem modelu doda več pričakovane življenjske dobe?"
+      },
+      "o": [
+        {
+          "en": "Curing 25 % of mortality (about +3 years)",
+          "sl": "Odprava 25 % smrtnosti (okoli +3 leta)"
+        },
+        {
+          "en": "Slowing aging by 20 % (about +16 years)",
+          "sl": "Upočasnitev staranja za 20 % (okoli +16 let)"
+        },
+        {
+          "en": "Both add exactly the same",
+          "sl": "Oboje doda natanko enako"
+        },
+        {
+          "en": "Neither changes anything",
+          "sl": "Nobeno ne spremeni ničesar"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/aging-as-disease",
+      "q": {
+        "en": "Why does Sinclair want aging classified as a disease?",
+        "sl": "Zakaj Sinclair želi, da se staranje uvrsti med bolezni?"
+      },
+      "o": [
+        {
+          "en": "So regulators can approve drugs that target it",
+          "sl": "Da bi regulatorji lahko odobrili zdravila zanj"
+        },
+        {
+          "en": "So older people get pensions earlier",
+          "sl": "Da bi starejši prej dobili pokojnine"
+        },
+        {
+          "en": "To stop research on cancer",
+          "sl": "Da bi ustavili raziskave raka"
+        },
+        {
+          "en": "Because it is contagious",
+          "sl": "Ker je nalezljivo"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/healthspan",
+      "q": {
+        "en": "What is healthspan?",
+        "sl": "Kaj so zdrava leta?"
+      },
+      "o": [
+        {
+          "en": "Maximum recorded human lifespan",
+          "sl": "Najdaljša zabeležena človeška življenjska doba"
+        },
+        {
+          "en": "Years spent exercising",
+          "sl": "Leta, preživeta v vadbi"
+        },
+        {
+          "en": "Average life expectancy at birth",
+          "sl": "Povprečna pričakovana življenjska doba ob rojstvu"
+        },
+        {
+          "en": "Years of life free of serious disease or disability",
+          "sl": "Leta življenja brez resne bolezni ali invalidnosti"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/hormesis",
+      "q": {
+        "en": "What is hormesis?",
+        "sl": "Kaj je hormeza?"
+      },
+      "o": [
+        {
+          "en": "A hormone made by the liver",
+          "sl": "Hormon, ki ga tvorijo jetra"
+        },
+        {
+          "en": "A type of genetic mutation",
+          "sl": "Vrsta genske mutacije"
+        },
+        {
+          "en": "A small stress that strengthens the body's defences",
+          "sl": "Majhen stres, ki okrepi obrambo telesa"
+        },
+        {
+          "en": "Complete avoidance of stress",
+          "sl": "Popolno izogibanje stresu"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 4,
+      "page": "interventions/eating-less",
+      "q": {
+        "en": "Which intervention has the strongest animal evidence for extending lifespan?",
+        "sl": "Kateri ukrep ima najmočnejše dokaze pri živalih za podaljšanje življenja?"
+      },
+      "o": [
+        {
+          "en": "Sauna",
+          "sl": "Savna"
+        },
+        {
+          "en": "Calorie restriction",
+          "sl": "Kalorična restrikcija"
+        },
+        {
+          "en": "Resveratrol",
+          "sl": "Resveratrol"
+        },
+        {
+          "en": "Vitamin D",
+          "sl": "Vitamin D"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "interventions/protein-and-mtor",
+      "q": {
+        "en": "What happens when mTOR is inhibited?",
+        "sl": "Kaj se zgodi, ko je mTOR zavrt?"
+      },
+      "o": [
+        {
+          "en": "The cell switches to saving and autophagy",
+          "sl": "Celica preklopi na varčevanje in avtofagijo"
+        },
+        {
+          "en": "The cell grows faster",
+          "sl": "Celica hitreje raste"
+        },
+        {
+          "en": "The cell dies at once",
+          "sl": "Celica takoj umre"
+        },
+        {
+          "en": "Sirtuins switch off",
+          "sl": "Sirtuini se izklopijo"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 4,
+      "page": "interventions/protein-and-mtor",
+      "q": {
+        "en": "Which nutrient sensor is activated by low energy and by metformin?",
+        "sl": "Kateri senzor hranil vklopita pomanjkanje energije in metformin?"
+      },
+      "o": [
+        {
+          "en": "mTOR",
+          "sl": "mTOR"
+        },
+        {
+          "en": "Insulin receptor",
+          "sl": "Receptor za inzulin"
+        },
+        {
+          "en": "p53",
+          "sl": "p53"
+        },
+        {
+          "en": "AMPK",
+          "sl": "AMPK"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 4,
+      "page": "interventions/exercise-cold-heat",
+      "q": {
+        "en": "Which intervention scores highest on this guide's evidence ladder?",
+        "sl": "Kateri ukrep ima najvišjo oceno na lestvici dokazov tega vodiča?"
+      },
+      "o": [
+        {
+          "en": "Rapamycin",
+          "sl": "Rapamicin"
+        },
+        {
+          "en": "NMN",
+          "sl": "NMN"
+        },
+        {
+          "en": "Exercise",
+          "sl": "Gibanje"
+        },
+        {
+          "en": "Cold exposure",
+          "sl": "Izpostavljenost mrazu"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 4,
+      "page": "interventions/exercise-cold-heat",
+      "q": {
+        "en": "Which tissue does cold exposure activate, according to the book?",
+        "sl": "Katero tkivo po knjigi aktivira izpostavljenost mrazu?"
+      },
+      "o": [
+        {
+          "en": "Bone marrow",
+          "sl": "Kostni mozeg"
+        },
+        {
+          "en": "Brown fat",
+          "sl": "Rjavo maščevje"
+        },
+        {
+          "en": "Cartilage",
+          "sl": "Hrustanec"
+        },
+        {
+          "en": "Tooth enamel",
+          "sl": "Zobna sklenina"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/rapamycin",
+      "q": {
+        "en": "Where was rapamycin discovered?",
+        "sl": "Kje so odkrili rapamicin?"
+      },
+      "o": [
+        {
+          "en": "In soil from Easter Island (Rapa Nui)",
+          "sl": "V zemlji z Velikonočnega otoka (Rapa Nui)"
+        },
+        {
+          "en": "In red wine",
+          "sl": "V rdečem vinu"
+        },
+        {
+          "en": "In goat's rue",
+          "sl": "V žajbljevolistnem kozjaku"
+        },
+        {
+          "en": "In deep-sea fish",
+          "sl": "V globokomorskih ribah"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/rapamycin",
+      "q": {
+        "en": "What did the ITP show for rapamycin in 2009?",
+        "sl": "Kaj je ITP leta 2009 pokazal za rapamicin?"
+      },
+      "o": [
+        {
+          "en": "No effect at all",
+          "sl": "Nobenega učinka"
+        },
+        {
+          "en": "Shorter lifespan",
+          "sl": "Krajše življenje"
+        },
+        {
+          "en": "Effect only in yeast",
+          "sl": "Učinek le pri kvasovkah"
+        },
+        {
+          "en": "Lifespan extension even when started late in life",
+          "sl": "Podaljšanje življenja, tudi ko so ga začeli dajati pozno"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/metformin",
+      "q": {
+        "en": "What is the aim of the TAME trial?",
+        "sl": "Kaj je cilj poskusa TAME?"
+      },
+      "o": [
+        {
+          "en": "To test NMN in dogs",
+          "sl": "Preizkusiti NMN pri psih"
+        },
+        {
+          "en": "To cure diabetes",
+          "sl": "Pozdraviti sladkorno bolezen"
+        },
+        {
+          "en": "To test whether metformin delays several diseases of aging at once",
+          "sl": "Preveriti, ali metformin odloži več bolezni staranja hkrati"
+        },
+        {
+          "en": "To measure telomeres in athletes",
+          "sl": "Meriti telomere pri športnikih"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/metformin",
+      "q": {
+        "en": "What problem do trials show when combining metformin with exercise?",
+        "sl": "Kakšno težavo pokažejo poskusi pri kombinaciji metformina in vadbe?"
+      },
+      "o": [
+        {
+          "en": "Exercise makes metformin toxic",
+          "sl": "Vadba naredi metformin strupen"
+        },
+        {
+          "en": "Metformin blunts the gains from exercise",
+          "sl": "Metformin zmanjša koristi vadbe"
+        },
+        {
+          "en": "They double each other's effect",
+          "sl": "Podvojita učinek drug drugega"
+        },
+        {
+          "en": "No problem at all",
+          "sl": "Nobene težave"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/nad-boosters",
+      "q": {
+        "en": "What's ironic about Charles Brenner?",
+        "sl": "Kaj je ironično pri Charlesu Brennerju?"
+      },
+      "o": [
+        {
+          "en": "He discovered the NR pathway yet became a sharp critic of the book",
+          "sl": "Odkril je pot NR, a postal oster kritik knjige"
+        },
+        {
+          "en": "He was Sinclair's PhD student",
+          "sl": "Bil je Sinclairjev doktorski študent"
+        },
+        {
+          "en": "He invented the epigenetic clock",
+          "sl": "Izumil je epigenetsko uro"
+        },
+        {
+          "en": "He founded Sirtris",
+          "sl": "Ustanovil je Sirtris"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/nad-boosters",
+      "q": {
+        "en": "What have human trials of NMN and NR reliably shown?",
+        "sl": "Kaj so poskusi z NMN in NR pri ljudeh zanesljivo pokazali?"
+      },
+      "o": [
+        {
+          "en": "They extend human lifespan by 10 %",
+          "sl": "Podaljšata življenje ljudi za 10 %"
+        },
+        {
+          "en": "They cure Alzheimer's disease",
+          "sl": "Pozdravita Alzheimerjevo bolezen"
+        },
+        {
+          "en": "They lower NAD⁺",
+          "sl": "Znižata NAD⁺"
+        },
+        {
+          "en": "They raise NAD⁺ in blood, with small or no clinical effects",
+          "sl": "Dvigneta NAD⁺ v krvi, klinični učinki so majhni ali jih ni"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/resveratrol",
+      "q": {
+        "en": "What did Pfizer scientists claim in 2010 about resveratrol?",
+        "sl": "Kaj so leta 2010 trdili Pfizerjevi znanstveniki o resveratrolu?"
+      },
+      "o": [
+        {
+          "en": "It cures cancer",
+          "sl": "Da zdravi raka"
+        },
+        {
+          "en": "It works better than rapamycin",
+          "sl": "Da deluje bolje od rapamicina"
+        },
+        {
+          "en": "SIRT1 activation was an artefact of the assay",
+          "sl": "Da je bila aktivacija SIRT1 artefakt testa"
+        },
+        {
+          "en": "It's toxic to the liver",
+          "sl": "Da je strupen za jetra"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/resveratrol",
+      "q": {
+        "en": "How much did GSK pay for Sirtris in 2008?",
+        "sl": "Koliko je GSK leta 2008 plačal za Sirtris?"
+      },
+      "o": [
+        {
+          "en": "$7.2 million",
+          "sl": "7,2 milijona $"
+        },
+        {
+          "en": "$720 million",
+          "sl": "720 milijonov $"
+        },
+        {
+          "en": "$3 billion",
+          "sl": "3 milijarde $"
+        },
+        {
+          "en": "$72 billion",
+          "sl": "72 milijard $"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/senolytics",
+      "q": {
+        "en": "What are senolytics designed to do?",
+        "sl": "Kaj naj bi naredili senolitiki?"
+      },
+      "o": [
+        {
+          "en": "Selectively kill senescent (zombie) cells",
+          "sl": "Selektivno ubiti senescentne (zombi) celice"
+        },
+        {
+          "en": "Raise NAD⁺ levels",
+          "sl": "Dvigniti raven NAD⁺"
+        },
+        {
+          "en": "Inhibit mTOR",
+          "sl": "Zavreti mTOR"
+        },
+        {
+          "en": "Lengthen telomeres",
+          "sl": "Podaljšati telomere"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "interventions/senolytics",
+      "q": {
+        "en": "What did clearing p16-positive cells do in Baker's mice?",
+        "sl": "Kaj je odstranitev celic p16 naredila pri Bakerjevih miših?"
+      },
+      "o": [
+        {
+          "en": "Shortened lifespan",
+          "sl": "Skrajšala življenje"
+        },
+        {
+          "en": "Caused cancer in all mice",
+          "sl": "Povzročila raka pri vseh miših"
+        },
+        {
+          "en": "Had no measurable effect",
+          "sl": "Ni imela merljivega učinka"
+        },
+        {
+          "en": "Extended median lifespan by about a quarter",
+          "sl": "Podaljšala mediano življenja za okoli četrtino"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "practices/evidence-ladder",
+      "q": {
+        "en": "On the evidence ladder, which molecule has human trial evidence on disease or death?",
+        "sl": "Katera molekula ima na lestvici dokazov dokaze iz poskusov pri ljudeh o bolezni ali smrti?"
+      },
+      "o": [
+        {
+          "en": "Rapamycin",
+          "sl": "Rapamicin"
+        },
+        {
+          "en": "NMN",
+          "sl": "NMN"
+        },
+        {
+          "en": "None of them",
+          "sl": "Nobena"
+        },
+        {
+          "en": "Resveratrol",
+          "sl": "Resveratrol"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 5,
+      "page": "practices/evidence-ladder",
+      "q": {
+        "en": "Why do human trials with hard outcomes get the highest weight on the ladder?",
+        "sl": "Zakaj imajo poskusi pri ljudeh s trdimi izidi na lestvici največjo utež?"
+      },
+      "o": [
+        {
+          "en": "They are the cheapest",
+          "sl": "Ker so najcenejši"
+        },
+        {
+          "en": "They are closest to what we care about, and randomisation removes confounders",
+          "sl": "Ker so najbližje temu, kar nas zanima, randomizacija pa izloči zmede"
+        },
+        {
+          "en": "They are the fastest",
+          "sl": "Ker so najhitrejši"
+        },
+        {
+          "en": "Sinclair prefers them",
+          "sl": "Ker jih ima Sinclair najraje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/partial-reprogramming",
+      "q": {
+        "en": "What are the four Yamanaka factors?",
+        "sl": "Kateri so štirje Yamanakovi dejavniki?"
+      },
+      "o": [
+        {
+          "en": "Oct4, Sox2, Klf4, c-Myc",
+          "sl": "Oct4, Sox2, Klf4, c-Myc"
+        },
+        {
+          "en": "SIRT1, SIRT3, SIRT6, SIRT7",
+          "sl": "SIRT1, SIRT3, SIRT6, SIRT7"
+        },
+        {
+          "en": "mTOR, AMPK, NAD⁺, p53",
+          "sl": "mTOR, AMPK, NAD⁺, p53"
+        },
+        {
+          "en": "A, C, G, T",
+          "sl": "A, C, G, T"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/partial-reprogramming",
+      "q": {
+        "en": "Why does Sinclair's lab leave out c-Myc?",
+        "sl": "Zakaj Sinclairjev laboratorij izpusti c-Myc?"
+      },
+      "o": [
+        {
+          "en": "It's too expensive",
+          "sl": "Ker je predrag"
+        },
+        {
+          "en": "It doesn't exist in mice",
+          "sl": "Ker ga miši nimajo"
+        },
+        {
+          "en": "It blocks doxycycline",
+          "sl": "Ker blokira doksiciklin"
+        },
+        {
+          "en": "It's an oncogene that raises cancer risk",
+          "sl": "Ker je onkogen, ki poveča tveganje za raka"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 6,
+      "page": "studies/optic-nerve",
+      "q": {
+        "en": "How were the OSK genes switched on in the 2020 optic nerve study?",
+        "sl": "Kako so v študiji vidnega živca iz leta 2020 vklapljali gene OSK?"
+      },
+      "o": [
+        {
+          "en": "With bright light",
+          "sl": "S svetlo svetlobo"
+        },
+        {
+          "en": "With cold exposure",
+          "sl": "Z izpostavljenostjo mrazu"
+        },
+        {
+          "en": "With doxycycline in the drinking water",
+          "sl": "Z doksiciklinom v pitni vodi"
+        },
+        {
+          "en": "With an electric current",
+          "sl": "Z električnim tokom"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 6,
+      "page": "studies/optic-nerve",
+      "q": {
+        "en": "Which enzymes did the vision restoration require?",
+        "sl": "Katere encime je zahtevala vrnitev vida?"
+      },
+      "o": [
+        {
+          "en": "SIRT1 only",
+          "sl": "Le SIRT1"
+        },
+        {
+          "en": "TET1 and TET2 (demethylation)",
+          "sl": "TET1 in TET2 (demetilacija)"
+        },
+        {
+          "en": "Telomerase",
+          "sl": "Telomerazo"
+        },
+        {
+          "en": "Insulin and glucagon",
+          "sl": "Inzulin in glukagon"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "studies/optic-nerve",
+      "q": {
+        "en": "Why is the eye a good first target for reprogramming?",
+        "sl": "Zakaj je oko dobra prva tarča za reprogramiranje?"
+      },
+      "o": [
+        {
+          "en": "It's enclosed, delivery is local and vision is measurable",
+          "sl": "Je zaprto, dostava je lokalna in vid je merljiv"
+        },
+        {
+          "en": "It ages fastest",
+          "sl": "Ker se stara najhitreje"
+        },
+        {
+          "en": "It has no DNA",
+          "sl": "Ker nima DNK"
+        },
+        {
+          "en": "It never gets cancer",
+          "sl": "Ker nikoli ne zboli za rakom"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/precision-medicine",
+      "q": {
+        "en": "What is a surrogate endpoint?",
+        "sl": "Kaj je nadomestni izid?"
+      },
+      "o": [
+        {
+          "en": "A placebo pill",
+          "sl": "Tableta placebo"
+        },
+        {
+          "en": "The end of a clinical trial",
+          "sl": "Konec kliničnega poskusa"
+        },
+        {
+          "en": "A backup research team",
+          "sl": "Rezervna raziskovalna skupina"
+        },
+        {
+          "en": "A biomarker accepted in place of a hard outcome",
+          "sl": "Biooznačevalec, sprejet namesto trdega izida"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/precision-medicine",
+      "q": {
+        "en": "Why doesn't an improved biomarker necessarily mean better health?",
+        "sl": "Zakaj izboljšan biooznačevalec ne pomeni nujno boljšega zdravja?"
+      },
+      "o": [
+        {
+          "en": "Biomarkers are always random",
+          "sl": "Ker so biooznačevalci vedno naključni"
+        },
+        {
+          "en": "Doctors ignore biomarkers",
+          "sl": "Ker zdravniki biooznačevalce prezrejo"
+        },
+        {
+          "en": "The intervention may change the measure, not the cause",
+          "sl": "Ker lahko ukrep spremeni merilo, ne pa vzroka"
+        },
+        {
+          "en": "Biomarkers can't be measured",
+          "sl": "Ker biooznačevalcev ni mogoče meriti"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/population",
+      "q": {
+        "en": "How does Sinclair answer the overpopulation objection?",
+        "sl": "Kako Sinclair odgovori na ugovor o prenaseljenosti?"
+      },
+      "o": [
+        {
+          "en": "Humans should colonise Mars first",
+          "sl": "Ljudje bi morali najprej naseliti Mars"
+        },
+        {
+          "en": "Birth rates fall; the real problem is consumption per person",
+          "sl": "Rodnost pada; pravi problem je poraba na prebivalca"
+        },
+        {
+          "en": "Longevity should be limited by law",
+          "sl": "Dolgoživost bi morali omejiti z zakonom"
+        },
+        {
+          "en": "Population will double every decade",
+          "sl": "Prebivalstvo se bo podvojilo vsako desetletje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/population",
+      "q": {
+        "en": "By about how much would a stable population grow if life expectancy rose from 80 to 90 with births unchanged?",
+        "sl": "Za koliko bi zraslo stabilno prebivalstvo, če se pričakovana doba z 80 dvigne na 90 let pri enakem številu rojstev?"
+      },
+      "o": [
+        {
+          "en": "About 12.5 %",
+          "sl": "Za okoli 12,5 %"
+        },
+        {
+          "en": "It would double",
+          "sl": "Podvojilo bi se"
+        },
+        {
+          "en": "About 1 %",
+          "sl": "Za okoli 1 %"
+        },
+        {
+          "en": "It would grow exponentially",
+          "sl": "Raslo bi eksponentno"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/longevity-economics",
+      "q": {
+        "en": "Why is slowing aging worth more than curing a single disease?",
+        "sl": "Zakaj je upočasnitev staranja vredna več kot odprava ene bolezni?"
+      },
+      "o": [
+        {
+          "en": "Single diseases are rare",
+          "sl": "Ker so posamezne bolezni redke"
+        },
+        {
+          "en": "Curing disease is impossible",
+          "sl": "Ker je bolezni nemogoče ozdraviti"
+        },
+        {
+          "en": "Older people don't get sick",
+          "sl": "Ker starejši ne zbolijo"
+        },
+        {
+          "en": "People saved from one disease soon die of another",
+          "sl": "Ker ljudje, rešeni ene bolezni, kmalu umrejo za drugo"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-shape-of-things",
+      "q": {
+        "en": "Which pessimistic 1968 book is a classic example of failed overpopulation predictions?",
+        "sl": "Katera pesimistična knjiga iz leta 1968 je klasičen primer neuresničenih napovedi o prenaseljenosti?"
+      },
+      "o": [
+        {
+          "en": "Silent Spring (Carson)",
+          "sl": "Tiha pomlad (Carson)"
+        },
+        {
+          "en": "The Selfish Gene (Dawkins)",
+          "sl": "Sebični gen (Dawkins)"
+        },
+        {
+          "en": "The Population Bomb (Ehrlich)",
+          "sl": "Populacijska bomba (Ehrlich)"
+        },
+        {
+          "en": "Limits to Growth (Meadows)",
+          "sl": "Meje rasti (Meadows)"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/ethics-and-equality",
+      "q": {
+        "en": "About how large is the life-expectancy gap between the richest and poorest 1 % of US men?",
+        "sl": "Kolikšna je razlika v pričakovani življenjski dobi med najbogatejšim in najrevnejšim odstotkom moških v ZDA?"
+      },
+      "o": [
+        {
+          "en": "About 1 year",
+          "sl": "Okoli 1 leto"
+        },
+        {
+          "en": "About 15 years",
+          "sl": "Okoli 15 let"
+        },
+        {
+          "en": "About 40 years",
+          "sl": "Okoli 40 let"
+        },
+        {
+          "en": "There is no gap",
+          "sl": "Razlike ni"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/ethics-and-equality",
+      "q": {
+        "en": "Which Meadows trap describes the risk that longevity widens inequality?",
+        "sl": "Katera Meadowsina past opisuje tveganje, da dolgoživost poveča neenakost?"
+      },
+      "o": [
+        {
+          "en": "Success to the successful",
+          "sl": "Uspeh uspešnim"
+        },
+        {
+          "en": "Tragedy of the commons",
+          "sl": "Tragedija skupnega"
+        },
+        {
+          "en": "Policy resistance",
+          "sl": "Odpor do politik"
+        },
+        {
+          "en": "Escalation",
+          "sl": "Stopnjevanje"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 9,
+      "page": "chapters/09-path-forward",
+      "q": {
+        "en": "Which proposal in the conclusion changes the system's rules, a strong leverage point?",
+        "sl": "Kateri predlog v sklepu spremeni pravila sistema, kar je močna točka vzvoda?"
+      },
+      "o": [
+        {
+          "en": "Adding more money to existing programmes",
+          "sl": "Več denarja za obstoječe programe"
+        },
+        {
+          "en": "Selling more supplements",
+          "sl": "Prodaja več dopolnil"
+        },
+        {
+          "en": "Building more hospitals",
+          "sl": "Gradnja več bolnišnic"
+        },
+        {
+          "en": "Recognising aging as a treatable condition",
+          "sl": "Priznanje staranja kot stanja za zdravljenje"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 9,
+      "page": "practices/sinclair-regimen",
+      "q": {
+        "en": "Which part of Sinclair's personal regimen has the strongest evidence?",
+        "sl": "Kateri del Sinclairjevega osebnega režima ima najmočnejše dokaze?"
+      },
+      "o": [
+        {
+          "en": "NMN",
+          "sl": "NMN"
+        },
+        {
+          "en": "Resveratrol with yogurt",
+          "sl": "Resveratrol z jogurtom"
+        },
+        {
+          "en": "Exercise and not smoking",
+          "sl": "Gibanje in nekajenje"
+        },
+        {
+          "en": "Low-dose aspirin",
+          "sl": "Nizek odmerek aspirina"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 9,
+      "page": "critiques/scientific-criticism",
+      "q": {
+        "en": "What did Burnett et al. (2011) find about Sir2 in worms and flies?",
+        "sl": "Kaj so Burnett in sod. (2011) ugotovili o Sir2 pri črvih in muhah?"
+      },
+      "o": [
+        {
+          "en": "It doubled lifespan",
+          "sl": "Podvojil je življenjsko dobo"
+        },
+        {
+          "en": "The lifespan effect vanished when genetic background was controlled",
+          "sl": "Učinek na življenjsko dobo je izginil, ko so nadzorovali genetsko ozadje"
+        },
+        {
+          "en": "It caused cancer",
+          "sl": "Povzročil je raka"
+        },
+        {
+          "en": "It doesn't exist in flies",
+          "sl": "Muhe ga nimajo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "critiques/scientific-criticism",
+      "q": {
+        "en": "Which three levels does the guide suggest separating when reading the book?",
+        "sl": "Katere tri ravni vodič predlaga ločevati pri branju knjige?"
+      },
+      "o": [
+        {
+          "en": "What was measured, the interpretation, the recommendation",
+          "sl": "Kaj je bilo izmerjeno, razlaga, priporočilo"
+        },
+        {
+          "en": "Yeast, mice, humans",
+          "sl": "Kvasovke, miši, ljudje"
+        },
+        {
+          "en": "Past, present, future",
+          "sl": "Preteklost, sedanjost, prihodnost"
+        },
+        {
+          "en": "Diet, exercise, drugs",
+          "sl": "Prehrana, gibanje, zdravila"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 9,
+      "page": "critiques/scientific-criticism",
+      "q": {
+        "en": "How did Charles Brenner describe the book in 2023?",
+        "sl": "Kako je Charles Brenner leta 2023 označil knjigo?"
+      },
+      "o": [
+        {
+          "en": "The definitive textbook of aging",
+          "sl": "Dokončen učbenik o staranju"
+        },
+        {
+          "en": "A harmless popular summary",
+          "sl": "Neškodljiv poljuden povzetek"
+        },
+        {
+          "en": "Too cautious about supplements",
+          "sl": "Preveč previdna glede dopolnil"
+        },
+        {
+          "en": "An influential source of misinformation on longevity",
+          "sl": "Vpliven vir napačnih informacij o dolgoživosti"
+        }
+      ],
+      "a": 3
+    }
+  ]
+}
