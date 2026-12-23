@@ -313,3 +313,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Ogrodje vodiča (`book.json` z 40 poglavji v petih delih), pregled; uvod in poglavja 1–9 (SL + EN); pojmi sistem 1 in 2, leni nadzornik (izčrpanje ega z opozorilom o ponovitvah), predhodno spodbujanje (kriza ponovljivosti), kognitivna lahkotnost, WYSIATI, zamenjava vprašanja.
 - Novo: modela `intuition` in `peakend` v `models.js`, šest orodij v `tfs-tools.js` (crt, anchor, linda, outside, prospect, checklist).
 - Kviz: 20 vprašanj; 54 kartic; 6 točk za preverjanje (⚠️).
+
+## [2026-12-23] enrich | Razmišljanje, hitro in počasi – faza 2 (II. del)
+- Poglavja 10–18 (SL+EN) in strani: zakon malih števil, sidranje (orodje `anchor`), hevristika razpoložljivosti, kaskade razpoložljivosti (diagram zanke), reprezentativnost, problem Linde (orodje `linda`), problem taksijev (orodje `bayes`, 41 %), regresija k povprečju (orodje `regression`), popravljanje intuitivnih napovedi.
+- Kviz: 38 vprašanj (pogl. 0–18); 108 kartic; 16 točk ⚠️.
+- Protislovja: vroča roka (Miller in Sanjurjo 2018), ponovljivost lahkosti priklica, razlaga konjunkcijske zmote (Hertwig in Gigerenzer), Love Canal.

@@ -1,6 +1,51 @@
 {
  "nodes": [
   {
+   "id": "biases/anchoring",
+   "type": "bias",
+   "chapter": 11,
+   "title": {
+    "en": "Anchoring",
+    "sl": "Sidranje"
+   }
+  },
+  {
+   "id": "biases/availability",
+   "type": "bias",
+   "chapter": 12,
+   "title": {
+    "en": "The availability heuristic",
+    "sl": "Hevristika razpoložljivosti"
+   }
+  },
+  {
+   "id": "biases/law-of-small-numbers",
+   "type": "bias",
+   "chapter": 10,
+   "title": {
+    "en": "The law of small numbers",
+    "sl": "Zakon malih števil"
+   }
+  },
+  {
+   "id": "biases/linda",
+   "type": "bias",
+   "chapter": 15,
+   "title": {
+    "en": "The Linda problem and the conjunction fallacy",
+    "sl": "Problem Linde in konjunkcijska zmota"
+   }
+  },
+  {
+   "id": "biases/representativeness",
+   "type": "bias",
+   "chapter": 14,
+   "title": {
+    "en": "Representativeness and base-rate neglect",
+    "sl": "Reprezentativnost in zanemarjanje osnovnih verjetnosti"
+   }
+  },
+  {
    "id": "biases/wysiati",
    "type": "bias",
    "chapter": 7,
@@ -100,6 +145,96 @@
    }
   },
   {
+   "id": "chapters/10-small-numbers",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "Ch. 10 The Law of Small Numbers",
+    "sl": "10. pogl. Zakon malih števil"
+   }
+  },
+  {
+   "id": "chapters/11-anchors",
+   "type": "chapter",
+   "chapter": 11,
+   "title": {
+    "en": "Ch. 11 Anchors",
+    "sl": "11. pogl. Sidra"
+   }
+  },
+  {
+   "id": "chapters/12-availability",
+   "type": "chapter",
+   "chapter": 12,
+   "title": {
+    "en": "Ch. 12 The Science of Availability",
+    "sl": "12. pogl. Znanost o razpoložljivosti"
+   }
+  },
+  {
+   "id": "chapters/13-availability-risk",
+   "type": "chapter",
+   "chapter": 13,
+   "title": {
+    "en": "Ch. 13 Availability, Emotion, and Risk",
+    "sl": "13. pogl. Razpoložljivost, čustva in tveganje"
+   }
+  },
+  {
+   "id": "chapters/14-tom-w",
+   "type": "chapter",
+   "chapter": 14,
+   "title": {
+    "en": "Ch. 14 Tom W's Specialty",
+    "sl": "14. pogl. Smer Toma W."
+   }
+  },
+  {
+   "id": "chapters/15-linda",
+   "type": "chapter",
+   "chapter": 15,
+   "title": {
+    "en": "Ch. 15 Linda: Less Is More",
+    "sl": "15. pogl. Linda: manj je več"
+   }
+  },
+  {
+   "id": "chapters/16-causes-statistics",
+   "type": "chapter",
+   "chapter": 16,
+   "title": {
+    "en": "Ch. 16 Causes Trump Statistics",
+    "sl": "16. pogl. Vzroki premagajo statistiko"
+   }
+  },
+  {
+   "id": "chapters/17-regression",
+   "type": "chapter",
+   "chapter": 17,
+   "title": {
+    "en": "Ch. 17 Regression to the Mean",
+    "sl": "17. pogl. Regresija k povprečju"
+   }
+  },
+  {
+   "id": "chapters/18-taming-predictions",
+   "type": "chapter",
+   "chapter": 18,
+   "title": {
+    "en": "Ch. 18 Taming Intuitive Predictions",
+    "sl": "18. pogl. Krotenje intuitivnih napovedi"
+   }
+  },
+  {
+   "id": "concepts/availability-cascade",
+   "type": "concept",
+   "chapter": 13,
+   "title": {
+    "en": "Availability cascades",
+    "sl": "Kaskade razpoložljivosti"
+   }
+  },
+  {
    "id": "concepts/cognitive-ease",
    "type": "concept",
    "chapter": 5,
@@ -124,6 +259,15 @@
    "title": {
     "en": "Priming and the replication crisis",
     "sl": "Predhodno spodbujanje in kriza ponovljivosti"
+   }
+  },
+  {
+   "id": "concepts/regression-to-the-mean",
+   "type": "concept",
+   "chapter": 17,
+   "title": {
+    "en": "Regression to the mean",
+    "sl": "Regresija k povprečju"
    }
   },
   {
@@ -152,12 +296,110 @@
     "en": "Thinking, Fast and Slow: overview",
     "sl": "Razmišljanje, hitro in počasi: pregled"
    }
+  },
+  {
+   "id": "practices/corrected-prediction",
+   "type": "practice",
+   "chapter": 18,
+   "title": {
+    "en": "Correcting intuitive predictions",
+    "sl": "Popravljanje intuitivnih napovedi"
+   }
+  },
+  {
+   "id": "studies/cab-problem",
+   "type": "study",
+   "chapter": 16,
+   "title": {
+    "en": "The cab problem",
+    "sl": "Problem taksijev"
+   }
   }
  ],
  "links": [
   [
+   "biases/anchoring",
+   "chapters/11-anchors"
+  ],
+  [
+   "biases/anchoring",
+   "concepts/priming"
+  ],
+  [
+   "biases/anchoring",
+   "concepts/two-systems"
+  ],
+  [
+   "biases/anchoring",
+   "index"
+  ],
+  [
+   "biases/availability",
+   "chapters/12-availability"
+  ],
+  [
+   "biases/availability",
+   "concepts/availability-cascade"
+  ],
+  [
+   "biases/availability",
+   "concepts/substitution"
+  ],
+  [
+   "biases/availability",
+   "concepts/cognitive-ease"
+  ],
+  [
+   "biases/law-of-small-numbers",
+   "chapters/10-small-numbers"
+  ],
+  [
+   "biases/law-of-small-numbers",
+   "concepts/priming"
+  ],
+  [
+   "biases/law-of-small-numbers",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "biases/law-of-small-numbers",
+   "biases/wysiati"
+  ],
+  [
+   "biases/linda",
+   "chapters/15-linda"
+  ],
+  [
+   "biases/linda",
+   "biases/representativeness"
+  ],
+  [
+   "biases/representativeness",
+   "chapters/14-tom-w"
+  ],
+  [
+   "biases/representativeness",
+   "concepts/substitution"
+  ],
+  [
+   "biases/representativeness",
+   "studies/cab-problem"
+  ],
+  [
+   "biases/representativeness",
+   "biases/wysiati"
+  ],
+  [
    "biases/wysiati",
    "chapters/07-jumping-conclusions"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/10-small-numbers"
+  ],
+  [
+   "biases/representativeness",
+   "chapters/00-introduction"
   ],
   [
    "chapters/01-characters",
@@ -184,8 +426,20 @@
    "concepts/priming"
   ],
   [
+   "biases/law-of-small-numbers",
+   "chapters/04-associative-machine"
+  ],
+  [
    "chapters/05-cognitive-ease",
    "concepts/cognitive-ease"
+  ],
+  [
+   "chapters/06-norms-surprises",
+   "studies/cab-problem"
+  ],
+  [
+   "chapters/08-how-judgments",
+   "practices/corrected-prediction"
   ],
   [
    "chapters/08-how-judgments",
@@ -194,6 +448,50 @@
   [
    "chapters/09-easier-question",
    "concepts/substitution"
+  ],
+  [
+   "biases/availability",
+   "chapters/09-easier-question"
+  ],
+  [
+   "biases/representativeness",
+   "chapters/09-easier-question"
+  ],
+  [
+   "chapters/09-easier-question",
+   "concepts/availability-cascade"
+  ],
+  [
+   "chapters/10-small-numbers",
+   "concepts/priming"
+  ],
+  [
+   "chapters/13-availability-risk",
+   "concepts/substitution"
+  ],
+  [
+   "chapters/13-availability-risk",
+   "concepts/availability-cascade"
+  ],
+  [
+   "biases/availability",
+   "chapters/13-availability-risk"
+  ],
+  [
+   "chapters/16-causes-statistics",
+   "studies/cab-problem"
+  ],
+  [
+   "chapters/17-regression",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "chapters/18-taming-predictions",
+   "practices/corrected-prediction"
+  ],
+  [
+   "chapters/18-taming-predictions",
+   "concepts/regression-to-the-mean"
   ],
   [
    "concepts/cognitive-ease",
@@ -206,6 +504,14 @@
   [
    "concepts/lazy-controller",
    "concepts/priming"
+  ],
+  [
+   "concepts/regression-to-the-mean",
+   "practices/corrected-prediction"
+  ],
+  [
+   "concepts/availability-cascade",
+   "concepts/substitution"
   ],
   [
    "concepts/substitution",
@@ -229,6 +535,14 @@
   ],
   [
    "concepts/substitution",
+   "index"
+  ],
+  [
+   "biases/representativeness",
+   "index"
+  ],
+  [
+   "concepts/regression-to-the-mean",
    "index"
   ],
   [

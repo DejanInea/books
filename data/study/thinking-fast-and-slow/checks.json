@@ -1,6 +1,30 @@
 {
  "en": [
   {
+   "page": "biases/anchoring",
+   "chapter": 11,
+   "text": "⚠️ check the numbers in the book",
+   "inline": true
+  },
+  {
+   "page": "biases/anchoring",
+   "chapter": 11,
+   "text": "⚠️ check the months in the book",
+   "inline": true
+  },
+  {
+   "page": "biases/availability",
+   "chapter": 12,
+   "text": "⚠️ check the state of research",
+   "inline": true
+  },
+  {
+   "page": "biases/representativeness",
+   "chapter": 14,
+   "text": "⚠️ check the details of the frowning experiment in the book",
+   "inline": true
+  },
+  {
    "page": "chapters/03-lazy-controller",
    "chapter": 3,
    "text": "⚠️ check the exact figures",
@@ -31,12 +55,72 @@
    "inline": true
   },
   {
+   "page": "chapters/10-small-numbers",
+   "chapter": 10,
+   "text": "⚠️ check the amount",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-anchors",
+   "chapter": 11,
+   "text": "⚠️ check the number in the book, 114 or 144 years",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-anchors",
+   "chapter": 11,
+   "text": "⚠️ check the months",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-availability-risk",
+   "chapter": 13,
+   "text": "⚠️ check whether they come from Slovic's original study or later data",
+   "inline": true
+  },
+  {
+   "page": "chapters/15-linda",
+   "chapter": 15,
+   "text": "⚠️ check the amounts",
+   "inline": true
+  },
+  {
+   "page": "chapters/16-causes-statistics",
+   "chapter": 16,
+   "text": "⚠️ check the details",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "The Slovenian chapter titles and terms in this guide are our own translations; the UMco edition may word them differently. The book is on the waiting list, so the guide describes the content from the original and the known literature; check details marked ⚠️ while reading."
   }
  ],
  "sl": [
+  {
+   "page": "biases/anchoring",
+   "chapter": 11,
+   "text": "⚠️ preveri številke v knjigi",
+   "inline": true
+  },
+  {
+   "page": "biases/anchoring",
+   "chapter": 11,
+   "text": "⚠️ preveri mesece v knjigi",
+   "inline": true
+  },
+  {
+   "page": "biases/availability",
+   "chapter": 12,
+   "text": "⚠️ preveri stanje raziskav",
+   "inline": true
+  },
+  {
+   "page": "biases/representativeness",
+   "chapter": 14,
+   "text": "⚠️ preveri podrobnosti poskusa z mrščenjem v knjigi",
+   "inline": true
+  },
   {
    "page": "chapters/03-lazy-controller",
    "chapter": 3,
@@ -65,6 +149,42 @@
    "page": "chapters/09-easier-question",
    "chapter": 9,
    "text": "⚠️ preveri korelacijo",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-small-numbers",
+   "chapter": 10,
+   "text": "⚠️ preveri znesek",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-anchors",
+   "chapter": 11,
+   "text": "⚠️ preveri število v knjigi, 114 ali 144 let",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-anchors",
+   "chapter": 11,
+   "text": "⚠️ preveri mesece",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-availability-risk",
+   "chapter": 13,
+   "text": "⚠️ preveri, ali so iz izvirne Slovicove raziskave ali poznejših podatkov",
+   "inline": true
+  },
+  {
+   "page": "chapters/15-linda",
+   "chapter": 15,
+   "text": "⚠️ preveri zneske",
+   "inline": true
+  },
+  {
+   "page": "chapters/16-causes-statistics",
+   "chapter": 16,
+   "text": "⚠️ preveri podrobnosti",
    "inline": true
   },
   {

@@ -1,6 +1,76 @@
 {
  "book": "thinking-fast-and-slow",
  "pages": {
+  "biases/anchoring": {
+   "en": {
+    "title": "Anchoring",
+    "type": "bias",
+    "chapter": 11,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Sidranje",
+    "type": "bias",
+    "chapter": 11,
+    "confidence": "high"
+   }
+  },
+  "biases/availability": {
+   "en": {
+    "title": "The availability heuristic",
+    "type": "bias",
+    "chapter": 12,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Hevristika razpoložljivosti",
+    "type": "bias",
+    "chapter": 12,
+    "confidence": "high"
+   }
+  },
+  "biases/law-of-small-numbers": {
+   "en": {
+    "title": "The law of small numbers",
+    "type": "bias",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zakon malih števil",
+    "type": "bias",
+    "chapter": 10,
+    "confidence": "high"
+   }
+  },
+  "biases/linda": {
+   "en": {
+    "title": "The Linda problem and the conjunction fallacy",
+    "type": "bias",
+    "chapter": 15,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Problem Linde in konjunkcijska zmota",
+    "type": "bias",
+    "chapter": 15,
+    "confidence": "high"
+   }
+  },
+  "biases/representativeness": {
+   "en": {
+    "title": "Representativeness and base-rate neglect",
+    "type": "bias",
+    "chapter": 14,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Reprezentativnost in zanemarjanje osnovnih verjetnosti",
+    "type": "bias",
+    "chapter": 14,
+    "confidence": "high"
+   }
+  },
   "biases/wysiati": {
    "en": {
     "title": "WYSIATI and the halo effect",
@@ -155,6 +225,146 @@
     "confidence": "high"
    }
   },
+  "chapters/10-small-numbers": {
+   "en": {
+    "title": "Ch. 10 The Law of Small Numbers",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "10. pogl. Zakon malih števil",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "high"
+   }
+  },
+  "chapters/11-anchors": {
+   "en": {
+    "title": "Ch. 11 Anchors",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "11. pogl. Sidra",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "high"
+   }
+  },
+  "chapters/12-availability": {
+   "en": {
+    "title": "Ch. 12 The Science of Availability",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "12. pogl. Znanost o razpoložljivosti",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "high"
+   }
+  },
+  "chapters/13-availability-risk": {
+   "en": {
+    "title": "Ch. 13 Availability, Emotion, and Risk",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "13. pogl. Razpoložljivost, čustva in tveganje",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "high"
+   }
+  },
+  "chapters/14-tom-w": {
+   "en": {
+    "title": "Ch. 14 Tom W's Specialty",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "14. pogl. Smer Toma W.",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "high"
+   }
+  },
+  "chapters/15-linda": {
+   "en": {
+    "title": "Ch. 15 Linda: Less Is More",
+    "type": "chapter",
+    "chapter": 15,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "15. pogl. Linda: manj je več",
+    "type": "chapter",
+    "chapter": 15,
+    "confidence": "high"
+   }
+  },
+  "chapters/16-causes-statistics": {
+   "en": {
+    "title": "Ch. 16 Causes Trump Statistics",
+    "type": "chapter",
+    "chapter": 16,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "16. pogl. Vzroki premagajo statistiko",
+    "type": "chapter",
+    "chapter": 16,
+    "confidence": "high"
+   }
+  },
+  "chapters/17-regression": {
+   "en": {
+    "title": "Ch. 17 Regression to the Mean",
+    "type": "chapter",
+    "chapter": 17,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "17. pogl. Regresija k povprečju",
+    "type": "chapter",
+    "chapter": 17,
+    "confidence": "high"
+   }
+  },
+  "chapters/18-taming-predictions": {
+   "en": {
+    "title": "Ch. 18 Taming Intuitive Predictions",
+    "type": "chapter",
+    "chapter": 18,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "18. pogl. Krotenje intuitivnih napovedi",
+    "type": "chapter",
+    "chapter": 18,
+    "confidence": "high"
+   }
+  },
+  "concepts/availability-cascade": {
+   "en": {
+    "title": "Availability cascades",
+    "type": "concept",
+    "chapter": 13,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Kaskade razpoložljivosti",
+    "type": "concept",
+    "chapter": 13,
+    "confidence": "high"
+   }
+  },
   "concepts/cognitive-ease": {
    "en": {
     "title": "Cognitive ease",
@@ -197,6 +407,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/regression-to-the-mean": {
+   "en": {
+    "title": "Regression to the mean",
+    "type": "concept",
+    "chapter": 17,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Regresija k povprečju",
+    "type": "concept",
+    "chapter": 17,
+    "confidence": "high"
+   }
+  },
   "concepts/substitution": {
    "en": {
     "title": "Substitution and the affect heuristic",
@@ -237,6 +461,34 @@
     "type": "overview",
     "chapter": null,
     "confidence": "medium"
+   }
+  },
+  "practices/corrected-prediction": {
+   "en": {
+    "title": "Correcting intuitive predictions",
+    "type": "practice",
+    "chapter": 18,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Popravljanje intuitivnih napovedi",
+    "type": "practice",
+    "chapter": 18,
+    "confidence": "high"
+   }
+  },
+  "studies/cab-problem": {
+   "en": {
+    "title": "The cab problem",
+    "type": "study",
+    "chapter": 16,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Problem taksijev",
+    "type": "study",
+    "chapter": 16,
+    "confidence": "high"
    }
   }
  }

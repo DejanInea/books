@@ -15,7 +15,7 @@
         },
         {
           "en": "Farmers are rarely tidy",
-          "sl": "Ker kmetje redko so urejeni"
+          "sl": "Ker so kmetje redko urejeni"
         },
         {
           "en": "He resembles the stereotype, and the base rate of farmers is ignored",
@@ -540,6 +540,492 @@
         }
       ],
       "a": 1
+    },
+    {
+      "chapter": 10,
+      "page": "biases/law-of-small-numbers",
+      "q": {
+        "en": "Why are the US counties with the lowest kidney cancer rates mostly rural and sparsely populated?",
+        "sl": "Zakaj so okraji v ZDA z najnižjo pojavnostjo raka ledvic večinoma podeželski in redko poseljeni?"
+      },
+      "o": [
+        {
+          "en": "Rural life is healthier",
+          "sl": "Življenje na podeželju je bolj zdravo"
+        },
+        {
+          "en": "Rural areas report cancer less",
+          "sl": "Na podeželju raka manj poročajo"
+        },
+        {
+          "en": "Small samples produce extreme results in both directions",
+          "sl": "Mali vzorci dajejo skrajne rezultate v obe smeri"
+        },
+        {
+          "en": "Pollution is lower in the countryside",
+          "sl": "Na podeželju je manj onesnaženja"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 10,
+      "page": "biases/law-of-small-numbers",
+      "q": {
+        "en": "What is the 'law of small numbers'?",
+        "sl": "Kaj je »zakon malih števil«?"
+      },
+      "o": [
+        {
+          "en": "The mistaken belief that small samples faithfully represent the population",
+          "sl": "Zmotno prepričanje, da majhni vzorci verno odražajo populacijo"
+        },
+        {
+          "en": "A theorem about the variance of small samples",
+          "sl": "Izrek o razpršenosti malih vzorcev"
+        },
+        {
+          "en": "The rule that rare events are more frequent in small groups",
+          "sl": "Pravilo, da so redki dogodki v malih skupinah pogostejši"
+        },
+        {
+          "en": "The finding that small schools are better",
+          "sl": "Ugotovitev, da so majhne šole boljše"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 11,
+      "page": "biases/anchoring",
+      "q": {
+        "en": "Which technique reduces anchoring?",
+        "sl": "Katera tehnika zmanjša sidranje?"
+      },
+      "o": [
+        {
+          "en": "Telling people the anchor is random",
+          "sl": "Ljudem povedati, da je sidro naključno"
+        },
+        {
+          "en": "Relying on experts",
+          "sl": "Zanesti se na strokovnjake"
+        },
+        {
+          "en": "Answering quickly",
+          "sl": "Odgovoriti hitro"
+        },
+        {
+          "en": "Deliberately thinking of reasons the true value could be far from the anchor",
+          "sl": "Namerno iskanje razlogov, zakaj bi bila prava vrednost daleč od sidra"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-anchors",
+      "q": {
+        "en": "What is the anchoring index?",
+        "sl": "Kaj je indeks sidranja?"
+      },
+      "o": [
+        {
+          "en": "The share of people who mention the anchor",
+          "sl": "Delež ljudi, ki omenijo sidro"
+        },
+        {
+          "en": "The difference between mean estimates divided by the difference between anchors",
+          "sl": "Razlika med povprečnima ocenama, deljena z razliko med sidroma"
+        },
+        {
+          "en": "The distance between estimate and truth",
+          "sl": "Razdalja med oceno in resnico"
+        },
+        {
+          "en": "The correlation between anchor and confidence",
+          "sl": "Korelacija med sidrom in samozavestjo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 12,
+      "page": "biases/availability",
+      "q": {
+        "en": "People asked to list 12 instances of their assertiveness rated themselves as … ",
+        "sl": "Ljudje, ki so morali našteti 12 primerov svoje samozavestnosti, so se ocenili kot …"
+      },
+      "o": [
+        {
+          "en": "more assertive than those who listed 6",
+          "sl": "bolj samozavestne kot tisti, ki so jih našteli 6"
+        },
+        {
+          "en": "equally assertive",
+          "sl": "enako samozavestne"
+        },
+        {
+          "en": "less assertive than those who listed 6",
+          "sl": "manj samozavestne kot tisti, ki so jih našteli 6"
+        },
+        {
+          "en": "unable to judge",
+          "sl": "nezmožne presoje"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 12,
+      "page": "chapters/12-availability",
+      "q": {
+        "en": "Why do spouses' estimates of their share of housework add up to more than 100%?",
+        "sl": "Zakaj vsota ocen zakoncev o deležu gospodinjskega dela preseže 100 %?"
+      },
+      "o": [
+        {
+          "en": "Each recalls their own contributions more easily",
+          "sl": "Vsak se laže spomni lastnih prispevkov"
+        },
+        {
+          "en": "Both lie to look good",
+          "sl": "Oba lažeta, da sta videti bolje"
+        },
+        {
+          "en": "Housework is hard to measure",
+          "sl": "Gospodinjsko delo je težko izmeriti"
+        },
+        {
+          "en": "They count different chores",
+          "sl": "Štejeta različna opravila"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 13,
+      "page": "concepts/availability-cascade",
+      "q": {
+        "en": "What is an availability cascade?",
+        "sl": "Kaj je kaskada razpoložljivosti?"
+      },
+      "o": [
+        {
+          "en": "A sequence of memories triggered by one cue",
+          "sl": "Zaporedje spominov, ki jih sproži en namig"
+        },
+        {
+          "en": "A statistical method for risk",
+          "sl": "Statistična metoda za oceno tveganja"
+        },
+        {
+          "en": "A decline of attention over time",
+          "sl": "Upad pozornosti skozi čas"
+        },
+        {
+          "en": "A self-reinforcing chain of media coverage and public fear that drives policy",
+          "sl": "Samookrepitvena veriga medijskega poročanja in javnega strahu, ki usmerja politiko"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 13,
+      "page": "chapters/13-availability-risk",
+      "q": {
+        "en": "What does the affect heuristic predict when people learn a technology has large benefits?",
+        "sl": "Kaj napove hevristika afekta, ko ljudje izvedo, da ima tehnologija velike koristi?"
+      },
+      "o": [
+        {
+          "en": "They judge its risks as higher",
+          "sl": "Njeno tveganje ocenijo kot večje"
+        },
+        {
+          "en": "They also judge its risks as lower",
+          "sl": "Tudi njeno tveganje ocenijo kot manjše"
+        },
+        {
+          "en": "Their risk judgment doesn't change",
+          "sl": "Ocena tveganja se ne spremeni"
+        },
+        {
+          "en": "They ask for more data",
+          "sl": "Zahtevajo več podatkov"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 14,
+      "page": "biases/representativeness",
+      "q": {
+        "en": "In the Tom W. study, probability rankings almost matched rankings of …",
+        "sl": "V raziskavi s Tomom W. so se razvrstitve po verjetnosti skoraj ujemale z razvrstitvami po …"
+      },
+      "o": [
+        {
+          "en": "base rates",
+          "sl": "osnovnih verjetnostih"
+        },
+        {
+          "en": "field difficulty",
+          "sl": "težavnosti smeri"
+        },
+        {
+          "en": "similarity to stereotypes",
+          "sl": "podobnosti s stereotipom"
+        },
+        {
+          "en": "Tom's grades",
+          "sl": "Tomovih ocenah"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 14,
+      "page": "chapters/14-tom-w",
+      "q": {
+        "en": "What two rules make up Kahneman's 'Bayesian discipline'?",
+        "sl": "Kateri dve pravili sestavljata Kahnemanovo »Bayesovo disciplino«?"
+      },
+      "o": [
+        {
+          "en": "Anchor on a plausible base rate and question the diagnosticity of the evidence",
+          "sl": "Sidraj se v verjetni osnovni verjetnosti in dvomi o diagnostični vrednosti dokazov"
+        },
+        {
+          "en": "Trust the description and ignore statistics",
+          "sl": "Zaupaj opisu in prezri statistiko"
+        },
+        {
+          "en": "Average all estimates",
+          "sl": "Povpreči vse ocene"
+        },
+        {
+          "en": "Always choose the largest category",
+          "sl": "Vedno izberi največjo kategorijo"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 15,
+      "page": "biases/linda",
+      "q": {
+        "en": "Why is 'Linda is a feminist bank teller' never more probable than 'Linda is a bank teller'?",
+        "sl": "Zakaj »Linda je feministična bančna uslužbenka« ne more biti bolj verjetno kot »Linda je bančna uslužbenka«?"
+      },
+      "o": [
+        {
+          "en": "Feminists rarely work in banks",
+          "sl": "Feministke redko delajo v bankah"
+        },
+        {
+          "en": "The description is unreliable",
+          "sl": "Opis je nezanesljiv"
+        },
+        {
+          "en": "Probabilities of jobs are unknown",
+          "sl": "Verjetnosti poklicev so neznane"
+        },
+        {
+          "en": "All feminist bank tellers are bank tellers",
+          "sl": "Vse feministične bančne uslužbenke so bančne uslužbenke"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 15,
+      "page": "chapters/15-linda",
+      "q": {
+        "en": "In Hsee's dinnerware study, which set got the higher price when each was valued alone?",
+        "sl": "Kateri komplet posode je v Hseejevi raziskavi dobil višjo ceno, ko so ju ocenjevali posamezno?"
+      },
+      "o": [
+        {
+          "en": "The larger set of 40 pieces",
+          "sl": "Večji komplet 40 kosov"
+        },
+        {
+          "en": "The smaller set of 24 intact pieces",
+          "sl": "Manjši komplet 24 nepoškodovanih kosov"
+        },
+        {
+          "en": "Both got the same price",
+          "sl": "Oba enako ceno"
+        },
+        {
+          "en": "Neither was priced",
+          "sl": "Nobeden ni dobil cene"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 16,
+      "page": "studies/cab-problem",
+      "q": {
+        "en": "In the cab problem (15% Blue cabs, witness 80% accurate, says 'Blue'), what is the probability the cab was Blue?",
+        "sl": "Kolikšna je pri problemu taksijev (15 % modrih taksijev, priča 80 % natančna, reče »moder«) verjetnost, da je bil taksi moder?"
+      },
+      "o": [
+        {
+          "en": "80%",
+          "sl": "80 %"
+        },
+        {
+          "en": "15%",
+          "sl": "15 %"
+        },
+        {
+          "en": "About 41%",
+          "sl": "Okoli 41 %"
+        },
+        {
+          "en": "About 65%",
+          "sl": "Okoli 65 %"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 16,
+      "page": "chapters/16-causes-statistics",
+      "q": {
+        "en": "Which kind of base rate do people use more readily?",
+        "sl": "Katero vrsto osnovne verjetnosti ljudje laže upoštevajo?"
+      },
+      "o": [
+        {
+          "en": "Causal base rates that say something about the individual case",
+          "sl": "Vzročne, ki povedo nekaj o posameznem primeru"
+        },
+        {
+          "en": "Statistical base rates",
+          "sl": "Statistične"
+        },
+        {
+          "en": "Base rates given as percentages",
+          "sl": "Podane v odstotkih"
+        },
+        {
+          "en": "Neither kind",
+          "sl": "Nobene"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 17,
+      "page": "concepts/regression-to-the-mean",
+      "q": {
+        "en": "Flight instructors found that after praise, performance usually got worse. Why?",
+        "sl": "Inštruktorji letenja so opazili, da se izvedba po pohvali večinoma poslabša. Zakaj?"
+      },
+      "o": [
+        {
+          "en": "Praise makes pilots complacent",
+          "sl": "Pohvala pilote uspava"
+        },
+        {
+          "en": "Punishment works better",
+          "sl": "Kazen deluje bolje"
+        },
+        {
+          "en": "The instructors judged inconsistently",
+          "sl": "Inštruktorji so ocenjevali nedosledno"
+        },
+        {
+          "en": "Regression to the mean: exceptional performances include luck",
+          "sl": "Regresija k povprečju: izjemne izvedbe vključujejo srečo"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 17,
+      "page": "chapters/17-regression",
+      "q": {
+        "en": "With correlation r = 0.5 and a first result 2 SD above the mean, the best prediction of the second result is …",
+        "sl": "Pri korelaciji r = 0,5 in prvem rezultatu 2 SD nad povprečjem je najboljša napoved drugega rezultata …"
+      },
+      "o": [
+        {
+          "en": "2 SD above the mean",
+          "sl": "2 SD nad povprečjem"
+        },
+        {
+          "en": "1 SD above the mean",
+          "sl": "1 SD nad povprečjem"
+        },
+        {
+          "en": "at the mean",
+          "sl": "povprečje"
+        },
+        {
+          "en": "1 SD below the mean",
+          "sl": "1 SD pod povprečjem"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 18,
+      "page": "practices/corrected-prediction",
+      "q": {
+        "en": "Baseline GPA 3.0, intuitive prediction 3.8, correlation 0.3. What is the corrected prediction?",
+        "sl": "Izhodišče 3,0, intuitivna napoved 3,8, korelacija 0,3. Kolikšna je popravljena napoved?"
+      },
+      "o": [
+        {
+          "en": "3.8",
+          "sl": "3,8"
+        },
+        {
+          "en": "3.4",
+          "sl": "3,4"
+        },
+        {
+          "en": "3.24",
+          "sl": "3,24"
+        },
+        {
+          "en": "3.0",
+          "sl": "3,0"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 18,
+      "page": "chapters/18-taming-predictions",
+      "q": {
+        "en": "When might Kahneman accept a nonregressive (extreme) prediction?",
+        "sl": "Kdaj bi Kahneman sprejel neregresivno (skrajno) napoved?"
+      },
+      "o": [
+        {
+          "en": "When missing an exceptional case is very costly, as in venture capital, and the choice is conscious",
+          "sl": "Ko je zamuditi izjemen primer zelo drago, kot pri tveganem kapitalu, in je izbira zavestna"
+        },
+        {
+          "en": "Whenever the evidence feels strong",
+          "sl": "Vedno, ko se dokaz zdi močan"
+        },
+        {
+          "en": "Never",
+          "sl": "Nikoli"
+        },
+        {
+          "en": "When the correlation is unknown",
+          "sl": "Ko korelacija ni znana"
+        }
+      ],
+      "a": 0
     }
   ]
 }

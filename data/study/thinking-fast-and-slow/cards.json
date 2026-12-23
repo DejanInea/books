@@ -1,6 +1,111 @@
 {
  "en": [
   {
+   "id": "biases/anchoring#1",
+   "page": "biases/anchoring",
+   "kind": "recall",
+   "q": "Which two mechanisms produce anchoring?",
+   "a": "Adjustment from the anchor that stops too soon (System 2), and priming, in which the anchor evokes compatible information (System 1)."
+  },
+  {
+   "id": "biases/anchoring#2",
+   "page": "biases/anchoring",
+   "kind": "recall",
+   "q": "How do we compute the anchoring index?",
+   "a": "Divide the difference between the two groups' mean estimates by the difference between the anchors."
+  },
+  {
+   "id": "biases/anchoring#3",
+   "page": "biases/anchoring",
+   "kind": "recall",
+   "q": "Which antidote does Kahneman recommend against anchoring?",
+   "a": "Thinking the opposite: looking for reasons why the true value is far from the anchor."
+  },
+  {
+   "id": "biases/availability#1",
+   "page": "biases/availability",
+   "kind": "recall",
+   "q": "Which question does the availability heuristic substitute?",
+   "a": "It replaces \"how often?\" with \"how easily can I recall instances?\""
+  },
+  {
+   "id": "biases/availability#2",
+   "page": "biases/availability",
+   "kind": "recall",
+   "q": "Why did people who listed 12 instances of assertive behavior rate themselves as less assertive?",
+   "a": "Because listing the last instances was hard, and that experience of difficulty outweighed the amount listed."
+  },
+  {
+   "id": "biases/availability#3",
+   "page": "biases/availability",
+   "kind": "recall",
+   "q": "Why does the total of spouses' estimates of their share of housework exceed 100%?",
+   "a": "Because each recalls their own contributions more easily than the other's."
+  },
+  {
+   "id": "biases/law-of-small-numbers#1",
+   "page": "biases/law-of-small-numbers",
+   "kind": "recall",
+   "q": "Why are the counties with the lowest and the highest cancer rates alike?",
+   "a": "Because both are sparsely populated: small samples produce extreme results in both directions more often."
+  },
+  {
+   "id": "biases/law-of-small-numbers#2",
+   "page": "biases/law-of-small-numbers",
+   "kind": "recall",
+   "q": "What is wrong with the finding that the best schools are often small?",
+   "a": "Because of sample size, small schools are also more often among the worst; on average they aren't better."
+  },
+  {
+   "id": "biases/law-of-small-numbers#3",
+   "page": "biases/law-of-small-numbers",
+   "kind": "recall",
+   "q": "What is the law of small numbers?",
+   "a": "The mistaken belief that small samples faithfully reflect the population, as large ones do."
+  },
+  {
+   "id": "biases/linda#1",
+   "page": "biases/linda",
+   "kind": "recall",
+   "q": "Why is the answer \"bank teller and feminist\" wrong?",
+   "a": "Because a compound event can't be more probable than one of its parts: all feminist bank tellers are bank tellers."
+  },
+  {
+   "id": "biases/linda#2",
+   "page": "biases/linda",
+   "kind": "recall",
+   "q": "What is the difference between probability and plausibility?",
+   "a": "Probability is how often an event occurs; plausibility is the feeling of a story's coherence, which added details increase while probability decreases."
+  },
+  {
+   "id": "biases/linda#3",
+   "page": "biases/linda",
+   "kind": "recall",
+   "q": "Why did people pay more for the smaller dinnerware set?",
+   "a": "Because System 1 judges by the average quality of the pieces, not by the sum; the broken pieces lowered the average."
+  },
+  {
+   "id": "biases/representativeness#1",
+   "page": "biases/representativeness",
+   "kind": "recall",
+   "q": "What does the match between similarity rankings and probability rankings for Tom W. show?",
+   "a": "That people replace the question about probability with a question about similarity and ignore base rates."
+  },
+  {
+   "id": "biases/representativeness#2",
+   "page": "biases/representativeness",
+   "kind": "recall",
+   "q": "Which two steps make up Kahneman's Bayesian discipline?",
+   "a": "Anchor the judgment in the base rate and question the diagnosticity of the evidence."
+  },
+  {
+   "id": "biases/representativeness#3",
+   "page": "biases/representativeness",
+   "kind": "recall",
+   "q": "When is representativeness most misleading?",
+   "a": "When the base rate is very low or very high and when the evidence is unreliable."
+  },
+  {
    "id": "biases/wysiati#1",
    "page": "biases/wysiati",
    "kind": "recall",
@@ -253,6 +358,223 @@
    "a": "Judging risks and benefits by whether we like something; what we like seems beneficial and low-risk."
   },
   {
+   "id": "chapters/10-small-numbers#1",
+   "page": "chapters/10-small-numbers",
+   "kind": "recall",
+   "q": "Why do rural counties have both the lowest and the highest kidney cancer rates?",
+   "a": "Because they're small; small samples produce extreme results in both directions more often by chance."
+  },
+  {
+   "id": "chapters/10-small-numbers#2",
+   "page": "chapters/10-small-numbers",
+   "kind": "recall",
+   "q": "What is the law of small numbers?",
+   "a": "The mistaken belief that even small samples will closely reflect the population they come from."
+  },
+  {
+   "id": "chapters/10-small-numbers#3",
+   "page": "chapters/10-small-numbers",
+   "kind": "recall",
+   "q": "What did Miller and Sanjurjo find about the hot hand?",
+   "a": "That the original analysis contained a statistical bias; after correction, the data show a small but real effect."
+  },
+  {
+   "id": "chapters/11-anchors#1",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "What did the wheel-of-fortune experiment show?",
+   "a": "That a random number (10 or 65) moved estimates of the share of African nations in the UN (25 % vs 45 %)."
+  },
+  {
+   "id": "chapters/11-anchors#2",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "Which two mechanisms explain anchoring?",
+   "a": "Insufficient adjustment from the anchor (System 2) and priming of information consistent with the anchor (System 1)."
+  },
+  {
+   "id": "chapters/11-anchors#3",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "What is the anchoring index, and what was it for the redwood question?",
+   "a": "The difference in mean estimates divided by the difference in anchors; about 55 %."
+  },
+  {
+   "id": "chapters/11-anchors#4",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "How does Kahneman advise responding to an outrageous first offer?",
+   "a": "Refuse it firmly and make clear you won't negotiate on that basis, rather than anchoring your counteroffer on it."
+  },
+  {
+   "id": "chapters/12-availability#1",
+   "page": "chapters/12-availability",
+   "kind": "recall",
+   "q": "What is the availability heuristic?",
+   "a": "Judging frequency by how easily examples come to mind."
+  },
+  {
+   "id": "chapters/12-availability#2",
+   "page": "chapters/12-availability",
+   "kind": "recall",
+   "q": "Why did people who listed 12 assertive behaviors rate themselves as less assertive?",
+   "a": "Because listing the last examples was hard, and the difficulty felt like evidence that such examples are few; ease trumped content."
+  },
+  {
+   "id": "chapters/12-availability#3",
+   "page": "chapters/12-availability",
+   "kind": "recall",
+   "q": "Why does the sum of spouses' shares of housework exceed 100 %?",
+   "a": "Because we recall our own contributions more easily than others'."
+  },
+  {
+   "id": "chapters/13-availability-risk#1",
+   "page": "chapters/13-availability-risk",
+   "kind": "recall",
+   "q": "Why do people misjudge causes of death?",
+   "a": "Because they judge by ease of recall and emotional force, both driven by media coverage, not by statistics."
+  },
+  {
+   "id": "chapters/13-availability-risk#2",
+   "page": "chapters/13-availability-risk",
+   "kind": "recall",
+   "q": "What is an availability cascade?",
+   "a": "A self-reinforcing chain between coverage and public fear that turns a small danger into a public crisis and a policy response."
+  },
+  {
+   "id": "chapters/13-availability-risk#3",
+   "page": "chapters/13-availability-risk",
+   "kind": "recall",
+   "q": "How do Slovic's and Sunstein's positions differ?",
+   "a": "Slovic thinks public fears carry legitimate values and should be respected; Sunstein that the public is biased and policy should be guided by expert analysis."
+  },
+  {
+   "id": "chapters/14-tom-w#1",
+   "page": "chapters/14-tom-w",
+   "kind": "recall",
+   "q": "What did the Tom W experiment show?",
+   "a": "That rankings by probability matched rankings by similarity; the fields' base rates were ignored."
+  },
+  {
+   "id": "chapters/14-tom-w#2",
+   "page": "chapters/14-tom-w",
+   "kind": "recall",
+   "q": "Which two sins does the representativeness heuristic commit?",
+   "a": "It ignores base rates and disregards the quality (reliability) of the evidence."
+  },
+  {
+   "id": "chapters/14-tom-w#3",
+   "page": "chapters/14-tom-w",
+   "kind": "recall",
+   "q": "What does Kahneman recommend as Bayesian discipline?",
+   "a": "Start at a plausible base rate and question the diagnosticity of the evidence; adjust modestly."
+  },
+  {
+   "id": "chapters/15-linda#1",
+   "page": "chapters/15-linda",
+   "kind": "recall",
+   "q": "What is the conjunction fallacy?",
+   "a": "Judging the conjunction of two events (A and B) as more probable than one of them alone (A), which is logically impossible."
+  },
+  {
+   "id": "chapters/15-linda#2",
+   "page": "chapters/15-linda",
+   "kind": "recall",
+   "q": "What does \"less is more\" mean in Hsee's dinnerware experiment?",
+   "a": "In separate evaluation the smaller set without broken pieces got a higher price, because System 1 judges by average quality, not the sum."
+  },
+  {
+   "id": "chapters/15-linda#3",
+   "page": "chapters/15-linda",
+   "kind": "recall",
+   "q": "Which form of the question reduces the conjunction fallacy?",
+   "a": "The frequency form: \"of 100 people, how many are …\""
+  },
+  {
+   "id": "chapters/16-causes-statistics#1",
+   "page": "chapters/16-causes-statistics",
+   "kind": "recall",
+   "q": "What is the correct probability that the cab was Blue, and why do most people answer differently?",
+   "a": "41 %; most say 80 % (the witness's reliability) because they neglect the base rate (only 15 % of cabs are Blue)."
+  },
+  {
+   "id": "chapters/16-causes-statistics#2",
+   "page": "chapters/16-causes-statistics",
+   "kind": "recall",
+   "q": "What's the difference between statistical and causal base rates?",
+   "a": "Statistical ones are facts about a population that we neglect; causal ones change our view of the individual case, and we use them."
+  },
+  {
+   "id": "chapters/16-causes-statistics#3",
+   "page": "chapters/16-causes-statistics",
+   "kind": "recall",
+   "q": "What did Nisbett and Borgida show?",
+   "a": "That knowing the statistical result of the helping experiment didn't change predictions for individuals, but two surprising individual cases taught students to generalize correctly."
+  },
+  {
+   "id": "chapters/17-regression#1",
+   "page": "chapters/17-regression",
+   "kind": "recall",
+   "q": "Why is the performance after praise for an excellent one often worse?",
+   "a": "Because of regression to the mean: the excellent performance included luck that probably won't recur; the praise has nothing to do with it."
+  },
+  {
+   "id": "chapters/17-regression#2",
+   "page": "chapters/17-regression",
+   "kind": "recall",
+   "q": "What is the relationship between regression and correlation?",
+   "a": "They're the same phenomenon: wherever correlation is imperfect, at extreme values of one measure the other is on average closer to the mean."
+  },
+  {
+   "id": "chapters/17-regression#3",
+   "page": "chapters/17-regression",
+   "kind": "recall",
+   "q": "Why does testing a treatment for extreme cases need a control group?",
+   "a": "Because extreme cases would on average improve without treatment too, due to regression."
+  },
+  {
+   "id": "chapters/18-taming-predictions#1",
+   "page": "chapters/18-taming-predictions",
+   "kind": "recall",
+   "q": "Why is the intuitive prediction for Julie too extreme?",
+   "a": "Because intensity matching maps exceptional evidence onto an exceptional prediction and ignores that the link between early reading and college GPA is weak."
+  },
+  {
+   "id": "chapters/18-taming-predictions#2",
+   "page": "chapters/18-taming-predictions",
+   "kind": "recall",
+   "q": "What are the four steps for correcting an intuitive prediction?",
+   "a": "Baseline, intuitive prediction, estimate of the correlation, and a move from the baseline toward the intuition by a share equal to the correlation."
+  },
+  {
+   "id": "chapters/18-taming-predictions#3",
+   "page": "chapters/18-taming-predictions",
+   "kind": "recall",
+   "q": "Compute the corrected prediction: baseline 3.0, intuition 3.8, correlation 0.3.",
+   "a": "3.0 + 0.3 × (3.8 − 3.0) = 3.24."
+  },
+  {
+   "id": "concepts/availability-cascade#1",
+   "page": "concepts/availability-cascade",
+   "kind": "recall",
+   "q": "What is an availability cascade?",
+   "a": "A self-reinforcing chain between coverage of a danger, public fear and more coverage, leading to disproportionate policy measures."
+  },
+  {
+   "id": "concepts/availability-cascade#2",
+   "page": "concepts/availability-cascade",
+   "kind": "recall",
+   "q": "What is the affect heuristic?",
+   "a": "Judging risk and benefit with one feeling: what we like seems beneficial and safe."
+  },
+  {
+   "id": "concepts/availability-cascade#3",
+   "page": "concepts/availability-cascade",
+   "kind": "recall",
+   "q": "Where do Slovic and Sunstein disagree?",
+   "a": "Slovic regards public fear as a legitimate expression of values; Sunstein sees it as a distortion from which expert analysis should shield policy."
+  },
+  {
    "id": "concepts/cognitive-ease#1",
    "page": "concepts/cognitive-ease",
    "kind": "recall",
@@ -323,6 +645,27 @@
    "a": "Small samples, analytic flexibility (p-hacking) and experimenter expectations."
   },
   {
+   "id": "concepts/regression-to-the-mean#1",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "What is the best prediction of the second result if the first is z₁ = +2 and the correlation is 0.5?",
+   "a": "z₂ = r × z₁ = +1."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#2",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Why is there no regression with perfect correlation?",
+   "a": "Because the result is determined by the lasting factor alone, with no luck; the second result equals the first."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#3",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "What do the \"cover jinx\" and improvement after treating extreme cases have in common?",
+   "a": "Both can be pure regression to the mean: selection on an extreme result, followed by a more average one."
+  },
+  {
    "id": "concepts/substitution#1",
    "page": "concepts/substitution",
    "kind": "recall",
@@ -377,9 +720,149 @@
    "kind": "recall",
    "q": "Who proposed the terms System 1 and System 2?",
    "a": "Keith Stanovich and Richard West (2000)."
+  },
+  {
+   "id": "practices/corrected-prediction#1",
+   "page": "practices/corrected-prediction",
+   "kind": "recall",
+   "q": "What is the corrected prediction if the baseline is 50, the intuition 80 and the correlation 0.5?",
+   "a": "50 + 0.5 × (80 − 50) = 65."
+  },
+  {
+   "id": "practices/corrected-prediction#2",
+   "page": "practices/corrected-prediction",
+   "kind": "recall",
+   "q": "When does it make sense to accept a nonregressive prediction?",
+   "a": "When the cost of missing an exceptional case is much greater than the cost of wrong bets, and only as a conscious choice."
+  },
+  {
+   "id": "practices/corrected-prediction#3",
+   "page": "practices/corrected-prediction",
+   "kind": "recall",
+   "q": "Does the correction change the ranking of two candidates?",
+   "a": "No; it shrinks the gap between them, but the ranking stays."
+  },
+  {
+   "id": "studies/cab-problem#1",
+   "page": "studies/cab-problem",
+   "kind": "recall",
+   "q": "What is the correct probability that the cab was Blue, and why not 80%?",
+   "a": "41%: Blue cabs are rare, so among the 290 cases where the witness says \"Blue,\" 170 are misidentified Green cabs."
+  },
+  {
+   "id": "studies/cab-problem#2",
+   "page": "studies/cab-problem",
+   "kind": "recall",
+   "q": "Why do people take the base rate into account more in the causal version?",
+   "a": "Because a causal base rate says something about the individual case (reckless drivers) and fits into the story."
   }
  ],
  "sl": [
+  {
+   "id": "biases/anchoring#1",
+   "page": "biases/anchoring",
+   "kind": "recall",
+   "q": "Katera dva mehanizma ustvarjata sidranje?",
+   "a": "Prilagajanje od sidra, ki se prezgodaj ustavi (sistem 2), in spodbujanje, pri katerem sidro prikliče skladne informacije (sistem 1)."
+  },
+  {
+   "id": "biases/anchoring#2",
+   "page": "biases/anchoring",
+   "kind": "recall",
+   "q": "Kako izračunamo indeks sidranja?",
+   "a": "Razliko med povprečnima ocenama dveh skupin delimo z razliko med sidroma."
+  },
+  {
+   "id": "biases/anchoring#3",
+   "page": "biases/anchoring",
+   "kind": "recall",
+   "q": "Kateri protistrup Kahneman priporoča proti sidranju?",
+   "a": "Misliti nasprotno: iskati razloge, zakaj je prava vrednost daleč od sidra."
+  },
+  {
+   "id": "biases/availability#1",
+   "page": "biases/availability",
+   "kind": "recall",
+   "q": "Katero vprašanje zamenja hevristika razpoložljivosti?",
+   "a": "Vprašanje »kako pogosto?« zamenja z vprašanjem »kako lahko se spomnim primerov?«."
+  },
+  {
+   "id": "biases/availability#2",
+   "page": "biases/availability",
+   "kind": "recall",
+   "q": "Zakaj so se ljudje, ki so našteli 12 primerov samozavestnega vedenja, ocenili kot manj samozavestne?",
+   "a": "Ker je bilo naštevanje zadnjih primerov težko in je ta izkušnja težavnosti pretehtala količino naštetega."
+  },
+  {
+   "id": "biases/availability#3",
+   "page": "biases/availability",
+   "kind": "recall",
+   "q": "Zakaj vsota ocen zakoncev o deležu gospodinjskega dela preseže 100 %?",
+   "a": "Ker se vsak laže spomni lastnih prispevkov kot prispevkov drugega."
+  },
+  {
+   "id": "biases/law-of-small-numbers#1",
+   "page": "biases/law-of-small-numbers",
+   "kind": "recall",
+   "q": "Zakaj so okraji z najnižjo in najvišjo pojavnostjo raka podobni?",
+   "a": "Ker so oboji redko poseljeni: mali vzorci pogosteje dajejo skrajne rezultate v obe smeri."
+  },
+  {
+   "id": "biases/law-of-small-numbers#2",
+   "page": "biases/law-of-small-numbers",
+   "kind": "recall",
+   "q": "Kaj je narobe z ugotovitvijo, da so med najboljšimi šolami pogosto majhne?",
+   "a": "Majhne šole so zaradi velikosti vzorca pogosteje tudi med najslabšimi; v povprečju niso boljše."
+  },
+  {
+   "id": "biases/law-of-small-numbers#3",
+   "page": "biases/law-of-small-numbers",
+   "kind": "recall",
+   "q": "Kaj je zakon malih števil?",
+   "a": "Zmotno prepričanje, da majhni vzorci verno odražajo populacijo kot veliki."
+  },
+  {
+   "id": "biases/linda#1",
+   "page": "biases/linda",
+   "kind": "recall",
+   "q": "Zakaj je odgovor »bančna uslužbenka in feministka« napačen?",
+   "a": "Ker sestavljen dogodek ne more biti bolj verjeten od enega samega dela: vse feministične bančne uslužbenke so bančne uslužbenke."
+  },
+  {
+   "id": "biases/linda#2",
+   "page": "biases/linda",
+   "kind": "recall",
+   "q": "Kaj je razlika med verjetnostjo in verodostojnostjo zgodbe?",
+   "a": "Verjetnost je pogostost dogodka; verodostojnost je občutek koherentnosti zgodbe, ki se z dodanimi podrobnostmi poveča, verjetnost pa zmanjša."
+  },
+  {
+   "id": "biases/linda#3",
+   "page": "biases/linda",
+   "kind": "recall",
+   "q": "Zakaj so ljudje za manjši komplet posode plačali več?",
+   "a": "Ker sistem 1 presoja po povprečni kakovosti kosov, ne po vsoti; razbiti kosi so znižali povprečje."
+  },
+  {
+   "id": "biases/representativeness#1",
+   "page": "biases/representativeness",
+   "kind": "recall",
+   "q": "Kaj pokaže ujemanje med razvrstitvami po podobnosti in po verjetnosti pri Tomu W.?",
+   "a": "Da ljudje vprašanje o verjetnosti zamenjajo z vprašanjem o podobnosti in prezrejo osnovne verjetnosti."
+  },
+  {
+   "id": "biases/representativeness#2",
+   "page": "biases/representativeness",
+   "kind": "recall",
+   "q": "Katera dva koraka sestavljata Kahnemanovo Bayesovo disciplino?",
+   "a": "Sidrati presojo v osnovni verjetnosti in dvomiti o diagnostični vrednosti dokazov."
+  },
+  {
+   "id": "biases/representativeness#3",
+   "page": "biases/representativeness",
+   "kind": "recall",
+   "q": "Kdaj je reprezentativnost najbolj zavajajoča?",
+   "a": "Ko je osnovna verjetnost zelo nizka ali visoka in ko so dokazi nezanesljivi."
+  },
   {
    "id": "biases/wysiati#1",
    "page": "biases/wysiati",
@@ -633,6 +1116,223 @@
    "a": "Presoja tveganj in koristi po tem, ali nam je nekaj všeč; kar nam je všeč, se zdi koristno in malo tvegano."
   },
   {
+   "id": "chapters/10-small-numbers#1",
+   "page": "chapters/10-small-numbers",
+   "kind": "recall",
+   "q": "Zakaj imajo podeželska okrožja tako najnižjo kot najvišjo pogostost raka ledvic?",
+   "a": "Ker so majhna; majhni vzorci zaradi naključja pogosteje dajo skrajne rezultate v obe smeri."
+  },
+  {
+   "id": "chapters/10-small-numbers#2",
+   "page": "chapters/10-small-numbers",
+   "kind": "recall",
+   "q": "Kaj je zakon malih števil?",
+   "a": "Napačno prepričanje, da bodo tudi majhni vzorci natančno odražali populacijo, iz katere so vzeti."
+  },
+  {
+   "id": "chapters/10-small-numbers#3",
+   "page": "chapters/10-small-numbers",
+   "kind": "recall",
+   "q": "Kaj sta Miller in Sanjurjo ugotovila o vroči roki?",
+   "a": "Da je izvirna analiza vsebovala statistično pristranost; po popravku podatki kažejo majhen, a resničen učinek."
+  },
+  {
+   "id": "chapters/11-anchors#1",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus s kolesom sreče?",
+   "a": "Da je naključno število (10 ali 65) premaknilo oceno deleža afriških držav v OZN (25 % proti 45 %)."
+  },
+  {
+   "id": "chapters/11-anchors#2",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "Katera dva mehanizma razložita sidranje?",
+   "a": "Nezadostno prilagajanje od sidra (sistem 2) in predhodno spodbujanje podatkov, skladnih s sidrom (sistem 1)."
+  },
+  {
+   "id": "chapters/11-anchors#3",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "Kaj je indeks sidranja in koliko je znašal pri vprašanju o sekvoji?",
+   "a": "Razlika povprečnih ocen deljena z razliko sider; okoli 55 %."
+  },
+  {
+   "id": "chapters/11-anchors#4",
+   "page": "chapters/11-anchors",
+   "kind": "recall",
+   "q": "Kako Kahneman svetuje odgovoriti na nesramno prvo ponudbo?",
+   "a": "Odločno jo zavrni in pokaži, da se na tej osnovi ne pogajaš, namesto da protiponudbo sidraš ob njej."
+  },
+  {
+   "id": "chapters/12-availability#1",
+   "page": "chapters/12-availability",
+   "kind": "recall",
+   "q": "Kaj je hevristika razpoložljivosti?",
+   "a": "Ocenjevanje pogostosti po tem, kako lahko se spomnimo primerov."
+  },
+  {
+   "id": "chapters/12-availability#2",
+   "page": "chapters/12-availability",
+   "kind": "recall",
+   "q": "Zakaj so se ljudje, ki so našteli 12 primerov samozavestnega vedenja, ocenili kot manj samozavestne?",
+   "a": "Ker je bilo naštevanje zadnjih primerov težko, težava pa je bila videti kot dokaz, da takih primerov ni veliko; lahkost je premagala vsebino."
+  },
+  {
+   "id": "chapters/12-availability#3",
+   "page": "chapters/12-availability",
+   "kind": "recall",
+   "q": "Zakaj vsota deležev zakoncev pri gospodinjskem delu preseže 100 %?",
+   "a": "Ker se lastnih prispevkov spomnimo laže kot tujih."
+  },
+  {
+   "id": "chapters/13-availability-risk#1",
+   "page": "chapters/13-availability-risk",
+   "kind": "recall",
+   "q": "Zakaj se ljudje motijo pri ocenah vzrokov smrti?",
+   "a": "Ker presojajo po lahkosti priklica in čustveni moči, ki ju poganja medijsko poročanje, ne po statistiki."
+  },
+  {
+   "id": "chapters/13-availability-risk#2",
+   "page": "chapters/13-availability-risk",
+   "kind": "recall",
+   "q": "Kaj je kaskada razpoložljivosti?",
+   "a": "Samookrepitvena veriga med poročanjem in javnim strahom, ki majhno nevarnost spremeni v javno krizo in politični odziv."
+  },
+  {
+   "id": "chapters/13-availability-risk#3",
+   "page": "chapters/13-availability-risk",
+   "kind": "recall",
+   "q": "Kako se razlikujeta Slovicevo in Sunsteinovo stališče?",
+   "a": "Slovic meni, da imajo javni strahovi legitimne vrednote in jih je treba spoštovati; Sunstein, da je javnost pristranska in naj politiko vodijo strokovne analize."
+  },
+  {
+   "id": "chapters/14-tom-w#1",
+   "page": "chapters/14-tom-w",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus s Tomom W.?",
+   "a": "Da so se razvrstitve po verjetnosti ujemale z razvrstitvami po podobnosti; osnovne verjetnosti smeri so bile prezrte."
+  },
+  {
+   "id": "chapters/14-tom-w#2",
+   "page": "chapters/14-tom-w",
+   "kind": "recall",
+   "q": "Kateri dve napaki naredi hevristika reprezentativnosti?",
+   "a": "Prezre osnovne verjetnosti in ne upošteva kakovosti (zanesljivosti) dokazov."
+  },
+  {
+   "id": "chapters/14-tom-w#3",
+   "page": "chapters/14-tom-w",
+   "kind": "recall",
+   "q": "Kaj Kahneman priporoča kot Bayesovo disciplino?",
+   "a": "Začni pri verjetni osnovni verjetnosti in dvomi o diagnostični vrednosti dokazov; prilagajaj zmerno."
+  },
+  {
+   "id": "chapters/15-linda#1",
+   "page": "chapters/15-linda",
+   "kind": "recall",
+   "q": "Kaj je konjunkcijska zmota?",
+   "a": "Presoja, da je konjunkcija dveh dogodkov (A in B) bolj verjetna od enega samega (A), kar je logično nemogoče."
+  },
+  {
+   "id": "chapters/15-linda#2",
+   "page": "chapters/15-linda",
+   "kind": "recall",
+   "q": "Kaj pomeni »manj je več« v Hseejevem poskusu s posodo?",
+   "a": "V ločeni presoji je manjši komplet brez razbitih kosov dobil višjo ceno, ker sistem 1 presoja po povprečni kakovosti, ne po vsoti."
+  },
+  {
+   "id": "chapters/15-linda#3",
+   "page": "chapters/15-linda",
+   "kind": "recall",
+   "q": "Katera oblika vprašanja zmanjša konjunkcijsko zmoto?",
+   "a": "Frekvenčna: »od 100 oseb, koliko jih je …«."
+  },
+  {
+   "id": "chapters/16-causes-statistics#1",
+   "page": "chapters/16-causes-statistics",
+   "kind": "recall",
+   "q": "Kolikšna je pravilna verjetnost, da je bil taksi moder, in zakaj večina odgovori drugače?",
+   "a": "41 %; večina odgovori 80 % (zanesljivost priče), ker zanemari osnovno verjetnost (le 15 % taksijev je modrih)."
+  },
+  {
+   "id": "chapters/16-causes-statistics#2",
+   "page": "chapters/16-causes-statistics",
+   "kind": "recall",
+   "q": "Kakšna je razlika med statističnimi in vzročnimi osnovnimi verjetnostmi?",
+   "a": "Statistične so dejstva o populaciji, ki jih zanemarimo; vzročne spremenijo predstavo o posameznem primeru in jih upoštevamo."
+  },
+  {
+   "id": "chapters/16-causes-statistics#3",
+   "page": "chapters/16-causes-statistics",
+   "kind": "recall",
+   "q": "Kaj sta pokazala Nisbett in Borgida?",
+   "a": "Da poznavanje statističnega izida poskusa s pomočjo ni spremenilo napovedi za posameznike, presenetljiva posamezna primera pa sta študente naučila pravilno posplošiti."
+  },
+  {
+   "id": "chapters/17-regression#1",
+   "page": "chapters/17-regression",
+   "kind": "recall",
+   "q": "Zakaj je po pohvali odlične izvedbe naslednja pogosto slabša?",
+   "a": "Zaradi regresije k povprečju: odlična izvedba je vključevala srečo, ki se verjetno ne ponovi; pohvala s tem nima zveze."
+  },
+  {
+   "id": "chapters/17-regression#2",
+   "page": "chapters/17-regression",
+   "kind": "recall",
+   "q": "Kakšna je zveza med regresijo in korelacijo?",
+   "a": "Sta isti pojav: kjer korelacija ni popolna, so pri skrajnih vrednostih ene mere vrednosti druge v povprečju bližje povprečju."
+  },
+  {
+   "id": "chapters/17-regression#3",
+   "page": "chapters/17-regression",
+   "kind": "recall",
+   "q": "Zakaj je pri preizkušanju zdravljenja skrajnih primerov potrebna kontrolna skupina?",
+   "a": "Ker bi se skrajni primeri v povprečju izboljšali tudi brez zdravljenja zaradi regresije."
+  },
+  {
+   "id": "chapters/18-taming-predictions#1",
+   "page": "chapters/18-taming-predictions",
+   "kind": "recall",
+   "q": "Zakaj je intuitivna napoved za Julie preveč skrajna?",
+   "a": "Ker z ujemanjem intenzivnosti preslika izjemen dokaz v izjemno napoved in ne upošteva, da je zveza med zgodnjim branjem in oceno na univerzi šibka."
+  },
+  {
+   "id": "chapters/18-taming-predictions#2",
+   "page": "chapters/18-taming-predictions",
+   "kind": "recall",
+   "q": "Kateri so štirje koraki popravljanja intuitivne napovedi?",
+   "a": "Izhodišče, intuitivna napoved, ocena korelacije in premik od izhodišča proti intuiciji za delež, enak korelaciji."
+  },
+  {
+   "id": "chapters/18-taming-predictions#3",
+   "page": "chapters/18-taming-predictions",
+   "kind": "recall",
+   "q": "Izračunaj popravljeno napoved: izhodišče 3,0, intuicija 3,8, korelacija 0,3.",
+   "a": "3,0 + 0,3 × (3,8 − 3,0) = 3,24."
+  },
+  {
+   "id": "concepts/availability-cascade#1",
+   "page": "concepts/availability-cascade",
+   "kind": "recall",
+   "q": "Kaj je kaskada razpoložljivosti?",
+   "a": "Samookrepitvena veriga med poročanjem o nevarnosti, javnim strahom in še več poročanja, ki vodi do nesorazmernih političnih ukrepov."
+  },
+  {
+   "id": "concepts/availability-cascade#2",
+   "page": "concepts/availability-cascade",
+   "kind": "recall",
+   "q": "Kaj je hevristika afekta?",
+   "a": "Presojanje tveganja in koristi z enim občutkom: kar nam je všeč, se zdi koristno in varno."
+  },
+  {
+   "id": "concepts/availability-cascade#3",
+   "page": "concepts/availability-cascade",
+   "kind": "recall",
+   "q": "V čem se Slovic in Sunstein razhajata?",
+   "a": "Slovic javni strah šteje za legitimen izraz vrednot, Sunstein za izkrivljanje, pred katerim mora strokovna analiza zaščititi politiko."
+  },
+  {
    "id": "concepts/cognitive-ease#1",
    "page": "concepts/cognitive-ease",
    "kind": "recall",
@@ -703,6 +1403,27 @@
    "a": "Majhni vzorci, prožnost analize (p-hacking) in pričakovanja eksperimentatorjev."
   },
   {
+   "id": "concepts/regression-to-the-mean#1",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Kakšna je najboljša napoved drugega rezultata, če je prvi z₁ = +2 in korelacija 0,5?",
+   "a": "z₂ = r × z₁ = +1."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#2",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Zakaj pri popolni korelaciji regresije ni?",
+   "a": "Ker rezultat določa le trajen dejavnik, sreče ni; drugi rezultat je enak prvemu."
+  },
+  {
+   "id": "concepts/regression-to-the-mean#3",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "recall",
+   "q": "Kaj ima skupno »prekletstvo naslovnice« in izboljšanje po zdravljenju skrajnih primerov?",
+   "a": "Oboje je lahko le regresija k povprečju: izbor po skrajnem rezultatu, ki mu sledi povprečnejši."
+  },
+  {
    "id": "concepts/substitution#1",
    "page": "concepts/substitution",
    "kind": "recall",
@@ -757,6 +1478,41 @@
    "kind": "recall",
    "q": "Kdo je predlagal izraza sistem 1 in sistem 2?",
    "a": "Keith Stanovich in Richard West (2000)."
+  },
+  {
+   "id": "practices/corrected-prediction#1",
+   "page": "practices/corrected-prediction",
+   "kind": "recall",
+   "q": "Kolikšna je popravljena napoved, če je izhodišče 50, intuicija 80 in korelacija 0,5?",
+   "a": "50 + 0,5 × (80 − 50) = 65."
+  },
+  {
+   "id": "practices/corrected-prediction#2",
+   "page": "practices/corrected-prediction",
+   "kind": "recall",
+   "q": "Kdaj je smiselno sprejeti neregresivno napoved?",
+   "a": "Kadar je strošek, da zamudiš izjemen primer, veliko večji od stroška napačnih stav, in le kot zavestno izbiro."
+  },
+  {
+   "id": "practices/corrected-prediction#3",
+   "page": "practices/corrected-prediction",
+   "kind": "recall",
+   "q": "Ali popravek spremeni vrstni red dveh kandidatov?",
+   "a": "Ne; zmanjša razliko med njima, vrstni red pa ostane."
+  },
+  {
+   "id": "studies/cab-problem#1",
+   "page": "studies/cab-problem",
+   "kind": "recall",
+   "q": "Kolikšna je pravilna verjetnost, da je bil taksi moder, in zakaj ne 80 %?",
+   "a": "41 %: modrih taksijev je malo, zato je med 290 primeri, ko priča reče »moder«, 170 napačnih prepoznav zelenih taksijev."
+  },
+  {
+   "id": "studies/cab-problem#2",
+   "page": "studies/cab-problem",
+   "kind": "recall",
+   "q": "Zakaj ljudje v vzročni različici bolj upoštevajo osnovno verjetnost?",
+   "a": "Ker vzročna osnovna verjetnost pove nekaj o posameznem primeru (neprevidni vozniki) in se vključi v zgodbo."
   }
  ]
 }
