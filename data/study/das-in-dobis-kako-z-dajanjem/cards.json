@@ -169,6 +169,97 @@
    "a": "Because customers persuade themselves when they say their needs out loud, and questions lower resistance to persuasion."
   },
   {
+   "id": "chapters/06-motivation#1",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "What's the difference between a selfless and an otherish giver?",
+   "a": "The selfless giver has high concern for others and low concern for themselves; the otherish giver has high concern for both. The selfless giver burns out; the otherish one stays at the top and even gives more."
+  },
+  {
+   "id": "chapters/06-motivation#2",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "Why do givers burn out, according to Grant?",
+   "a": "Because they don't see the impact of their giving (an impact vacuum), not because they give too much."
+  },
+  {
+   "id": "chapters/06-motivation#3",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "What was the effect of a five-minute meeting with a scholarship student in the call center?",
+   "a": "A month later the callers spent 142 % more time on the phone and raised 171 % more money."
+  },
+  {
+   "id": "chapters/06-motivation#4",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "According to the research Grant cites, how much volunteering a year is best for well-being?",
+   "a": "About 100 hours a year, roughly 2 hours a week."
+  },
+  {
+   "id": "chapters/06-motivation#5",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "Name three of the six ways givers maintain motivation.",
+   "a": "E.g. strengthening the sense of impact, chunking giving, about 100 hours a year (also changing the context, giving out of engagement, social support)."
+  },
+  {
+   "id": "chapters/07-chump-change#1",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "Which three traps turn a giver into a doormat?",
+   "a": "Being too trusting, too empathetic and too timid."
+  },
+  {
+   "id": "chapters/07-chump-change#2",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "What is sincerity screening?",
+   "a": "Judging whether someone is a giver or a taker by how they treat others, not by how agreeable they are."
+  },
+  {
+   "id": "chapters/07-chump-change#3",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "What is generous tit for tat?",
+   "a": "A strategy: start by trusting, respond in kind to exploitation, but occasionally (about a third of the time) forgive and cooperate again."
+  },
+  {
+   "id": "chapters/07-chump-change#4",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "What does being empathetic \"in the head, not the heart\" mean?",
+   "a": "Taking the other person's perspective (understanding what they think and want) rather than identifying with their feelings, so that a giver doesn't concede too much to a taker."
+  },
+  {
+   "id": "chapters/07-chump-change#5",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "Why do givers negotiate better as advocates?",
+   "a": "Because it's easier for them to be assertive when standing up for others (family, team) than when asking for themselves."
+  },
+  {
+   "id": "concepts/advocacy#1",
+   "page": "concepts/advocacy",
+   "kind": "recall",
+   "q": "Why do givers negotiate poorly for themselves?",
+   "a": "Because they feel selfish asking for themselves and concede in advance to protect the relationship."
+  },
+  {
+   "id": "concepts/advocacy#2",
+   "page": "concepts/advocacy",
+   "kind": "recall",
+   "q": "What is advocacy reframing?",
+   "a": "When negotiating for yourself, you think of yourself as an advocate for someone else affected by the outcome (e.g. your family); the giver's motivation then supports being demanding."
+  },
+  {
+   "id": "concepts/advocacy#3",
+   "page": "concepts/advocacy",
+   "kind": "recall",
+   "q": "What is a relational account?",
+   "a": "Explaining a limit or refusal through concern for others rather than self-interest, so the relationship stays good."
+  },
+  {
    "id": "concepts/dormant-ties#1",
    "page": "concepts/dormant-ties",
    "kind": "recall",
@@ -209,6 +300,55 @@
    "kind": "recall",
    "q": "Which practical measure reduces escalation of commitment?",
    "a": "Having someone who didn't make the decision decide whether to continue; stopping criteria set in advance; asking \"would we invest from scratch today?\"."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#1",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "How does generous tit for tat work?",
+   "a": "Start by cooperating, cooperate when the other cooperates, usually answer a defection with a defection, but forgive about a third of defections and cooperate anyway."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#2",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "Why does generous tit for tat beat plain tit for tat when mistakes happen?",
+   "a": "Because plain tit for tat falls into an endless chain of retaliation after a mistake, while the generous version occasionally breaks the chain and restores cooperation."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#3",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "What happens if the generous player forgives every defection?",
+   "a": "They become a selfless giver whom takers exploit; plain tit for tat takes over."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#4",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "Who showed that the generous variant wins in a world with mistakes?",
+   "a": "Martin Nowak and Karl Sigmund (1992)."
+  },
+  {
+   "id": "concepts/otherish-giving#1",
+   "page": "concepts/otherish-giving",
+   "kind": "recall",
+   "q": "Which four stances come from concern for others and concern for self?",
+   "a": "Selfless giver (high for others, low for self), otherish giver (high for both), taker (low for others, high for self) and apathy (low for both)."
+  },
+  {
+   "id": "concepts/otherish-giving#2",
+   "page": "concepts/otherish-giving",
+   "kind": "recall",
+   "q": "Why do otherish givers give more than selfless ones?",
+   "a": "Because they last: they don't burn out, so their total help over time is greater."
+  },
+  {
+   "id": "concepts/otherish-giving#3",
+   "page": "concepts/otherish-giving",
+   "kind": "recall",
+   "q": "What does the simulation show about visible impact compared with fewer hours?",
+   "a": "Visible impact (energy stays at 79 with 10 hours) protects more than shorter hours; doubling the hours barely increases actual help."
   },
   {
    "id": "concepts/powerless-communication#1",
@@ -295,6 +435,34 @@
    "a": "List the contributions of others before estimating your own share."
   },
   {
+   "id": "concepts/sincerity-screening#1",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "Why isn't agreeableness a reliable sign of a giver?",
+   "a": "Because agreeableness is the outer veneer while giving style is the inner motivation; they're independent, so there are agreeable takers and disagreeable givers."
+  },
+  {
+   "id": "concepts/sincerity-screening#2",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "In the agreeableness × style matrix, who is the most dangerous and who is the most undervalued?",
+   "a": "The most dangerous is the agreeable taker (faker); the most undervalued is the disagreeable giver."
+  },
+  {
+   "id": "concepts/sincerity-screening#3",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "What does \"empathetic in the head, not the heart\" mean?",
+   "a": "You understand what the other person thinks and wants (perspective taking) without taking on their feelings, so a taker can't manipulate you through pity."
+  },
+  {
+   "id": "concepts/sincerity-screening#4",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "What does a giver do after spotting a taker?",
+   "a": "Switches to matching, following generous tit for tat: no longer gives unconditionally, but still forgives occasionally."
+  },
+  {
    "id": "concepts/success-ladder#1",
    "page": "concepts/success-ladder",
    "kind": "recall",
@@ -379,6 +547,27 @@
    "a": "By indirect routes: through reputation and through people they helped who help others or recommend them."
   },
   {
+   "id": "practices/hundred-hour-rule#1",
+   "page": "practices/hundred-hour-rule",
+   "kind": "recall",
+   "q": "According to the research Grant cites, how much volunteering a year is enough for well-being benefits?",
+   "a": "About 100 hours a year, roughly 2 hours a week."
+  },
+  {
+   "id": "practices/hundred-hour-rule#2",
+   "page": "practices/hundred-hour-rule",
+   "kind": "recall",
+   "q": "What did Lyubomirsky, Sheldon and Schkade find about acts of kindness?",
+   "a": "That only those who did their five weekly acts of kindness on one day became happier, not those who spread them over the week."
+  },
+  {
+   "id": "practices/hundred-hour-rule#3",
+   "page": "practices/hundred-hour-rule",
+   "kind": "recall",
+   "q": "Is more than 100 hours a year better?",
+   "a": "Not necessarily: the benefits don't grow much above that level, and with very large amounts they may even decline."
+  },
+  {
    "id": "studies/givers-at-both-ends#1",
    "page": "studies/givers-at-both-ends",
    "kind": "recall",
@@ -398,6 +587,27 @@
    "kind": "recall",
    "q": "What's the main methodological limitation of these studies?",
    "a": "They're correlational: they don't show that giving causes success; success might also enable giving."
+  },
+  {
+   "id": "studies/impact-contact#1",
+   "page": "studies/impact-contact",
+   "kind": "recall",
+   "q": "What happened to callers who spent five minutes talking with a scholarship student?",
+   "a": "A month later they spent 142 % more time on the phone and raised 171 % more money."
+  },
+  {
+   "id": "studies/impact-contact#2",
+   "page": "studies/impact-contact",
+   "kind": "recall",
+   "q": "Why did the letter-only group matter?",
+   "a": "It showed that information about impact isn't enough; personal contact made the difference."
+  },
+  {
+   "id": "studies/impact-contact#3",
+   "page": "studies/impact-contact",
+   "kind": "recall",
+   "q": "What's the main limitation of this experiment?",
+   "a": "A small sample and a short follow-up; the effect size is usually smaller in other studies."
   },
   {
    "id": "studies/stars-and-teams#1",
@@ -591,6 +801,97 @@
    "a": "Ker se kupci prepričajo sami, ko na glas povedo svoje potrebe, in ker vprašanja zmanjšajo odpor do prepričevanja."
   },
   {
+   "id": "chapters/06-motivation#1",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "Kakšna je razlika med nesebičnim in preudarnim dajalcem?",
+   "a": "Nesebični ima visoko skrb za druge in nizko zase; preudarni ima visoko skrb za oboje. Nesebični izgori, preudarni ostane na vrhu in da celo več."
+  },
+  {
+   "id": "chapters/06-motivation#2",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "Zakaj po Grantu dajalci izgorijo?",
+   "a": "Ker ne vidijo učinka svojega dajanja (praznina učinka), ne zato, ker dajo preveč."
+  },
+  {
+   "id": "chapters/06-motivation#3",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "Kakšen je bil učinek petminutnega srečanja s štipendistom v klicnem centru?",
+   "a": "Mesec kasneje so klicatelji na telefonu preživeli 142 % več časa in zbrali 171 % več denarja."
+  },
+  {
+   "id": "chapters/06-motivation#4",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "Koliko prostovoljnega dela na leto je po raziskavah, ki jih navaja Grant, najbolj koristno za dobro počutje?",
+   "a": "Okoli 100 ur na leto, kar je približno 2 uri na teden."
+  },
+  {
+   "id": "chapters/06-motivation#5",
+   "page": "chapters/06-motivation",
+   "kind": "recall",
+   "q": "Naštej tri od šestih načinov, kako dajalci ohranjajo motivacijo.",
+   "a": "Npr. okrepiti občutek učinka, združiti dajanje v bloke, okoli 100 ur na leto (tudi spremeniti okolje, dajati iz zanimanja, socialna opora)."
+  },
+  {
+   "id": "chapters/07-chump-change#1",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "Katere tri pasti naredijo dajalca predpražnik?",
+   "a": "Preveč zaupljivosti, preveč empatije in preveč plašnosti."
+  },
+  {
+   "id": "chapters/07-chump-change#2",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "Kaj je preverjanje iskrenosti?",
+   "a": "Presojanje, ali je sogovornik dajalec ali jemalec, po tem, kako ravna z drugimi, ne po tem, kako prijazen je."
+  },
+  {
+   "id": "chapters/07-chump-change#3",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "Kaj je velikodušno milo za drago?",
+   "a": "Strategija: začni z zaupanjem, na izkoriščanje odgovori enako, a občasno (približno tretjino primerov) odpusti in spet sodeluj."
+  },
+  {
+   "id": "chapters/07-chump-change#4",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "Kaj pomeni biti empatičen »v glavi, ne v srcu«?",
+   "a": "Prevzeti perspektivo drugega (razumeti, kaj misli in želi), ne pa se poistovetiti z njegovimi čustvi; tako dajalec v pogajanju z jemalcem ne popusti preveč."
+  },
+  {
+   "id": "chapters/07-chump-change#5",
+   "page": "chapters/07-chump-change",
+   "kind": "recall",
+   "q": "Zakaj se dajalci bolje pogajajo kot zagovorniki?",
+   "a": "Ker jim je laže biti odločen, ko se zavzemajo za druge (družino, ekipo), kot ko prosijo zase."
+  },
+  {
+   "id": "concepts/advocacy#1",
+   "page": "concepts/advocacy",
+   "kind": "recall",
+   "q": "Zakaj se dajalci slabo pogajajo zase?",
+   "a": "Ker se pri zahtevah zase počutijo sebične in popuščajo vnaprej, da bi ohranili odnos."
+  },
+  {
+   "id": "concepts/advocacy#2",
+   "page": "concepts/advocacy",
+   "kind": "recall",
+   "q": "Kaj je zagovorniško preokvirjanje?",
+   "a": "Ko se pogajaš zase, razmišljaš o sebi kot zagovorniku nekoga drugega, na kogar vpliva izid (npr. družine); dajalčeva motivacija takrat podpira zahtevnost."
+  },
+  {
+   "id": "concepts/advocacy#3",
+   "page": "concepts/advocacy",
+   "kind": "recall",
+   "q": "Kaj je odnosni račun?",
+   "a": "Pojasnilo meje ali zavrnitve s skrbjo za druge, ne z osebnim interesom, da odnos ostane dober."
+  },
+  {
    "id": "concepts/dormant-ties#1",
    "page": "concepts/dormant-ties",
    "kind": "recall",
@@ -631,6 +932,55 @@
    "kind": "recall",
    "q": "Kateri praktični ukrep zmanjša stopnjevanje zaveze?",
    "a": "O nadaljevanju naj odloča nekdo, ki odločitve ni sprejel; vnaprej določena merila za ustavitev; vprašanje »bi danes vložili od nič?«."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#1",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "Kako deluje velikodušno milo za drago?",
+   "a": "Začni s sodelovanjem, sodeluj, ko drugi sodeluje, na izdajo praviloma odgovori z izdajo, a približno tretjino izdaj odpusti in vseeno sodeluj."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#2",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "Zakaj velikodušno milo za drago premaga navadno milo za drago, ko so v igri napake?",
+   "a": "Ker navadno milo za drago po napaki zapade v neskončno verigo maščevanja, velikodušno pa verigo občasno prekine in obnovi sodelovanje."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#3",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "Kaj se zgodi, če velikodušni igralec odpusti vse izdaje?",
+   "a": "Postane nesebični dajalec, ki ga jemalci izkoriščajo; prevlado prevzame navadno milo za drago."
+  },
+  {
+   "id": "concepts/generous-tit-for-tat#4",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "recall",
+   "q": "Kdo je pokazal, da v svetu z napakami prevlada velikodušna različica?",
+   "a": "Martin Nowak in Karl Sigmund (1992)."
+  },
+  {
+   "id": "concepts/otherish-giving#1",
+   "page": "concepts/otherish-giving",
+   "kind": "recall",
+   "q": "Katere štiri drže nastanejo iz skrbi za druge in skrbi zase?",
+   "a": "Nesebični dajalec (visoka za druge, nizka zase), preudarni dajalec (visoka za oboje), jemalec (nizka za druge, visoka zase) in apatija (nizka za oboje)."
+  },
+  {
+   "id": "concepts/otherish-giving#2",
+   "page": "concepts/otherish-giving",
+   "kind": "recall",
+   "q": "Zakaj preudarni dajalci dajo več kot nesebični?",
+   "a": "Ker zdržijo: ne izgorijo, zato je njihova skupna pomoč skozi čas večja."
+  },
+  {
+   "id": "concepts/otherish-giving#3",
+   "page": "concepts/otherish-giving",
+   "kind": "recall",
+   "q": "Kaj simulacija pokaže o učinku vidnega učinka v primerjavi z manj urami?",
+   "a": "Viden učinek (energija ostane pri 79 ob 10 urah) varuje bolj kot krajše ure; podvojitev ur skoraj ne poveča dejanske pomoči."
   },
   {
    "id": "concepts/powerless-communication#1",
@@ -717,6 +1067,34 @@
    "a": "Pred oceno lastnega deleža našteti prispevke drugih."
   },
   {
+   "id": "concepts/sincerity-screening#1",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "Zakaj prijetnost ni zanesljiv znak dajalca?",
+   "a": "Ker je prijetnost zunanja podoba, slog dajanja pa notranja motivacija; sta neodvisni, zato obstajajo prijetni jemalci in neprijetni dajalci."
+  },
+  {
+   "id": "concepts/sincerity-screening#2",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "Kdo je v matriki prijetnosti in sloga najnevarnejši in kdo najbolj podcenjen?",
+   "a": "Najnevarnejši je prijeten jemalec (hinavec), najbolj podcenjen pa neprijeten dajalec."
+  },
+  {
+   "id": "concepts/sincerity-screening#3",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "Kaj pomeni »empatičen z glavo, ne s srcem«?",
+   "a": "Razumeš, kaj drugi misli in hoče (zavzemanje perspektive), ne da bi prevzel njegova čustva, zato ti jemalec ne more manipulirati z usmiljenjem."
+  },
+  {
+   "id": "concepts/sincerity-screening#4",
+   "page": "concepts/sincerity-screening",
+   "kind": "recall",
+   "q": "Kaj naredi dajalec, ko prepozna jemalca?",
+   "a": "Preklopi na izravnavo, po velikodušnem milo za drago: ne daje več brezpogojno, a občasno še odpusti."
+  },
+  {
    "id": "concepts/success-ladder#1",
    "page": "concepts/success-ladder",
    "kind": "recall",
@@ -801,6 +1179,27 @@
    "a": "Po posrednih poteh: prek slovesa in ljudi, ki jim je pomagal in ki pomagajo naprej ali ga priporočijo."
   },
   {
+   "id": "practices/hundred-hour-rule#1",
+   "page": "practices/hundred-hour-rule",
+   "kind": "recall",
+   "q": "Koliko prostovoljnega dela na leto je po raziskavah, ki jih navaja Grant, dovolj za koristi za dobro počutje?",
+   "a": "Okoli 100 ur na leto, kar je približno 2 uri na teden."
+  },
+  {
+   "id": "practices/hundred-hour-rule#2",
+   "page": "practices/hundred-hour-rule",
+   "kind": "recall",
+   "q": "Kaj so ugotovili Lyubomirsky, Sheldon in Schkade o prijaznih dejanjih?",
+   "a": "Da so bili srečnejši le tisti, ki so pet prijaznih dejanj na teden naredili v enem dnevu, ne tisti, ki so jih razpršili čez teden."
+  },
+  {
+   "id": "practices/hundred-hour-rule#3",
+   "page": "practices/hundred-hour-rule",
+   "kind": "recall",
+   "q": "Ali je več kot 100 ur na leto bolje?",
+   "a": "Ne nujno: koristi nad to mejo ne rastejo bistveno, pri zelo veliki količini lahko celo upadejo."
+  },
+  {
    "id": "studies/givers-at-both-ends#1",
    "page": "studies/givers-at-both-ends",
    "kind": "recall",
@@ -820,6 +1219,27 @@
    "kind": "recall",
    "q": "Kaj je glavna metodološka omejitev teh raziskav?",
    "a": "So korelacijske: ne pokažejo, da dajanje povzroči uspeh; možno je tudi, da uspeh omogoči dajanje."
+  },
+  {
+   "id": "studies/impact-contact#1",
+   "page": "studies/impact-contact",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo s klicatelji, ki so pet minut govorili s štipendistom?",
+   "a": "Mesec kasneje so na telefonu preživeli 142 % več časa in zbrali 171 % več denarja."
+  },
+  {
+   "id": "studies/impact-contact#2",
+   "page": "studies/impact-contact",
+   "kind": "recall",
+   "q": "Zakaj je bila skupina, ki je le prebrala pismo, pomembna?",
+   "a": "Pokazala je, da informacija o učinku ni dovolj; razliko je naredil osebni stik."
+  },
+  {
+   "id": "studies/impact-contact#3",
+   "page": "studies/impact-contact",
+   "kind": "recall",
+   "q": "Kaj je glavna omejitev tega poskusa?",
+   "a": "Majhen vzorec in kratko obdobje spremljanja; velikost učinka je v drugih raziskavah običajno manjša."
   },
   {
    "id": "studies/stars-and-teams#1",

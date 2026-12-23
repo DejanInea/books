@@ -91,6 +91,47 @@
    "inline": true
   },
   {
+   "page": "chapters/06-motivation",
+   "chapter": 6,
+   "text": "⚠️ check the name, from memory Conrey Callahan, and the details of her story",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-motivation",
+   "chapter": 6,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-chump-change",
+   "chapter": 7,
+   "text": "⚠️ check the name, from memory Lillian Bauer, and the details",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-chump-change",
+   "chapter": 7,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "concepts/advocacy",
+   "chapter": 7,
+   "text": "⚠️ we don't know the book's numbers; check against the book",
+   "inline": true
+  },
+  {
+   "page": "concepts/advocacy",
+   "chapter": 7,
+   "text": "Summaries mention a consultant (**Lillian Bauer**) who, as a giver, negotiated poorly for pay and promotion for a long time until she began thinking of herself as representing her family. Check the name, details and outcome against the book."
+  },
+  {
+   "page": "concepts/advocacy",
+   "chapter": 7,
+   "text": "⚠️ term from summaries",
+   "inline": true
+  },
+  {
    "page": "concepts/dormant-ties",
    "chapter": 2,
    "text": "⚠️ check which details of the Levin et al. study Grant cites",
@@ -106,6 +147,17 @@
    "page": "concepts/responsibility-bias",
    "chapter": 3,
    "text": "⚠️ check which study Grant cites and with which figures",
+   "inline": true
+  },
+  {
+   "page": "concepts/sincerity-screening",
+   "chapter": 7,
+   "text": "The term *faker* and the exact cell labels come from summaries; Grant also describes a \"front and back stage\" (nice to superiors, contemptuous to subordinates) as a taker sign."
+  },
+  {
+   "page": "concepts/sincerity-screening",
+   "chapter": 7,
+   "text": "⚠️ check whether it's the same study",
    "inline": true
   },
   {
@@ -132,6 +184,18 @@
    "inline": true
   },
   {
+   "page": "practices/hundred-hour-rule",
+   "chapter": 6,
+   "text": "⚠️ check how Grant describes it",
+   "inline": true
+  },
+  {
+   "page": "practices/hundred-hour-rule",
+   "chapter": 6,
+   "text": "⚠️ check whether Grant cites this example in this chapter",
+   "inline": true
+  },
+  {
    "page": "studies/givers-at-both-ends",
    "chapter": 1,
    "text": "⚠️ check the figures in the book; they come from a single summary and the \"2.5 times less\" wording is unclear",
@@ -147,6 +211,12 @@
    "page": "studies/givers-at-both-ends",
    "chapter": 1,
    "text": "⚠️ check the source and sample",
+   "inline": true
+  },
+  {
+   "page": "studies/impact-contact",
+   "chapter": 6,
+   "text": "⚠️ check which of these examples Grant cites in the book",
    "inline": true
   }
  ],
@@ -242,6 +312,47 @@
    "inline": true
   },
   {
+   "page": "chapters/06-motivation",
+   "chapter": 6,
+   "text": "⚠️ preveri ime, po spominu Conrey Callahan, in podrobnosti njene zgodbe",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-motivation",
+   "chapter": 6,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-chump-change",
+   "chapter": 7,
+   "text": "⚠️ preveri ime, po spominu Lillian Bauer, in podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-chump-change",
+   "chapter": 7,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "concepts/advocacy",
+   "chapter": 7,
+   "text": "⚠️ številk iz knjige ne poznamo, preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "concepts/advocacy",
+   "chapter": 7,
+   "text": "Povzetki omenjajo svetovalko (**Lillian Bauer**), ki se je kot dajalka dolgo slabo pogajala za plačo in napredovanje, dokler ni začela razmišljati o tem, da zastopa svojo družino. Ime, podrobnosti in izid preveri v knjigi."
+  },
+  {
+   "page": "concepts/advocacy",
+   "chapter": 7,
+   "text": "⚠️ izraz po povzetkih",
+   "inline": true
+  },
+  {
    "page": "concepts/dormant-ties",
    "chapter": 2,
    "text": "⚠️ preveri, katere podrobnosti raziskave Levina in sodelavcev Grant navaja",
@@ -257,6 +368,17 @@
    "page": "concepts/responsibility-bias",
    "chapter": 3,
    "text": "⚠️ preveri, katero raziskavo Grant navaja in s katerimi številkami",
+   "inline": true
+  },
+  {
+   "page": "concepts/sincerity-screening",
+   "chapter": 7,
+   "text": "Izraz *faker* in natančno poimenovanje polj matrike po povzetkih; Grant opisuje tudi »sprednjo in zadnjo stran« (prijaznost do nadrejenih, prezir do podrejenih) kot znak jemalca."
+  },
+  {
+   "page": "concepts/sincerity-screening",
+   "chapter": 7,
+   "text": "⚠️ preveri, ali je to ista študija",
    "inline": true
   },
   {
@@ -283,6 +405,18 @@
    "inline": true
   },
   {
+   "page": "practices/hundred-hour-rule",
+   "chapter": 6,
+   "text": "⚠️ preveri, kako to opiše Grant",
+   "inline": true
+  },
+  {
+   "page": "practices/hundred-hour-rule",
+   "chapter": 6,
+   "text": "⚠️ preveri, ali Grant ta primer navaja v tem poglavju",
+   "inline": true
+  },
+  {
    "page": "studies/givers-at-both-ends",
    "chapter": 1,
    "text": "⚠️ preveri številke v knjigi; podatek je le iz enega povzetka in formulacija »2,5-krat manj« je nejasna",
@@ -298,6 +432,12 @@
    "page": "studies/givers-at-both-ends",
    "chapter": 1,
    "text": "⚠️ preveri vir in vzorec",
+   "inline": true
+  },
+  {
+   "page": "studies/impact-contact",
+   "chapter": 6,
+   "text": "⚠️ preveri, katere od teh primerov Grant navaja v knjigi",
    "inline": true
   }
  ]

@@ -292,3 +292,7 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 ## [2026-12-23] enrich | Daš in dobiš: faza 3, pogl. 4–5 (potencial, vpliv)
 - 4. pogl. Diamant v surovem in 5. pogl. Moč nemočne komunikacije (SL + EN); pojma Pigmalionov učinek (z opozorilom o velikosti učinka) in stopnjevanje zaveze (z opozorilom o spornih raziskavah lige NBA), pojem nemočna komunikacija (z opozorilom o raziskavah sodnega jezika), praksa prositi za nasvet.
 - Kviz: 25 vprašanj; 60 kartic; 25 točk za preverjanje (⚠️).
+
+## [2026-12-23] enrich | Daš in dobiš: faza 4, pogl. 6–7 (motivacija, preverjanje)
+- 6. pogl. Umetnost ohranjanja motivacije in 7. pogl. Drobiž za naivneže (SL + EN); pojem drugoljubno dajanje (simulacija burnout), raziskava stik z upravičenci (klicni center), praksa pravilo 100 ur (orodje giving), pojem velikodušno milo za drago (orodje tft, turnir z replikatorsko dinamiko), preverjanje iskrenosti (matrika prijetnost × slog), zagovorništvo.
+- Kviz: 39 vprašanj; 90 kartic; 37 točk za preverjanje (⚠️).

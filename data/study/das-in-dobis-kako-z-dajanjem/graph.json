@@ -46,6 +46,33 @@
    }
   },
   {
+   "id": "chapters/06-motivation",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 The Art of Motivation Maintenance",
+    "sl": "6. pogl. Umetnost ohranjanja motivacije"
+   }
+  },
+  {
+   "id": "chapters/07-chump-change",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 Chump Change",
+    "sl": "7. pogl. Drobiž za naivneže"
+   }
+  },
+  {
+   "id": "concepts/advocacy",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Advocacy",
+    "sl": "Zagovorništvo"
+   }
+  },
+  {
    "id": "concepts/dormant-ties",
    "type": "concept",
    "chapter": 2,
@@ -61,6 +88,24 @@
    "title": {
     "en": "Escalation of commitment",
     "sl": "Stopnjevanje zaveze"
+   }
+  },
+  {
+   "id": "concepts/generous-tit-for-tat",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Generous tit for tat",
+    "sl": "Velikodušno milo za drago"
+   }
+  },
+  {
+   "id": "concepts/otherish-giving",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Otherish and selfless giving",
+    "sl": "Preudarno in nesebično dajanje"
    }
   },
   {
@@ -97,6 +142,15 @@
    "title": {
     "en": "Responsibility bias",
     "sl": "Pristranost odgovornosti"
+   }
+  },
+  {
+   "id": "concepts/sincerity-screening",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Sincerity screening",
+    "sl": "Preverjanje iskrenosti"
    }
   },
   {
@@ -145,12 +199,30 @@
    }
   },
   {
+   "id": "practices/hundred-hour-rule",
+   "type": "practice",
+   "chapter": 6,
+   "title": {
+    "en": "The 100-hour rule and chunking",
+    "sl": "Pravilo 100 ur in združevanje v bloke"
+   }
+  },
+  {
    "id": "studies/givers-at-both-ends",
    "type": "study",
    "chapter": 1,
    "title": {
     "en": "Engineers, medical students, salespeople",
     "sl": "Inženirji, študenti medicine, prodajalci"
+   }
+  },
+  {
+   "id": "studies/impact-contact",
+   "type": "study",
+   "chapter": 6,
+   "title": {
+    "en": "Meeting the people you help (call center)",
+    "sl": "Srečanje z ljudmi, ki jim pomagaš (klicni center)"
    }
   },
   {
@@ -177,6 +249,10 @@
    "concepts/success-ladder"
   ],
   [
+   "chapters/01-good-returns",
+   "concepts/generous-tit-for-tat"
+  ],
+  [
    "chapters/02-peacock-panda",
    "concepts/taker-signals"
   ],
@@ -187,6 +263,10 @@
   [
    "chapters/02-peacock-panda",
    "concepts/dormant-ties"
+  ],
+  [
+   "chapters/02-peacock-panda",
+   "concepts/otherish-giving"
   ],
   [
    "chapters/03-ripple-effect",
@@ -213,6 +293,46 @@
    "practices/advice-seeking"
   ],
   [
+   "chapters/06-motivation",
+   "concepts/otherish-giving"
+  ],
+  [
+   "chapters/06-motivation",
+   "studies/impact-contact"
+  ],
+  [
+   "chapters/06-motivation",
+   "practices/hundred-hour-rule"
+  ],
+  [
+   "chapters/07-chump-change",
+   "concepts/sincerity-screening"
+  ],
+  [
+   "chapters/07-chump-change",
+   "concepts/generous-tit-for-tat"
+  ],
+  [
+   "chapters/07-chump-change",
+   "concepts/advocacy"
+  ],
+  [
+   "chapters/07-chump-change",
+   "concepts/success-ladder"
+  ],
+  [
+   "concepts/advocacy",
+   "concepts/sincerity-screening"
+  ],
+  [
+   "concepts/advocacy",
+   "concepts/otherish-giving"
+  ],
+  [
+   "concepts/advocacy",
+   "concepts/powerless-communication"
+  ],
+  [
    "concepts/dormant-ties",
    "practices/five-minute-favor"
   ],
@@ -225,8 +345,40 @@
    "concepts/pygmalion-effect"
   ],
   [
+   "concepts/generous-tit-for-tat",
+   "concepts/sincerity-screening"
+  ],
+  [
+   "concepts/generous-tit-for-tat",
+   "concepts/reciprocity-styles"
+  ],
+  [
+   "concepts/generous-tit-for-tat",
+   "concepts/success-ladder"
+  ],
+  [
+   "concepts/otherish-giving",
+   "studies/impact-contact"
+  ],
+  [
+   "concepts/otherish-giving",
+   "practices/hundred-hour-rule"
+  ],
+  [
+   "concepts/otherish-giving",
+   "concepts/success-ladder"
+  ],
+  [
    "concepts/powerless-communication",
    "practices/advice-seeking"
+  ],
+  [
+   "concepts/otherish-giving",
+   "concepts/reciprocity-styles"
+  ],
+  [
+   "concepts/reciprocity-styles",
+   "concepts/sincerity-screening"
   ],
   [
    "concepts/reciprocity-styles",
@@ -241,8 +393,16 @@
    "concepts/responsibility-bias"
   ],
   [
+   "concepts/sincerity-screening",
+   "concepts/taker-signals"
+  ],
+  [
    "concepts/success-ladder",
    "studies/givers-at-both-ends"
+  ],
+  [
+   "concepts/sincerity-screening",
+   "concepts/success-ladder"
   ],
   [
    "concepts/reciprocity-styles",
@@ -266,6 +426,14 @@
   ],
   [
    "chapters/05-powerless",
+   "index"
+  ],
+  [
+   "chapters/06-motivation",
+   "index"
+  ],
+  [
+   "chapters/07-chump-change",
    "index"
   ],
   [
@@ -301,8 +469,24 @@
    "index"
   ],
   [
+   "concepts/otherish-giving",
+   "index"
+  ],
+  [
+   "concepts/generous-tit-for-tat",
+   "index"
+  ],
+  [
    "practices/advice-seeking",
    "practices/five-minute-favor"
+  ],
+  [
+   "concepts/otherish-giving",
+   "practices/five-minute-favor"
+  ],
+  [
+   "practices/five-minute-favor",
+   "practices/hundred-hour-rule"
   ],
   [
    "concepts/reciprocity-styles",

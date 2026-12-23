@@ -675,6 +675,384 @@
         }
       ],
       "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/otherish-giving",
+      "q": {
+        "en": "Which givers are most prone to burnout?",
+        "sl": "Kateri dajalci najpogosteje izgorijo?"
+      },
+      "o": [
+        {
+          "en": "Otherish givers",
+          "sl": "Drugoljubni dajalci"
+        },
+        {
+          "en": "Selfless givers",
+          "sl": "Nesebični dajalci"
+        },
+        {
+          "en": "Givers who chunk their giving",
+          "sl": "Dajalci, ki dajanje strnejo v kose"
+        },
+        {
+          "en": "Givers who see their impact",
+          "sl": "Dajalci, ki vidijo svoj učinek"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/otherish-giving",
+      "q": {
+        "en": "How do otherish givers compare with selfless givers in how much they give?",
+        "sl": "Koliko dajejo drugoljubni dajalci v primerjavi z nesebičnimi?"
+      },
+      "o": [
+        {
+          "en": "They give less",
+          "sl": "Dajejo manj"
+        },
+        {
+          "en": "They give more",
+          "sl": "Dajejo več"
+        },
+        {
+          "en": "They give the same",
+          "sl": "Dajejo enako"
+        },
+        {
+          "en": "They stop giving",
+          "sl": "Nehajo dajati"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "chapters/06-motivation",
+      "q": {
+        "en": "According to Grant, what mainly causes givers to burn out?",
+        "sl": "Kaj po Grantu predvsem povzroča izgorelost dajalcev?"
+      },
+      "o": [
+        {
+          "en": "Giving too many hours",
+          "sl": "Preveč ur dajanja"
+        },
+        {
+          "en": "Not seeing the impact of their giving",
+          "sl": "To, da ne vidijo učinka svojega dajanja"
+        },
+        {
+          "en": "Low pay",
+          "sl": "Nizko plačilo"
+        },
+        {
+          "en": "Lack of talent",
+          "sl": "Pomanjkanje talenta"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "studies/impact-contact",
+      "q": {
+        "en": "After a five-minute talk with a scholarship student, what happened to the callers' fundraising a month later?",
+        "sl": "Kaj se je mesec dni po petminutnem pogovoru s štipendistom zgodilo z zbiranjem denarja klicateljev?"
+      },
+      "o": [
+        {
+          "en": "No change",
+          "sl": "Ni bilo spremembe"
+        },
+        {
+          "en": "About 20 % more money",
+          "sl": "Približno 20 % več denarja"
+        },
+        {
+          "en": "About 171 % more money",
+          "sl": "Približno 171 % več denarja"
+        },
+        {
+          "en": "They raised less",
+          "sl": "Zbrali so manj"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 6,
+      "page": "practices/hundred-hour-rule",
+      "q": {
+        "en": "What is the 'sweet spot' for volunteering in the research Grant cites?",
+        "sl": "Kaj je »prava mera« prostovoljstva v raziskavah, ki jih navaja Grant?"
+      },
+      "o": [
+        {
+          "en": "About 10 hours a year",
+          "sl": "Približno 10 ur na leto"
+        },
+        {
+          "en": "About 100 hours a year",
+          "sl": "Približno 100 ur na leto"
+        },
+        {
+          "en": "About 500 hours a year",
+          "sl": "Približno 500 ur na leto"
+        },
+        {
+          "en": "As many as possible",
+          "sl": "Čim več"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "practices/hundred-hour-rule",
+      "q": {
+        "en": "Why does Grant recommend chunking acts of giving into one day?",
+        "sl": "Zakaj Grant priporoča, da dajanje strneš v en dan?"
+      },
+      "o": [
+        {
+          "en": "It takes less total time",
+          "sl": "Vzame manj časa skupaj"
+        },
+        {
+          "en": "The impact is more visible and the boost to well-being bigger",
+          "sl": "Učinek je bolj viden in dobro počutje večje"
+        },
+        {
+          "en": "Others notice it more",
+          "sl": "Drugi to bolj opazijo"
+        },
+        {
+          "en": "It is easier to forget",
+          "sl": "Lažje ga pozabiš"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/otherish-giving",
+      "q": {
+        "en": "In the burnout simulation, which lever restores the most energy?",
+        "sl": "Kateri vzvod v simulaciji izgorelosti najbolj obnovi energijo?"
+      },
+      "o": [
+        {
+          "en": "Giving fewer hours only",
+          "sl": "Le manj ur dajanja"
+        },
+        {
+          "en": "Seeing the impact of the help",
+          "sl": "Videti učinek pomoči"
+        },
+        {
+          "en": "Giving more hours",
+          "sl": "Več ur dajanja"
+        },
+        {
+          "en": "None, energy always falls",
+          "sl": "Nobeden, energija vedno pada"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/generous-tit-for-tat",
+      "q": {
+        "en": "What does generous tit for tat do after a defection?",
+        "sl": "Kaj naredi velikodušno milo za drago po izdaji?"
+      },
+      "o": [
+        {
+          "en": "Always retaliates forever",
+          "sl": "Vedno in za vedno se maščuje"
+        },
+        {
+          "en": "Usually retaliates but forgives about a third of the time",
+          "sl": "Praviloma vrne, a približno tretjino izdaj odpusti"
+        },
+        {
+          "en": "Always forgives",
+          "sl": "Vedno odpusti"
+        },
+        {
+          "en": "Ends the relationship",
+          "sl": "Prekine odnos"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/generous-tit-for-tat",
+      "q": {
+        "en": "Why does generous tit for tat beat plain tit for tat?",
+        "sl": "Zakaj velikodušno milo za drago premaga navadno milo za drago?"
+      },
+      "o": [
+        {
+          "en": "It defects more often",
+          "sl": "Pogosteje izda"
+        },
+        {
+          "en": "It breaks chains of retaliation caused by mistakes",
+          "sl": "Prekine verige maščevanja, ki jih sprožijo napake"
+        },
+        {
+          "en": "It never cooperates first",
+          "sl": "Nikoli ne sodeluje prva"
+        },
+        {
+          "en": "Because the world has no mistakes",
+          "sl": "Ker v svetu ni napak"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/generous-tit-for-tat",
+      "q": {
+        "en": "In the tournament, what happens if the generous player forgives every defection?",
+        "sl": "Kaj se v turnirju zgodi, če velikodušni igralec odpusti vse izdaje?"
+      },
+      "o": [
+        {
+          "en": "It wins even more clearly",
+          "sl": "Zmaga še bolj prepričljivo"
+        },
+        {
+          "en": "It becomes a selfless giver and plain tit for tat takes over",
+          "sl": "Postane nesebični dajalec in prevlado prevzame navadno milo za drago"
+        },
+        {
+          "en": "Takers disappear immediately",
+          "sl": "Jemalci takoj izginejo"
+        },
+        {
+          "en": "Nothing changes",
+          "sl": "Nič se ne spremeni"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/sincerity-screening",
+      "q": {
+        "en": "Who is the most dangerous type in the agreeableness × style matrix?",
+        "sl": "Kdo je najnevarnejši v matriki prijetnosti in sloga?"
+      },
+      "o": [
+        {
+          "en": "Disagreeable giver",
+          "sl": "Neprijeten dajalec"
+        },
+        {
+          "en": "Agreeable taker (faker)",
+          "sl": "Prijeten jemalec (hinavec)"
+        },
+        {
+          "en": "Disagreeable taker",
+          "sl": "Neprijeten jemalec"
+        },
+        {
+          "en": "Agreeable giver",
+          "sl": "Prijeten dajalec"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/sincerity-screening",
+      "q": {
+        "en": "What does 'empathetic in the head, not the heart' mean?",
+        "sl": "Kaj pomeni »empatičen z glavo, ne s srcem«?"
+      },
+      "o": [
+        {
+          "en": "Ignoring others' interests",
+          "sl": "Prezreti interese drugih"
+        },
+        {
+          "en": "Understanding what others think and want without taking on their feelings",
+          "sl": "Razumeti, kaj drugi mislijo in hočejo, ne da bi prevzel njihova čustva"
+        },
+        {
+          "en": "Feeling others' pain deeply",
+          "sl": "Globoko čutiti bolečino drugih"
+        },
+        {
+          "en": "Pretending to care",
+          "sl": "Pretvarjati se, da ti je mar"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/advocacy",
+      "q": {
+        "en": "How can givers negotiate better for themselves?",
+        "sl": "Kako se lahko dajalci bolje pogajajo zase?"
+      },
+      "o": [
+        {
+          "en": "By pretending to be takers",
+          "sl": "Tako, da se delajo jemalce"
+        },
+        {
+          "en": "By thinking of themselves as advocates for others affected (e.g. family)",
+          "sl": "Tako, da se vidijo kot zagovorniki drugih, na katere izid vpliva (npr. družine)"
+        },
+        {
+          "en": "By avoiding negotiation",
+          "sl": "Tako, da se pogajanjem izognejo"
+        },
+        {
+          "en": "By conceding early",
+          "sl": "Tako, da popustijo zgodaj"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/advocacy",
+      "q": {
+        "en": "What is a relational account?",
+        "sl": "Kaj je odnosni račun?"
+      },
+      "o": [
+        {
+          "en": "A shared bank account",
+          "sl": "Skupni bančni račun"
+        },
+        {
+          "en": "Explaining a limit through concern for others, not self-interest",
+          "sl": "Pojasnilo meje s skrbjo za druge, ne z lastnim interesom"
+        },
+        {
+          "en": "A record of favors owed",
+          "sl": "Seznam dolgovanih uslug"
+        },
+        {
+          "en": "A performance review",
+          "sl": "Ocena uspešnosti"
+        }
+      ],
+      "a": 1
     }
   ]
 }

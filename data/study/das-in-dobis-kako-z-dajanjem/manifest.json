@@ -71,6 +71,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/06-motivation": {
+   "en": {
+    "title": "Ch. 6 The Art of Motivation Maintenance",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "6. pogl. Umetnost ohranjanja motivacije",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "chapters/07-chump-change": {
+   "en": {
+    "title": "Ch. 7 Chump Change",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "7. pogl. Drobiž za naivneže",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
+  "concepts/advocacy": {
+   "en": {
+    "title": "Advocacy",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zagovorništvo",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
   "concepts/dormant-ties": {
    "en": {
     "title": "Dormant ties",
@@ -96,6 +138,34 @@
     "title": "Stopnjevanje zaveze",
     "type": "concept",
     "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/generous-tit-for-tat": {
+   "en": {
+    "title": "Generous tit for tat",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Velikodušno milo za drago",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "concepts/otherish-giving": {
+   "en": {
+    "title": "Otherish and selfless giving",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Preudarno in nesebično dajanje",
+    "type": "concept",
+    "chapter": 6,
     "confidence": "medium"
    }
   },
@@ -153,6 +223,20 @@
     "type": "concept",
     "chapter": 3,
     "confidence": "high"
+   }
+  },
+  "concepts/sincerity-screening": {
+   "en": {
+    "title": "Sincerity screening",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Preverjanje iskrenosti",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
    }
   },
   "concepts/success-ladder": {
@@ -225,6 +309,20 @@
     "confidence": "medium"
    }
   },
+  "practices/hundred-hour-rule": {
+   "en": {
+    "title": "The 100-hour rule and chunking",
+    "type": "practice",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Pravilo 100 ur in združevanje v bloke",
+    "type": "practice",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
   "studies/givers-at-both-ends": {
    "en": {
     "title": "Engineers, medical students, salespeople",
@@ -237,6 +335,20 @@
     "type": "study",
     "chapter": 1,
     "confidence": "medium"
+   }
+  },
+  "studies/impact-contact": {
+   "en": {
+    "title": "Meeting the people you help (call center)",
+    "type": "study",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Srečanje z ljudmi, ki jim pomagaš (klicni center)",
+    "type": "study",
+    "chapter": 6,
+    "confidence": "high"
    }
   },
   "studies/stars-and-teams": {
