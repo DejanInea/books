@@ -106,6 +106,69 @@
    "a": "He didn't mention the colleagues in his lab who had contributed decisively to the development, which soured relationships."
   },
   {
+   "id": "chapters/04-diamond#1",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "What was C. J. Skender's secret?",
+   "a": "He saw potential in all his students and drew it out with high expectations and support, instead of selecting only the best."
+  },
+  {
+   "id": "chapters/04-diamond#2",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "What is the Pygmalion effect?",
+   "a": "A self-fulfilling prophecy: when leaders or teachers believe in people's potential, people achieve more."
+  },
+  {
+   "id": "chapters/04-diamond#3",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "What is escalation of commitment?",
+   "a": "Continuing to invest in a bad decision (a person or project) because we've already invested and find it hard to admit a mistake."
+  },
+  {
+   "id": "chapters/04-diamond#4",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "Why are givers less prone to escalation of commitment?",
+   "a": "Because they don't need to protect their ego and care more about what's best for others and the organization than about looking right."
+  },
+  {
+   "id": "chapters/04-diamond#5",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "What did NBA data show about players picked high in the draft?",
+   "a": "That they got more minutes and stayed in the league longer than their play justified: coaches escalated their commitment to an expensive pick."
+  },
+  {
+   "id": "chapters/05-powerless#1",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "What's the difference between dominance and prestige?",
+   "a": "Dominance is influence from power and authority (it rests on fear); prestige is respect others grant of their own accord because they value your knowledge and character. Givers build prestige."
+  },
+  {
+   "id": "chapters/05-powerless#2",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "What are the markers of powerless communication?",
+   "a": "Hesitations, hedges and disclaimers, tag questions, admitted doubt, more questions than statements, and requests for advice and help."
+  },
+  {
+   "id": "chapters/05-powerless#3",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "When does vulnerability (a pratfall) increase likability?",
+   "a": "When the person's competence is already established and the mistake doesn't touch the core of that competence."
+  },
+  {
+   "id": "chapters/05-powerless#4",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "Why do salespeople who ask questions sell more?",
+   "a": "Because customers persuade themselves when they say their needs out loud, and questions lower resistance to persuasion."
+  },
+  {
    "id": "concepts/dormant-ties#1",
    "page": "concepts/dormant-ties",
    "kind": "recall",
@@ -125,6 +188,69 @@
    "kind": "recall",
    "q": "Why do givers reactivate dormant ties more easily than takers?",
    "a": "Because their goodwill is preserved: a message after years is welcome, while a taker meets suspicion."
+  },
+  {
+   "id": "concepts/escalation-of-commitment#1",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "recall",
+   "q": "What are the four causes of bad investment decisions?",
+   "a": "Sunk costs, anticipated regret, project completion and ego threat."
+  },
+  {
+   "id": "concepts/escalation-of-commitment#2",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "recall",
+   "q": "Why are takers more susceptible to escalation of commitment?",
+   "a": "Because they care more about how they look; admitting a mistake is an ego threat for them."
+  },
+  {
+   "id": "concepts/escalation-of-commitment#3",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "recall",
+   "q": "Which practical measure reduces escalation of commitment?",
+   "a": "Having someone who didn't make the decision decide whether to continue; stopping criteria set in advance; asking \"would we invest from scratch today?\"."
+  },
+  {
+   "id": "concepts/powerless-communication#1",
+   "page": "concepts/powerless-communication",
+   "kind": "recall",
+   "q": "Why does powerless communication bring influence?",
+   "a": "Because it lowers resistance (a question isn't an attack), leaves the other person room to persuade themselves, and builds prestige instead of dominance."
+  },
+  {
+   "id": "concepts/powerless-communication#2",
+   "page": "concepts/powerless-communication",
+   "kind": "recall",
+   "q": "How do Grant's claim and courtroom research showing that powerless speech lowers credibility fit together?",
+   "a": "Powerless communication works where relationship and trust matter and competence is already clear; uncertainty about the core of a claim does reduce credibility."
+  },
+  {
+   "id": "concepts/powerless-communication#3",
+   "page": "concepts/powerless-communication",
+   "kind": "recall",
+   "q": "Name three forms of powerless communication.",
+   "a": "E.g. questions instead of statements, admitting weakness or doubt, asking for advice (also hesitations, hedges, tag questions)."
+  },
+  {
+   "id": "concepts/pygmalion-effect#1",
+   "page": "concepts/pygmalion-effect",
+   "kind": "recall",
+   "q": "How does the Pygmalion effect work?",
+   "a": "A manager's or teacher's expectations change their behavior (attention, tasks, feedback), which raises the achievement of the person they expect more of."
+  },
+  {
+   "id": "concepts/pygmalion-effect#2",
+   "page": "concepts/pygmalion-effect",
+   "kind": "recall",
+   "q": "What is the Golem effect?",
+   "a": "The reverse effect: low expectations lead to lower achievement."
+  },
+  {
+   "id": "concepts/pygmalion-effect#3",
+   "page": "concepts/pygmalion-effect",
+   "kind": "recall",
+   "q": "What do more recent reviews say about the size of the Pygmalion effect?",
+   "a": "That it's real but usually small, often fades, and is largest for low-status groups or when teacher and pupil don't yet know each other."
   },
   {
    "id": "concepts/reciprocity-styles#1",
@@ -209,6 +335,27 @@
    "kind": "recall",
    "q": "What results did narcissistic CEOs have?",
    "a": "More extreme ones (big wins and big losses) because of bold, volatile strategies, but not better on average."
+  },
+  {
+   "id": "practices/advice-seeking#1",
+   "page": "practices/advice-seeking",
+   "kind": "recall",
+   "q": "What four effects does asking for advice have?",
+   "a": "Learning (new information), perspective taking (they look from your point of view), commitment (they feel co-responsible for your success) and flattery (respect for their knowledge)."
+  },
+  {
+   "id": "practices/advice-seeking#2",
+   "page": "practices/advice-seeking",
+   "kind": "recall",
+   "q": "Why must a request for advice be sincere?",
+   "a": "Because the other person notices if you ignore the advice and trust is lost; asking as a tactic backfires."
+  },
+  {
+   "id": "practices/advice-seeking#3",
+   "page": "practices/advice-seeking",
+   "kind": "recall",
+   "q": "Does asking for advice make you look less competent?",
+   "a": "No; research shows we rate people who ask us for advice as more competent, especially for hard tasks."
   },
   {
    "id": "practices/five-minute-favor#1",
@@ -381,6 +528,69 @@
    "a": "Ni omenil sodelavcev iz svojega laboratorija, ki so pri razvoju odločilno sodelovali, kar je skrhalo odnose."
   },
   {
+   "id": "chapters/04-diamond#1",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "Kaj je bila skrivnost C. J. Skenderja?",
+   "a": "Potencial je videl v vseh študentih in ga prebudil z visokimi pričakovanji in podporo, namesto da bi izbiral le najboljše."
+  },
+  {
+   "id": "chapters/04-diamond#2",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "Kaj je Pigmalionov učinek?",
+   "a": "Samouresničujoča se prerokba: ko vodje ali učitelji verjamejo v potencial ljudi, ti dosežejo več."
+  },
+  {
+   "id": "chapters/04-diamond#3",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "Kaj je stopnjevanje zaveze?",
+   "a": "Vztrajanje pri vlaganju v slabo odločitev (človeka ali projekt), ker smo vanjo že vložili in težko priznamo napako."
+  },
+  {
+   "id": "chapters/04-diamond#4",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "Zakaj dajalci manj zapadejo stopnjevanju zaveze?",
+   "a": "Ker jim ni treba ščititi ega in jih bolj skrbi, kaj je najboljše za druge in organizacijo, kot to, da bi bili videti, da so imeli prav."
+  },
+  {
+   "id": "chapters/04-diamond#5",
+   "page": "chapters/04-diamond",
+   "kind": "recall",
+   "q": "Kaj so pokazali podatki iz lige NBA o igralcih, izbranih visoko na naboru?",
+   "a": "Da so dobivali več minut in ostali dlje v ligi, kot bi upravičevala njihova igra: trenerji so stopnjevali zavezo do drage izbire."
+  },
+  {
+   "id": "chapters/05-powerless#1",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "Kakšna je razlika med dominanco in prestižem?",
+   "a": "Dominanca je vpliv iz moči in avtoritete (temelji na strahu), prestiž je spoštovanje, ki ga drugi podelijo sami, ker cenijo tvoje znanje in značaj; dajalci gradijo prestiž."
+  },
+  {
+   "id": "chapters/05-powerless#2",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "Kateri so znaki nemočne komunikacije?",
+   "a": "Oklevanje, omejitve in pridržki, vprašanja na koncu stavka, priznavanje dvoma, več vprašanj kot trditev ter prošnje za nasvet in pomoč."
+  },
+  {
+   "id": "chapters/05-powerless#3",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "Kdaj ranljivost (spodrsljaj) poveča priljubljenost?",
+   "a": "Ko je kompetenca človeka že vzpostavljena in napaka ne zadeva jedra kompetence."
+  },
+  {
+   "id": "chapters/05-powerless#4",
+   "page": "chapters/05-powerless",
+   "kind": "recall",
+   "q": "Zakaj prodajalci, ki sprašujejo, prodajo več?",
+   "a": "Ker se kupci prepričajo sami, ko na glas povedo svoje potrebe, in ker vprašanja zmanjšajo odpor do prepričevanja."
+  },
+  {
    "id": "concepts/dormant-ties#1",
    "page": "concepts/dormant-ties",
    "kind": "recall",
@@ -400,6 +610,69 @@
    "kind": "recall",
    "q": "Zakaj dajalci laže obudijo speče vezi kot jemalci?",
    "a": "Ker je njihova dobra volja ohranjena: sporočilo po letih je dobrodošlo, medtem ko jemalca dočaka nezaupanje."
+  },
+  {
+   "id": "concepts/escalation-of-commitment#1",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "recall",
+   "q": "Kateri so štirje vzroki slabih naložbenih odločitev?",
+   "a": "Potopljeni stroški, pričakovano obžalovanje, dokončanje projekta in grožnja egu."
+  },
+  {
+   "id": "concepts/escalation-of-commitment#2",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "recall",
+   "q": "Zakaj so jemalci bolj dovzetni za stopnjevanje zaveze?",
+   "a": "Ker jih bolj skrbi, kako so videti; priznati napako je zanje grožnja egu."
+  },
+  {
+   "id": "concepts/escalation-of-commitment#3",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "recall",
+   "q": "Kateri praktični ukrep zmanjša stopnjevanje zaveze?",
+   "a": "O nadaljevanju naj odloča nekdo, ki odločitve ni sprejel; vnaprej določena merila za ustavitev; vprašanje »bi danes vložili od nič?«."
+  },
+  {
+   "id": "concepts/powerless-communication#1",
+   "page": "concepts/powerless-communication",
+   "kind": "recall",
+   "q": "Zakaj nemočna komunikacija prinese vpliv?",
+   "a": "Ker zmanjša odpor (vprašanje ni napad), pusti sogovorniku prostor, da se prepriča sam, in gradi prestiž namesto dominance."
+  },
+  {
+   "id": "concepts/powerless-communication#2",
+   "page": "concepts/powerless-communication",
+   "kind": "recall",
+   "q": "Kako se ujemata Grantova trditev in raziskave sodnega jezika, ki kažejo, da nemočni govor zmanjša verodostojnost?",
+   "a": "Nemočna komunikacija deluje, ko gre za odnos in zaupanje in ko je kompetenca že jasna; negotovost glede jedra trditve pa zmanjša verodostojnost."
+  },
+  {
+   "id": "concepts/powerless-communication#3",
+   "page": "concepts/powerless-communication",
+   "kind": "recall",
+   "q": "Naštej tri oblike nemočne komunikacije.",
+   "a": "Npr. vprašanja namesto trditev, priznavanje šibkosti ali dvoma, prošnja za nasvet (tudi oklevanje, omejitve, vprašanja na koncu stavka)."
+  },
+  {
+   "id": "concepts/pygmalion-effect#1",
+   "page": "concepts/pygmalion-effect",
+   "kind": "recall",
+   "q": "Kako deluje Pigmalionov učinek?",
+   "a": "Pričakovanja vodje ali učitelja spremenijo njegovo vedenje (pozornost, naloge, povratne informacije), to pa poveča dosežke človeka, od katerega pričakuje več."
+  },
+  {
+   "id": "concepts/pygmalion-effect#2",
+   "page": "concepts/pygmalion-effect",
+   "kind": "recall",
+   "q": "Kaj je Golemov učinek?",
+   "a": "Obratni učinek: nizka pričakovanja vodijo v slabše dosežke."
+  },
+  {
+   "id": "concepts/pygmalion-effect#3",
+   "page": "concepts/pygmalion-effect",
+   "kind": "recall",
+   "q": "Kaj pravijo novejši pregledi o velikosti Pigmalionovega učinka?",
+   "a": "Da je resničen, a običajno majhen, pogosto zbledi in je največji pri skupinah z nizkim statusom ali kadar se učitelj in učenec še ne poznata."
   },
   {
    "id": "concepts/reciprocity-styles#1",
@@ -484,6 +757,27 @@
    "kind": "recall",
    "q": "Kakšne rezultate so imeli narcisoidni direktorji?",
    "a": "Bolj ekstremne (velike zmage in velike izgube) zaradi drznih, nestanovitnih strategij, ne pa v povprečju boljših."
+  },
+  {
+   "id": "practices/advice-seeking#1",
+   "page": "practices/advice-seeking",
+   "kind": "recall",
+   "q": "Katere štiri učinke ima prošnja za nasvet?",
+   "a": "Učenje (nove informacije), prevzem perspektive (sogovornik pogleda s tvojega zornega kota), zavezo (počuti se soodgovornega za tvoj uspeh) in laskanje (spoštovanje do njegovega znanja)."
+  },
+  {
+   "id": "practices/advice-seeking#2",
+   "page": "practices/advice-seeking",
+   "kind": "recall",
+   "q": "Zakaj mora biti prošnja za nasvet iskrena?",
+   "a": "Ker sogovornik opazi, če nasveta ne upoštevaš, in zaupanje se izgubi; prošnja kot taktika se obrne proti tebi."
+  },
+  {
+   "id": "practices/advice-seeking#3",
+   "page": "practices/advice-seeking",
+   "kind": "recall",
+   "q": "Ali prošnja za nasvet zmanjša videz kompetentnosti?",
+   "a": "Ne; raziskave kažejo, da tiste, ki prosijo za nasvet, ocenimo kot bolj kompetentne, posebej pri težkih nalogah."
   },
   {
    "id": "practices/five-minute-favor#1",

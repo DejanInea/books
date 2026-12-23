@@ -288,3 +288,7 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 ## [2026-12-23] enrich | Daš in dobiš: faza 2, pogl. 2–3 (mreže, sodelovanje)
 - 2. pogl. Pav in panda in 3. pogl. Učinek valov (SL + EN); praksa petminutna usluga (z orodjem `favor`), pojma speče vezi in znaki jemalcev, pojem pristranost odgovornosti (z orodjem `credit`), raziskava zvezde in ekipe (kirurgi, analitiki, Salk).
 - Kviz: 15 vprašanj; 39 kartic; 17 točk za preverjanje (⚠️).
+
+## [2026-12-23] enrich | Daš in dobiš: faza 3, pogl. 4–5 (potencial, vpliv)
+- 4. pogl. Diamant v surovem in 5. pogl. Moč nemočne komunikacije (SL + EN); pojma Pigmalionov učinek (z opozorilom o velikosti učinka) in stopnjevanje zaveze (z opozorilom o spornih raziskavah lige NBA), pojem nemočna komunikacija (z opozorilom o raziskavah sodnega jezika), praksa prositi za nasvet.
+- Kviz: 25 vprašanj; 60 kartic; 25 točk za preverjanje (⚠️).

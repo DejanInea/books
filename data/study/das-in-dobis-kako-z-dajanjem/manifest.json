@@ -43,6 +43,34 @@
     "confidence": "medium"
    }
   },
+  "chapters/04-diamond": {
+   "en": {
+    "title": "Ch. 4 Finding the Diamond in the Rough",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "4. pogl. Diamant v surovem",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "chapters/05-powerless": {
+   "en": {
+    "title": "Ch. 5 The Power of Powerless Communication",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "5. pogl. Moč nemočne komunikacije",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
   "concepts/dormant-ties": {
    "en": {
     "title": "Dormant ties",
@@ -55,6 +83,48 @@
     "type": "concept",
     "chapter": 2,
     "confidence": "high"
+   }
+  },
+  "concepts/escalation-of-commitment": {
+   "en": {
+    "title": "Escalation of commitment",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Stopnjevanje zaveze",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/powerless-communication": {
+   "en": {
+    "title": "Powerless communication",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Nemočna komunikacija",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "concepts/pygmalion-effect": {
+   "en": {
+    "title": "The Pygmalion effect",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Pigmalionov učinek",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
    }
   },
   "concepts/reciprocity-styles": {
@@ -124,6 +194,20 @@
     "title": "Daš in dobiš: pregled",
     "type": "overview",
     "chapter": null,
+    "confidence": "medium"
+   }
+  },
+  "practices/advice-seeking": {
+   "en": {
+    "title": "Asking for advice",
+    "type": "practice",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Prositi za nasvet",
+    "type": "practice",
+    "chapter": 5,
     "confidence": "medium"
    }
   },

@@ -28,12 +28,57 @@
    }
   },
   {
+   "id": "chapters/04-diamond",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 Finding the Diamond in the Rough",
+    "sl": "4. pogl. Diamant v surovem"
+   }
+  },
+  {
+   "id": "chapters/05-powerless",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 The Power of Powerless Communication",
+    "sl": "5. pogl. Moč nemočne komunikacije"
+   }
+  },
+  {
    "id": "concepts/dormant-ties",
    "type": "concept",
    "chapter": 2,
    "title": {
     "en": "Dormant ties",
     "sl": "Speče vezi"
+   }
+  },
+  {
+   "id": "concepts/escalation-of-commitment",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Escalation of commitment",
+    "sl": "Stopnjevanje zaveze"
+   }
+  },
+  {
+   "id": "concepts/powerless-communication",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Powerless communication",
+    "sl": "Nemočna komunikacija"
+   }
+  },
+  {
+   "id": "concepts/pygmalion-effect",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "The Pygmalion effect",
+    "sl": "Pigmalionov učinek"
    }
   },
   {
@@ -79,6 +124,15 @@
    "title": {
     "en": "Give and Take: overview",
     "sl": "Daš in dobiš: pregled"
+   }
+  },
+  {
+   "id": "practices/advice-seeking",
+   "type": "practice",
+   "chapter": 5,
+   "title": {
+    "en": "Asking for advice",
+    "sl": "Prositi za nasvet"
    }
   },
   {
@@ -143,12 +197,36 @@
    "concepts/responsibility-bias"
   ],
   [
+   "chapters/04-diamond",
+   "concepts/pygmalion-effect"
+  ],
+  [
+   "chapters/04-diamond",
+   "concepts/escalation-of-commitment"
+  ],
+  [
+   "chapters/05-powerless",
+   "concepts/powerless-communication"
+  ],
+  [
+   "chapters/05-powerless",
+   "practices/advice-seeking"
+  ],
+  [
    "concepts/dormant-ties",
    "practices/five-minute-favor"
   ],
   [
    "concepts/dormant-ties",
    "concepts/taker-signals"
+  ],
+  [
+   "concepts/escalation-of-commitment",
+   "concepts/pygmalion-effect"
+  ],
+  [
+   "concepts/powerless-communication",
+   "practices/advice-seeking"
   ],
   [
    "concepts/reciprocity-styles",
@@ -183,6 +261,14 @@
    "index"
   ],
   [
+   "chapters/04-diamond",
+   "index"
+  ],
+  [
+   "chapters/05-powerless",
+   "index"
+  ],
+  [
    "concepts/reciprocity-styles",
    "index"
   ],
@@ -205,6 +291,18 @@
   [
    "concepts/responsibility-bias",
    "index"
+  ],
+  [
+   "concepts/pygmalion-effect",
+   "index"
+  ],
+  [
+   "concepts/powerless-communication",
+   "index"
+  ],
+  [
+   "practices/advice-seeking",
+   "practices/five-minute-favor"
   ],
   [
    "concepts/reciprocity-styles",

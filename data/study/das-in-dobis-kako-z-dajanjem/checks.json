@@ -55,9 +55,51 @@
    "inline": true
   },
   {
+   "page": "chapters/04-diamond",
+   "chapter": 4,
+   "text": "⚠️ check the number of medal-winning students and the institution where Skender teaches",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-diamond",
+   "chapter": 4,
+   "text": "⚠️ check which basketball executive with failed picks Grant describes and how he transformed his team",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-diamond",
+   "chapter": 4,
+   "text": "⚠️ check the name and team",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-powerless",
+   "chapter": 5,
+   "text": "⚠️ check the lawyer's name and the details of the case; from memory it's Dave Walton",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-powerless",
+   "chapter": 5,
+   "text": "⚠️ check the figures and the study in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-powerless",
+   "chapter": 5,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
    "page": "concepts/dormant-ties",
    "chapter": 2,
    "text": "⚠️ check which details of the Levin et al. study Grant cites",
+   "inline": true
+  },
+  {
+   "page": "concepts/powerless-communication",
+   "chapter": 5,
+   "text": "⚠️ check whether Grant describes this experience in this chapter",
    "inline": true
   },
   {
@@ -82,6 +124,12 @@
    "page": "index",
    "chapter": null,
    "text": "The Slovenian chapter titles in this guide are our own translations of the English originals; the titles in the Učila edition may differ. The book isn't divided into parts; the four parts below are this guide's grouping."
+  },
+  {
+   "page": "practices/advice-seeking",
+   "chapter": 5,
+   "text": "⚠️ check the figures; from memory the study is attributed to Katie Liljenquist",
+   "inline": true
   },
   {
    "page": "studies/givers-at-both-ends",
@@ -158,9 +206,51 @@
    "inline": true
   },
   {
+   "page": "chapters/04-diamond",
+   "chapter": 4,
+   "text": "⚠️ preveri število študentov z odličjem in ustanovo, kjer Skender poučuje",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-diamond",
+   "chapter": 4,
+   "text": "⚠️ preveri, katerega košarkarskega vodjo z neuspešnimi izbirami Grant opiše in kako je preobrazil svoje moštvo",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-diamond",
+   "chapter": 4,
+   "text": "⚠️ preveri ime in moštvo",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-powerless",
+   "chapter": 5,
+   "text": "⚠️ preveri ime odvetnika in podrobnosti primera; po spominu gre za Davea Waltona",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-powerless",
+   "chapter": 5,
+   "text": "⚠️ preveri številke in raziskavo v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-powerless",
+   "chapter": 5,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
    "page": "concepts/dormant-ties",
    "chapter": 2,
    "text": "⚠️ preveri, katere podrobnosti raziskave Levina in sodelavcev Grant navaja",
+   "inline": true
+  },
+  {
+   "page": "concepts/powerless-communication",
+   "chapter": 5,
+   "text": "⚠️ preveri, ali Grant to izkušnjo opiše v tem poglavju",
    "inline": true
   },
   {
@@ -185,6 +275,12 @@
    "page": "index",
    "chapter": null,
    "text": "Slovenski naslovi poglavij v tem vodiču so lastni prevodi angleških izvirnikov; naslovi v izdaji Učila so lahko drugačni. Knjiga ni razdeljena na dele; spodnja razvrstitev v štiri dele je razvrstitev tega vodiča."
+  },
+  {
+   "page": "practices/advice-seeking",
+   "chapter": 5,
+   "text": "⚠️ preveri številke; raziskavo po spominu pripisujejo Katie Liljenquist",
+   "inline": true
   },
   {
    "page": "studies/givers-at-both-ends",

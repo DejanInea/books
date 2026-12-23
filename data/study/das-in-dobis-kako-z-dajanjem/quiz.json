@@ -405,6 +405,276 @@
         }
       ],
       "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/pygmalion-effect",
+      "q": {
+        "en": "What is the Pygmalion effect?",
+        "sl": "Kaj je Pigmalionov učinek?"
+      },
+      "o": [
+        {
+          "en": "Falling in love with your own work",
+          "sl": "Zaljubljenost v lastno delo"
+        },
+        {
+          "en": "Higher expectations from a leader leading to higher performance",
+          "sl": "Višja pričakovanja vodje, ki vodijo v boljšo uspešnost"
+        },
+        {
+          "en": "Overestimating your own talent",
+          "sl": "Precenjevanje lastnega talenta"
+        },
+        {
+          "en": "Copying a role model",
+          "sl": "Posnemanje vzornika"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/pygmalion-effect",
+      "q": {
+        "en": "What do recent reviews say about the size of expectancy effects?",
+        "sl": "Kaj novejši pregledi pravijo o velikosti učinkov pričakovanj?"
+      },
+      "o": [
+        {
+          "en": "They are huge and permanent",
+          "sl": "So ogromni in trajni"
+        },
+        {
+          "en": "They are real but usually small and often fade",
+          "sl": "So resnični, a običajno majhni in pogosto zbledijo"
+        },
+        {
+          "en": "They don't exist",
+          "sl": "Ne obstajajo"
+        },
+        {
+          "en": "They only work on adults",
+          "sl": "Delujejo le pri odraslih"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "chapters/04-diamond",
+      "q": {
+        "en": "What did C. J. Skender do differently as an accounting teacher?",
+        "sl": "Kaj je C. J. Skender kot učitelj računovodstva delal drugače?"
+      },
+      "o": [
+        {
+          "en": "Selected only top students",
+          "sl": "Izbiral je le najboljše študente"
+        },
+        {
+          "en": "Saw potential in all students and drew it out",
+          "sl": "V vseh študentih je videl potencial in ga prebudil"
+        },
+        {
+          "en": "Gave no feedback",
+          "sl": "Ni dajal povratnih informacij"
+        },
+        {
+          "en": "Graded on a strict curve",
+          "sl": "Ocenjeval je po strogi krivulji"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/escalation-of-commitment",
+      "q": {
+        "en": "Which cause of escalation of commitment are takers especially prone to?",
+        "sl": "Za kateri vzrok stopnjevanja zaveze so jemalci posebej dovzetni?"
+      },
+      "o": [
+        {
+          "en": "Project completion",
+          "sl": "Dokončanje projekta"
+        },
+        {
+          "en": "Ego threat",
+          "sl": "Grožnja egu"
+        },
+        {
+          "en": "Anticipated regret",
+          "sl": "Pričakovano obžalovanje"
+        },
+        {
+          "en": "Lack of information",
+          "sl": "Pomanjkanje informacij"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/escalation-of-commitment",
+      "q": {
+        "en": "What did Staw and Hoang find about NBA players drafted high?",
+        "sl": "Kaj sta Staw in Hoang ugotovila o igralcih lige NBA, izbranih visoko na naboru?"
+      },
+      "o": [
+        {
+          "en": "They played less than their performance justified",
+          "sl": "Igrali so manj, kot bi upravičevala njihova igra"
+        },
+        {
+          "en": "They got more minutes and stayed longer than their play justified",
+          "sl": "Dobili so več minut in ostali dlje, kot bi upravičevala njihova igra"
+        },
+        {
+          "en": "They all became stars",
+          "sl": "Vsi so postali zvezdniki"
+        },
+        {
+          "en": "Draft position had no effect",
+          "sl": "Položaj na naboru ni imel vpliva"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/powerless-communication",
+      "q": {
+        "en": "Which is a feature of powerless communication?",
+        "sl": "Kaj je značilnost nemočne komunikacije?"
+      },
+      "o": [
+        {
+          "en": "Speaking fast and forcefully",
+          "sl": "Hiter in odločen govor"
+        },
+        {
+          "en": "Asking questions and admitting doubt",
+          "sl": "Postavljanje vprašanj in priznavanje dvoma"
+        },
+        {
+          "en": "Avoiding eye contact",
+          "sl": "Izogibanje očesnemu stiku"
+        },
+        {
+          "en": "Interrupting to show expertise",
+          "sl": "Prekinjanje, da pokažeš strokovnost"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-powerless",
+      "q": {
+        "en": "Givers build which kind of influence?",
+        "sl": "Kakšno vrsto vpliva gradijo dajalci?"
+      },
+      "o": [
+        {
+          "en": "Dominance",
+          "sl": "Dominanco"
+        },
+        {
+          "en": "Prestige",
+          "sl": "Prestiž"
+        },
+        {
+          "en": "Fear",
+          "sl": "Strah"
+        },
+        {
+          "en": "Formal authority",
+          "sl": "Formalno avtoriteto"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-powerless",
+      "q": {
+        "en": "When does a pratfall (a clumsy mistake) make a person more likable?",
+        "sl": "Kdaj človeka spodrsljaj (nerodna napaka) naredi bolj priljubljenega?"
+      },
+      "o": [
+        {
+          "en": "Always",
+          "sl": "Vedno"
+        },
+        {
+          "en": "When their competence is already established",
+          "sl": "Ko je njegova kompetenca že vzpostavljena"
+        },
+        {
+          "en": "When they are average",
+          "sl": "Ko je povprečen"
+        },
+        {
+          "en": "Never",
+          "sl": "Nikoli"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "practices/advice-seeking",
+      "q": {
+        "en": "Which is NOT one of the benefits of asking for advice?",
+        "sl": "Kaj NI ena od koristi prošnje za nasvet?"
+      },
+      "o": [
+        {
+          "en": "Perspective taking",
+          "sl": "Prevzem perspektive"
+        },
+        {
+          "en": "Commitment",
+          "sl": "Zaveza"
+        },
+        {
+          "en": "Flattery",
+          "sl": "Laskanje"
+        },
+        {
+          "en": "Guaranteed agreement",
+          "sl": "Zagotovljen dogovor"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "practices/advice-seeking",
+      "q": {
+        "en": "How do people tend to rate those who ask them for advice?",
+        "sl": "Kako ljudje običajno ocenijo tiste, ki jih prosijo za nasvet?"
+      },
+      "o": [
+        {
+          "en": "As less competent",
+          "sl": "Kot manj kompetentne"
+        },
+        {
+          "en": "As more competent",
+          "sl": "Kot bolj kompetentne"
+        },
+        {
+          "en": "As manipulative",
+          "sl": "Kot manipulativne"
+        },
+        {
+          "en": "No difference",
+          "sl": "Brez razlike"
+        }
+      ],
+      "a": 1
     }
   ]
 }
