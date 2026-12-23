@@ -29,6 +29,20 @@
     "confidence": "high"
    }
   },
+  "biases/focusing-illusion": {
+   "en": {
+    "title": "The focusing illusion",
+    "type": "bias",
+    "chapter": 38,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Iluzija osredotočenja",
+    "type": "bias",
+    "chapter": 38,
+    "confidence": "medium"
+   }
+  },
   "biases/framing": {
    "en": {
     "title": "Framing effects",
@@ -631,6 +645,90 @@
     "confidence": "medium"
    }
   },
+  "chapters/35-two-selves": {
+   "en": {
+    "title": "Ch. 35 Two Selves",
+    "type": "chapter",
+    "chapter": 35,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "35. pogl. Dva jaza",
+    "type": "chapter",
+    "chapter": 35,
+    "confidence": "high"
+   }
+  },
+  "chapters/36-life-story": {
+   "en": {
+    "title": "Ch. 36 Life as a Story",
+    "type": "chapter",
+    "chapter": 36,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "36. pogl. Življenje kot zgodba",
+    "type": "chapter",
+    "chapter": 36,
+    "confidence": "medium"
+   }
+  },
+  "chapters/37-well-being": {
+   "en": {
+    "title": "Ch. 37 Experienced Well-Being",
+    "type": "chapter",
+    "chapter": 37,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "37. pogl. Doživeto blagostanje",
+    "type": "chapter",
+    "chapter": 37,
+    "confidence": "medium"
+   }
+  },
+  "chapters/38-thinking-life": {
+   "en": {
+    "title": "Ch. 38 Thinking About Life",
+    "type": "chapter",
+    "chapter": 38,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "38. pogl. Razmišljanje o življenju",
+    "type": "chapter",
+    "chapter": 38,
+    "confidence": "medium"
+   }
+  },
+  "chapters/39-conclusions": {
+   "en": {
+    "title": "Conclusions",
+    "type": "chapter",
+    "chapter": 39,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Sklepi",
+    "type": "chapter",
+    "chapter": 39,
+    "confidence": "high"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "concepts/availability-cascade": {
    "en": {
     "title": "Availability cascades",
@@ -670,6 +768,20 @@
     "title": "Učinek lastništva",
     "type": "concept",
     "chapter": 27,
+    "confidence": "medium"
+   }
+  },
+  "concepts/experienced-well-being": {
+   "en": {
+    "title": "Experienced well-being and income",
+    "type": "concept",
+    "chapter": 37,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Doživeto blagostanje in dohodek",
+    "type": "concept",
+    "chapter": 37,
     "confidence": "medium"
    }
   },
@@ -813,6 +925,20 @@
     "confidence": "high"
    }
   },
+  "concepts/two-selves": {
+   "en": {
+    "title": "The experiencing and the remembering self",
+    "type": "concept",
+    "chapter": 35,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Doživljajoči in zapomnjeni jaz",
+    "type": "concept",
+    "chapter": 35,
+    "confidence": "high"
+   }
+  },
   "concepts/two-systems": {
    "en": {
     "title": "System 1 and System 2",
@@ -825,6 +951,20 @@
     "type": "concept",
     "chapter": 1,
     "confidence": "high"
+   }
+  },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
    }
   },
   "index": {
@@ -852,6 +992,20 @@
     "title": "Popravljanje intuitivnih napovedi",
     "type": "practice",
     "chapter": 18,
+    "confidence": "high"
+   }
+  },
+  "practices/decision-checklist": {
+   "en": {
+    "title": "A bias check before big decisions",
+    "type": "practice",
+    "chapter": 39,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Preverba pristranosti pred velikimi odločitvami",
+    "type": "practice",
+    "chapter": 39,
     "confidence": "high"
    }
   },

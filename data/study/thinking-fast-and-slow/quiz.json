@@ -1728,6 +1728,276 @@
         }
       ],
       "a": 1
+    },
+    {
+      "chapter": 35,
+      "page": "concepts/two-selves",
+      "q": {
+        "en": "According to the peak-end rule, the remembered rating of an episode is roughly …",
+        "sl": "Po pravilu vrha in konca je zapomnjena ocena epizode približno …"
+      },
+      "o": [
+        {
+          "en": "the total pain over its duration",
+          "sl": "skupna bolečina skozi trajanje"
+        },
+        {
+          "en": "the pain at the start",
+          "sl": "bolečina na začetku"
+        },
+        {
+          "en": "the average of the worst moment and the end",
+          "sl": "povprečje najhujšega trenutka in konca"
+        },
+        {
+          "en": "the average of all moments",
+          "sl": "povprečje vseh trenutkov"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 35,
+      "page": "chapters/35-two-selves",
+      "q": {
+        "en": "In the cold-hand experiment, which trial did most participants choose to repeat?",
+        "sl": "Kateri preizkus je v poskusu s hladno roko večina izbrala za ponovitev?"
+      },
+      "o": [
+        {
+          "en": "The longer one, which ended with slightly warmer water",
+          "sl": "Daljšega, ki se je končal z nekoliko toplejšo vodo"
+        },
+        {
+          "en": "The shorter one, with less total pain",
+          "sl": "Krajšega, z manj skupne bolečine"
+        },
+        {
+          "en": "Neither",
+          "sl": "Nobenega"
+        },
+        {
+          "en": "They chose randomly",
+          "sl": "Izbirali so naključno"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 35,
+      "page": "concepts/two-selves",
+      "q": {
+        "en": "In the guide's model, patient B (with a 10-minute fading tail) compared with patient A has …",
+        "sl": "V modelu vodiča ima bolnik B (z 10-minutnim pojemajočim repom) v primerjavi z A …"
+      },
+      "o": [
+        {
+          "en": "less total pain and a milder memory",
+          "sl": "manj skupne bolečine in blažji spomin"
+        },
+        {
+          "en": "more total pain and a worse memory",
+          "sl": "več skupne bolečine in slabši spomin"
+        },
+        {
+          "en": "the same memory",
+          "sl": "enak spomin"
+        },
+        {
+          "en": "more total pain but a milder memory",
+          "sl": "več skupne bolečine, a blažji spomin"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 36,
+      "page": "chapters/36-life-story",
+      "q": {
+        "en": "Adding five pleasant but less happy years to Jen's happy life made people rate her life …",
+        "sl": "Ko so Jeninemu srečnemu življenju dodali pet prijetnih, a manj srečnih let, so ljudje njeno življenje ocenili …"
+      },
+      "o": [
+        {
+          "en": "better",
+          "sl": "bolje"
+        },
+        {
+          "en": "worse",
+          "sl": "slabše"
+        },
+        {
+          "en": "the same",
+          "sl": "enako"
+        },
+        {
+          "en": "as twice as good",
+          "sl": "dvakrat bolje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 37,
+      "page": "concepts/experienced-well-being",
+      "q": {
+        "en": "What does the U-index measure?",
+        "sl": "Kaj meri U-indeks?"
+      },
+      "o": [
+        {
+          "en": "Overall life satisfaction",
+          "sl": "Splošno zadovoljstvo z življenjem"
+        },
+        {
+          "en": "Income inequality",
+          "sl": "Dohodkovno neenakost"
+        },
+        {
+          "en": "The share of time spent in an unpleasant state",
+          "sl": "Delež časa, preživetega v neprijetnem stanju"
+        },
+        {
+          "en": "The intensity of the worst moment",
+          "sl": "Intenzivnost najhujšega trenutka"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 37,
+      "page": "chapters/37-well-being",
+      "q": {
+        "en": "What did the 2023 adversarial collaboration conclude about the $75,000 plateau?",
+        "sl": "Kaj je skupna raziskava nasprotnikov iz leta 2023 sklenila o platoju pri 75.000 $?"
+      },
+      "o": [
+        {
+          "en": "It applies only to the least happy ~20%; for most, happiness keeps rising",
+          "sl": "Velja le za najmanj srečnih ~20 %; za večino sreča raste naprej"
+        },
+        {
+          "en": "It applies to everyone",
+          "sl": "Velja za vse"
+        },
+        {
+          "en": "Happiness falls above $75,000",
+          "sl": "Nad 75.000 $ sreča pade"
+        },
+        {
+          "en": "Income has no effect on happiness",
+          "sl": "Dohodek nima vpliva na srečo"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 38,
+      "page": "biases/focusing-illusion",
+      "q": {
+        "en": "Which sentence sums up the focusing illusion?",
+        "sl": "Kateri stavek povzame iluzijo osredotočenja?"
+      },
+      "o": [
+        {
+          "en": "What you see is all there is",
+          "sl": "Kar vidiš, je vse, kar je"
+        },
+        {
+          "en": "Losses loom larger than gains",
+          "sl": "Izgube so večje od dobičkov"
+        },
+        {
+          "en": "You win a few, you lose a few",
+          "sl": "Nekaj dobiš, nekaj izgubiš"
+        },
+        {
+          "en": "Nothing in life is as important as you think it is when you are thinking about it",
+          "sl": "Nič v življenju ni tako pomembno, kot se zdi, ko razmišljaš o tem"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 38,
+      "page": "chapters/38-thinking-life",
+      "q": {
+        "en": "Students in California and the Midwest …",
+        "sl": "Študenti v Kaliforniji in na Srednjem zahodu …"
+      },
+      "o": [
+        {
+          "en": "differed greatly in satisfaction",
+          "sl": "so se močno razlikovali v zadovoljstvu"
+        },
+        {
+          "en": "were equally satisfied, but both thought Californians were happier",
+          "sl": "so bili enako zadovoljni, a oboji so mislili, da so Kalifornijci srečnejši"
+        },
+        {
+          "en": "both thought Midwesterners were happier",
+          "sl": "so oboji mislili, da so srečnejši na Srednjem zahodu"
+        },
+        {
+          "en": "refused to answer",
+          "sl": "niso hoteli odgovoriti"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 39,
+      "page": "chapters/39-conclusions",
+      "q": {
+        "en": "Why does Kahneman think organizations can avoid errors better than individuals?",
+        "sl": "Zakaj Kahneman meni, da se organizacije napakam laže izognejo kot posamezniki?"
+      },
+      "o": [
+        {
+          "en": "They employ smarter people",
+          "sl": "Ker zaposlujejo pametnejše ljudi"
+        },
+        {
+          "en": "They are free of System 1",
+          "sl": "Ker nimajo sistema 1"
+        },
+        {
+          "en": "They can impose procedures and others can spot errors",
+          "sl": "Ker lahko uvedejo postopke in drugi opazijo napake"
+        },
+        {
+          "en": "They have more data",
+          "sl": "Ker imajo več podatkov"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 39,
+      "page": "practices/decision-checklist",
+      "q": {
+        "en": "Who should ask the twelve bias-check questions about a proposal?",
+        "sl": "Kdo naj postavi dvanajst vprašanj za preverbo pristranosti o predlogu?"
+      },
+      "o": [
+        {
+          "en": "A reviewer who is not the proposer",
+          "sl": "Pregledovalec, ki ni predlagatelj"
+        },
+        {
+          "en": "The person who wrote the proposal",
+          "sl": "Avtor predloga"
+        },
+        {
+          "en": "An algorithm",
+          "sl": "Algoritem"
+        },
+        {
+          "en": "Nobody; it's self-scored",
+          "sl": "Nihče; točkuje se sam"
+        }
+      ],
+      "a": 0
     }
   ]
 }

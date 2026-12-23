@@ -328,3 +328,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 25–34 (SL+EN) in strani: teorija obetov (orodje `prospect`, formule TK 1992), učinek lastništva, odpor do izgube in negativnost, štiridelni vzorec (izračun 7685/998), precenjevanje redkih dogodkov, široko okvirjanje in politike tveganja (Samuelsonova stava preverjena binomsko: 1 : 2300, 1 : 62.000), mentalno računovodstvo in obžalovanje, obrati preferenc, učinki okvirjanja.
 - Kviz: 64 vprašanj; 200 kartic; 47 točk ⚠️.
 - Protislovja: moč odpora do izgube (Gal in Rucker 2018 proti metaanalizi Brown in sod. 2024), mehanizem učinka lastništva (Plott in Zeiler), taksisti (Farber), informativnost okvirjev (McKenzie in Nelson).
+
+## [2026-12-23] enrich | Razmišljanje, hitro in počasi – faza 5 (V. del, sklepi, zaključek)
+- Poglavja 35–39 (SL+EN) in strani: doživljajoči in zapomnjeni jaz (simulacija `peakend`, grafa za bolnika A in B: zapomnjeno 7,5/4,5, skupno 43,2/83,2), doživeto blagostanje in dohodek, iluzija osredotočenja, preverba pristranosti pred velikimi odločitvami (orodje `checklist`).
+- Slovarček (59 izrazov, tabela EN↔SL), plonk listek; kviz 74 vprašanj; 277 kartic; 53 točk ⚠️; 77 strani v vsakem jeziku, 0 manjkajočih povezav.
+- Protislovja: plato blagostanja pri 75.000 $ (Killingsworth 2021, skupna raziskava 2023), ponovljivost učinka kovanca (Yap in sod. 2017).
+- `data/books.json`: opomba knjige kaže na dokončan vodič.

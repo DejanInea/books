@@ -28,7 +28,7 @@ Engaging the reader in a lively conversation about how we think, Kahneman reveal
 
 **Ključne besede:** Intuition, Thought and thinking, Reasoning, Decision making, New York Times bestseller, Long Now Manual for Civilization, Thinking, Kognition, 77.32 intelligence, creativity, New York Times reviewed
 
-> Bibliografija: Slovenski prevod: Razmišljanje, hitro in počasi (UMco, 2016, prev. Špela Vodopivec, ISBN 978-961-6954-65-5). Študijski vodič v pripravi (wiki/study/thinking-fast-and-slow/). — https://us.macmillan.com/books/9780374533557/thinkingfastandslow
+> Bibliografija: Slovenski prevod: Razmišljanje, hitro in počasi (UMco, 2016, prev. Špela Vodopivec, ISBN 978-961-6954-65-5). Študijski vodič: wiki/study/thinking-fast-and-slow/ (study.html#/b/thinking-fast-and-slow). — https://us.macmillan.com/books/9780374533557/thinkingfastandslow
 <!-- /auto:book -->
 
 ## Zapiski

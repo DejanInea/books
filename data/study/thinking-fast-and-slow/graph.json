@@ -19,6 +19,15 @@
    }
   },
   {
+   "id": "biases/focusing-illusion",
+   "type": "bias",
+   "chapter": 38,
+   "title": {
+    "en": "The focusing illusion",
+    "sl": "Iluzija osredotočenja"
+   }
+  },
+  {
    "id": "biases/framing",
    "type": "bias",
    "chapter": 34,
@@ -406,6 +415,60 @@
    }
   },
   {
+   "id": "chapters/35-two-selves",
+   "type": "chapter",
+   "chapter": 35,
+   "title": {
+    "en": "Ch. 35 Two Selves",
+    "sl": "35. pogl. Dva jaza"
+   }
+  },
+  {
+   "id": "chapters/36-life-story",
+   "type": "chapter",
+   "chapter": 36,
+   "title": {
+    "en": "Ch. 36 Life as a Story",
+    "sl": "36. pogl. Življenje kot zgodba"
+   }
+  },
+  {
+   "id": "chapters/37-well-being",
+   "type": "chapter",
+   "chapter": 37,
+   "title": {
+    "en": "Ch. 37 Experienced Well-Being",
+    "sl": "37. pogl. Doživeto blagostanje"
+   }
+  },
+  {
+   "id": "chapters/38-thinking-life",
+   "type": "chapter",
+   "chapter": 38,
+   "title": {
+    "en": "Ch. 38 Thinking About Life",
+    "sl": "38. pogl. Razmišljanje o življenju"
+   }
+  },
+  {
+   "id": "chapters/39-conclusions",
+   "type": "chapter",
+   "chapter": 39,
+   "title": {
+    "en": "Conclusions",
+    "sl": "Sklepi"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/availability-cascade",
    "type": "concept",
    "chapter": 13,
@@ -430,6 +493,15 @@
    "title": {
     "en": "The endowment effect",
     "sl": "Učinek lastništva"
+   }
+  },
+  {
+   "id": "concepts/experienced-well-being",
+   "type": "concept",
+   "chapter": 37,
+   "title": {
+    "en": "Experienced well-being and income",
+    "sl": "Doživeto blagostanje in dohodek"
    }
   },
   {
@@ -523,12 +595,30 @@
    }
   },
   {
+   "id": "concepts/two-selves",
+   "type": "concept",
+   "chapter": 35,
+   "title": {
+    "en": "The experiencing and the remembering self",
+    "sl": "Doživljajoči in zapomnjeni jaz"
+   }
+  },
+  {
    "id": "concepts/two-systems",
    "type": "concept",
    "chapter": 1,
    "title": {
     "en": "System 1 and System 2",
     "sl": "Sistem 1 in sistem 2"
+   }
+  },
+  {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
    }
   },
   {
@@ -547,6 +637,15 @@
    "title": {
     "en": "Correcting intuitive predictions",
     "sl": "Popravljanje intuitivnih napovedi"
+   }
+  },
+  {
+   "id": "practices/decision-checklist",
+   "type": "practice",
+   "chapter": 39,
+   "title": {
+    "en": "A bias check before big decisions",
+    "sl": "Preverba pristranosti pred velikimi odločitvami"
    }
   },
   {
@@ -627,6 +726,26 @@
   [
    "biases/availability",
    "concepts/cognitive-ease"
+  ],
+  [
+   "biases/focusing-illusion",
+   "chapters/38-thinking-life"
+  ],
+  [
+   "biases/focusing-illusion",
+   "concepts/experienced-well-being"
+  ],
+  [
+   "biases/focusing-illusion",
+   "concepts/two-selves"
+  ],
+  [
+   "biases/focusing-illusion",
+   "concepts/substitution"
+  ],
+  [
+   "biases/focusing-illusion",
+   "index"
   ],
   [
    "biases/framing",
@@ -881,6 +1000,10 @@
    "concepts/expert-intuition"
   ],
   [
+   "chapters/21-intuitions-formulas",
+   "practices/decision-checklist"
+  ],
+  [
    "chapters/22-expert-intuition",
    "concepts/expert-intuition"
   ],
@@ -1037,6 +1160,218 @@
    "chapters/34-frames"
   ],
   [
+   "chapters/35-two-selves",
+   "concepts/two-selves"
+  ],
+  [
+   "chapters/35-two-selves",
+   "chapters/36-life-story"
+  ],
+  [
+   "chapters/35-two-selves",
+   "concepts/experienced-well-being"
+  ],
+  [
+   "chapters/35-two-selves",
+   "index"
+  ],
+  [
+   "chapters/36-life-story",
+   "concepts/two-selves"
+  ],
+  [
+   "biases/focusing-illusion",
+   "chapters/36-life-story"
+  ],
+  [
+   "chapters/37-well-being",
+   "concepts/experienced-well-being"
+  ],
+  [
+   "chapters/37-well-being",
+   "concepts/two-selves"
+  ],
+  [
+   "biases/focusing-illusion",
+   "chapters/37-well-being"
+  ],
+  [
+   "chapters/37-well-being",
+   "index"
+  ],
+  [
+   "chapters/38-thinking-life",
+   "concepts/substitution"
+  ],
+  [
+   "chapters/38-thinking-life",
+   "concepts/experienced-well-being"
+  ],
+  [
+   "biases/wysiati",
+   "chapters/38-thinking-life"
+  ],
+  [
+   "chapters/38-thinking-life",
+   "index"
+  ],
+  [
+   "chapters/39-conclusions",
+   "concepts/two-selves"
+  ],
+  [
+   "chapters/39-conclusions",
+   "practices/decision-checklist"
+  ],
+  [
+   "chapters/39-conclusions",
+   "index"
+  ],
+  [
+   "chapters/39-conclusions",
+   "concepts/two-systems"
+  ],
+  [
+   "chapters/39-conclusions",
+   "practices/outside-view"
+  ],
+  [
+   "chapters/39-conclusions",
+   "practices/premortem"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/two-systems"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/lazy-controller"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/cognitive-ease"
+  ],
+  [
+   "biases/wysiati",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/substitution"
+  ],
+  [
+   "biases/law-of-small-numbers",
+   "cheat-sheet"
+  ],
+  [
+   "biases/anchoring",
+   "cheat-sheet"
+  ],
+  [
+   "biases/availability",
+   "cheat-sheet"
+  ],
+  [
+   "biases/representativeness",
+   "cheat-sheet"
+  ],
+  [
+   "biases/linda",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "studies/cab-problem"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "cheat-sheet",
+   "practices/corrected-prediction"
+  ],
+  [
+   "biases/hindsight-narrative",
+   "cheat-sheet"
+  ],
+  [
+   "biases/illusion-of-validity",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "studies/meehl-formulas"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/expert-intuition"
+  ],
+  [
+   "cheat-sheet",
+   "practices/outside-view"
+  ],
+  [
+   "cheat-sheet",
+   "practices/premortem"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/prospect-theory"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/loss-aversion"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/endowment-effect"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/fourfold-pattern"
+  ],
+  [
+   "biases/rare-events",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/risk-policies"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/mental-accounting"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/preference-reversals"
+  ],
+  [
+   "biases/framing",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/two-selves"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/experienced-well-being"
+  ],
+  [
+   "biases/focusing-illusion",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/decision-checklist"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
    "concepts/cognitive-ease",
    "concepts/substitution"
   ],
@@ -1051,6 +1386,14 @@
   [
    "concepts/endowment-effect",
    "concepts/prospect-theory"
+  ],
+  [
+   "concepts/experienced-well-being",
+   "index"
+  ],
+  [
+   "concepts/experienced-well-being",
+   "concepts/two-selves"
   ],
   [
    "concepts/expert-intuition",
@@ -1113,8 +1456,144 @@
    "concepts/substitution"
   ],
   [
+   "concepts/two-selves",
+   "index"
+  ],
+  [
    "concepts/substitution",
    "concepts/two-systems"
+  ],
+  [
+   "concepts/two-systems",
+   "glossary"
+  ],
+  [
+   "concepts/lazy-controller",
+   "glossary"
+  ],
+  [
+   "concepts/priming",
+   "glossary"
+  ],
+  [
+   "concepts/cognitive-ease",
+   "glossary"
+  ],
+  [
+   "biases/wysiati",
+   "glossary"
+  ],
+  [
+   "concepts/substitution",
+   "glossary"
+  ],
+  [
+   "biases/law-of-small-numbers",
+   "glossary"
+  ],
+  [
+   "biases/anchoring",
+   "glossary"
+  ],
+  [
+   "biases/availability",
+   "glossary"
+  ],
+  [
+   "concepts/availability-cascade",
+   "glossary"
+  ],
+  [
+   "biases/representativeness",
+   "glossary"
+  ],
+  [
+   "biases/linda",
+   "glossary"
+  ],
+  [
+   "concepts/regression-to-the-mean",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/corrected-prediction"
+  ],
+  [
+   "biases/hindsight-narrative",
+   "glossary"
+  ],
+  [
+   "biases/illusion-of-validity",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/meehl-formulas"
+  ],
+  [
+   "concepts/expert-intuition",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/outside-view"
+  ],
+  [
+   "glossary",
+   "practices/premortem"
+  ],
+  [
+   "chapters/25-bernoulli",
+   "glossary"
+  ],
+  [
+   "concepts/prospect-theory",
+   "glossary"
+  ],
+  [
+   "concepts/loss-aversion",
+   "glossary"
+  ],
+  [
+   "concepts/endowment-effect",
+   "glossary"
+  ],
+  [
+   "concepts/fourfold-pattern",
+   "glossary"
+  ],
+  [
+   "biases/rare-events",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/risk-policies"
+  ],
+  [
+   "concepts/mental-accounting",
+   "glossary"
+  ],
+  [
+   "concepts/preference-reversals",
+   "glossary"
+  ],
+  [
+   "biases/framing",
+   "glossary"
+  ],
+  [
+   "concepts/two-selves",
+   "glossary"
+  ],
+  [
+   "concepts/experienced-well-being",
+   "glossary"
+  ],
+  [
+   "biases/focusing-illusion",
+   "glossary"
   ],
   [
    "chapters/00-introduction",
@@ -1163,6 +1642,46 @@
   [
    "practices/corrected-prediction",
    "practices/outside-view"
+  ],
+  [
+   "concepts/substitution",
+   "practices/decision-checklist"
+  ],
+  [
+   "biases/wysiati",
+   "practices/decision-checklist"
+  ],
+  [
+   "biases/availability",
+   "practices/decision-checklist"
+  ],
+  [
+   "biases/anchoring",
+   "practices/decision-checklist"
+  ],
+  [
+   "biases/hindsight-narrative",
+   "practices/decision-checklist"
+  ],
+  [
+   "concepts/mental-accounting",
+   "practices/decision-checklist"
+  ],
+  [
+   "practices/decision-checklist",
+   "practices/outside-view"
+  ],
+  [
+   "practices/decision-checklist",
+   "practices/premortem"
+  ],
+  [
+   "practices/decision-checklist",
+   "practices/risk-policies"
+  ],
+  [
+   "practices/decision-checklist",
+   "studies/meehl-formulas"
   ],
   [
    "practices/outside-view",

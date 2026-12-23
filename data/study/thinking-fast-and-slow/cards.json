@@ -43,6 +43,27 @@
    "a": "Because each recalls their own contributions more easily than the other's."
   },
   {
+   "id": "biases/focusing-illusion#1",
+   "page": "biases/focusing-illusion",
+   "kind": "recall",
+   "q": "Why did students overestimate Californians' happiness?",
+   "a": "Because they focused on the climate and ignored that everyday life is made of other things."
+  },
+  {
+   "id": "biases/focusing-illusion#2",
+   "page": "biases/focusing-illusion",
+   "kind": "recall",
+   "q": "Which conditions do we not adapt to?",
+   "a": "Those that constantly demand attention, e.g. chronic pain, noise or severe depression."
+  },
+  {
+   "id": "biases/focusing-illusion#3",
+   "page": "biases/focusing-illusion",
+   "kind": "recall",
+   "q": "How do you resist the focusing illusion when buying something?",
+   "a": "Ask how much time a day you'll actually think about it, and imagine an ordinary day, not the first one."
+  },
+  {
    "id": "biases/framing#1",
    "page": "biases/framing",
    "kind": "recall",
@@ -967,6 +988,104 @@
    "a": "Because fuel savings aren't proportional to mpg; a small improvement in a gas guzzler saves more than a larger one in an efficient car."
   },
   {
+   "id": "chapters/35-two-selves#1",
+   "page": "chapters/35-two-selves",
+   "kind": "recall",
+   "q": "What is the peak-end rule?",
+   "a": "The retrospective rating of an experience is roughly the average of the worst (or best) moment and the end."
+  },
+  {
+   "id": "chapters/35-two-selves#2",
+   "page": "chapters/35-two-selves",
+   "kind": "recall",
+   "q": "Why did participants choose to repeat the longer cold-water trial?",
+   "a": "Because it ended with less pain and they remembered it as less painful, though it contained more pain."
+  },
+  {
+   "id": "chapters/35-two-selves#3",
+   "page": "chapters/35-two-selves",
+   "kind": "recall",
+   "q": "What is duration neglect?",
+   "a": "The duration of an experience has almost no effect on its retrospective rating."
+  },
+  {
+   "id": "chapters/36-life-story#1",
+   "page": "chapters/36-life-story",
+   "kind": "recall",
+   "q": "How did adding 5 pleasant years affect the rating of Jen's life?",
+   "a": "It lowered it, because the ending became less happy; duration wasn't taken into account."
+  },
+  {
+   "id": "chapters/36-life-story#2",
+   "page": "chapters/36-life-story",
+   "kind": "recall",
+   "q": "What does the amnesic-vacation thought experiment tell us?",
+   "a": "That we choose many experiences for the memories, for the remembering self, not the experiencing self."
+  },
+  {
+   "id": "chapters/37-well-being#1",
+   "page": "chapters/37-well-being",
+   "kind": "recall",
+   "q": "What does the U-index measure?",
+   "a": "The share of time a person spends in an unpleasant state."
+  },
+  {
+   "id": "chapters/37-well-being#2",
+   "page": "chapters/37-well-being",
+   "kind": "recall",
+   "q": "How do life evaluation and emotional well-being differ in relation to income (Kahneman and Deaton 2010)?",
+   "a": "Life evaluation rises with income without limit, while emotional well-being stopped improving above about $75,000."
+  },
+  {
+   "id": "chapters/37-well-being#3",
+   "page": "chapters/37-well-being",
+   "kind": "recall",
+   "q": "How did the 2023 adversarial collaboration resolve the plateau dispute?",
+   "a": "The plateau holds only for the least happy roughly 20% of people; for most, happiness keeps rising with income."
+  },
+  {
+   "id": "chapters/38-thinking-life#1",
+   "page": "chapters/38-thinking-life",
+   "kind": "recall",
+   "q": "What is Kahneman's sentence about the focusing illusion?",
+   "a": "Nothing in life is as important as you think it is when you are thinking about it."
+  },
+  {
+   "id": "chapters/38-thinking-life#2",
+   "page": "chapters/38-thinking-life",
+   "kind": "recall",
+   "q": "Why did students think Californians were happier?",
+   "a": "Because they focused on the climate, which is only a small part of everyday life."
+  },
+  {
+   "id": "chapters/38-thinking-life#3",
+   "page": "chapters/38-thinking-life",
+   "kind": "recall",
+   "q": "What does changing the order of the questions about dates and happiness show?",
+   "a": "That the happiness answer depends on what is currently on one's mind; the happiness question is substituted by an easier one."
+  },
+  {
+   "id": "chapters/39-conclusions#1",
+   "page": "chapters/39-conclusions",
+   "kind": "recall",
+   "q": "Why, according to Kahneman, are organizations better than individuals at avoiding errors?",
+   "a": "Because they can introduce procedures (the outside view, premortem, checklists) and have people who notice others' errors."
+  },
+  {
+   "id": "chapters/39-conclusions#2",
+   "page": "chapters/39-conclusions",
+   "kind": "recall",
+   "q": "What is libertarian paternalism?",
+   "a": "Designing choices (defaults, clear information) that help people without restricting their freedom of choice."
+  },
+  {
+   "id": "chapters/39-conclusions#3",
+   "page": "chapters/39-conclusions",
+   "kind": "recall",
+   "q": "What can an individual do against System 1's errors?",
+   "a": "Recognize the signs of a cognitive minefield, slow down and call on System 2."
+  },
+  {
    "id": "concepts/availability-cascade#1",
    "page": "concepts/availability-cascade",
    "kind": "recall",
@@ -1028,6 +1147,27 @@
    "kind": "recall",
    "q": "For which goods is there no endowment effect?",
    "a": "For goods held for exchange, such as money or goods a merchant sells."
+  },
+  {
+   "id": "concepts/experienced-well-being#1",
+   "page": "concepts/experienced-well-being",
+   "kind": "recall",
+   "q": "What is the difference between life evaluation and experienced well-being?",
+   "a": "Life evaluation is the remembering self's judgment of one's life; experienced well-being is the experiencing self's feelings in the episodes of the day."
+  },
+  {
+   "id": "concepts/experienced-well-being#2",
+   "page": "concepts/experienced-well-being",
+   "kind": "recall",
+   "q": "What did Kahneman propose as a goal of public policy?",
+   "a": "Reducing the U-index, i.e. the time people spend in an unpleasant state."
+  },
+  {
+   "id": "concepts/experienced-well-being#3",
+   "page": "concepts/experienced-well-being",
+   "kind": "recall",
+   "q": "What did the adversarial collaboration of Killingsworth, Kahneman and Mellers (2023) find?",
+   "a": "That the plateau of emotional well-being holds only for the least happy roughly 20%; for most, happiness keeps rising with income."
   },
   {
    "id": "concepts/expert-intuition#1",
@@ -1254,6 +1394,27 @@
    "a": "Mapping the answer to the heuristic question onto the target question's scale (e.g. anger → size of the penalty)."
   },
   {
+   "id": "concepts/two-selves#1",
+   "page": "concepts/two-selves",
+   "kind": "recall",
+   "q": "In the model, how do patient B's total and remembered pain compare with A's?",
+   "a": "The total is almost double (83.2 vs. 43.2), but the remembered pain is lower (4.5 vs. 7.5)."
+  },
+  {
+   "id": "concepts/two-selves#2",
+   "page": "concepts/two-selves",
+   "kind": "recall",
+   "q": "Which self makes the decisions?",
+   "a": "The remembering self; so we choose by memories, not by experiences."
+  },
+  {
+   "id": "concepts/two-selves#3",
+   "page": "concepts/two-selves",
+   "kind": "recall",
+   "q": "What happens to remembered pain in the model if we double the duration?",
+   "a": "It stays the same (7.5), because duration doesn't enter memory."
+  },
+  {
    "id": "concepts/two-systems#1",
    "page": "concepts/two-systems",
    "kind": "recall",
@@ -1282,6 +1443,370 @@
    "a": "Keith Stanovich and Richard West (2000)."
   },
   {
+   "id": "term#1",
+   "page": "concepts/two-systems",
+   "kind": "term",
+   "q": "System 1 (sistem 1)",
+   "a": "automatic, fast thinking with no effort and no sense of voluntary control."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/two-systems",
+   "kind": "term",
+   "q": "System 2 (sistem 2)",
+   "a": "slow, effortful, deliberate thinking that requires attention."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/lazy-controller",
+   "kind": "term",
+   "q": "Lazy controller (leni nadzornik)",
+   "a": "System 2 avoids effort and often endorses System 1's suggestion without checking."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/lazy-controller",
+   "kind": "term",
+   "q": "Ego depletion (izčrpanje ega)",
+   "a": "the hypothesis that self-control uses up a limited resource; not confirmed in large replications."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/priming",
+   "kind": "term",
+   "q": "Priming (predhodno spodbujanje)",
+   "a": "exposure to a stimulus influences later thoughts and behavior; many behavioral effects didn't replicate."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/cognitive-ease",
+   "kind": "term",
+   "q": "Cognitive ease (kognitivna lahkotnost)",
+   "a": "the feeling that thinking is going smoothly; increases feelings of truth, familiarity and good mood."
+  },
+  {
+   "id": "term#7",
+   "page": "biases/wysiati",
+   "kind": "term",
+   "q": "WYSIATI (kar vidiš, je vse, kar je)",
+   "a": "System 1 builds a coherent story from available information and ignores what it doesn't know."
+  },
+  {
+   "id": "term#8",
+   "page": "biases/wysiati",
+   "kind": "term",
+   "q": "Halo effect (učinek haloja)",
+   "a": "an overall impression colors judgments of all traits."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/substitution",
+   "kind": "term",
+   "q": "Substitution (zamenjava vprašanja)",
+   "a": "we replace a hard target question with an easier heuristic one without noticing."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/substitution",
+   "kind": "term",
+   "q": "Affect heuristic (hevristika afekta)",
+   "a": "we judge risk and benefit with a single feeling of liking."
+  },
+  {
+   "id": "term#11",
+   "page": "biases/law-of-small-numbers",
+   "kind": "term",
+   "q": "Law of small numbers (zakon malih števil)",
+   "a": "the mistaken belief that small samples faithfully represent the population."
+  },
+  {
+   "id": "term#12",
+   "page": "biases/anchoring",
+   "kind": "term",
+   "q": "Anchoring (sidranje)",
+   "a": "an estimate of an unknown quantity stays close to a value considered beforehand."
+  },
+  {
+   "id": "term#13",
+   "page": "biases/anchoring",
+   "kind": "term",
+   "q": "Anchoring index (indeks sidranja)",
+   "a": "the difference between mean estimates divided by the difference between anchors."
+  },
+  {
+   "id": "term#14",
+   "page": "biases/availability",
+   "kind": "term",
+   "q": "Availability heuristic (hevristika razpoložljivosti)",
+   "a": "we judge frequency by the ease of recalling instances."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/availability-cascade",
+   "kind": "term",
+   "q": "Availability cascade (kaskada razpoložljivosti)",
+   "a": "a self-reinforcing chain of coverage, fear and policy response."
+  },
+  {
+   "id": "term#16",
+   "page": "biases/representativeness",
+   "kind": "term",
+   "q": "Representativeness (reprezentativnost)",
+   "a": "we judge probability by similarity to a stereotype."
+  },
+  {
+   "id": "term#17",
+   "page": "biases/representativeness",
+   "kind": "term",
+   "q": "Base rate (osnovna verjetnost)",
+   "a": "the share of a category in the population, the starting point for Bayesian reasoning."
+  },
+  {
+   "id": "term#18",
+   "page": "biases/linda",
+   "kind": "term",
+   "q": "Conjunction fallacy (konjunkcijska zmota)",
+   "a": "judging A and B to be more probable than A."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "term",
+   "q": "Regression to the mean (regresija k povprečju)",
+   "a": "with imperfect correlation, extreme results are followed on average by less extreme ones."
+  },
+  {
+   "id": "term#20",
+   "page": "practices/corrected-prediction",
+   "kind": "term",
+   "q": "Nonregressive prediction (neregresivna napoved)",
+   "a": "a prediction as extreme as the evidence, as if the evidence were perfectly reliable."
+  },
+  {
+   "id": "term#21",
+   "page": "biases/hindsight-narrative",
+   "kind": "term",
+   "q": "Narrative fallacy (narativna zmota)",
+   "a": "explaining the past with a simple story of talent and intentions, without luck."
+  },
+  {
+   "id": "term#22",
+   "page": "biases/hindsight-narrative",
+   "kind": "term",
+   "q": "Hindsight bias (pristranost za nazaj)",
+   "a": "after the outcome we believe we always expected it."
+  },
+  {
+   "id": "term#23",
+   "page": "biases/hindsight-narrative",
+   "kind": "term",
+   "q": "Outcome bias (pristranost izida)",
+   "a": "judging a decision by its outcome, not by the quality of the decision making."
+  },
+  {
+   "id": "term#24",
+   "page": "biases/illusion-of-validity",
+   "kind": "term",
+   "q": "Illusion of validity (iluzija veljavnosti)",
+   "a": "confidence in predictions persists even when we know they have poor validity."
+  },
+  {
+   "id": "term#25",
+   "page": "studies/meehl-formulas",
+   "kind": "term",
+   "q": "Improper linear model (nepravilni linearni model)",
+   "a": "an equal-weight formula that predicts almost as well as an optimal one."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/expert-intuition",
+   "kind": "term",
+   "q": "Recognition-primed decision (odločanje s prepoznavanjem)",
+   "a": "an expert recognizes the situation and one option comes to mind, which they test mentally."
+  },
+  {
+   "id": "term#27",
+   "page": "practices/outside-view",
+   "kind": "term",
+   "q": "Outside view (pogled od zunaj)",
+   "a": "a forecast from the outcomes of a reference class of similar cases."
+  },
+  {
+   "id": "term#28",
+   "page": "practices/outside-view",
+   "kind": "term",
+   "q": "Planning fallacy (zmota načrtovanja)",
+   "a": "plans close to the best case that ignore similar cases."
+  },
+  {
+   "id": "term#29",
+   "page": "practices/premortem",
+   "kind": "term",
+   "q": "Premortem (predhodna obdukcija)",
+   "a": "before deciding, imagine the plan has failed and write the history of the failure."
+  },
+  {
+   "id": "term#30",
+   "page": "practices/premortem",
+   "kind": "term",
+   "q": "Competition neglect (zanemarjanje konkurence)",
+   "a": "thinking of our own plans, not what others will do."
+  },
+  {
+   "id": "term#31",
+   "page": "chapters/25-bernoulli",
+   "kind": "term",
+   "q": "Econs and Humans (Ekoni in ljudje)",
+   "a": "the rational agents of economic theory versus real people (Thaler)."
+  },
+  {
+   "id": "term#32",
+   "page": "chapters/25-bernoulli",
+   "kind": "term",
+   "q": "Theory-induced blindness (slepota, ki jo povzroči teorija)",
+   "a": "once you accept a theory, it's hard to notice its flaws."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/prospect-theory",
+   "kind": "term",
+   "q": "Prospect theory (teorija obetov)",
+   "a": "a descriptive theory of choice with a reference point, diminishing sensitivity, loss aversion and decision weights."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/prospect-theory",
+   "kind": "term",
+   "q": "Reference point (referenčna točka)",
+   "a": "the baseline relative to which an outcome is experienced as a gain or a loss."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/loss-aversion",
+   "kind": "term",
+   "q": "Loss aversion (odpor do izgube)",
+   "a": "losses count about twice as much as equal gains."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/endowment-effect",
+   "kind": "term",
+   "q": "Endowment effect (učinek lastništva)",
+   "a": "we demand more for something we own than we would pay for it."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/fourfold-pattern",
+   "kind": "term",
+   "q": "Decision weights (uteži odločanja)",
+   "a": "the psychological weight of probabilities; small ones are overweighted, large ones underweighted."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/fourfold-pattern",
+   "kind": "term",
+   "q": "Fourfold pattern (štiridelni vzorec)",
+   "a": "risk attitudes in the four combinations of gain/loss and high/low probability."
+  },
+  {
+   "id": "term#39",
+   "page": "biases/rare-events",
+   "kind": "term",
+   "q": "Denominator neglect (zanemarjanje imenovalca)",
+   "a": "judging probability by the number of favorable cases, not the proportion."
+  },
+  {
+   "id": "term#40",
+   "page": "practices/risk-policies",
+   "kind": "term",
+   "q": "Broad framing (široko okvirjanje)",
+   "a": "seeing a single risky decision as part of a series of similar ones."
+  },
+  {
+   "id": "term#41",
+   "page": "practices/risk-policies",
+   "kind": "term",
+   "q": "Myopic loss aversion (kratkovidni odpor do izgube)",
+   "a": "checking investments often leads to excessive caution."
+  },
+  {
+   "id": "term#42",
+   "page": "concepts/mental-accounting",
+   "kind": "term",
+   "q": "Mental accounting (mentalno računovodstvo)",
+   "a": "sorting money into separate accounts and wanting to close each with a gain."
+  },
+  {
+   "id": "term#43",
+   "page": "concepts/mental-accounting",
+   "kind": "term",
+   "q": "Disposition effect (učinek dispozicije)",
+   "a": "selling stocks that have gained and keeping those that have lost."
+  },
+  {
+   "id": "term#44",
+   "page": "concepts/mental-accounting",
+   "kind": "term",
+   "q": "Sunk costs (utopljeni stroški)",
+   "a": "unrecoverable past costs that shouldn't affect decisions."
+  },
+  {
+   "id": "term#45",
+   "page": "concepts/preference-reversals",
+   "kind": "term",
+   "q": "Evaluability (ocenljivost)",
+   "a": "how easily an attribute can be judged without comparison."
+  },
+  {
+   "id": "term#46",
+   "page": "biases/framing",
+   "kind": "term",
+   "q": "Framing effect (učinek okvirjanja)",
+   "a": "equivalent descriptions of the same choice lead to different decisions."
+  },
+  {
+   "id": "term#47",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Experiencing self (doživljajoči jaz)",
+   "a": "the self that lives moments and answers \"does it hurt now?\""
+  },
+  {
+   "id": "term#48",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Remembering self (zapomnjeni jaz)",
+   "a": "the self that keeps memories, evaluates experiences and makes decisions."
+  },
+  {
+   "id": "term#49",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Peak-end rule (pravilo vrha in konca)",
+   "a": "an experience's rating is roughly the average of its worst moment and its end."
+  },
+  {
+   "id": "term#50",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Duration neglect (zanemarjanje trajanja)",
+   "a": "duration barely affects the retrospective rating."
+  },
+  {
+   "id": "term#51",
+   "page": "concepts/experienced-well-being",
+   "kind": "term",
+   "q": "U-index (U-indeks)",
+   "a": "the share of time a person spends in an unpleasant state."
+  },
+  {
+   "id": "term#52",
+   "page": "biases/focusing-illusion",
+   "kind": "term",
+   "q": "Focusing illusion (iluzija osredotočenja)",
+   "a": "whatever is in focus seems more important for happiness than it is."
+  },
+  {
    "id": "practices/corrected-prediction#1",
    "page": "practices/corrected-prediction",
    "kind": "recall",
@@ -1301,6 +1826,20 @@
    "kind": "recall",
    "q": "Does the correction change the ranking of two candidates?",
    "a": "No; it shrinks the gap between them, but the ranking stays."
+  },
+  {
+   "id": "practices/decision-checklist#1",
+   "page": "practices/decision-checklist",
+   "kind": "recall",
+   "q": "Why does a reviewer, not the proposer, ask the checklist questions?",
+   "a": "Because an individual can barely see their own biases but can spot them in others."
+  },
+  {
+   "id": "practices/decision-checklist#2",
+   "page": "practices/decision-checklist",
+   "kind": "recall",
+   "q": "What does the tool suggest if two or more concerns are ticked?",
+   "a": "Ask for the outside view or run a premortem before deciding."
   },
   {
    "id": "practices/outside-view#1",
@@ -1443,6 +1982,27 @@
    "kind": "recall",
    "q": "Zakaj vsota ocen zakoncev o deležu gospodinjskega dela preseže 100 %?",
    "a": "Ker se vsak laže spomni lastnih prispevkov kot prispevkov drugega."
+  },
+  {
+   "id": "biases/focusing-illusion#1",
+   "page": "biases/focusing-illusion",
+   "kind": "recall",
+   "q": "Zakaj so študenti precenili srečo Kalifornijcev?",
+   "a": "Ker so se osredotočili na podnebje in prezrli, da vsakdanje življenje sestavljajo druge stvari."
+  },
+  {
+   "id": "biases/focusing-illusion#2",
+   "page": "biases/focusing-illusion",
+   "kind": "recall",
+   "q": "Katerim stanjem se ne prilagodimo?",
+   "a": "Tistim, ki stalno zahtevajo pozornost, npr. kronični bolečini, hrupu ali hudi depresiji."
+  },
+  {
+   "id": "biases/focusing-illusion#3",
+   "page": "biases/focusing-illusion",
+   "kind": "recall",
+   "q": "Kako se upreti iluziji osredotočenja pri nakupu?",
+   "a": "Vprašati, koliko časa na dan bom sploh mislil na to stvar, in si predstavljati navaden dan, ne prvega."
   },
   {
    "id": "biases/framing#1",
@@ -2369,6 +2929,104 @@
    "a": "Ker prihranek goriva ni sorazmeren z mpg; manjše izboljšanje pri požrešnem avtomobilu prihrani več kot večje pri varčnem."
   },
   {
+   "id": "chapters/35-two-selves#1",
+   "page": "chapters/35-two-selves",
+   "kind": "recall",
+   "q": "Kaj je pravilo vrha in konca?",
+   "a": "Retrospektivna ocena izkušnje je približno povprečje najhujšega (ali najboljšega) trenutka in konca."
+  },
+  {
+   "id": "chapters/35-two-selves#2",
+   "page": "chapters/35-two-selves",
+   "kind": "recall",
+   "q": "Zakaj so udeleženci izbrali ponovitev daljšega preizkusa s hladno vodo?",
+   "a": "Ker se je končal z manjšo bolečino in se ga spominjajo kot manj bolečega, čeprav je vseboval več bolečine."
+  },
+  {
+   "id": "chapters/35-two-selves#3",
+   "page": "chapters/35-two-selves",
+   "kind": "recall",
+   "q": "Kaj je zanemarjanje trajanja?",
+   "a": "Trajanje izkušnje skoraj ne vpliva na njeno retrospektivno oceno."
+  },
+  {
+   "id": "chapters/36-life-story#1",
+   "page": "chapters/36-life-story",
+   "kind": "recall",
+   "q": "Kako je dodajanje 5 prijetnih let vplivalo na oceno Jeninega življenja?",
+   "a": "Zmanjšalo jo je, ker je konec postal manj srečen; trajanje ni bilo upoštevano."
+  },
+  {
+   "id": "chapters/36-life-story#2",
+   "page": "chapters/36-life-story",
+   "kind": "recall",
+   "q": "Kaj nam pove miselni poskus s počitnicami z amnezijo?",
+   "a": "Da mnoge izkušnje izbiramo zaradi spominov, za zapomnjeni jaz, ne za doživljajoči jaz."
+  },
+  {
+   "id": "chapters/37-well-being#1",
+   "page": "chapters/37-well-being",
+   "kind": "recall",
+   "q": "Kaj meri U-indeks?",
+   "a": "Delež časa, ki ga človek preživi v neprijetnem stanju."
+  },
+  {
+   "id": "chapters/37-well-being#2",
+   "page": "chapters/37-well-being",
+   "kind": "recall",
+   "q": "Kako se ocena življenja in čustveno blagostanje razlikujeta v odnosu do dohodka (Kahneman in Deaton 2010)?",
+   "a": "Ocena življenja raste z dohodkom brez meje, čustveno blagostanje pa se nad okoli 75.000 $ ni več izboljševalo."
+  },
+  {
+   "id": "chapters/37-well-being#3",
+   "page": "chapters/37-well-being",
+   "kind": "recall",
+   "q": "Kako je skupna raziskava iz leta 2023 razrešila spor o platoju?",
+   "a": "Plato velja le za najmanj srečnih okoli 20 % ljudi; za večino sreča raste z dohodkom še naprej."
+  },
+  {
+   "id": "chapters/38-thinking-life#1",
+   "page": "chapters/38-thinking-life",
+   "kind": "recall",
+   "q": "Kako se glasi Kahnemanov stavek o iluziji osredotočenja?",
+   "a": "Nič v življenju ni tako pomembno, kot se zdi, ko razmišljaš o tem."
+  },
+  {
+   "id": "chapters/38-thinking-life#2",
+   "page": "chapters/38-thinking-life",
+   "kind": "recall",
+   "q": "Zakaj so študenti mislili, da so Kalifornijci srečnejši?",
+   "a": "Ker so se osredotočili na podnebje, ki je le majhen del vsakdanjega življenja."
+  },
+  {
+   "id": "chapters/38-thinking-life#3",
+   "page": "chapters/38-thinking-life",
+   "kind": "recall",
+   "q": "Kaj pokaže sprememba vrstnega reda vprašanj o zmenkih in sreči?",
+   "a": "Da je odgovor o sreči odvisen od tega, kar je ravno na misli; vprašanje o sreči zamenja lažje."
+  },
+  {
+   "id": "chapters/39-conclusions#1",
+   "page": "chapters/39-conclusions",
+   "kind": "recall",
+   "q": "Zakaj so po Kahnemanu organizacije boljše od posameznikov pri izogibanju napakam?",
+   "a": "Ker lahko uvedejo postopke (pogled od zunaj, predhodna obdukcija, kontrolni seznami) in imajo ljudi, ki opazijo napake drugih."
+  },
+  {
+   "id": "chapters/39-conclusions#2",
+   "page": "chapters/39-conclusions",
+   "kind": "recall",
+   "q": "Kaj je libertarni paternalizem?",
+   "a": "Oblikovanje izbir (privzete možnosti, jasne informacije), ki ljudem pomaga, ne da bi omejilo njihovo svobodo izbire."
+  },
+  {
+   "id": "chapters/39-conclusions#3",
+   "page": "chapters/39-conclusions",
+   "kind": "recall",
+   "q": "Kaj lahko posameznik naredi proti napakam sistema 1?",
+   "a": "Prepoznati znake kognitivnega minskega polja, upočasniti in vključiti sistem 2."
+  },
+  {
    "id": "concepts/availability-cascade#1",
    "page": "concepts/availability-cascade",
    "kind": "recall",
@@ -2430,6 +3088,27 @@
    "kind": "recall",
    "q": "Pri katerih dobrinah ni učinka lastništva?",
    "a": "Pri dobrinah za menjavo, npr. denarju ali blagu, ki ga trgovec prodaja."
+  },
+  {
+   "id": "concepts/experienced-well-being#1",
+   "page": "concepts/experienced-well-being",
+   "kind": "recall",
+   "q": "Kaj je razlika med oceno življenja in doživetim blagostanjem?",
+   "a": "Ocena življenja je presoja zapomnjenega jaza o življenju; doživeto blagostanje so čustva doživljajočega jaza v epizodah dneva."
+  },
+  {
+   "id": "concepts/experienced-well-being#2",
+   "page": "concepts/experienced-well-being",
+   "kind": "recall",
+   "q": "Kaj je Kahneman predlagal kot cilj javnih politik?",
+   "a": "Zmanjševanje U-indeksa, tj. časa, ki ga ljudje preživijo v neprijetnem stanju."
+  },
+  {
+   "id": "concepts/experienced-well-being#3",
+   "page": "concepts/experienced-well-being",
+   "kind": "recall",
+   "q": "Kaj je ugotovila skupna raziskava Killingswortha, Kahnemana in Mellersove (2023)?",
+   "a": "Da plato čustvenega blagostanja velja le za najmanj srečnih okoli 20 %; za večino sreča raste z dohodkom še naprej."
   },
   {
    "id": "concepts/expert-intuition#1",
@@ -2656,6 +3335,27 @@
    "a": "Preslikava odgovora na hevristično vprašanje na lestvico ciljnega (npr. jeza → višina kazni)."
   },
   {
+   "id": "concepts/two-selves#1",
+   "page": "concepts/two-selves",
+   "kind": "recall",
+   "q": "Kakšna je v modelu skupna in zapomnjena bolečina bolnika B v primerjavi z A?",
+   "a": "Skupna je skoraj dvakrat večja (83,2 proti 43,2), zapomnjena pa manjša (4,5 proti 7,5)."
+  },
+  {
+   "id": "concepts/two-selves#2",
+   "page": "concepts/two-selves",
+   "kind": "recall",
+   "q": "Kateri jaz sprejema odločitve?",
+   "a": "Zapomnjeni jaz; zato izbiramo po spominih, ne po izkušnjah."
+  },
+  {
+   "id": "concepts/two-selves#3",
+   "page": "concepts/two-selves",
+   "kind": "recall",
+   "q": "Kaj se v modelu zgodi z zapomnjeno bolečino, če podvojimo trajanje?",
+   "a": "Ostane enaka (7,5), ker trajanje ne vstopi v spomin."
+  },
+  {
    "id": "concepts/two-systems#1",
    "page": "concepts/two-systems",
    "kind": "recall",
@@ -2684,6 +3384,370 @@
    "a": "Keith Stanovich in Richard West (2000)."
   },
   {
+   "id": "term#1",
+   "page": "concepts/two-systems",
+   "kind": "term",
+   "q": "Sistem 1 (System 1)",
+   "a": "samodejno, hitro mišljenje brez napora in brez občutka hotenega nadzora."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/two-systems",
+   "kind": "term",
+   "q": "Sistem 2 (System 2)",
+   "a": "počasno, naporno, premišljeno mišljenje, ki zahteva pozornost."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/lazy-controller",
+   "kind": "term",
+   "q": "Leni nadzornik (lazy controller)",
+   "a": "sistem 2 se izogiba naporu in pogosto potrdi predlog sistema 1 brez preverjanja."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/lazy-controller",
+   "kind": "term",
+   "q": "Izčrpanje ega (ego depletion)",
+   "a": "domneva, da samonadzor porablja omejen vir; v velikih ponovitvah se ni potrdila."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/priming",
+   "kind": "term",
+   "q": "Predhodno spodbujanje (priming)",
+   "a": "izpostavljenost dražljaju vpliva na poznejše misli in vedenje; mnogi vedenjski učinki se niso ponovili."
+  },
+  {
+   "id": "term#6",
+   "page": "concepts/cognitive-ease",
+   "kind": "term",
+   "q": "Kognitivna lahkotnost (cognitive ease)",
+   "a": "občutek, da gre mišljenje gladko; poveča občutek resničnosti, domačnosti in dobro razpoloženje."
+  },
+  {
+   "id": "term#7",
+   "page": "biases/wysiati",
+   "kind": "term",
+   "q": "WYSIATI (what you see is all there is)",
+   "a": "sistem 1 zgradi koherentno zgodbo iz razpoložljivih podatkov in prezre, česa ne ve."
+  },
+  {
+   "id": "term#8",
+   "page": "biases/wysiati",
+   "kind": "term",
+   "q": "Učinek haloja (halo effect)",
+   "a": "splošni vtis obarva presojo vseh lastnosti."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/substitution",
+   "kind": "term",
+   "q": "Zamenjava vprašanja (substitution)",
+   "a": "težko ciljno vprašanje nadomestimo z lažjim hevrističnim in tega ne opazimo."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/substitution",
+   "kind": "term",
+   "q": "Hevristika afekta (affect heuristic)",
+   "a": "tveganje in korist presojamo z enim občutkom všečnosti."
+  },
+  {
+   "id": "term#11",
+   "page": "biases/law-of-small-numbers",
+   "kind": "term",
+   "q": "Zakon malih števil (law of small numbers)",
+   "a": "zmotno prepričanje, da majhni vzorci verno odražajo populacijo."
+  },
+  {
+   "id": "term#12",
+   "page": "biases/anchoring",
+   "kind": "term",
+   "q": "Sidranje (anchoring)",
+   "a": "ocena neznane količine ostane blizu vrednosti, ki smo jo prej upoštevali."
+  },
+  {
+   "id": "term#13",
+   "page": "biases/anchoring",
+   "kind": "term",
+   "q": "Indeks sidranja (anchoring index)",
+   "a": "razlika povprečnih ocen, deljena z razliko sider."
+  },
+  {
+   "id": "term#14",
+   "page": "biases/availability",
+   "kind": "term",
+   "q": "Hevristika razpoložljivosti (availability heuristic)",
+   "a": "pogostost presojamo po lahkosti priklica primerov."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/availability-cascade",
+   "kind": "term",
+   "q": "Kaskada razpoložljivosti (availability cascade)",
+   "a": "samookrepitvena veriga poročanja, strahu in političnega odziva."
+  },
+  {
+   "id": "term#16",
+   "page": "biases/representativeness",
+   "kind": "term",
+   "q": "Reprezentativnost (representativeness)",
+   "a": "verjetnost presojamo po podobnosti s stereotipom."
+  },
+  {
+   "id": "term#17",
+   "page": "biases/representativeness",
+   "kind": "term",
+   "q": "Osnovna verjetnost (base rate)",
+   "a": "delež kategorije v populaciji, ki je izhodišče za Bayesovo sklepanje."
+  },
+  {
+   "id": "term#18",
+   "page": "biases/linda",
+   "kind": "term",
+   "q": "Konjunkcijska zmota (conjunction fallacy)",
+   "a": "presoja, da je A in B verjetnejše od A."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/regression-to-the-mean",
+   "kind": "term",
+   "q": "Regresija k povprečju (regression to the mean)",
+   "a": "pri nepopolni korelaciji skrajnim rezultatom v povprečju sledijo manj skrajni."
+  },
+  {
+   "id": "term#20",
+   "page": "practices/corrected-prediction",
+   "kind": "term",
+   "q": "Neregresivna napoved (nonregressive prediction)",
+   "a": "napoved, tako skrajna kot dokaz, kot da bi bil dokaz popolnoma zanesljiv."
+  },
+  {
+   "id": "term#21",
+   "page": "biases/hindsight-narrative",
+   "kind": "term",
+   "q": "Narativna zmota (narrative fallacy)",
+   "a": "preteklost razložimo s preprosto zgodbo o talentu in namerah, brez sreče."
+  },
+  {
+   "id": "term#22",
+   "page": "biases/hindsight-narrative",
+   "kind": "term",
+   "q": "Pristranost za nazaj (hindsight bias)",
+   "a": "po izidu verjamemo, da smo ga vedno pričakovali."
+  },
+  {
+   "id": "term#23",
+   "page": "biases/hindsight-narrative",
+   "kind": "term",
+   "q": "Pristranost izida (outcome bias)",
+   "a": "odločitev ocenjujemo po izidu, ne po kakovosti odločanja."
+  },
+  {
+   "id": "term#24",
+   "page": "biases/illusion-of-validity",
+   "kind": "term",
+   "q": "Iluzija veljavnosti (illusion of validity)",
+   "a": "samozavest v napovedi ostane, čeprav vemo, da so slabo veljavne."
+  },
+  {
+   "id": "term#25",
+   "page": "studies/meehl-formulas",
+   "kind": "term",
+   "q": "Nepravilni linearni model (improper linear model)",
+   "a": "formula z enakimi utežmi, ki napoveduje skoraj tako dobro kot optimalna."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/expert-intuition",
+   "kind": "term",
+   "q": "Odločanje s prepoznavanjem (recognition-primed decision)",
+   "a": "strokovnjak prepozna položaj in mu na misel pride ena možnost, ki jo preizkusi v mislih."
+  },
+  {
+   "id": "term#27",
+   "page": "practices/outside-view",
+   "kind": "term",
+   "q": "Pogled od zunaj (outside view)",
+   "a": "napoved iz izidov referenčnega razreda podobnih primerov."
+  },
+  {
+   "id": "term#28",
+   "page": "practices/outside-view",
+   "kind": "term",
+   "q": "Zmota načrtovanja (planning fallacy)",
+   "a": "načrti blizu najboljšemu scenariju, ki ne upoštevajo podobnih primerov."
+  },
+  {
+   "id": "term#29",
+   "page": "practices/premortem",
+   "kind": "term",
+   "q": "Predhodna obdukcija (premortem)",
+   "a": "pred odločitvijo si predstavljamo, da je načrt propadel, in napišemo zgodovino propada."
+  },
+  {
+   "id": "term#30",
+   "page": "practices/premortem",
+   "kind": "term",
+   "q": "Zanemarjanje konkurence (competition neglect)",
+   "a": "mislimo na svoje načrte, ne na to, kaj bodo storili drugi."
+  },
+  {
+   "id": "term#31",
+   "page": "chapters/25-bernoulli",
+   "kind": "term",
+   "q": "Ekoni in ljudje (Econs and Humans)",
+   "a": "racionalni akterji ekonomske teorije proti resničnim ljudem (Thaler)."
+  },
+  {
+   "id": "term#32",
+   "page": "chapters/25-bernoulli",
+   "kind": "term",
+   "q": "Slepota, ki jo povzroči teorija (theory-induced blindness)",
+   "a": "ko teorijo sprejmeš, težko opaziš njene napake."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/prospect-theory",
+   "kind": "term",
+   "q": "Teorija obetov (prospect theory)",
+   "a": "opisna teorija izbire z referenčno točko, padajočo občutljivostjo, odporom do izgube in utežmi odločanja."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/prospect-theory",
+   "kind": "term",
+   "q": "Referenčna točka (reference point)",
+   "a": "izhodišče, glede na katero izid doživimo kot dobiček ali izgubo."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/loss-aversion",
+   "kind": "term",
+   "q": "Odpor do izgube (loss aversion)",
+   "a": "izgube štejejo okoli dvakrat več od enakih dobičkov."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/endowment-effect",
+   "kind": "term",
+   "q": "Učinek lastništva (endowment effect)",
+   "a": "za stvar, ki jo imamo, zahtevamo več, kot bi zanjo plačali."
+  },
+  {
+   "id": "term#37",
+   "page": "concepts/fourfold-pattern",
+   "kind": "term",
+   "q": "Uteži odločanja (decision weights)",
+   "a": "psihološka teža verjetnosti; majhne so pretežene, velike podtežene."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/fourfold-pattern",
+   "kind": "term",
+   "q": "Štiridelni vzorec (fourfold pattern)",
+   "a": "odnos do tveganja v štirih kombinacijah dobička/izgube in velike/majhne verjetnosti."
+  },
+  {
+   "id": "term#39",
+   "page": "biases/rare-events",
+   "kind": "term",
+   "q": "Zanemarjanje imenovalca (denominator neglect)",
+   "a": "verjetnost presojamo po številu ugodnih primerov, ne po deležu."
+  },
+  {
+   "id": "term#40",
+   "page": "practices/risk-policies",
+   "kind": "term",
+   "q": "Široko okvirjanje (broad framing)",
+   "a": "posamezno tvegano odločitev vidimo kot del niza podobnih."
+  },
+  {
+   "id": "term#41",
+   "page": "practices/risk-policies",
+   "kind": "term",
+   "q": "Kratkovidni odpor do izgube (myopic loss aversion)",
+   "a": "pogosto preverjanje naložb vodi v pretirano previdnost."
+  },
+  {
+   "id": "term#42",
+   "page": "concepts/mental-accounting",
+   "kind": "term",
+   "q": "Mentalno računovodstvo (mental accounting)",
+   "a": "denar razvrščamo v ločene račune in vsakega želimo zapreti z dobičkom."
+  },
+  {
+   "id": "term#43",
+   "page": "concepts/mental-accounting",
+   "kind": "term",
+   "q": "Učinek dispozicije (disposition effect)",
+   "a": "prodamo delnice, ki so pridobile, obdržimo tiste, ki so izgubile."
+  },
+  {
+   "id": "term#44",
+   "page": "concepts/mental-accounting",
+   "kind": "term",
+   "q": "Utopljeni stroški (sunk costs)",
+   "a": "nepovratni pretekli stroški, ki ne bi smeli vplivati na odločitve."
+  },
+  {
+   "id": "term#45",
+   "page": "concepts/preference-reversals",
+   "kind": "term",
+   "q": "Ocenljivost (evaluability)",
+   "a": "kako lahko je atribut presoditi brez primerjave."
+  },
+  {
+   "id": "term#46",
+   "page": "biases/framing",
+   "kind": "term",
+   "q": "Učinek okvirjanja (framing effect)",
+   "a": "enakovredni opisi iste izbire vodijo do različnih odločitev."
+  },
+  {
+   "id": "term#47",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Doživljajoči jaz (experiencing self)",
+   "a": "jaz, ki živi trenutke in odgovarja na vprašanje »ali zdaj boli?«."
+  },
+  {
+   "id": "term#48",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Zapomnjeni jaz (remembering self)",
+   "a": "jaz, ki hrani spomine, ocenjuje izkušnje in sprejema odločitve."
+  },
+  {
+   "id": "term#49",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Pravilo vrha in konca (peak-end rule)",
+   "a": "ocena izkušnje je približno povprečje najhujšega trenutka in konca."
+  },
+  {
+   "id": "term#50",
+   "page": "concepts/two-selves",
+   "kind": "term",
+   "q": "Zanemarjanje trajanja (duration neglect)",
+   "a": "trajanje skoraj ne vpliva na retrospektivno oceno."
+  },
+  {
+   "id": "term#51",
+   "page": "concepts/experienced-well-being",
+   "kind": "term",
+   "q": "U-indeks (U-index)",
+   "a": "delež časa, ki ga človek preživi v neprijetnem stanju."
+  },
+  {
+   "id": "term#52",
+   "page": "biases/focusing-illusion",
+   "kind": "term",
+   "q": "Iluzija osredotočenja (focusing illusion)",
+   "a": "kar je v središču pozornosti, se zdi pomembnejše za srečo, kot je."
+  },
+  {
    "id": "practices/corrected-prediction#1",
    "page": "practices/corrected-prediction",
    "kind": "recall",
@@ -2703,6 +3767,20 @@
    "kind": "recall",
    "q": "Ali popravek spremeni vrstni red dveh kandidatov?",
    "a": "Ne; zmanjša razliko med njima, vrstni red pa ostane."
+  },
+  {
+   "id": "practices/decision-checklist#1",
+   "page": "practices/decision-checklist",
+   "kind": "recall",
+   "q": "Zakaj vprašanja kontrolnega seznama postavi pregledovalec in ne predlagatelj?",
+   "a": "Ker posameznik lastnih pristranosti skoraj ne vidi, pri drugih pa jih lahko opazi."
+  },
+  {
+   "id": "practices/decision-checklist#2",
+   "page": "practices/decision-checklist",
+   "kind": "recall",
+   "q": "Kaj predlaga orodje, če sta odkljukana dva ali več pomislekov?",
+   "a": "Pred odločitvijo zahtevati pogled od zunaj ali izvesti predhodno obdukcijo."
   },
   {
    "id": "practices/outside-view#1",
