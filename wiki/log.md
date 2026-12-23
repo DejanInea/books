@@ -387,3 +387,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Strani: pet ureditev in pet duš (s simulacijo `regimes` in tremi grafi: izhodišče, vzgoja, krog), kritika demokracije (Popper, Landemore), tiranska duša, trije dokazi (729), mimesis in pesništvo, mit o Eru, kritike (Popper, Aristotel, ironično branje Straussa in Blooma, Sachsova težava, sužnji in ženske).
 - Slovarček (44 izrazov + tabela EN↔SL), plonk listek, kviz (53 vprašanj).
 - Preverjeno: build 0 težav, 195/195 kartic, vse strani, kartice, kviz, zemljevid in simulacije v jsdom.
+
+## [2026-12-23] enrich | How to Transform Your Ideas into Software Products – faza 1 (ogrodje, pogl. 1–4, orodje risks, model saas)
+- Novi študijski vodič (SL+EN) za knjigo Poornime Vijayashanker. Besedilo knjige ni bilo dostopno: vsebina poglavij je rekonstruirana iz kazala, založnikovega opisa, avtoričinih člankov v *Entrepreneur* (2014–2015) in ozadja vitkega zagona; vse strani poglavij imajo nizko zanesljivost in ⚠️ opozorila.
+- Strani: pregled, kako je nastal vodič, pogl. 1–4, sito za zamisli, stranski projekt, predpostavke in tveganje (orodje `risks`), pogovori s strankami, najprej občinstvo (model `saas`, trije grafi: pozni začetek, najprej občinstvo, luknjasto vedro).
+- Novi datoteki: `app/public/study/sw-tools.js`; model `saas` v `models.js`. Preverjeno v jsdom.

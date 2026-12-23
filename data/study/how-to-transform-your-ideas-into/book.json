@@ -1,0 +1,283 @@
+{
+  "id": "how-to-transform-your-ideas-into",
+  "title": {
+    "en": "How to Transform Your Ideas into Software Products",
+    "sl": "Kako zamisli spremeniti v programske izdelke"
+  },
+  "author": "Poornima Vijayashanker",
+  "year": 2015,
+  "cover": "",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    {
+      "title": {
+        "en": "I. From idea to evidence (ch. 1–4)",
+        "sl": "I. Od zamisli do dokazov (pogl. 1–4)"
+      },
+      "chapters": [
+        "01-ideas",
+        "02-side-project",
+        "03-market-risk",
+        "04-audience-first"
+      ]
+    },
+    {
+      "title": {
+        "en": "II. Customer and product (ch. 5–8)",
+        "sl": "II. Stranka in izdelek (pogl. 5–8)"
+      },
+      "chapters": [
+        "05-customer-segment",
+        "06-ideal-customer",
+        "07-design",
+        "08-prototype"
+      ]
+    },
+    {
+      "title": {
+        "en": "III. Build, sell, launch, fund (ch. 9–14)",
+        "sl": "III. Gradnja, prodaja, izid, financiranje (pogl. 9–14)"
+      },
+      "chapters": [
+        "09-team",
+        "10-scrappy-marketing",
+        "11-first-dollar",
+        "12-metrics",
+        "13-launch",
+        "14-working-capital"
+      ]
+    }
+  ],
+  "chapters": {
+    "01-ideas": {
+      "n": 1,
+      "title": {
+        "en": "1. Coming Up with Ideas, Paring Them Down and Sharing Them",
+        "sl": "1. Kako priti do zamisli, jih skrčiti in deliti"
+      },
+      "pages": [
+        [
+          "practices/how-this-guide-was-built",
+          "How this guide was built",
+          "Kako je nastal ta vodič"
+        ],
+        [
+          "concepts/idea-filter",
+          "Paring ideas down: a filter",
+          "Krčenje zamisli: sito"
+        ]
+      ]
+    },
+    "02-side-project": {
+      "n": 2,
+      "title": {
+        "en": "2. Start with a Side Project",
+        "sl": "2. Začni s stranskim projektom"
+      },
+      "pages": [
+        [
+          "concepts/side-project",
+          "The side project: time, money, commitment",
+          "Stranski projekt: čas, denar, zavezanost"
+        ]
+      ]
+    },
+    "03-market-risk": {
+      "n": 3,
+      "title": {
+        "en": "3. Mitigating Market Risk",
+        "sl": "3. Zmanjševanje tržnega tveganja"
+      },
+      "pages": [
+        [
+          "concepts/assumptions-and-risk",
+          "Assumptions and risk: what to test first",
+          "Predpostavke in tveganje: kaj preizkusiti najprej",
+          "risks"
+        ],
+        [
+          "practices/customer-interviews",
+          "Talking to prospects without pitching",
+          "Pogovori z možnimi strankami brez prodajanja"
+        ]
+      ]
+    },
+    "04-audience-first": {
+      "n": 4,
+      "title": {
+        "en": "4. Build an Audience Before You Build Your Product",
+        "sl": "4. Občinstvo zgradi pred izdelkom"
+      },
+      "pages": [
+        [
+          "concepts/audience-first",
+          "Audience first: the arithmetic",
+          "Najprej občinstvo: računica",
+          "saas"
+        ]
+      ]
+    },
+    "05-customer-segment": {
+      "n": 5,
+      "title": {
+        "en": "5. Finding Your Customer Segment",
+        "sl": "5. Iskanje segmenta strank"
+      },
+      "pages": [
+        [
+          "concepts/customer-segment",
+          "One segment first",
+          "Najprej en segment"
+        ]
+      ]
+    },
+    "06-ideal-customer": {
+      "n": 6,
+      "title": {
+        "en": "6. Identifying Your Ideal Customer",
+        "sl": "6. Prepoznavanje idealne stranke"
+      },
+      "pages": [
+        [
+          "concepts/ideal-customer",
+          "The ideal customer and early adopters",
+          "Idealna stranka in zgodnji uporabniki"
+        ]
+      ]
+    },
+    "07-design": {
+      "n": 7,
+      "title": {
+        "en": "7. Differentiating with Design",
+        "sl": "7. Razlikovanje z oblikovanjem"
+      },
+      "pages": [
+        [
+          "concepts/positioning-and-design",
+          "Positioning and design",
+          "Pozicioniranje in oblikovanje"
+        ]
+      ]
+    },
+    "08-prototype": {
+      "n": 8,
+      "title": {
+        "en": "8. What to Put in a Prototype",
+        "sl": "8. Kaj sodi v prototip"
+      },
+      "pages": [
+        [
+          "concepts/mvp-scope",
+          "The smallest useful product",
+          "Najmanjši uporaben izdelek"
+        ]
+      ]
+    },
+    "09-team": {
+      "n": 9,
+      "title": {
+        "en": "9. Managing Product Development and Attracting Technical Talent",
+        "sl": "9. Vodenje razvoja in pridobivanje tehničnih talentov"
+      },
+      "pages": [
+        [
+          "concepts/building-the-team",
+          "Building and running the team",
+          "Gradnja in vodenje ekipe"
+        ]
+      ]
+    },
+    "10-scrappy-marketing": {
+      "n": 10,
+      "title": {
+        "en": "10. Scrappy Marketing Strategies",
+        "sl": "10. Iznajdljivo trženje z malo denarja"
+      },
+      "pages": [
+        [
+          "concepts/scrappy-marketing",
+          "Scrappy marketing: channels and content",
+          "Iznajdljivo trženje: kanali in vsebine"
+        ]
+      ]
+    },
+    "11-first-dollar": {
+      "n": 11,
+      "title": {
+        "en": "11. How to Ask for Your First Dollar",
+        "sl": "11. Kako prositi za prvi dolar"
+      },
+      "pages": [
+        [
+          "concepts/presales",
+          "Pre-sales: the first dollar before launch",
+          "Prodaja vnaprej: prvi dolar pred izidom"
+        ]
+      ]
+    },
+    "12-metrics": {
+      "n": 12,
+      "title": {
+        "en": "12. Metrics That Matter",
+        "sl": "12. Merila, ki štejejo"
+      },
+      "pages": [
+        [
+          "concepts/metrics-that-matter",
+          "Metrics that matter: funnel, retention, churn",
+          "Merila, ki štejejo: lijak, zadržanje, osip"
+        ]
+      ]
+    },
+    "13-launch": {
+      "n": 13,
+      "title": {
+        "en": "13. Successful Launch Strategies",
+        "sl": "13. Strategije uspešnega izida"
+      },
+      "pages": [
+        [
+          "concepts/launch-strategies",
+          "Launching: soft, staged, big bang",
+          "Izid: tihi, postopni, veliki pok"
+        ]
+      ]
+    },
+    "14-working-capital": {
+      "n": 14,
+      "title": {
+        "en": "14. Getting Working Capital",
+        "sl": "14. Pridobivanje obratnega kapitala"
+      },
+      "pages": [
+        [
+          "concepts/funding-options",
+          "Funding: customers, savings, investors",
+          "Financiranje: stranke, prihranki, vlagatelji"
+        ],
+        [
+          "interviews/founder-interviews",
+          "The seven interviews",
+          "Sedem intervjujev"
+        ],
+        [
+          "critiques/criticism",
+          "Critiques and limits",
+          "Kritike in meje"
+        ]
+      ]
+    }
+  },
+  "sims": [
+    [
+      "risks",
+      "concepts/assumptions-and-risk"
+    ],
+    [
+      "saas",
+      "concepts/audience-first"
+    ]
+  ]
+}

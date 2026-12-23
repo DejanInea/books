@@ -1,0 +1,177 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/01-ideas",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "1. Coming Up with Ideas, Paring Them Down and Sharing Them",
+    "sl": "1. Kako priti do zamisli, jih skrčiti in deliti"
+   }
+  },
+  {
+   "id": "chapters/02-side-project",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "2. Start with a Side Project",
+    "sl": "2. Začni s stranskim projektom"
+   }
+  },
+  {
+   "id": "chapters/03-market-risk",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "3. Mitigating Market Risk",
+    "sl": "3. Zmanjševanje tržnega tveganja"
+   }
+  },
+  {
+   "id": "chapters/04-audience-first",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "4. Build an Audience Before You Build Your Product",
+    "sl": "4. Občinstvo zgradi pred izdelkom"
+   }
+  },
+  {
+   "id": "concepts/assumptions-and-risk",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Assumptions and risk: what to test first",
+    "sl": "Predpostavke in tveganje: kaj preizkusiti najprej"
+   }
+  },
+  {
+   "id": "concepts/audience-first",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Audience first: the arithmetic",
+    "sl": "Najprej občinstvo: računica"
+   }
+  },
+  {
+   "id": "concepts/idea-filter",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Paring ideas down: a filter",
+    "sl": "Krčenje zamisli: sito"
+   }
+  },
+  {
+   "id": "concepts/side-project",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "The side project: time, money, commitment",
+    "sl": "Stranski projekt: čas, denar, zavezanost"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "How to Transform Your Ideas into Software Products: overview",
+    "sl": "Kako zamisli spremeniti v programske izdelke: pregled"
+   }
+  },
+  {
+   "id": "practices/customer-interviews",
+   "type": "method",
+   "chapter": 3,
+   "title": {
+    "en": "Talking to prospects without pitching",
+    "sl": "Pogovori z možnimi strankami brez prodajanja"
+   }
+  },
+  {
+   "id": "practices/how-this-guide-was-built",
+   "type": "method",
+   "chapter": 1,
+   "title": {
+    "en": "How this guide was built",
+    "sl": "Kako je nastal ta vodič"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/01-ideas",
+   "concepts/idea-filter"
+  ],
+  [
+   "chapters/01-ideas",
+   "index"
+  ],
+  [
+   "chapters/01-ideas",
+   "practices/how-this-guide-was-built"
+  ],
+  [
+   "chapters/02-side-project",
+   "concepts/side-project"
+  ],
+  [
+   "chapters/02-side-project",
+   "index"
+  ],
+  [
+   "chapters/03-market-risk",
+   "concepts/assumptions-and-risk"
+  ],
+  [
+   "chapters/03-market-risk",
+   "practices/customer-interviews"
+  ],
+  [
+   "chapters/04-audience-first",
+   "concepts/audience-first"
+  ],
+  [
+   "chapters/04-audience-first",
+   "index"
+  ],
+  [
+   "concepts/assumptions-and-risk",
+   "index"
+  ],
+  [
+   "concepts/audience-first",
+   "index"
+  ],
+  [
+   "concepts/idea-filter",
+   "index"
+  ],
+  [
+   "concepts/audience-first",
+   "concepts/side-project"
+  ],
+  [
+   "chapters/03-market-risk",
+   "index"
+  ],
+  [
+   "concepts/side-project",
+   "index"
+  ],
+  [
+   "index",
+   "practices/customer-interviews"
+  ],
+  [
+   "index",
+   "practices/how-this-guide-was-built"
+  ],
+  [
+   "concepts/side-project",
+   "practices/how-this-guide-was-built"
+  ]
+ ]
+}

@@ -1006,6 +1006,43 @@ export const MODELS = {
       return L("The city is now " + names[k].en + ".", "Mesto je zdaj " + names[k].sl + ".");
     },
   },
+  saas: {
+    title: L("Audience first: from followers to paying customers", "Najprej občinstvo: od sledilcev do plačljivih strank"),
+    time: L("months", "meseci"), duration: 24, dt: 0.02,
+    params: [
+      { id: "start", label: L("Month you start building an audience (the product launches in month 6)", "Mesec, ko začneš graditi občinstvo (izdelek izide v 6. mesecu)"), min: 0, max: 12, step: 1, value: 6 },
+      { id: "content", label: L("New followers from content and marketing (people/month)", "Novi sledilci iz vsebin in trženja (ljudi/mesec)"), min: 0, max: 400, step: 10, value: 100 },
+      { id: "conv", label: L("Followers who start paying each month after launch (%)", "Sledilci, ki po izidu vsak mesec začnejo plačevati (%)"), min: 0, max: 10, step: 0.5, value: 3 },
+      { id: "churn", label: L("Customers who cancel each month (churn, %)", "Stranke, ki vsak mesec odpovedo (osip, %)"), min: 0, max: 20, step: 1, value: 5 },
+      { id: "wom", label: L("Referrals: new followers per paying customer per month", "Priporočila: novi sledilci na plačljivo stranko na mesec"), min: 0, max: 1, step: 0.05, value: 0.2 },
+    ],
+    // Two stocks: audience A (followers, waitlist, newsletter) and paying customers P.
+    // Inflow to A: content (from the start month on) + wom·P; outflow: 3 %/month lose interest, conv·A become customers (only after launch, month 6).
+    // P loses churn·P. MRR = P · price ($27/month, the BizeeBee price from the author's 2014 article). Illustrative only (Claude's model).
+    init: () => ({ A: 0, P: 0 }),
+    step(s, p, t, dt) {
+      const gain = (t >= p.start ? p.content : 0) + p.wom * s.P;
+      const leave = 0.03 * s.A, buy = t >= 6 ? (p.conv / 100) * s.A : 0, lost = (p.churn / 100) * s.P;
+      s.A += (gain - leave - buy) * dt; s.P += (buy - lost) * dt;
+      return { gain, buy, lost };
+    },
+    series: [
+      { id: "A", label: L("Audience (followers)", "Občinstvo (sledilci)"), get: (s) => s.A, wiki: true },
+      { id: "P", label: L("Paying customers", "Plačljive stranke"), get: (s) => s.P, wiki: true },
+    ],
+    tryThis: [
+      L("Default: you start building an audience only when the product launches (month 6). After a year you have about 44 paying customers, after two years about 300 (around $8,000 a month at $27).", "Privzeto: občinstvo začneš graditi šele ob izidu izdelka (6. mesec). Po enem letu imaš približno 44 plačljivih strank, po dveh letih okoli 300 (pri 27 $ približno 8.000 $ na mesec)."),
+      L("Set the start month to 0 (audience first, the author\u2019s advice): launch day comes with about 550 followers, three months later there are 54 customers instead of 12, and the lead never closes (about 450 against 300 after two years).", "Začetni mesec nastavi na 0 (najprej občinstvo, avtoričin nasvet): na dan izida čaka okoli 550 sledilcev, tri mesece pozneje je strank 54 namesto 12, prednost pa se ne izgubi (po dveh letih okoli 450 proti 300)."),
+      L("Keep start at 0 and raise churn to 15 %: you end with about 250 customers, fewer than the late start with normal churn. A leaky bucket wastes the audience you built; the balancing loop (B) of cancellations caps growth at conversions ÷ churn.", "Začetek pusti na 0 in osip dvigni na 15 %: na koncu imaš okoli 250 strank, manj kot pri poznem začetku z običajnim osipom. Luknjasto vedro zapravi zgrajeno občinstvo; uravnoteževalna zanka (B) odpovedi omeji rast na konverzije ÷ osip."),
+      L("Raise referrals to 0.5: customers bring followers, who become customers (a reinforcing loop, R), and the audience grows faster every month (about 2,900 instead of 1,800 by month 24).", "Priporočila dvigni na 0,5: stranke pripeljejo sledilce, ti postanejo stranke (krepilna zanka, R), občinstvo pa raste vsak mesec hitreje (do 24. meseca okoli 2.900 namesto 1.800)."),
+    ],
+    scenarios: { late: {}, early: { start: 0 }, leaky: { start: 0, churn: 15 } },
+    dominance(s, f) {
+      const n = Math.round(s.P * 27), en = n.toLocaleString("en-US"), sl = n.toLocaleString("sl-SI");
+      if (!f || s.P < 1) return L("No paying customers yet.", "Plačljivih strank še ni.");
+      return f.buy > f.lost ? L(`Growing: about $${en} a month (at $27 per customer).`, `Rast: približno ${sl} $ na mesec (pri 27 $ na stranko).`) : L(`Leaking: cancellations outpace new customers; about $${en} a month.`, `Puščanje: odpovedi prehitevajo nove stranke; približno ${sl} $ na mesec.`);
+    },
+  },
 };
 
 export function defaults(model) {

@@ -1,0 +1,159 @@
+{
+ "book": "how-to-transform-your-ideas-into",
+ "pages": {
+  "chapters/01-ideas": {
+   "en": {
+    "title": "1. Coming Up with Ideas, Paring Them Down and Sharing Them",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "1. Kako priti do zamisli, jih skrčiti in deliti",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "low"
+   }
+  },
+  "chapters/02-side-project": {
+   "en": {
+    "title": "2. Start with a Side Project",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "2. Začni s stranskim projektom",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "low"
+   }
+  },
+  "chapters/03-market-risk": {
+   "en": {
+    "title": "3. Mitigating Market Risk",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "3. Zmanjševanje tržnega tveganja",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "low"
+   }
+  },
+  "chapters/04-audience-first": {
+   "en": {
+    "title": "4. Build an Audience Before You Build Your Product",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "4. Občinstvo zgradi pred izdelkom",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "low"
+   }
+  },
+  "concepts/assumptions-and-risk": {
+   "en": {
+    "title": "Assumptions and risk: what to test first",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Predpostavke in tveganje: kaj preizkusiti najprej",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "low"
+   }
+  },
+  "concepts/audience-first": {
+   "en": {
+    "title": "Audience first: the arithmetic",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Najprej občinstvo: računica",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "low"
+   }
+  },
+  "concepts/idea-filter": {
+   "en": {
+    "title": "Paring ideas down: a filter",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Krčenje zamisli: sito",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "low"
+   }
+  },
+  "concepts/side-project": {
+   "en": {
+    "title": "The side project: time, money, commitment",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Stranski projekt: čas, denar, zavezanost",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "low"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "How to Transform Your Ideas into Software Products: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Kako zamisli spremeniti v programske izdelke: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "low"
+   }
+  },
+  "practices/customer-interviews": {
+   "en": {
+    "title": "Talking to prospects without pitching",
+    "type": "method",
+    "chapter": 3,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Pogovori z možnimi strankami brez prodajanja",
+    "type": "method",
+    "chapter": 3,
+    "confidence": "low"
+   }
+  },
+  "practices/how-this-guide-was-built": {
+   "en": {
+    "title": "How this guide was built",
+    "type": "method",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kako je nastal ta vodič",
+    "type": "method",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  }
+ }
+}

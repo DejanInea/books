@@ -1,0 +1,314 @@
+{
+ "en": [
+  {
+   "id": "chapters/01-ideas#1",
+   "page": "chapters/01-ideas",
+   "kind": "recall",
+   "q": "Why share an idea instead of keeping it secret?",
+   "a": "The real risk is building something nobody wants, not theft; each conversation is feedback that sharpens the idea and the pitch."
+  },
+  {
+   "id": "chapters/01-ideas#2",
+   "page": "chapters/01-ideas",
+   "kind": "recall",
+   "q": "What is the difference between being original and being differentiated?",
+   "a": "Original means no one has done it; differentiated means you can say clearly how you differ from what exists. The second is what customers need to hear."
+  },
+  {
+   "id": "chapters/02-side-project#1",
+   "page": "chapters/02-side-project",
+   "kind": "recall",
+   "q": "Why does the author see the side project as a test of commitment?",
+   "a": "If you can't find a few hours a week next to a job, you won't sustain the effort full-time either."
+  },
+  {
+   "id": "chapters/02-side-project#2",
+   "page": "chapters/02-side-project",
+   "kind": "recall",
+   "q": "How does she suggest setting the weekly time budget?",
+   "a": "Work backwards from what the business needs: at least 1–2 hours, better 5–10 a week."
+  },
+  {
+   "id": "chapters/03-market-risk#1",
+   "page": "chapters/03-market-risk",
+   "kind": "recall",
+   "q": "What is the difference between technical and market risk?",
+   "a": "Technical risk: can we build it? Market risk: does anyone want it enough to pay? Most startups fail on the second."
+  },
+  {
+   "id": "chapters/03-market-risk#2",
+   "page": "chapters/03-market-risk",
+   "kind": "recall",
+   "q": "How did Zappos test market risk before holding stock?",
+   "a": "The founder photographed shoes in local shops and posted them online; when someone ordered, he bought the pair and shipped it."
+  },
+  {
+   "id": "chapters/04-audience-first#1",
+   "page": "chapters/04-audience-first",
+   "kind": "recall",
+   "q": "Name three things an audience gives you before the product exists.",
+   "a": "People to interview, testers for the prototype, and the first buyers on launch day."
+  },
+  {
+   "id": "chapters/04-audience-first#2",
+   "page": "chapters/04-audience-first",
+   "kind": "recall",
+   "q": "What is the trap of building an audience with free content?",
+   "a": "An audience that likes the free content but never pays; it has to be the right segment."
+  },
+  {
+   "id": "concepts/assumptions-and-risk#1",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "recall",
+   "q": "How is the risk of an assumption scored here?",
+   "a": "Importance (1–5) × (6 − evidence), where evidence 1 is a guess and 5 is money paid; range 1–25."
+  },
+  {
+   "id": "concepts/assumptions-and-risk#2",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "recall",
+   "q": "Why does \"we can build it\" usually come last for an engineer-founder?",
+   "a": "The founder already has strong evidence for it (their own skills), so its lack of evidence is small even if it is important."
+  },
+  {
+   "id": "concepts/assumptions-and-risk#3",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "recall",
+   "q": "What is the top rung of the ladder of evidence?",
+   "a": "Money paid: a pre-payment or paid pilot, not \"yes, I would pay\"."
+  },
+  {
+   "id": "concepts/audience-first#1",
+   "page": "concepts/audience-first",
+   "kind": "recall",
+   "q": "In the model, what limits the number of paying customers when there are no referrals?",
+   "a": "The balancing loop of churn: customers settle where new customers equal cancellations (conversions ÷ churn)."
+  },
+  {
+   "id": "concepts/audience-first#2",
+   "page": "concepts/audience-first",
+   "kind": "recall",
+   "q": "Which loop in the model is reinforcing, and which is balancing?",
+   "a": "Reinforcing: referrals (customers bring followers who become customers). Balancing: churn (more customers, more cancellations)."
+  },
+  {
+   "id": "concepts/audience-first#3",
+   "page": "concepts/audience-first",
+   "kind": "recall",
+   "q": "Why does a six-month head start in building an audience never close in the model?",
+   "a": "The audience is a stock that fills over time; the early start keeps the extra followers it gathered, and they keep converting."
+  },
+  {
+   "id": "concepts/idea-filter#1",
+   "page": "concepts/idea-filter",
+   "kind": "recall",
+   "q": "Why is an existing workaround (spreadsheets, paper, a hired assistant) a good sign for an idea?",
+   "a": "It proves that people already spend time or money on the problem, so the pain is real."
+  },
+  {
+   "id": "concepts/idea-filter#2",
+   "page": "concepts/idea-filter",
+   "kind": "recall",
+   "q": "Which three filter questions together describe founder–market fit?",
+   "a": "Do I have the problem, can I build it, and can I reach the people who have it."
+  },
+  {
+   "id": "concepts/side-project#1",
+   "page": "concepts/side-project",
+   "kind": "recall",
+   "q": "At $27 a month, how many customers do you need for $2,000 a month?",
+   "a": "About 75 (2,000 ÷ 27)."
+  },
+  {
+   "id": "concepts/side-project#2",
+   "page": "concepts/side-project",
+   "kind": "recall",
+   "q": "Name two ways the author suggests to stretch limited side-project hours.",
+   "a": "Any two of: automate or delegate, outsource back-office work (billing, accounting), find partners for missing skills."
+  },
+  {
+   "id": "practices/customer-interviews#1",
+   "page": "practices/customer-interviews",
+   "kind": "recall",
+   "q": "Why ask about the past rather than the future in a problem interview?",
+   "a": "What people did is evidence; what they say they would do is a polite guess."
+  },
+  {
+   "id": "practices/customer-interviews#2",
+   "page": "practices/customer-interviews",
+   "kind": "recall",
+   "q": "What does the author treat as a sign of low interest?",
+   "a": "No follow-up and no questions from the other person."
+  },
+  {
+   "id": "practices/customer-interviews#3",
+   "page": "practices/customer-interviews",
+   "kind": "recall",
+   "q": "What is \"the Mom Test\"?",
+   "a": "Fitzpatrick's rule: ask questions that even someone who loves you can't answer with a polite lie, i.e. about their life and past behaviour, not your idea."
+  },
+  {
+   "id": "practices/how-this-guide-was-built#1",
+   "page": "practices/how-this-guide-was-built",
+   "kind": "recall",
+   "q": "Why are all chapter pages marked low confidence?",
+   "a": "The guide was written without the text of the book; chapter content is reconstructed from the table of contents, the publisher's description, the author's articles and lean-startup background."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/01-ideas#1",
+   "page": "chapters/01-ideas",
+   "kind": "recall",
+   "q": "Zakaj zamisel deliti, namesto da jo skrivaš?",
+   "a": "Pravo tveganje ni kraja, temveč da zgradiš nekaj, česar nihče ne želi; vsak pogovor je povratna informacija, ki izostri zamisel in predstavitev."
+  },
+  {
+   "id": "chapters/01-ideas#2",
+   "page": "chapters/01-ideas",
+   "kind": "recall",
+   "q": "Kakšna je razlika med izvirnostjo in razlikovanjem?",
+   "a": "Izvirno pomeni, da tega še nihče ni naredil; razlikovati se pomeni jasno povedati, v čem se razlikuješ od obstoječega. Stranke morajo slišati drugo."
+  },
+  {
+   "id": "chapters/02-side-project#1",
+   "page": "chapters/02-side-project",
+   "kind": "recall",
+   "q": "Zakaj avtorica stranski projekt vidi kot preizkus zavezanosti?",
+   "a": "Če ob službi ne najdeš nekaj ur na teden, tudi s polnim delovnim časom ne boš zdržal."
+  },
+  {
+   "id": "chapters/02-side-project#2",
+   "page": "chapters/02-side-project",
+   "kind": "recall",
+   "q": "Kako predlaga določiti tedenski proračun časa?",
+   "a": "Računaj nazaj iz tega, kar posel potrebuje: vsaj 1–2 uri, bolje 5–10 na teden."
+  },
+  {
+   "id": "chapters/03-market-risk#1",
+   "page": "chapters/03-market-risk",
+   "kind": "recall",
+   "q": "Kakšna je razlika med tehničnim in tržnim tveganjem?",
+   "a": "Tehnično tveganje: ali to znamo zgraditi? Tržno tveganje: ali si to kdo želi dovolj, da bo plačal? Večina zagonskih podjetij pade pri drugem."
+  },
+  {
+   "id": "chapters/03-market-risk#2",
+   "page": "chapters/03-market-risk",
+   "kind": "recall",
+   "q": "Kako je Zappos preizkusil tržno tveganje, preden je imel zalogo?",
+   "a": "Ustanovitelj je fotografiral čevlje v lokalnih trgovinah in jih objavil na spletu; ko je kdo naročil, je par kupil in ga poslal."
+  },
+  {
+   "id": "chapters/04-audience-first#1",
+   "page": "chapters/04-audience-first",
+   "kind": "recall",
+   "q": "Naštej tri stvari, ki ti jih občinstvo da, preden izdelek obstaja.",
+   "a": "Ljudi za pogovore, preizkuševalce prototipa in prve kupce na dan izida."
+  },
+  {
+   "id": "chapters/04-audience-first#2",
+   "page": "chapters/04-audience-first",
+   "kind": "recall",
+   "q": "Kaj je past gradnje občinstva z brezplačnimi vsebinami?",
+   "a": "Občinstvo, ki ima rado brezplačne vsebine, a nikoli ne plača; biti mora pravi segment."
+  },
+  {
+   "id": "concepts/assumptions-and-risk#1",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "recall",
+   "q": "Kako se tu točkuje tveganje predpostavke?",
+   "a": "Pomembnost (1–5) × (6 − dokazi), kjer je dokaz 1 ugibanje in 5 plačan denar; razpon 1–25."
+  },
+  {
+   "id": "concepts/assumptions-and-risk#2",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "recall",
+   "q": "Zakaj je »to znamo zgraditi« pri ustanovitelju inženirju običajno zadnje?",
+   "a": "Zanjo ima ustanovitelj že močne dokaze (lastno znanje), zato je pomanjkanje dokazov majhno, četudi je predpostavka pomembna."
+  },
+  {
+   "id": "concepts/assumptions-and-risk#3",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "recall",
+   "q": "Kaj je na vrhu lestvice dokazov?",
+   "a": "Plačan denar: plačilo vnaprej ali plačan pilot, ne »ja, plačal bi«."
+  },
+  {
+   "id": "concepts/audience-first#1",
+   "page": "concepts/audience-first",
+   "kind": "recall",
+   "q": "Kaj v modelu omejuje število plačljivih strank, kadar ni priporočil?",
+   "a": "Uravnoteževalna zanka osipa: stranke se ustalijo tam, kjer so nove stranke enake odpovedim (konverzije ÷ osip)."
+  },
+  {
+   "id": "concepts/audience-first#2",
+   "page": "concepts/audience-first",
+   "kind": "recall",
+   "q": "Katera zanka v modelu je krepilna in katera uravnoteževalna?",
+   "a": "Krepilna: priporočila (stranke pripeljejo sledilce, ki postanejo stranke). Uravnoteževalna: osip (več strank, več odpovedi)."
+  },
+  {
+   "id": "concepts/audience-first#3",
+   "page": "concepts/audience-first",
+   "kind": "recall",
+   "q": "Zakaj se v modelu šestmesečna prednost pri gradnji občinstva nikoli ne izgubi?",
+   "a": "Občinstvo je zaloga, ki se polni s časom; zgodnji začetek obdrži dodatne sledilce, ti pa še naprej postajajo stranke."
+  },
+  {
+   "id": "concepts/idea-filter#1",
+   "page": "concepts/idea-filter",
+   "kind": "recall",
+   "q": "Zakaj je obstoječa zasilna rešitev (preglednice, papir, najet pomočnik) dober znak za zamisel?",
+   "a": "Dokazuje, da ljudje za težavo že porabljajo čas ali denar, torej je bolečina resnična."
+  },
+  {
+   "id": "concepts/idea-filter#2",
+   "page": "concepts/idea-filter",
+   "kind": "recall",
+   "q": "Katera tri vprašanja sita skupaj opisujejo ujemanje ustanovitelja in trga?",
+   "a": "Imam težavo, jo znam zgraditi in pridem do ljudi, ki jo imajo."
+  },
+  {
+   "id": "concepts/side-project#1",
+   "page": "concepts/side-project",
+   "kind": "recall",
+   "q": "Koliko strank potrebuješ za 2.000 $ na mesec pri 27 $ na mesec?",
+   "a": "Približno 75 (2.000 ÷ 27)."
+  },
+  {
+   "id": "concepts/side-project#2",
+   "page": "concepts/side-project",
+   "kind": "recall",
+   "q": "Naštej dva načina, kako po avtorici raztegniti omejene ure stranskega projekta.",
+   "a": "Katera koli dva od: avtomatiziraj ali prenesi delo, zaledno delo (obračunavanje, knjigovodstvo) daj zunanjim izvajalcem, poišči partnerje za manjkajoča znanja."
+  },
+  {
+   "id": "practices/customer-interviews#1",
+   "page": "practices/customer-interviews",
+   "kind": "recall",
+   "q": "Zakaj v pogovoru o težavi sprašuješ o preteklosti, ne o prihodnosti?",
+   "a": "Kar so ljudje storili, je dokaz; kar pravijo, da bi storili, je vljudno ugibanje."
+  },
+  {
+   "id": "practices/customer-interviews#2",
+   "page": "practices/customer-interviews",
+   "kind": "recall",
+   "q": "Kaj avtorica jemlje kot znak majhnega zanimanja?",
+   "a": "Da sogovornik ne odgovori in nima vprašanj."
+  },
+  {
+   "id": "practices/customer-interviews#3",
+   "page": "practices/customer-interviews",
+   "kind": "recall",
+   "q": "Kaj je »materin test«?",
+   "a": "Fitzpatrickovo pravilo: postavljaj vprašanja, na katera ti niti nekdo, ki te ima rad, ne more odgovoriti z vljudno lažjo, torej o njegovem življenju in preteklem vedenju, ne o tvoji zamisli."
+  },
+  {
+   "id": "practices/how-this-guide-was-built#1",
+   "page": "practices/how-this-guide-was-built",
+   "kind": "recall",
+   "q": "Zakaj so vse strani poglavij označene z nizko zanesljivostjo?",
+   "a": "Vodič je nastal brez besedila knjige; vsebina poglavij je rekonstruirana iz kazala, založnikovega opisa, avtoričinih člankov in ozadja vitkega zagona."
+  }
+ ]
+}

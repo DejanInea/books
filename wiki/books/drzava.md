@@ -8,7 +8,7 @@ language: "Slovenian"
 isbn: "961-201-127-3"
 topics: ["druzba-zgodovina-institucije","distopija-politika"]
 dateFinished: ""
-updated: "2026-12-03"
+updated: "2026-12-23"
 ---
 <!-- auto:book -->
 # Država
@@ -20,7 +20,7 @@ updated: "2026-12-03"
 
 **Ključne besede:** Utopias, Political science, Political science, early works to 1800, Philosophy, History & Surveys
 
-> Bibliografija: Dopolnjeno — Verified — https://plus.cobiss.net/cobiss/si/sl/bib/mkl/49912576
+> Bibliografija: Dopolnjeno — Verified. Prevod najverjetneje Jože Košar (zapis COBISS navaja Košarja in Valentina Kalana, vlogi nista označeni). Študijski vodič: wiki/study/drzava/ (study.html#/b/drzava). — https://plus.cobiss.net/cobiss/si/sl/bib/mkl/49912576
 <!-- /auto:book -->
 
 ## Zapiski

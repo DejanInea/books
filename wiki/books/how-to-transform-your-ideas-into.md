@@ -8,7 +8,7 @@ language: "English"
 isbn: "B00SNT6Z5O"
 topics: ["uspeh-delo-ucenje","ai-tehnologija"]
 dateFinished: ""
-updated: "2026-12-03"
+updated: "2026-12-23"
 ---
 <!-- auto:book -->
 # How to Transform Your Ideas into Software Products: A Step-by-Step Guide for Validating Your Ideas and Bringing Them to Life!
@@ -18,7 +18,7 @@ updated: "2026-12-03"
 **ISBN:** B00SNT6Z5O  
 **Teme:** [[topics/uspeh-delo-ucenje]], [[topics/ai-tehnologija]]
 
-> Bibliografija: Dopolnjeno — Verified from source; URL appeared twice — https://www.amazon.com/Transform-Ideas-Software-Products-step-ebook/dp/B00SNT6Z5O
+> Bibliografija: Dopolnjeno — Verified from source; URL appeared twice. Google Books navaja tiskano izdajo CreateSpace 2014, 352 strani, ISBN 9781535562317. Študijski vodič (brez dostopa do besedila, nizka zanesljivost): wiki/study/how-to-transform-your-ideas-into/ (study.html#/b/how-to-transform-your-ideas-into). — https://www.amazon.com/Transform-Ideas-Software-Products-step-ebook/dp/B00SNT6Z5O
 <!-- /auto:book -->
 
 ## Zapiski
