@@ -15,6 +15,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/02-peacock-panda": {
+   "en": {
+    "title": "Ch. 2 The Peacock and the Panda",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "2. pogl. Pav in panda",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "chapters/03-ripple-effect": {
+   "en": {
+    "title": "Ch. 3 The Ripple Effect",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Učinek valov",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/dormant-ties": {
+   "en": {
+    "title": "Dormant ties",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Speče vezi",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
   "concepts/reciprocity-styles": {
    "en": {
     "title": "Givers, takers and matchers",
@@ -26,6 +68,20 @@
     "title": "Dajalci, jemalci in izravnalci",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/responsibility-bias": {
+   "en": {
+    "title": "Responsibility bias",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pristranost odgovornosti",
+    "type": "concept",
+    "chapter": 3,
     "confidence": "high"
    }
   },
@@ -43,6 +99,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/taker-signals": {
+   "en": {
+    "title": "Spotting takers: the peacock's signals",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kako prepoznati jemalca: pavovi znaki",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "Give and Take: overview",
@@ -57,6 +127,20 @@
     "confidence": "medium"
    }
   },
+  "practices/five-minute-favor": {
+   "en": {
+    "title": "The five-minute favor",
+    "type": "practice",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Petminutna usluga",
+    "type": "practice",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
   "studies/givers-at-both-ends": {
    "en": {
     "title": "Engineers, medical students, salespeople",
@@ -68,6 +152,20 @@
     "title": "Inženirji, študenti medicine, prodajalci",
     "type": "study",
     "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "studies/stars-and-teams": {
+   "en": {
+    "title": "Stars need teams: surgeons, analysts, Salk",
+    "type": "study",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zvezde potrebujejo ekipe: kirurgi, analitiki, Salk",
+    "type": "study",
+    "chapter": 3,
     "confidence": "medium"
    }
   }

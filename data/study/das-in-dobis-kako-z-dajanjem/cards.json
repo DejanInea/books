@@ -36,6 +36,97 @@
    "a": "He gave entrepreneurs advice and contacts generously, even when that risked a deal; in the long run his reputation as a giver brought him trust and success."
   },
   {
+   "id": "chapters/02-peacock-panda#1",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "What does it mean that takers \"kiss up and kick down\"?",
+   "a": "They are nice and accommodating to superiors but exploitative toward subordinates and peers, so the people below them recognize them most easily."
+  },
+  {
+   "id": "chapters/02-peacock-panda#2",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "What is the five-minute favor?",
+   "a": "Adam Rifkin's rule: do something for anyone that takes five minutes or less (an introduction, advice, feedback), without expecting a return."
+  },
+  {
+   "id": "chapters/02-peacock-panda#3",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "Why are dormant ties valuable?",
+   "a": "Because they bring fresher information than current contacts (they've moved in other circles) while retaining trust from the past."
+  },
+  {
+   "id": "chapters/02-peacock-panda#4",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "Which signals can give away a narcissistic taker at the top of a company?",
+   "a": "Big photos in annual reports, frequent use of first-person singular pronouns, and pay far higher than that of other executives."
+  },
+  {
+   "id": "chapters/02-peacock-panda#5",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "How could Enron's collapse have been predicted, according to Grant?",
+   "a": "From the signs of a taker at the top (Kenneth Lay), not from the financial figures."
+  },
+  {
+   "id": "chapters/03-ripple-effect#1",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "Why is George Meyer an example of a giver?",
+   "a": "Because for years he anonymously improved others' scripts without claiming credit, lifting the work of the whole Simpsons team."
+  },
+  {
+   "id": "chapters/03-ripple-effect#2",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "What happens to star analysts' performance after they switch firms?",
+   "a": "It declines unless they take their team with them; their success was built into the people and systems around them."
+  },
+  {
+   "id": "chapters/03-ripple-effect#3",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "What is responsibility bias?",
+   "a": "Systematically overestimating your own contribution to shared work, because you see your own work in detail and others' only in outline."
+  },
+  {
+   "id": "chapters/03-ripple-effect#4",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "How can responsibility bias be reduced?",
+   "a": "Before estimating your own share, list the contributions of others."
+  },
+  {
+   "id": "chapters/03-ripple-effect#5",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "What did Jonas Salk do wrong at the vaccine announcement, according to Grant?",
+   "a": "He didn't mention the colleagues in his lab who had contributed decisively to the development, which soured relationships."
+  },
+  {
+   "id": "concepts/dormant-ties#1",
+   "page": "concepts/dormant-ties",
+   "kind": "recall",
+   "q": "In what way are dormant ties better than strong and weak ties?",
+   "a": "They combine the advantages of both: trust from the past (like strong ties) and new information, because they've moved in other circles in the meantime (like weak ties)."
+  },
+  {
+   "id": "concepts/dormant-ties#2",
+   "page": "concepts/dormant-ties",
+   "kind": "recall",
+   "q": "What did Levin, Walter and Murnighan find?",
+   "a": "That advice from people the executives hadn't spoken to for at least three years was more useful and more novel than advice from current contacts."
+  },
+  {
+   "id": "concepts/dormant-ties#3",
+   "page": "concepts/dormant-ties",
+   "kind": "recall",
+   "q": "Why do givers reactivate dormant ties more easily than takers?",
+   "a": "Because their goodwill is preserved: a message after years is welcome, while a taker meets suspicion."
+  },
+  {
    "id": "concepts/reciprocity-styles#1",
    "page": "concepts/reciprocity-styles",
    "kind": "recall",
@@ -55,6 +146,27 @@
    "kind": "recall",
    "q": "Is a reciprocity style a fixed trait?",
    "a": "No; it shifts with role and setting. Most people are givers at home and matchers at work."
+  },
+  {
+   "id": "concepts/responsibility-bias#1",
+   "page": "concepts/responsibility-bias",
+   "kind": "recall",
+   "q": "Why does the sum of self-estimated shares in a group exceed 100 %?",
+   "a": "Because everyone knows their own work in detail but others' only in outline, so everyone overestimates their share."
+  },
+  {
+   "id": "concepts/responsibility-bias#2",
+   "page": "concepts/responsibility-bias",
+   "kind": "recall",
+   "q": "Why isn't responsibility bias just selfishness?",
+   "a": "Because it also appears for negative things (who starts arguments); it's about the availability of memories of your own behavior, not only about protecting self-image."
+  },
+  {
+   "id": "concepts/responsibility-bias#3",
+   "page": "concepts/responsibility-bias",
+   "kind": "recall",
+   "q": "What is Grant's remedy for responsibility bias?",
+   "a": "List the contributions of others before estimating your own share."
   },
   {
    "id": "concepts/success-ladder#1",
@@ -78,6 +190,48 @@
    "a": "Because a giver's success is a stock of goodwill that builds slowly, while the taker's gain is immediate; the taker's fall comes with a delay, once their reputation spreads."
   },
   {
+   "id": "concepts/taker-signals#1",
+   "page": "concepts/taker-signals",
+   "kind": "recall",
+   "q": "Why are subordinates a better source of information about a taker than superiors?",
+   "a": "Because takers are nice to superiors but exploitative toward subordinates (they kiss up and kick down)."
+  },
+  {
+   "id": "concepts/taker-signals#2",
+   "page": "concepts/taker-signals",
+   "kind": "recall",
+   "q": "Which four indicators of CEO narcissism did Chatterjee and Hambrick use?",
+   "a": "The prominence of the photo in the annual report, the share of first-person singular pronouns in interviews, pay relative to the second-highest-paid executive, and how often the name appears in press releases."
+  },
+  {
+   "id": "concepts/taker-signals#3",
+   "page": "concepts/taker-signals",
+   "kind": "recall",
+   "q": "What results did narcissistic CEOs have?",
+   "a": "More extreme ones (big wins and big losses) because of bold, volatile strategies, but not better on average."
+  },
+  {
+   "id": "practices/five-minute-favor#1",
+   "page": "practices/five-minute-favor",
+   "kind": "recall",
+   "q": "Which five-minute favor creates value for two people at once?",
+   "a": "An introduction of two people who could benefit each other."
+  },
+  {
+   "id": "practices/five-minute-favor#2",
+   "page": "practices/five-minute-favor",
+   "kind": "recall",
+   "q": "Why does it make sense to log requests for help too?",
+   "a": "Because givers who never ask deprive others of the chance to give and are left without help when they need it."
+  },
+  {
+   "id": "practices/five-minute-favor#3",
+   "page": "practices/five-minute-favor",
+   "kind": "recall",
+   "q": "How does a five-minute favor come back to the giver?",
+   "a": "By indirect routes: through reputation and through people they helped who help others or recommend them."
+  },
+  {
    "id": "studies/givers-at-both-ends#1",
    "page": "studies/givers-at-both-ends",
    "kind": "recall",
@@ -97,6 +251,27 @@
    "kind": "recall",
    "q": "What's the main methodological limitation of these studies?",
    "a": "They're correlational: they don't show that giving causes success; success might also enable giving."
+  },
+  {
+   "id": "studies/stars-and-teams#1",
+   "page": "studies/stars-and-teams",
+   "kind": "recall",
+   "q": "What did Huckman and Pisano find about cardiac surgeons?",
+   "a": "That mortality fell with the number of procedures at the same hospital, not with procedures elsewhere; experience was tied to a familiar team."
+  },
+  {
+   "id": "studies/stars-and-teams#2",
+   "page": "studies/stars-and-teams",
+   "kind": "recall",
+   "q": "When do star analysts keep their performance after switching firms?",
+   "a": "When they take their team with them (or have strong external client relationships)."
+  },
+  {
+   "id": "studies/stars-and-teams#3",
+   "page": "studies/stars-and-teams",
+   "kind": "recall",
+   "q": "What's the main limitation of these studies as evidence for Grant's claim?",
+   "a": "They measure the portability of success, not reciprocity styles; the link to taking credit is Grant's interpretation."
   }
  ],
  "sl": [
@@ -136,6 +311,97 @@
    "a": "Podjetnikom je velikodušno dajal nasvete in stike, tudi ko je s tem tvegal posel; dolgoročno mu je sloves dajalca prinesel zaupanje in uspeh."
   },
   {
+   "id": "chapters/02-peacock-panda#1",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "Kaj pomeni, da se jemalci »dobrikajo navzgor in brcajo navzdol«?",
+   "a": "Do nadrejenih so prijazni in ustrežljivi, do podrejenih in vrstnikov pa izkoriščevalski; zato jih najlaže prepoznajo tisti pod njimi."
+  },
+  {
+   "id": "chapters/02-peacock-panda#2",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "Kaj je petminutna usluga?",
+   "a": "Pravilo Adama Rifkina: za kogarkoli narediti nekaj, kar vzame pet minut ali manj (predstavitev, nasvet, povratna informacija), brez pričakovanja vračila."
+  },
+  {
+   "id": "chapters/02-peacock-panda#3",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "Zakaj so speče vezi dragocene?",
+   "a": "Ker prinesejo svežejše informacije kot sedanji stiki (gibali so se v drugih krogih) in hkrati ohranijo zaupanje iz preteklosti."
+  },
+  {
+   "id": "chapters/02-peacock-panda#4",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "Kateri znaki lahko izdajo narcisoidnega jemalca na vrhu podjetja?",
+   "a": "Velike fotografije v letnih poročilih, pogosta raba zaimkov prve osebe ednine in plača, ki je veliko višja od plač drugih vodilnih."
+  },
+  {
+   "id": "chapters/02-peacock-panda#5",
+   "page": "chapters/02-peacock-panda",
+   "kind": "recall",
+   "q": "Kako je bilo po Grantu mogoče napovedati propad Enrona?",
+   "a": "Po znakih jemalca na vrhu (Kenneth Lay), ne po finančnih številkah."
+  },
+  {
+   "id": "chapters/03-ripple-effect#1",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "Zakaj je George Meyer primer dajalca?",
+   "a": "Ker je leta anonimno izboljševal scenarije drugih brez zahteve po zaslugah in s tem dvignil delo celotne ekipe Simpsonovih."
+  },
+  {
+   "id": "chapters/03-ripple-effect#2",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "Kaj se zgodi z uspešnostjo zvezdniških analitikov po menjavi podjetja?",
+   "a": "Nazaduje, razen če s sabo vzamejo ekipo; njihov uspeh je bil vgrajen v ljudi in sisteme okoli njih."
+  },
+  {
+   "id": "chapters/03-ripple-effect#3",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "Kaj je pristranost odgovornosti?",
+   "a": "Sistematično precenjevanje lastnega prispevka k skupnemu delu, ker svoje delo vidimo v podrobnostih, delo drugih pa le v obrisih."
+  },
+  {
+   "id": "chapters/03-ripple-effect#4",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "Kako zmanjšati pristranost odgovornosti?",
+   "a": "Preden oceniš svoj delež, naštej prispevke drugih."
+  },
+  {
+   "id": "chapters/03-ripple-effect#5",
+   "page": "chapters/03-ripple-effect",
+   "kind": "recall",
+   "q": "Kaj je Jonas Salk po Grantu storil narobe na predstavitvi cepiva?",
+   "a": "Ni omenil sodelavcev iz svojega laboratorija, ki so pri razvoju odločilno sodelovali, kar je skrhalo odnose."
+  },
+  {
+   "id": "concepts/dormant-ties#1",
+   "page": "concepts/dormant-ties",
+   "kind": "recall",
+   "q": "V čem so speče vezi boljše od močnih in šibkih vezi?",
+   "a": "Združujejo prednosti obeh: zaupanje iz preteklosti (kot močne vezi) in nove informacije, ker so se medtem gibali v drugih krogih (kot šibke vezi)."
+  },
+  {
+   "id": "concepts/dormant-ties#2",
+   "page": "concepts/dormant-ties",
+   "kind": "recall",
+   "q": "Kaj so ugotovili Levin, Walter in Murnighan?",
+   "a": "Da so nasveti ljudi, s katerimi vodilni niso govorili vsaj tri leta, bolj uporabni in novejši od nasvetov sedanjih stikov."
+  },
+  {
+   "id": "concepts/dormant-ties#3",
+   "page": "concepts/dormant-ties",
+   "kind": "recall",
+   "q": "Zakaj dajalci laže obudijo speče vezi kot jemalci?",
+   "a": "Ker je njihova dobra volja ohranjena: sporočilo po letih je dobrodošlo, medtem ko jemalca dočaka nezaupanje."
+  },
+  {
    "id": "concepts/reciprocity-styles#1",
    "page": "concepts/reciprocity-styles",
    "kind": "recall",
@@ -155,6 +421,27 @@
    "kind": "recall",
    "q": "Ali je slog vzajemnosti stalna lastnost?",
    "a": "Ne; spreminja se z vlogo in okoljem. Večina je doma dajalcev, na delu izravnalcev."
+  },
+  {
+   "id": "concepts/responsibility-bias#1",
+   "page": "concepts/responsibility-bias",
+   "kind": "recall",
+   "q": "Zakaj vsota ocen lastnih deležev v skupini preseže 100 %?",
+   "a": "Ker vsak svoje delo pozna v podrobnostih, delo drugih pa le v obrisih; zato vsak preceni svoj delež."
+  },
+  {
+   "id": "concepts/responsibility-bias#2",
+   "page": "concepts/responsibility-bias",
+   "kind": "recall",
+   "q": "Zakaj pristranost odgovornosti ni le sebičnost?",
+   "a": "Ker se pojavi tudi pri negativnih stvareh (kdo povzroča prepire); gre za dostopnost spominov o lastnem vedenju, ne le za ohranjanje samopodobe."
+  },
+  {
+   "id": "concepts/responsibility-bias#3",
+   "page": "concepts/responsibility-bias",
+   "kind": "recall",
+   "q": "Kakšno je Grantovo zdravilo za pristranost odgovornosti?",
+   "a": "Pred oceno lastnega deleža našteti prispevke drugih."
   },
   {
    "id": "concepts/success-ladder#1",
@@ -178,6 +465,48 @@
    "a": "Ker je uspeh dajalca zaloga dobre volje, ki se nabira počasi, jemalčeva korist pa je takojšnja; padec jemalca pride z zamikom, ko se sloves razširi."
   },
   {
+   "id": "concepts/taker-signals#1",
+   "page": "concepts/taker-signals",
+   "kind": "recall",
+   "q": "Zakaj so podrejeni boljši vir informacij o jemalcu kot nadrejeni?",
+   "a": "Ker se jemalci do nadrejenih vedejo prijazno, do podrejenih pa izkoriščevalsko (dobrikajo se navzgor in brcajo navzdol)."
+  },
+  {
+   "id": "concepts/taker-signals#2",
+   "page": "concepts/taker-signals",
+   "kind": "recall",
+   "q": "Katere štiri kazalnike narcisizma direktorjev sta uporabila Chatterjee in Hambrick?",
+   "a": "Vidnost fotografije v letnem poročilu, delež zaimkov prve osebe ednine v intervjujih, plačo v primerjavi z drugim najbolje plačanim vodilnim in pogostost imena v sporočilih za javnost."
+  },
+  {
+   "id": "concepts/taker-signals#3",
+   "page": "concepts/taker-signals",
+   "kind": "recall",
+   "q": "Kakšne rezultate so imeli narcisoidni direktorji?",
+   "a": "Bolj ekstremne (velike zmage in velike izgube) zaradi drznih, nestanovitnih strategij, ne pa v povprečju boljših."
+  },
+  {
+   "id": "practices/five-minute-favor#1",
+   "page": "practices/five-minute-favor",
+   "kind": "recall",
+   "q": "Katera petminutna usluga ustvari vrednost za dva človeka hkrati?",
+   "a": "Predstavitev dveh ljudi, ki bi drug drugemu koristila."
+  },
+  {
+   "id": "practices/five-minute-favor#2",
+   "page": "practices/five-minute-favor",
+   "kind": "recall",
+   "q": "Zakaj je smiselno v dnevnik zapisovati tudi prošnje za pomoč?",
+   "a": "Ker dajalci, ki nikoli ne prosijo, drugim vzamejo priložnost, da dajo, in ostanejo brez pomoči, ko jo potrebujejo."
+  },
+  {
+   "id": "practices/five-minute-favor#3",
+   "page": "practices/five-minute-favor",
+   "kind": "recall",
+   "q": "Kako se petminutna usluga vrne dajalcu?",
+   "a": "Po posrednih poteh: prek slovesa in ljudi, ki jim je pomagal in ki pomagajo naprej ali ga priporočijo."
+  },
+  {
    "id": "studies/givers-at-both-ends#1",
    "page": "studies/givers-at-both-ends",
    "kind": "recall",
@@ -197,6 +526,27 @@
    "kind": "recall",
    "q": "Kaj je glavna metodološka omejitev teh raziskav?",
    "a": "So korelacijske: ne pokažejo, da dajanje povzroči uspeh; možno je tudi, da uspeh omogoči dajanje."
+  },
+  {
+   "id": "studies/stars-and-teams#1",
+   "page": "studies/stars-and-teams",
+   "kind": "recall",
+   "q": "Kaj sta Huckman in Pisano ugotovila pri kardiokirurgih?",
+   "a": "Da se je smrtnost zmanjševala s številom posegov v isti bolnišnici, ne s posegi drugod; izkušnja je bila vezana na znano ekipo."
+  },
+  {
+   "id": "studies/stars-and-teams#2",
+   "page": "studies/stars-and-teams",
+   "kind": "recall",
+   "q": "Kdaj zvezdniški analitiki po menjavi podjetja ohranijo uspešnost?",
+   "a": "Ko s sabo vzamejo ekipo (ali ko imajo močne zunanje odnose s strankami)."
+  },
+  {
+   "id": "studies/stars-and-teams#3",
+   "page": "studies/stars-and-teams",
+   "kind": "recall",
+   "q": "Kaj je glavna omejitev teh raziskav kot dokaza za Grantovo trditev?",
+   "a": "Merijo prenosljivost uspeha, ne slogov vzajemnosti; povezava z jemanjem zaslug je Grantova razlaga."
   }
  ]
 }

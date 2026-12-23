@@ -19,6 +19,66 @@
    "inline": true
   },
   {
+   "page": "chapters/02-peacock-panda",
+   "chapter": 2,
+   "text": "⚠️ check where Rifkin's \"panda\" comes from and how Grant explains it",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-peacock-panda",
+   "chapter": 2,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "⚠️ check exactly how Grant describes Salk's announcement and its consequences",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "⚠️ check the details",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "⚠️ check the figures",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "one source mentions the architect Frank Lloyd Wright; ⚠️ check whether it's in this chapter",
+   "inline": true
+  },
+  {
+   "page": "concepts/dormant-ties",
+   "chapter": 2,
+   "text": "⚠️ check which details of the Levin et al. study Grant cites",
+   "inline": true
+  },
+  {
+   "page": "concepts/responsibility-bias",
+   "chapter": 3,
+   "text": "⚠️ check which study Grant cites and with which figures",
+   "inline": true
+  },
+  {
+   "page": "concepts/taker-signals",
+   "chapter": 2,
+   "text": "⚠️ check which specific signals and which annual report Grant cites",
+   "inline": true
+  },
+  {
+   "page": "concepts/taker-signals",
+   "chapter": 2,
+   "text": "⚠️ check whether this classification is Grant's; the source is a single summary",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "The Slovenian chapter titles in this guide are our own translations of the English originals; the titles in the Učila edition may differ. The book isn't divided into parts; the four parts below are this guide's grouping."
@@ -59,6 +119,66 @@
    "page": "chapters/01-good-returns",
    "chapter": 1,
    "text": "⚠️ preveri, ali navaja konkretne deleže",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-peacock-panda",
+   "chapter": 2,
+   "text": "⚠️ preveri, od kod izvira Rifkinova »panda« in kako jo Grant razloži",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-peacock-panda",
+   "chapter": 2,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "⚠️ preveri, kako natančno Grant opiše Salkovo predstavitev in posledice",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "⚠️ preveri podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "⚠️ preveri številke",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-ripple-effect",
+   "chapter": 3,
+   "text": "en vir omenja arhitekta Franka Lloyda Wrighta; ⚠️ preveri, ali je v tem poglavju",
+   "inline": true
+  },
+  {
+   "page": "concepts/dormant-ties",
+   "chapter": 2,
+   "text": "⚠️ preveri, katere podrobnosti raziskave Levina in sodelavcev Grant navaja",
+   "inline": true
+  },
+  {
+   "page": "concepts/responsibility-bias",
+   "chapter": 3,
+   "text": "⚠️ preveri, katero raziskavo Grant navaja in s katerimi številkami",
+   "inline": true
+  },
+  {
+   "page": "concepts/taker-signals",
+   "chapter": 2,
+   "text": "⚠️ preveri, katere konkretne znake in katero letno poročilo Grant navaja",
+   "inline": true
+  },
+  {
+   "page": "concepts/taker-signals",
+   "chapter": 2,
+   "text": "⚠️ preveri, ali je ta delitev Grantova; vir je le en povzetek",
    "inline": true
   },
   {

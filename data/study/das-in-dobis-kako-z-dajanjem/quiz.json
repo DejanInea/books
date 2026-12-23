@@ -162,6 +162,249 @@
         }
       ],
       "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-peacock-panda",
+      "q": {
+        "en": "What does 'kissing up, kicking down' describe?",
+        "sl": "Kaj opisuje izraz »dobrikati se navzgor, brcati navzdol«?"
+      },
+      "o": [
+        {
+          "en": "How givers treat their bosses",
+          "sl": "Kako dajalci ravnajo s šefi"
+        },
+        {
+          "en": "Takers being nice to superiors and exploiting those below them",
+          "sl": "Jemalce, ki so prijazni do nadrejenih in izkoriščajo podrejene"
+        },
+        {
+          "en": "Matchers repaying favors",
+          "sl": "Izravnalce, ki vračajo usluge"
+        },
+        {
+          "en": "A negotiation tactic",
+          "sl": "Pogajalsko taktiko"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "practices/five-minute-favor",
+      "q": {
+        "en": "What is Adam Rifkin's five-minute favor?",
+        "sl": "Kaj je petminutna usluga Adama Rifkina?"
+      },
+      "o": [
+        {
+          "en": "Five minutes of small talk at every meeting",
+          "sl": "Pet minut kramljanja na vsakem sestanku"
+        },
+        {
+          "en": "Doing something for anyone that takes five minutes or less",
+          "sl": "Za kogarkoli narediti nekaj, kar vzame pet minut ali manj"
+        },
+        {
+          "en": "Helping only people who helped you in the last five days",
+          "sl": "Pomagati le tistim, ki so ti pomagali v zadnjih petih dneh"
+        },
+        {
+          "en": "A five-minute daily planning ritual",
+          "sl": "Petminutni dnevni obred načrtovanja"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/dormant-ties",
+      "q": {
+        "en": "Why are dormant ties valuable?",
+        "sl": "Zakaj so speče vezi dragocene?"
+      },
+      "o": [
+        {
+          "en": "They are the closest friends",
+          "sl": "So najbližji prijatelji"
+        },
+        {
+          "en": "They combine retained trust with fresh information",
+          "sl": "Združujejo ohranjeno zaupanje in sveže informacije"
+        },
+        {
+          "en": "They never ask for anything",
+          "sl": "Nikoli ničesar ne prosijo"
+        },
+        {
+          "en": "They are always more senior",
+          "sl": "So vedno na višjih položajih"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/taker-signals",
+      "q": {
+        "en": "Which of these is a peacock signal of a narcissistic CEO?",
+        "sl": "Kateri od teh je pavov znak narcisoidnega direktorja?"
+      },
+      "o": [
+        {
+          "en": "A small photo in the annual report",
+          "sl": "Majhna fotografija v letnem poročilu"
+        },
+        {
+          "en": "Frequent use of 'we' in interviews",
+          "sl": "Pogosta raba »mi« v intervjujih"
+        },
+        {
+          "en": "Pay far above the second-highest-paid executive",
+          "sl": "Plača, ki je veliko višja od plače drugega najbolje plačanega vodilnega"
+        },
+        {
+          "en": "Long tenure",
+          "sl": "Dolg mandat"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-peacock-panda",
+      "q": {
+        "en": "How could Enron's collapse have been predicted, according to Grant?",
+        "sl": "Kako bi po Grantu lahko napovedali propad Enrona?"
+      },
+      "o": [
+        {
+          "en": "From its debt ratios",
+          "sl": "Iz kazalnikov zadolženosti"
+        },
+        {
+          "en": "From signs of a taker at the top",
+          "sl": "Iz znakov jemalca na vrhu"
+        },
+        {
+          "en": "From the stock price",
+          "sl": "Iz cene delnice"
+        },
+        {
+          "en": "It couldn't have been",
+          "sl": "Ni bilo mogoče"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/responsibility-bias",
+      "q": {
+        "en": "What is responsibility bias?",
+        "sl": "Kaj je pristranost odgovornosti?"
+      },
+      "o": [
+        {
+          "en": "Blaming others for failures",
+          "sl": "Krivdo za neuspehe pripisati drugim"
+        },
+        {
+          "en": "Overestimating your own share of shared work",
+          "sl": "Precenjevanje lastnega deleža pri skupnem delu"
+        },
+        {
+          "en": "Avoiding responsibility at work",
+          "sl": "Izogibanje odgovornosti na delu"
+        },
+        {
+          "en": "Taking on too many tasks",
+          "sl": "Prevzemanje preveč nalog"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/responsibility-bias",
+      "q": {
+        "en": "What does Grant recommend to reduce responsibility bias?",
+        "sl": "Kaj Grant priporoča za zmanjšanje pristranosti odgovornosti?"
+      },
+      "o": [
+        {
+          "en": "Estimate your own share first",
+          "sl": "Najprej oceni svoj delež"
+        },
+        {
+          "en": "List others' contributions before estimating your own",
+          "sl": "Pred oceno svojega deleža naštej prispevke drugih"
+        },
+        {
+          "en": "Let the boss decide shares",
+          "sl": "Naj deleže določi šef"
+        },
+        {
+          "en": "Never estimate shares",
+          "sl": "Nikoli ne ocenjuj deležev"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "studies/stars-and-teams",
+      "q": {
+        "en": "What happened to star analysts who switched firms without their team?",
+        "sl": "Kaj se je zgodilo z zvezdniškimi analitiki, ki so zamenjali podjetje brez ekipe?"
+      },
+      "o": [
+        {
+          "en": "Their performance improved",
+          "sl": "Njihova uspešnost se je izboljšala"
+        },
+        {
+          "en": "Their performance declined",
+          "sl": "Njihova uspešnost je upadla"
+        },
+        {
+          "en": "Nothing changed",
+          "sl": "Nič se ni spremenilo"
+        },
+        {
+          "en": "They all returned",
+          "sl": "Vsi so se vrnili"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "chapters/03-ripple-effect",
+      "q": {
+        "en": "What made George Meyer of The Simpsons a giver?",
+        "sl": "Zakaj je bil George Meyer iz Simpsonovih dajalec?"
+      },
+      "o": [
+        {
+          "en": "He donated his salary",
+          "sl": "Daroval je plačo"
+        },
+        {
+          "en": "He improved others' scripts without claiming credit",
+          "sl": "Izboljševal je scenarije drugih brez zahteve po zaslugah"
+        },
+        {
+          "en": "He hired his friends",
+          "sl": "Zaposlil je prijatelje"
+        },
+        {
+          "en": "He refused all awards publicly",
+          "sl": "Javno je zavrnil vse nagrade"
+        }
+      ],
+      "a": 1
     }
   ]
 }

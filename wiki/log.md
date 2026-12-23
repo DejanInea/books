@@ -284,3 +284,7 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Modela `reciprocity` (jemalec, izravnalec, nesebični in preudarni dajalec skozi tri leta; preglednost, delež jemalcev, prepoznavanje) in `burnout` (energija in dejanska pomoč dajalca) v `models.js`; številke preverjene s skripto.
 - Orodja v `give-tools.js`: ogledalo sloga vzajemnosti, petminutne usluge in speče vezi, preverba pristranosti odgovornosti, turnir velikodušnega mila za drago (evolucijska dinamika), dnevnik dajanja.
 - Viri: javni povzetki (ethicalsystems.org, ursummary.com, successsummaries.net, knowt.com), odlomek knjige na BookBrowse, izvirne raziskave; spletne strani s celotnim besedilom knjige namenoma niso uporabljene.
+
+## [2026-12-23] enrich | Daš in dobiš: faza 2, pogl. 2–3 (mreže, sodelovanje)
+- 2. pogl. Pav in panda in 3. pogl. Učinek valov (SL + EN); praksa petminutna usluga (z orodjem `favor`), pojma speče vezi in znaki jemalcev, pojem pristranost odgovornosti (z orodjem `credit`), raziskava zvezde in ekipe (kirurgi, analitiki, Salk).
+- Kviz: 15 vprašanj; 39 kartic; 17 točk za preverjanje (⚠️).

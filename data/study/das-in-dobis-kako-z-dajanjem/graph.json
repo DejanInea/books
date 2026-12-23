@@ -10,12 +10,48 @@
    }
   },
   {
+   "id": "chapters/02-peacock-panda",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 The Peacock and the Panda",
+    "sl": "2. pogl. Pav in panda"
+   }
+  },
+  {
+   "id": "chapters/03-ripple-effect",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 The Ripple Effect",
+    "sl": "3. pogl. Učinek valov"
+   }
+  },
+  {
+   "id": "concepts/dormant-ties",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Dormant ties",
+    "sl": "Speče vezi"
+   }
+  },
+  {
    "id": "concepts/reciprocity-styles",
    "type": "concept",
    "chapter": 1,
    "title": {
     "en": "Givers, takers and matchers",
     "sl": "Dajalci, jemalci in izravnalci"
+   }
+  },
+  {
+   "id": "concepts/responsibility-bias",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Responsibility bias",
+    "sl": "Pristranost odgovornosti"
    }
   },
   {
@@ -28,6 +64,15 @@
    }
   },
   {
+   "id": "concepts/taker-signals",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Spotting takers: the peacock's signals",
+    "sl": "Kako prepoznati jemalca: pavovi znaki"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
@@ -37,12 +82,30 @@
    }
   },
   {
+   "id": "practices/five-minute-favor",
+   "type": "practice",
+   "chapter": 2,
+   "title": {
+    "en": "The five-minute favor",
+    "sl": "Petminutna usluga"
+   }
+  },
+  {
    "id": "studies/givers-at-both-ends",
    "type": "study",
    "chapter": 1,
    "title": {
     "en": "Engineers, medical students, salespeople",
     "sl": "Inženirji, študenti medicine, prodajalci"
+   }
+  },
+  {
+   "id": "studies/stars-and-teams",
+   "type": "study",
+   "chapter": 3,
+   "title": {
+    "en": "Stars need teams: surgeons, analysts, Salk",
+    "sl": "Zvezde potrebujejo ekipe: kirurgi, analitiki, Salk"
    }
   }
  ],
@@ -60,15 +123,63 @@
    "concepts/success-ladder"
   ],
   [
+   "chapters/02-peacock-panda",
+   "concepts/taker-signals"
+  ],
+  [
+   "chapters/02-peacock-panda",
+   "practices/five-minute-favor"
+  ],
+  [
+   "chapters/02-peacock-panda",
+   "concepts/dormant-ties"
+  ],
+  [
+   "chapters/03-ripple-effect",
+   "studies/stars-and-teams"
+  ],
+  [
+   "chapters/03-ripple-effect",
+   "concepts/responsibility-bias"
+  ],
+  [
+   "concepts/dormant-ties",
+   "practices/five-minute-favor"
+  ],
+  [
+   "concepts/dormant-ties",
+   "concepts/taker-signals"
+  ],
+  [
    "concepts/reciprocity-styles",
    "concepts/success-ladder"
+  ],
+  [
+   "concepts/responsibility-bias",
+   "studies/stars-and-teams"
+  ],
+  [
+   "concepts/reciprocity-styles",
+   "concepts/responsibility-bias"
   ],
   [
    "concepts/success-ladder",
    "studies/givers-at-both-ends"
   ],
   [
+   "concepts/reciprocity-styles",
+   "concepts/taker-signals"
+  ],
+  [
    "chapters/01-good-returns",
+   "index"
+  ],
+  [
+   "chapters/02-peacock-panda",
+   "index"
+  ],
+  [
+   "chapters/03-ripple-effect",
    "index"
   ],
   [
@@ -84,8 +195,24 @@
    "studies/givers-at-both-ends"
   ],
   [
+   "index",
+   "practices/five-minute-favor"
+  ],
+  [
+   "concepts/taker-signals",
+   "index"
+  ],
+  [
+   "concepts/responsibility-bias",
+   "index"
+  ],
+  [
    "concepts/reciprocity-styles",
    "studies/givers-at-both-ends"
+  ],
+  [
+   "index",
+   "studies/stars-and-teams"
   ]
  ]
 }
