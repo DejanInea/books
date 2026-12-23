@@ -127,6 +127,87 @@
    }
   },
   {
+   "id": "chapters/14-youll-change",
+   "type": "chapter",
+   "chapter": 14,
+   "title": {
+    "en": "Ch. 14 You'll Change",
+    "sl": "14. pogl. Spremenil se boš"
+   }
+  },
+  {
+   "id": "chapters/15-nothings-free",
+   "type": "chapter",
+   "chapter": 15,
+   "title": {
+    "en": "Ch. 15 Nothing's Free",
+    "sl": "15. pogl. Nič ni zastonj"
+   }
+  },
+  {
+   "id": "chapters/16-you-and-me",
+   "type": "chapter",
+   "chapter": 16,
+   "title": {
+    "en": "Ch. 16 You & Me",
+    "sl": "16. pogl. Ti in jaz"
+   }
+  },
+  {
+   "id": "chapters/17-pessimism",
+   "type": "chapter",
+   "chapter": 17,
+   "title": {
+    "en": "Ch. 17 The Seduction of Pessimism",
+    "sl": "17. pogl. Zapeljivost pesimizma"
+   }
+  },
+  {
+   "id": "chapters/18-believe-anything",
+   "type": "chapter",
+   "chapter": 18,
+   "title": {
+    "en": "Ch. 18 When You'll Believe Anything",
+    "sl": "18. pogl. Ko boš verjel čemurkoli"
+   }
+  },
+  {
+   "id": "chapters/19-all-together",
+   "type": "chapter",
+   "chapter": 19,
+   "title": {
+    "en": "Ch. 19 All Together Now",
+    "sl": "19. pogl. Zdaj pa vse skupaj"
+   }
+  },
+  {
+   "id": "chapters/20-confessions",
+   "type": "chapter",
+   "chapter": 20,
+   "title": {
+    "en": "Ch. 20 Confessions",
+    "sl": "20. pogl. Izpovedi"
+   }
+  },
+  {
+   "id": "chapters/21-postscript",
+   "type": "chapter",
+   "chapter": 21,
+   "title": {
+    "en": "Postscript: Why the U.S. Consumer Thinks the Way They Do",
+    "sl": "Pripis: zakaj ameriški potrošnik razmišlja tako, kot razmišlja"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/behavior-over-knowledge",
    "type": "concept",
    "chapter": 0,
@@ -142,6 +223,24 @@
    "title": {
     "en": "Compounding and time",
     "sl": "Obrestno obrestovanje in čas"
+   }
+  },
+  {
+   "id": "concepts/different-games",
+   "type": "concept",
+   "chapter": 16,
+   "title": {
+    "en": "Different games, different horizons",
+    "sl": "Različne igre, različni horizonti"
+   }
+  },
+  {
+   "id": "concepts/end-of-history-illusion",
+   "type": "concept",
+   "chapter": 14,
+   "title": {
+    "en": "The end-of-history illusion",
+    "sl": "Iluzija konca zgodovine"
    }
   },
   {
@@ -235,6 +334,24 @@
    }
   },
   {
+   "id": "concepts/seduction-of-pessimism",
+   "type": "concept",
+   "chapter": 17,
+   "title": {
+    "en": "The seduction of pessimism",
+    "sl": "Zapeljivost pesimizma"
+   }
+  },
+  {
+   "id": "concepts/stories-and-control",
+   "type": "concept",
+   "chapter": 18,
+   "title": {
+    "en": "Stories and the illusion of control",
+    "sl": "Zgodbe in iluzija nadzora"
+   }
+  },
+  {
    "id": "concepts/survival",
    "type": "concept",
    "chapter": 5,
@@ -253,12 +370,48 @@
    }
   },
   {
+   "id": "concepts/volatility-fee",
+   "type": "concept",
+   "chapter": 15,
+   "title": {
+    "en": "Volatility is a fee, not a fine",
+    "sl": "Nihajnost je pristojbina, ne kazen"
+   }
+  },
+  {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
    "title": {
     "en": "The Psychology of Money: overview",
     "sl": "Psihologija denarja: pregled"
+   }
+  },
+  {
+   "id": "practices/money-principles",
+   "type": "practice",
+   "chapter": 19,
+   "title": {
+    "en": "The principles in one place",
+    "sl": "Načela na enem mestu"
+   }
+  },
+  {
+   "id": "practices/money-rules",
+   "type": "practice",
+   "chapter": 20,
+   "title": {
+    "en": "My money rules",
+    "sl": "Moja pravila o denarju"
    }
   },
   {
@@ -311,6 +464,14 @@
    "concepts/personal-history"
   ],
   [
+   "chapters/01-no-ones-crazy",
+   "chapters/16-you-and-me"
+  ],
+  [
+   "chapters/01-no-ones-crazy",
+   "chapters/21-postscript"
+  ],
+  [
    "chapters/02-luck-risk",
    "studies/gates-and-evans"
   ],
@@ -323,6 +484,10 @@
    "chapters/06-tails"
   ],
   [
+   "chapters/02-luck-risk",
+   "chapters/18-believe-anything"
+  ],
+  [
    "chapters/03-never-enough",
    "concepts/enough"
   ],
@@ -331,12 +496,20 @@
    "chapters/08-man-in-the-car"
   ],
   [
+   "chapters/03-never-enough",
+   "chapters/16-you-and-me"
+  ],
+  [
    "chapters/04-compounding",
    "concepts/compounding"
   ],
   [
    "chapters/04-compounding",
    "chapters/05-staying-wealthy"
+  ],
+  [
+   "chapters/04-compounding",
+   "chapters/15-nothings-free"
   ],
   [
    "chapters/05-staying-wealthy",
@@ -351,8 +524,16 @@
    "chapters/13-room-for-error"
   ],
   [
+   "chapters/05-staying-wealthy",
+   "chapters/17-pessimism"
+  ],
+  [
    "chapters/06-tails",
    "concepts/tails"
+  ],
+  [
+   "chapters/06-tails",
+   "chapters/20-confessions"
   ],
   [
    "chapters/07-freedom",
@@ -361,6 +542,10 @@
   [
    "chapters/07-freedom",
    "chapters/10-save-money"
+  ],
+  [
+   "chapters/07-freedom",
+   "chapters/20-confessions"
   ],
   [
    "chapters/08-man-in-the-car",
@@ -396,6 +581,10 @@
   ],
   [
    "chapters/11-reasonable",
+   "chapters/20-confessions"
+  ],
+  [
+   "chapters/11-reasonable",
    "concepts/reasonable-over-rational"
   ],
   [
@@ -423,8 +612,252 @@
    "concepts/survival"
   ],
   [
+   "chapters/13-room-for-error",
+   "chapters/20-confessions"
+  ],
+  [
+   "chapters/14-youll-change",
+   "concepts/end-of-history-illusion"
+  ],
+  [
+   "chapters/04-compounding",
+   "chapters/14-youll-change"
+  ],
+  [
+   "chapters/13-room-for-error",
+   "chapters/14-youll-change"
+  ],
+  [
+   "chapters/15-nothings-free",
+   "concepts/volatility-fee"
+  ],
+  [
+   "chapters/15-nothings-free",
+   "chapters/16-you-and-me"
+  ],
+  [
+   "chapters/16-you-and-me",
+   "concepts/different-games"
+  ],
+  [
+   "chapters/08-man-in-the-car",
+   "chapters/16-you-and-me"
+  ],
+  [
+   "chapters/17-pessimism",
+   "concepts/seduction-of-pessimism"
+  ],
+  [
+   "chapters/17-pessimism",
+   "chapters/18-believe-anything"
+  ],
+  [
+   "chapters/18-believe-anything",
+   "concepts/stories-and-control"
+  ],
+  [
+   "chapters/12-surprise",
+   "chapters/18-believe-anything"
+  ],
+  [
+   "chapters/02-luck-risk",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/09-wealth-unseen",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/04-compounding",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/06-tails",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/07-freedom",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/08-man-in-the-car",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/10-save-money",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/15-nothings-free",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/13-room-for-error",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/14-youll-change",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/05-staying-wealthy",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/16-you-and-me",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/01-no-ones-crazy",
+   "chapters/19-all-together"
+  ],
+  [
+   "chapters/19-all-together",
+   "concepts/behavior-over-knowledge"
+  ],
+  [
+   "chapters/19-all-together",
+   "practices/money-principles"
+  ],
+  [
+   "chapters/19-all-together",
+   "chapters/20-confessions"
+  ],
+  [
+   "chapters/19-all-together",
+   "cheat-sheet"
+  ],
+  [
+   "chapters/20-confessions",
+   "concepts/reasonable-over-rational"
+  ],
+  [
+   "chapters/20-confessions",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/20-confessions",
+   "concepts/survival"
+  ],
+  [
+   "chapters/20-confessions",
+   "concepts/freedom"
+  ],
+  [
+   "chapters/20-confessions",
+   "concepts/enough"
+  ],
+  [
+   "chapters/21-postscript",
+   "concepts/enough"
+  ],
+  [
+   "chapters/03-never-enough",
+   "chapters/21-postscript"
+  ],
+  [
+   "chapters/21-postscript",
+   "concepts/personal-history"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/personal-history"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/luck-and-risk"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/enough"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/compounding"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/survival"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/tails"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/freedom"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/man-in-the-car"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/rich-vs-wealthy"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/saving-without-a-goal"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/reasonable-over-rational"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/history-is-not-a-map"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/room-for-error"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/end-of-history-illusion"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/volatility-fee"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/different-games"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/seduction-of-pessimism"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/stories-and-control"
+  ],
+  [
+   "cheat-sheet",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "chapters/15-nothings-free",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/money-rules"
+  ],
+  [
+   "cheat-sheet",
+   "practices/money-principles"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
    "concepts/behavior-over-knowledge",
    "concepts/enough"
+  ],
+  [
+   "concepts/behavior-over-knowledge",
+   "concepts/stories-and-control"
   ],
   [
    "concepts/behavior-over-knowledge",
@@ -444,7 +877,31 @@
   ],
   [
    "concepts/compounding",
+   "concepts/volatility-fee"
+  ],
+  [
+   "concepts/compounding",
    "concepts/tails"
+  ],
+  [
+   "concepts/different-games",
+   "concepts/volatility-fee"
+  ],
+  [
+   "concepts/different-games",
+   "concepts/reasonable-over-rational"
+  ],
+  [
+   "concepts/different-games",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/end-of-history-illusion",
+   "concepts/room-for-error"
+  ],
+  [
+   "concepts/end-of-history-illusion",
+   "concepts/reasonable-over-rational"
   ],
   [
    "concepts/enough",
@@ -495,12 +952,20 @@
    "concepts/rich-vs-wealthy"
   ],
   [
+   "concepts/different-games",
+   "concepts/personal-history"
+  ],
+  [
    "concepts/reasonable-over-rational",
    "index"
   ],
   [
    "concepts/reasonable-over-rational",
    "concepts/room-for-error"
+  ],
+  [
+   "concepts/reasonable-over-rational",
+   "practices/money-rules"
   ],
   [
    "concepts/freedom",
@@ -523,8 +988,140 @@
    "concepts/saving-without-a-goal"
   ],
   [
+   "concepts/room-for-error",
+   "concepts/seduction-of-pessimism"
+  ],
+  [
+   "concepts/seduction-of-pessimism",
+   "concepts/survival"
+  ],
+  [
+   "concepts/compounding",
+   "concepts/seduction-of-pessimism"
+  ],
+  [
+   "concepts/seduction-of-pessimism",
+   "concepts/stories-and-control"
+  ],
+  [
+   "concepts/history-is-not-a-map",
+   "concepts/stories-and-control"
+  ],
+  [
+   "concepts/room-for-error",
+   "concepts/stories-and-control"
+  ],
+  [
    "concepts/survival",
    "studies/livermore-and-germansky"
+  ],
+  [
+   "concepts/tails",
+   "concepts/volatility-fee"
+  ],
+  [
+   "concepts/tails",
+   "practices/money-rules"
+  ],
+  [
+   "concepts/survival",
+   "concepts/volatility-fee"
+  ],
+  [
+   "concepts/behavior-over-knowledge",
+   "glossary"
+  ],
+  [
+   "chapters/00-greatest-show",
+   "glossary"
+  ],
+  [
+   "concepts/personal-history",
+   "glossary"
+  ],
+  [
+   "concepts/luck-and-risk",
+   "glossary"
+  ],
+  [
+   "concepts/enough",
+   "glossary"
+  ],
+  [
+   "concepts/compounding",
+   "glossary"
+  ],
+  [
+   "concepts/survival",
+   "glossary"
+  ],
+  [
+   "concepts/tails",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "concepts/freedom",
+   "glossary"
+  ],
+  [
+   "concepts/man-in-the-car",
+   "glossary"
+  ],
+  [
+   "concepts/rich-vs-wealthy",
+   "glossary"
+  ],
+  [
+   "concepts/saving-without-a-goal",
+   "glossary"
+  ],
+  [
+   "concepts/reasonable-over-rational",
+   "glossary"
+  ],
+  [
+   "concepts/history-is-not-a-map",
+   "glossary"
+  ],
+  [
+   "concepts/room-for-error",
+   "glossary"
+  ],
+  [
+   "concepts/end-of-history-illusion",
+   "glossary"
+  ],
+  [
+   "chapters/14-youll-change",
+   "glossary"
+  ],
+  [
+   "concepts/volatility-fee",
+   "glossary"
+  ],
+  [
+   "concepts/different-games",
+   "glossary"
+  ],
+  [
+   "concepts/seduction-of-pessimism",
+   "glossary"
+  ],
+  [
+   "concepts/stories-and-control",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/21-postscript",
+   "glossary"
   ],
   [
    "chapters/00-greatest-show",
@@ -583,6 +1180,38 @@
    "index"
   ],
   [
+   "chapters/14-youll-change",
+   "index"
+  ],
+  [
+   "chapters/15-nothings-free",
+   "index"
+  ],
+  [
+   "chapters/16-you-and-me",
+   "index"
+  ],
+  [
+   "chapters/17-pessimism",
+   "index"
+  ],
+  [
+   "chapters/18-believe-anything",
+   "index"
+  ],
+  [
+   "chapters/19-all-together",
+   "index"
+  ],
+  [
+   "chapters/20-confessions",
+   "index"
+  ],
+  [
+   "chapters/21-postscript",
+   "index"
+  ],
+  [
    "concepts/behavior-over-knowledge",
    "index"
   ],
@@ -621,6 +1250,94 @@
   [
    "concepts/room-for-error",
    "index"
+  ],
+  [
+   "concepts/room-for-error",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/survival",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/end-of-history-illusion",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/reasonable-over-rational",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/compounding",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/tails",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/freedom",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/volatility-fee",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/luck-and-risk",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/rich-vs-wealthy",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/man-in-the-car",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/saving-without-a-goal",
+   "practices/money-principles"
+  ],
+  [
+   "concepts/personal-history",
+   "practices/money-principles"
+  ],
+  [
+   "practices/money-principles",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/16-you-and-me",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/03-never-enough",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/13-room-for-error",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/05-staying-wealthy",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/15-nothings-free",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/01-no-ones-crazy",
+   "practices/money-rules"
+  ],
+  [
+   "chapters/07-freedom",
+   "practices/money-rules"
+  ],
+  [
+   "concepts/end-of-history-illusion",
+   "practices/money-rules"
   ],
   [
    "concepts/room-for-error",

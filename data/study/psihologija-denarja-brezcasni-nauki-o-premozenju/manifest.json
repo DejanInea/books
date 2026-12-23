@@ -197,6 +197,132 @@
     "confidence": "medium"
    }
   },
+  "chapters/14-youll-change": {
+   "en": {
+    "title": "Ch. 14 You'll Change",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "14. pogl. Spremenil se boš",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "medium"
+   }
+  },
+  "chapters/15-nothings-free": {
+   "en": {
+    "title": "Ch. 15 Nothing's Free",
+    "type": "chapter",
+    "chapter": 15,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "15. pogl. Nič ni zastonj",
+    "type": "chapter",
+    "chapter": 15,
+    "confidence": "medium"
+   }
+  },
+  "chapters/16-you-and-me": {
+   "en": {
+    "title": "Ch. 16 You & Me",
+    "type": "chapter",
+    "chapter": 16,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "16. pogl. Ti in jaz",
+    "type": "chapter",
+    "chapter": 16,
+    "confidence": "medium"
+   }
+  },
+  "chapters/17-pessimism": {
+   "en": {
+    "title": "Ch. 17 The Seduction of Pessimism",
+    "type": "chapter",
+    "chapter": 17,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "17. pogl. Zapeljivost pesimizma",
+    "type": "chapter",
+    "chapter": 17,
+    "confidence": "medium"
+   }
+  },
+  "chapters/18-believe-anything": {
+   "en": {
+    "title": "Ch. 18 When You'll Believe Anything",
+    "type": "chapter",
+    "chapter": 18,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "18. pogl. Ko boš verjel čemurkoli",
+    "type": "chapter",
+    "chapter": 18,
+    "confidence": "medium"
+   }
+  },
+  "chapters/19-all-together": {
+   "en": {
+    "title": "Ch. 19 All Together Now",
+    "type": "chapter",
+    "chapter": 19,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "19. pogl. Zdaj pa vse skupaj",
+    "type": "chapter",
+    "chapter": 19,
+    "confidence": "medium"
+   }
+  },
+  "chapters/20-confessions": {
+   "en": {
+    "title": "Ch. 20 Confessions",
+    "type": "chapter",
+    "chapter": 20,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "20. pogl. Izpovedi",
+    "type": "chapter",
+    "chapter": 20,
+    "confidence": "medium"
+   }
+  },
+  "chapters/21-postscript": {
+   "en": {
+    "title": "Postscript: Why the U.S. Consumer Thinks the Way They Do",
+    "type": "chapter",
+    "chapter": 21,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Pripis: zakaj ameriški potrošnik razmišlja tako, kot razmišlja",
+    "type": "chapter",
+    "chapter": 21,
+    "confidence": "medium"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "concepts/behavior-over-knowledge": {
    "en": {
     "title": "Behavior beats knowledge",
@@ -222,6 +348,34 @@
     "title": "Obrestno obrestovanje in čas",
     "type": "concept",
     "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/different-games": {
+   "en": {
+    "title": "Different games, different horizons",
+    "type": "concept",
+    "chapter": 16,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Različne igre, različni horizonti",
+    "type": "concept",
+    "chapter": 16,
+    "confidence": "medium"
+   }
+  },
+  "concepts/end-of-history-illusion": {
+   "en": {
+    "title": "The end-of-history illusion",
+    "type": "concept",
+    "chapter": 14,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Iluzija konca zgodovine",
+    "type": "concept",
+    "chapter": 14,
     "confidence": "medium"
    }
   },
@@ -365,6 +519,34 @@
     "confidence": "medium"
    }
   },
+  "concepts/seduction-of-pessimism": {
+   "en": {
+    "title": "The seduction of pessimism",
+    "type": "concept",
+    "chapter": 17,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zapeljivost pesimizma",
+    "type": "concept",
+    "chapter": 17,
+    "confidence": "medium"
+   }
+  },
+  "concepts/stories-and-control": {
+   "en": {
+    "title": "Stories and the illusion of control",
+    "type": "concept",
+    "chapter": 18,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zgodbe in iluzija nadzora",
+    "type": "concept",
+    "chapter": 18,
+    "confidence": "medium"
+   }
+  },
   "concepts/survival": {
    "en": {
     "title": "Survival: staying in the game",
@@ -393,6 +575,34 @@
     "confidence": "medium"
    }
   },
+  "concepts/volatility-fee": {
+   "en": {
+    "title": "Volatility is a fee, not a fine",
+    "type": "concept",
+    "chapter": 15,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Nihajnost je pristojbina, ne kazen",
+    "type": "concept",
+    "chapter": 15,
+    "confidence": "medium"
+   }
+  },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "The Psychology of Money: overview",
@@ -405,6 +615,34 @@
     "type": "overview",
     "chapter": null,
     "confidence": "medium"
+   }
+  },
+  "practices/money-principles": {
+   "en": {
+    "title": "The principles in one place",
+    "type": "practice",
+    "chapter": 19,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Načela na enem mestu",
+    "type": "practice",
+    "chapter": 19,
+    "confidence": "medium"
+   }
+  },
+  "practices/money-rules": {
+   "en": {
+    "title": "My money rules",
+    "type": "practice",
+    "chapter": 20,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Moja pravila o denarju",
+    "type": "practice",
+    "chapter": 20,
+    "confidence": "high"
    }
   },
   "studies/gates-and-evans": {

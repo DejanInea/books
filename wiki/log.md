@@ -348,3 +348,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 ## [2026-12-23] enrich | Psihologija denarja – faza 2 (pogl. 7–13)
 - Poglavja 7–13 (SL+EN) in pojmi: nadzor nad lastnim časom (orodje `runway`), paradoks moškega v avtomobilu, bogat in premožen (tok proti zalogi), varčevanje brez cilja, razumno pred racionalnim, zgodovina ni zemljevid, prostor za napako.
 - Preverjeno v eseju 2018: Markowitz 50 : 50, dvakratni vzvod za mlade, Grahamova varnostna rezerva, ruska ruleta, Rihanna, sestava S&P 500; ostalo (Campbell, Pillemer, Wagner-Jauregg, štetje kart, tretjina nižji donosi) označeno s ⚠️.
+
+## [2026-12-23] enrich | Psihologija denarja – faza 3 (pogl. 14–21, slovarček, plonk listek, kviz)
+- Poglavja 14–21 (SL+EN) in strani: iluzija konca zgodovine, nihajnost je pristojbina (ne kazen), različne igre, zapeljivost pesimizma, zgodbe in iluzija nadzora, načela na enem mestu, moja pravila o denarju (orodje `rules`); pripis o ameriškem potrošniku.
+- Slovarček (36 izrazov + tabela EN↔SL), plonk listek, `quiz.json` (52 vprašanj izbirnega tipa, oba jezika). Vodič skupaj: 49 strani na jezik, 188 kartic, 88 točk za preverjanje.
+- Preverjeno v esejih: Monster Beverage (+211.000 %, petkrat −50 %), Cisco in Malkiel, »pazi na namige ljudi, ki igrajo drugo igro«, zapeljivost pesimizma (2017), Hajaji in Defoe, »visoki vložki, omejene možnosti« (2019); ostalo (GE, Netflix, Mill, Hawking, Gottesman, 20 % gotovine, seznam načel) označeno s ⚠️.

@@ -1,0 +1,1409 @@
+{
+  "note": "Vprašanja izbirnega tipa o knjigi Psihologija denarja, napisana za ta vodič. / Multiple-choice questions on The Psychology of Money, written for this guide.",
+  "items": [
+    {
+      "chapter": 0,
+      "page": "chapters/00-greatest-show",
+      "q": {
+        "en": "According to Housel, what matters most for financial success?",
+        "sl": "Kaj je po Houslu najpomembnejše za finančni uspeh?"
+      },
+      "o": [
+        {
+          "en": "How much you know about finance",
+          "sl": "Koliko veš o financah"
+        },
+        {
+          "en": "How you behave",
+          "sl": "Kako se vedeš"
+        },
+        {
+          "en": "How high your income is",
+          "sl": "Kako visok je tvoj dohodek"
+        },
+        {
+          "en": "Which advisor you choose",
+          "sl": "Katerega svetovalca izbereš"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 0,
+      "page": "studies/read-and-fuscone",
+      "q": {
+        "en": "What did janitor Ronald Read leave behind when he died?",
+        "sl": "Kaj je zapustil hišnik Ronald Read, ko je umrl?"
+      },
+      "o": [
+        {
+          "en": "Over $8 million, mostly to a hospital and library",
+          "sl": "Več kot 8 milijonov $, večinoma bolnišnici in knjižnici"
+        },
+        {
+          "en": "Large debts",
+          "sl": "Velike dolgove"
+        },
+        {
+          "en": "A small house and no savings",
+          "sl": "Majhno hišo in nič prihrankov"
+        },
+        {
+          "en": "A failed tech company",
+          "sl": "Propadlo tehnološko podjetje"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 0,
+      "page": "studies/read-and-fuscone",
+      "q": {
+        "en": "What happened to Richard Fuscone, the Harvard-educated Merrill Lynch executive?",
+        "sl": "Kaj se je zgodilo z Richardom Fusconejem, harvardskim direktorjem pri Merrill Lynchu?"
+      },
+      "o": [
+        {
+          "en": "He became a billionaire",
+          "sl": "Postal je milijarder"
+        },
+        {
+          "en": "He founded an index fund",
+          "sl": "Ustanovil je indeksni sklad"
+        },
+        {
+          "en": "He retired early with modest savings",
+          "sl": "Zgodaj se je upokojil s skromnimi prihranki"
+        },
+        {
+          "en": "He went bankrupt after borrowing heavily",
+          "sl": "Bankrotiral je, ker se je močno zadolžil"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-no-ones-crazy",
+      "q": {
+        "en": "Why does Housel say 'no one is crazy' with money?",
+        "sl": "Zakaj Housel pravi, da pri denarju »nihče ni nor«?"
+      },
+      "o": [
+        {
+          "en": "Everyone is equally rational",
+          "sl": "Vsi so enako racionalni"
+        },
+        {
+          "en": "Markets are always efficient",
+          "sl": "Trgi so vedno učinkoviti"
+        },
+        {
+          "en": "Everyone's decisions make sense given their own experience",
+          "sl": "Odločitve vsakogar so smiselne glede na njegove izkušnje"
+        },
+        {
+          "en": "Mistakes cancel out on average",
+          "sl": "Napake se v povprečju izničijo"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/personal-history",
+      "q": {
+        "en": "What shapes people's willingness to take investment risk, according to Malmendier and Nagel?",
+        "sl": "Kaj po Malmendierjevi in Naglu oblikuje pripravljenost ljudi za tveganje pri naložbah?"
+      },
+      "o": [
+        {
+          "en": "Their IQ",
+          "sl": "Njihov IQ"
+        },
+        {
+          "en": "The market returns they experienced when young",
+          "sl": "Donosi trga, ki so jih doživeli v mladosti"
+        },
+        {
+          "en": "Their parents' profession",
+          "sl": "Poklic njihovih staršev"
+        },
+        {
+          "en": "Their country's tax rate",
+          "sl": "Davčna stopnja njihove države"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "studies/gates-and-evans",
+      "q": {
+        "en": "Who was Kent Evans?",
+        "sl": "Kdo je bil Kent Evans?"
+      },
+      "o": [
+        {
+          "en": "Bill Gates's equally talented friend who died young",
+          "sl": "Enako nadarjen prijatelj Billa Gatesa, ki je umrl mlad"
+        },
+        {
+          "en": "Microsoft's first investor",
+          "sl": "Prvi vlagatelj v Microsoft"
+        },
+        {
+          "en": "Gates's teacher at Lakeside",
+          "sl": "Gatesov učitelj v Lakesidu"
+        },
+        {
+          "en": "A rival programmer at IBM",
+          "sl": "Tekmec, programer pri IBM"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/luck-and-risk",
+      "q": {
+        "en": "What does Housel recommend because outcomes depend on luck and risk?",
+        "sl": "Kaj Housel priporoča, ker so izidi odvisni od sreče in tveganja?"
+      },
+      "o": [
+        {
+          "en": "Copy the most successful investors",
+          "sl": "Posnemaj najuspešnejše vlagatelje"
+        },
+        {
+          "en": "Avoid all risk",
+          "sl": "Izogibaj se vsakemu tveganju"
+        },
+        {
+          "en": "Trust only your own experience",
+          "sl": "Zaupaj le svojim izkušnjam"
+        },
+        {
+          "en": "Focus less on individuals and more on broad patterns",
+          "sl": "Manj se osredotoči na posameznike, bolj na široke vzorce"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/luck-and-risk",
+      "q": {
+        "en": "In the luck tool (default settings), where does the investor with a 3 % yearly edge finish?",
+        "sl": "Kje v orodju sreča (privzete nastavitve) konča vlagatelj s 3 % letne prednosti?"
+      },
+      "o": [
+        {
+          "en": "First",
+          "sl": "Prvi"
+        },
+        {
+          "en": "In the top 10",
+          "sl": "Med prvimi desetimi"
+        },
+        {
+          "en": "Around #241 of 1,000",
+          "sl": "Okoli 241. mesta od 1.000"
+        },
+        {
+          "en": "Last",
+          "sl": "Zadnji"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "chapters/03-never-enough",
+      "q": {
+        "en": "Why did Rajat Gupta risk everything?",
+        "sl": "Zakaj je Rajat Gupta tvegal vse?"
+      },
+      "o": [
+        {
+          "en": "He was close to bankruptcy",
+          "sl": "Bil je tik pred stečajem"
+        },
+        {
+          "en": "He compared himself with billionaires and wanted more",
+          "sl": "Primerjal se je z milijarderji in hotel več"
+        },
+        {
+          "en": "He needed money for medical bills",
+          "sl": "Potreboval je denar za zdravljenje"
+        },
+        {
+          "en": "He was blackmailed",
+          "sl": "Bil je izsiljevan"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/enough",
+      "q": {
+        "en": "In the goalposts model, what happens to satisfaction when income grows 5 % a year?",
+        "sl": "Kaj se v modelu premičnih ciljev zgodi z zadovoljstvom, ko dohodek raste za 5 % na leto?"
+      },
+      "o": [
+        {
+          "en": "It settles at a modest level (about 9 %) because expectations follow",
+          "sl": "Ustali se na skromni ravni (okoli 9 %), ker pričakovanja sledijo"
+        },
+        {
+          "en": "It keeps rising with income",
+          "sl": "Raste skupaj z dohodkom"
+        },
+        {
+          "en": "It falls to zero immediately",
+          "sl": "Takoj pade na nič"
+        },
+        {
+          "en": "It quadruples like income",
+          "sl": "Početveri se kot dohodek"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/enough",
+      "q": {
+        "en": "Which change most raises satisfaction and savings in the goalposts model?",
+        "sl": "Katera sprememba v modelu premičnih ciljev najbolj poveča zadovoljstvo in prihranke?"
+      },
+      "o": [
+        {
+          "en": "Faster income growth only",
+          "sl": "Le hitrejša rast dohodka"
+        },
+        {
+          "en": "Comparing with richer peers (1.2)",
+          "sl": "Primerjava z bogatejšimi (1,2)"
+        },
+        {
+          "en": "Zero income growth",
+          "sl": "Nič rasti dohodka"
+        },
+        {
+          "en": "Comparing yourself with a lower reference (0.8)",
+          "sl": "Primerjava z nižjo referenco (0,8)"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/compounding",
+      "q": {
+        "en": "How much of Buffett's $84.5 billion came after his 65th birthday?",
+        "sl": "Koliko od Buffettovih 84,5 milijarde $ je nastalo po 65. rojstnem dnevu?"
+      },
+      "o": [
+        {
+          "en": "About half",
+          "sl": "Približno polovica"
+        },
+        {
+          "en": "$10 billion",
+          "sl": "10 milijard $"
+        },
+        {
+          "en": "$81.5 billion",
+          "sl": "81,5 milijarde $"
+        },
+        {
+          "en": "Almost none",
+          "sl": "Skoraj nič"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/compounding",
+      "q": {
+        "en": "In the compounding model, what happens if you start saving at 30 instead of 20?",
+        "sl": "Kaj se v modelu obrestovanja zgodi, če začneš varčevati pri 30 namesto pri 20?"
+      },
+      "o": [
+        {
+          "en": "You end with 22 % less",
+          "sl": "Na koncu imaš 22 % manj"
+        },
+        {
+          "en": "You pay in 22 % less but end with about half",
+          "sl": "Vložiš 22 % manj, a imaš na koncu okoli polovico"
+        },
+        {
+          "en": "Nothing changes much",
+          "sl": "Nič se bistveno ne spremeni"
+        },
+        {
+          "en": "You end with more because you earn more later",
+          "sl": "Imaš več, ker pozneje zaslužiš več"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "chapters/04-compounding",
+      "q": {
+        "en": "What does the Milanković ice-age example illustrate?",
+        "sl": "Kaj ponazori Milankovićev primer z ledenimi dobami?"
+      },
+      "o": [
+        {
+          "en": "Small changes compounded over time produce huge effects",
+          "sl": "Majhne spremembe, ki se obrestujejo skozi čas, dajo ogromne učinke"
+        },
+        {
+          "en": "Climate is unpredictable",
+          "sl": "Podnebje je nepredvidljivo"
+        },
+        {
+          "en": "Science is often wrong",
+          "sl": "Znanost se pogosto moti"
+        },
+        {
+          "en": "Cold winters hurt markets",
+          "sl": "Mrzle zime škodijo trgom"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/survival",
+      "q": {
+        "en": "What does Housel consider the most important financial goal?",
+        "sl": "Kaj je po Houslu najpomembnejši finančni cilj?"
+      },
+      "o": [
+        {
+          "en": "Maximum returns",
+          "sl": "Največji donos"
+        },
+        {
+          "en": "Beating the index every year",
+          "sl": "Vsako leto premagati indeks"
+        },
+        {
+          "en": "Early retirement at any cost",
+          "sl": "Zgodnja upokojitev za vsako ceno"
+        },
+        {
+          "en": "Survival: staying in the game",
+          "sl": "Preživetje: ostati v igri"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/survival",
+      "q": {
+        "en": "In the ruin tool, roughly what share of investors using 3× leverage are ruined?",
+        "sl": "Približno kolikšen delež vlagateljev s 3× vzvodom v orodju propad propade?"
+      },
+      "o": [
+        {
+          "en": "0 %",
+          "sl": "0 %"
+        },
+        {
+          "en": "About 5 %",
+          "sl": "Okoli 5 %"
+        },
+        {
+          "en": "About 58 %",
+          "sl": "Okoli 58 %"
+        },
+        {
+          "en": "100 %",
+          "sl": "100 %"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 5,
+      "page": "studies/livermore-and-germansky",
+      "q": {
+        "en": "What do Jesse Livermore and Abraham Germansky have in common?",
+        "sl": "Kaj imata skupnega Jesse Livermore in Abraham Germansky?"
+      },
+      "o": [
+        {
+          "en": "Both were index-fund pioneers",
+          "sl": "Oba sta bila pionirja indeksnih skladov"
+        },
+        {
+          "en": "Both got wealthy but failed to stay wealthy",
+          "sl": "Oba sta obogatela, a nista ostala bogata"
+        },
+        {
+          "en": "Both inherited their fortunes",
+          "sl": "Oba sta bogastvo podedovala"
+        },
+        {
+          "en": "Both lost money in 2008",
+          "sl": "Oba sta izgubila denar leta 2008"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-staying-wealthy",
+      "q": {
+        "en": "What attitude does Housel recommend toward the short and long run?",
+        "sl": "Kakšen odnos do kratkega in dolgega roka priporoča Housel?"
+      },
+      "o": [
+        {
+          "en": "Paranoid about the short run, optimistic about the long run",
+          "sl": "Paranoja glede kratkega roka, optimizem glede dolgega"
+        },
+        {
+          "en": "Optimistic about both",
+          "sl": "Optimizem glede obeh"
+        },
+        {
+          "en": "Pessimistic about both",
+          "sl": "Pesimizem glede obeh"
+        },
+        {
+          "en": "Optimistic short run, cautious long run",
+          "sl": "Optimizem kratkoročno, previdnost dolgoročno"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/tails",
+      "q": {
+        "en": "In the Russell 3000 from 1980 to 2014, what share of companies produced effectively all the index's return?",
+        "sl": "Kolikšen delež podjetij v indeksu Russell 3000 je od 1980 do 2014 ustvaril praktično ves donos?"
+      },
+      "o": [
+        {
+          "en": "About 40 %",
+          "sl": "Okoli 40 %"
+        },
+        {
+          "en": "About half",
+          "sl": "Približno polovica"
+        },
+        {
+          "en": "About 90 %",
+          "sl": "Okoli 90 %"
+        },
+        {
+          "en": "About 7 %",
+          "sl": "Okoli 7 %"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/tails",
+      "q": {
+        "en": "Why does the tails tool show a typical 10-stock portfolio lagging the index?",
+        "sl": "Zakaj orodje repi pokaže, da tipičen portfelj desetih delnic zaostaja za indeksom?"
+      },
+      "o": [
+        {
+          "en": "It has higher fees",
+          "sl": "Ker ima višje stroške"
+        },
+        {
+          "en": "Small stocks always lose",
+          "sl": "Ker majhne delnice vedno izgubijo"
+        },
+        {
+          "en": "It usually misses the rare big winners",
+          "sl": "Ker običajno zgreši redke velike zmagovalce"
+        },
+        {
+          "en": "It is rebalanced too often",
+          "sl": "Ker se prerazporeja prepogosto"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 6,
+      "page": "chapters/06-tails",
+      "q": {
+        "en": "How many of his 400–500 stocks made most of Buffett's money?",
+        "sl": "S koliko od svojih 400–500 delnic je Buffett zaslužil večino denarja?"
+      },
+      "o": [
+        {
+          "en": "About 200",
+          "sl": "Z okoli 200"
+        },
+        {
+          "en": "About ten",
+          "sl": "Z okoli desetimi"
+        },
+        {
+          "en": "All of them equally",
+          "sl": "Z vsemi enako"
+        },
+        {
+          "en": "Just one",
+          "sl": "Z eno samo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/freedom",
+      "q": {
+        "en": "What does Housel call the highest dividend money pays?",
+        "sl": "Kaj Housel imenuje najvišja dividenda, ki jo plača denar?"
+      },
+      "o": [
+        {
+          "en": "Control over your time",
+          "sl": "Nadzor nad lastnim časom"
+        },
+        {
+          "en": "Social status",
+          "sl": "Družbeni ugled"
+        },
+        {
+          "en": "Luxury goods",
+          "sl": "Razkošne dobrine"
+        },
+        {
+          "en": "Tax savings",
+          "sl": "Davčni prihranki"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/freedom",
+      "q": {
+        "en": "In the runway tool, why does spending 10 % less beat a 10 % raise?",
+        "sl": "Zakaj v orodju meseci svobode 10 % manjša poraba premaga 10 % povišico?"
+      },
+      "o": [
+        {
+          "en": "Raises are taxed at 100 %",
+          "sl": "Povišice so obdavčene 100 %"
+        },
+        {
+          "en": "Savings earn more interest when spending is low",
+          "sl": "Prihranki dobijo več obresti, ko je poraba nizka"
+        },
+        {
+          "en": "It doesn't; they are identical",
+          "sl": "Ne premaga; sta enaka"
+        },
+        {
+          "en": "It adds to savings and makes each month of freedom cheaper",
+          "sl": "Poveča prihranke in poceni vsak mesec svobode"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/man-in-the-car",
+      "q": {
+        "en": "What is the man in the car paradox?",
+        "sl": "Kaj je paradoks moškega v avtomobilu?"
+      },
+      "o": [
+        {
+          "en": "Expensive cars lose value fastest",
+          "sl": "Dragi avtomobili najhitreje izgubijo vrednost"
+        },
+        {
+          "en": "Rich people drive cheap cars",
+          "sl": "Bogati vozijo poceni avtomobile"
+        },
+        {
+          "en": "Onlookers imagine themselves in the car rather than admiring the driver",
+          "sl": "Opazovalci si predstavljajo sebe v avtu, namesto da bi občudovali voznika"
+        },
+        {
+          "en": "Drivers overrate their skill",
+          "sl": "Vozniki precenjujejo svoje znanje"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/man-in-the-car",
+      "q": {
+        "en": "How does Housel say you are more likely to earn respect?",
+        "sl": "Kako po Houslu prej dobiš spoštovanje?"
+      },
+      "o": [
+        {
+          "en": "Through a more expensive car",
+          "sl": "Z dražjim avtom"
+        },
+        {
+          "en": "Through humility, kindness and empathy",
+          "sl": "S ponižnostjo, prijaznostjo in empatijo"
+        },
+        {
+          "en": "Through a bigger house",
+          "sl": "Z večjo hišo"
+        },
+        {
+          "en": "Through public displays of wealth",
+          "sl": "Z javnim razkazovanjem bogastva"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/rich-vs-wealthy",
+      "q": {
+        "en": "What is the difference between rich and wealthy?",
+        "sl": "Kakšna je razlika med bogatim in premožnim?"
+      },
+      "o": [
+        {
+          "en": "Rich is current income and spending; wealthy is unseen assets not spent",
+          "sl": "Bogat pomeni tekoči dohodek in porabo, premožen pa nevidno nepotrošeno premoženje"
+        },
+        {
+          "en": "There is no difference",
+          "sl": "Razlike ni"
+        },
+        {
+          "en": "Wealthy means high salary",
+          "sl": "Premožen pomeni visoko plačo"
+        },
+        {
+          "en": "Rich means inherited money",
+          "sl": "Bogat pomeni podedovan denar"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 9,
+      "page": "chapters/09-wealth-unseen",
+      "q": {
+        "en": "Why is wealth hard to copy?",
+        "sl": "Zakaj je premoženje težko posnemati?"
+      },
+      "o": [
+        {
+          "en": "It's illegal to disclose",
+          "sl": "Ker ga je prepovedano razkriti"
+        },
+        {
+          "en": "It's always inherited",
+          "sl": "Ker je vedno podedovano"
+        },
+        {
+          "en": "It requires a finance degree",
+          "sl": "Ker zahteva diplomo iz financ"
+        },
+        {
+          "en": "It's invisible: we only see other people's spending",
+          "sl": "Ker je nevidno: vidimo le porabo drugih"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/saving-without-a-goal",
+      "q": {
+        "en": "Why does Housel recommend saving without a specific goal?",
+        "sl": "Zakaj Housel priporoča varčevanje brez posebnega cilja?"
+      },
+      "o": [
+        {
+          "en": "Banks pay more on such accounts",
+          "sl": "Ker banke za take račune plačajo več"
+        },
+        {
+          "en": "Goals are always unrealistic",
+          "sl": "Ker so cilji vedno nerealni"
+        },
+        {
+          "en": "It buys options and protection against surprises",
+          "sl": "Ker kupi možnosti in zaščito pred presenečenji"
+        },
+        {
+          "en": "It lowers your taxes",
+          "sl": "Ker zniža davke"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 10,
+      "page": "chapters/10-save-money",
+      "q": {
+        "en": "What can you control more than investment returns?",
+        "sl": "Na kaj lahko vplivaš bolj kot na donos naložb?"
+      },
+      "o": [
+        {
+          "en": "Inflation",
+          "sl": "Na inflacijo"
+        },
+        {
+          "en": "Your savings rate",
+          "sl": "Na stopnjo varčevanja"
+        },
+        {
+          "en": "Interest rates",
+          "sl": "Na obrestne mere"
+        },
+        {
+          "en": "The stock market",
+          "sl": "Na borzo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 11,
+      "page": "concepts/reasonable-over-rational",
+      "q": {
+        "en": "What does 'reasonable over rational' mean?",
+        "sl": "Kaj pomeni »razumno pred racionalnim«?"
+      },
+      "o": [
+        {
+          "en": "A strategy you can stick with beats an optimal one you'll abandon",
+          "sl": "Strategija, ki se je lahko držiš, je boljša od optimalne, ki jo boš opustil"
+        },
+        {
+          "en": "Always follow the math exactly",
+          "sl": "Vedno natančno sledi matematiki"
+        },
+        {
+          "en": "Emotions should be ignored",
+          "sl": "Čustva je treba prezreti"
+        },
+        {
+          "en": "Never invest in stocks",
+          "sl": "Nikoli ne vlagaj v delnice"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-reasonable",
+      "q": {
+        "en": "What does the fever example from Wagner-Jauregg illustrate?",
+        "sl": "Kaj ponazori primer vročine (Wagner-Jauregg)?"
+      },
+      "o": [
+        {
+          "en": "Malaria cures all diseases",
+          "sl": "Malarija ozdravi vse bolezni"
+        },
+        {
+          "en": "Doctors are irrational",
+          "sl": "Zdravniki so iracionalni"
+        },
+        {
+          "en": "Fever should always be left untreated",
+          "sl": "Vročine nikoli ne smemo zdraviti"
+        },
+        {
+          "en": "People treat fever because it's unpleasant, even though it's a defence: reasonable, not narrowly rational",
+          "sl": "Ljudje zdravijo vročino, ker je neprijetna, čeprav je obramba: razumno, ne ozko racionalno"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 12,
+      "page": "concepts/history-is-not-a-map",
+      "q": {
+        "en": "Why is history not a map of the future, according to Housel?",
+        "sl": "Zakaj po Houslu zgodovina ni zemljevid prihodnosti?"
+      },
+      "o": [
+        {
+          "en": "Historical data are always wrong",
+          "sl": "Ker so zgodovinski podatki vedno napačni"
+        },
+        {
+          "en": "Markets never repeat patterns",
+          "sl": "Ker trgi nikoli ne ponavljajo vzorcev"
+        },
+        {
+          "en": "The most important events have never happened before",
+          "sl": "Ker se najpomembnejši dogodki še nikoli niso zgodili"
+        },
+        {
+          "en": "History is too short",
+          "sl": "Ker je zgodovina prekratka"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 13,
+      "page": "concepts/room-for-error",
+      "q": {
+        "en": "What is room for error?",
+        "sl": "Kaj je prostor za napako?"
+      },
+      "o": [
+        {
+          "en": "A tax deduction",
+          "sl": "Davčna olajšava"
+        },
+        {
+          "en": "A buffer between what could happen and what you can endure",
+          "sl": "Rezerva med tem, kar se lahko zgodi, in tem, kar lahko preneseš"
+        },
+        {
+          "en": "Accepting all losses",
+          "sl": "Sprejemanje vseh izgub"
+        },
+        {
+          "en": "A trading strategy",
+          "sl": "Strategija trgovanja"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 13,
+      "page": "chapters/13-room-for-error",
+      "q": {
+        "en": "Which risk does Housel say room for error must protect against first?",
+        "sl": "Pred katerim tveganjem mora po Houslu prostor za napako ščititi najprej?"
+      },
+      "o": [
+        {
+          "en": "Ruin: risks you cannot recover from",
+          "sl": "Pred propadom: tveganji, po katerih si ne opomoreš"
+        },
+        {
+          "en": "Small daily price moves",
+          "sl": "Pred majhnimi dnevnimi nihanji"
+        },
+        {
+          "en": "Missing a hot stock",
+          "sl": "Pred zamujeno vročo delnico"
+        },
+        {
+          "en": "Paying fees",
+          "sl": "Pred plačilom stroškov"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 14,
+      "page": "concepts/end-of-history-illusion",
+      "q": {
+        "en": "What is the end-of-history illusion?",
+        "sl": "Kaj je iluzija konca zgodovine?"
+      },
+      "o": [
+        {
+          "en": "Belief that markets will stop growing",
+          "sl": "Prepričanje, da bodo trgi nehali rasti"
+        },
+        {
+          "en": "Forgetting historical crashes",
+          "sl": "Pozabljanje zgodovinskih zlomov"
+        },
+        {
+          "en": "Believing history repeats exactly",
+          "sl": "Prepričanje, da se zgodovina natanko ponavlja"
+        },
+        {
+          "en": "People admit they changed a lot but think they won't change much more",
+          "sl": "Ljudje priznajo, da so se veliko spremenili, a mislijo, da se ne bodo več"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 14,
+      "page": "chapters/14-youll-change",
+      "q": {
+        "en": "What does Housel advise because you'll change?",
+        "sl": "Kaj Housel svetuje, ker se boš spremenil?"
+      },
+      "o": [
+        {
+          "en": "Plan everything for 40 years ahead",
+          "sl": "Načrtuj vse 40 let vnaprej"
+        },
+        {
+          "en": "Never change your plan",
+          "sl": "Nikoli ne spreminjaj načrta"
+        },
+        {
+          "en": "Avoid extreme financial plans and accept sunk costs",
+          "sl": "Izogibaj se skrajnim finančnim načrtom in se sprijazni z utopljenimi stroški"
+        },
+        {
+          "en": "Spend everything now",
+          "sl": "Vse porabi zdaj"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 15,
+      "page": "concepts/volatility-fee",
+      "q": {
+        "en": "Housel says to treat volatility as...",
+        "sl": "Housel pravi, da je nihajnost treba obravnavati kot ..."
+      },
+      "o": [
+        {
+          "en": "A fine for mistakes",
+          "sl": "kazen za napake"
+        },
+        {
+          "en": "A fee, not a fine",
+          "sl": "pristojbino, ne kazen"
+        },
+        {
+          "en": "A sign to sell",
+          "sl": "znak za prodajo"
+        },
+        {
+          "en": "Something to eliminate",
+          "sl": "nekaj, kar je treba odpraviti"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 15,
+      "page": "chapters/15-nothings-free",
+      "q": {
+        "en": "What did Monster Beverage's stock do from 1995 to 2016?",
+        "sl": "Kaj je delnica Monster Beverage naredila od 1995 do 2016?"
+      },
+      "o": [
+        {
+          "en": "Rose 211,000 % but fell by more than half five times",
+          "sl": "Zrasla je za 211.000 %, a petkrat padla za več kot polovico"
+        },
+        {
+          "en": "Rose steadily without falls",
+          "sl": "Enakomerno je rasla brez padcev"
+        },
+        {
+          "en": "Went bankrupt",
+          "sl": "Propadla je"
+        },
+        {
+          "en": "Stayed flat",
+          "sl": "Ostala je na isti ravni"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 15,
+      "page": "concepts/volatility-fee",
+      "q": {
+        "en": "How do Benartzi and Thaler explain the equity risk premium?",
+        "sl": "Kako Benartzi in Thaler razložita premijo za tveganje delnic?"
+      },
+      "o": [
+        {
+          "en": "Higher company taxes",
+          "sl": "Z višjimi davki podjetij"
+        },
+        {
+          "en": "Inflation",
+          "sl": "Z inflacijo"
+        },
+        {
+          "en": "Insider trading",
+          "sl": "S trgovanjem z notranjimi informacijami"
+        },
+        {
+          "en": "Myopic loss aversion",
+          "sl": "S kratkovidnim odporom do izgube"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 16,
+      "page": "concepts/different-games",
+      "q": {
+        "en": "Why can a crazy-looking price be reasonable for some buyers?",
+        "sl": "Zakaj je lahko nora cena za nekatere kupce razumna?"
+      },
+      "o": [
+        {
+          "en": "They have inside information",
+          "sl": "Ker imajo notranje informacije"
+        },
+        {
+          "en": "They are always irrational",
+          "sl": "Ker so vedno iracionalni"
+        },
+        {
+          "en": "They play a short-term game and care only about tomorrow's price",
+          "sl": "Ker igrajo kratkoročno igro in jih zanima le jutrišnja cena"
+        },
+        {
+          "en": "Prices are always fair",
+          "sl": "Ker so cene vedno poštene"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 16,
+      "page": "chapters/16-you-and-me",
+      "q": {
+        "en": "What is the main lesson of 'You & Me'?",
+        "sl": "Kateri je glavni nauk poglavja »Ti in jaz«?"
+      },
+      "o": [
+        {
+          "en": "Always follow the crowd",
+          "sl": "Vedno sledi množici"
+        },
+        {
+          "en": "Beware taking cues from people playing a different game",
+          "sl": "Ne jemlji namigov od ljudi, ki igrajo drugačno igro"
+        },
+        {
+          "en": "Day trading beats investing",
+          "sl": "Dnevno trgovanje je boljše od vlaganja"
+        },
+        {
+          "en": "Bubbles never happen",
+          "sl": "Baloni se nikoli ne zgodijo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 17,
+      "page": "concepts/seduction-of-pessimism",
+      "q": {
+        "en": "Why does pessimism seem more convincing than optimism?",
+        "sl": "Zakaj se pesimizem zdi prepričljivejši od optimizma?"
+      },
+      "o": [
+        {
+          "en": "Setbacks happen fast and visibly; progress is too slow to notice",
+          "sl": "Neuspehi so hitri in opazni, napredek prepočasen, da bi ga opazili"
+        },
+        {
+          "en": "Pessimists are usually right",
+          "sl": "Pesimisti imajo običajno prav"
+        },
+        {
+          "en": "Optimism is illegal in finance",
+          "sl": "Optimizem je v financah prepovedan"
+        },
+        {
+          "en": "Data always support pessimism",
+          "sl": "Podatki vedno podpirajo pesimizem"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 17,
+      "page": "chapters/17-pessimism",
+      "q": {
+        "en": "How does Housel define reasonable optimism?",
+        "sl": "Kako Housel opredeli razumni optimizem?"
+      },
+      "o": [
+        {
+          "en": "Everything will always be fine",
+          "sl": "Vse bo vedno dobro"
+        },
+        {
+          "en": "Markets never fall",
+          "sl": "Trgi nikoli ne padejo"
+        },
+        {
+          "en": "Ignoring all risks",
+          "sl": "Prezreti vsa tveganja"
+        },
+        {
+          "en": "The odds favour good outcomes over time, despite setbacks",
+          "sl": "Verjetnosti so skozi čas v prid dobrim izidom, kljub neuspehom"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 18,
+      "page": "concepts/stories-and-control",
+      "q": {
+        "en": "When are we most susceptible to false stories?",
+        "sl": "Kdaj smo najbolj dovzetni za lažne zgodbe?"
+      },
+      "o": [
+        {
+          "en": "When we are well informed",
+          "sl": "Ko smo dobro obveščeni"
+        },
+        {
+          "en": "When markets are calm",
+          "sl": "Ko so trgi mirni"
+        },
+        {
+          "en": "When the stakes are high and options limited",
+          "sl": "Ko so vložki visoki in možnosti omejene"
+        },
+        {
+          "en": "When we are wealthy",
+          "sl": "Ko smo premožni"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 18,
+      "page": "chapters/18-believe-anything",
+      "q": {
+        "en": "What does Housel call 'the most powerful force in the economy'?",
+        "sl": "Kaj Housel imenuje »najmočnejša sila v gospodarstvu«?"
+      },
+      "o": [
+        {
+          "en": "Interest rates",
+          "sl": "Obrestne mere"
+        },
+        {
+          "en": "Stories",
+          "sl": "Zgodbe"
+        },
+        {
+          "en": "Technology",
+          "sl": "Tehnologijo"
+        },
+        {
+          "en": "Government spending",
+          "sl": "Državno porabo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 18,
+      "page": "concepts/stories-and-control",
+      "q": {
+        "en": "What did Ellen Langer's lottery-ticket experiment show?",
+        "sl": "Kaj je pokazal poskus Ellen Langer z loterijskimi srečkami?"
+      },
+      "o": [
+        {
+          "en": "People value self-chosen tickets more: the illusion of control",
+          "sl": "Ljudje sami izbrane srečke cenijo bolj: iluzija nadzora"
+        },
+        {
+          "en": "Lotteries are rigged",
+          "sl": "Loterije so prirejene"
+        },
+        {
+          "en": "People prefer cash to tickets",
+          "sl": "Ljudje imajo raje denar kot srečke"
+        },
+        {
+          "en": "Chosen tickets win more often",
+          "sl": "Izbrane srečke pogosteje zadenejo"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 19,
+      "page": "practices/money-principles",
+      "q": {
+        "en": "Which principle belongs to Housel's list?",
+        "sl": "Katero načelo je na Houslovem seznamu?"
+      },
+      "o": [
+        {
+          "en": "Always maximise returns",
+          "sl": "Vedno maksimiziraj donos"
+        },
+        {
+          "en": "Follow market forecasts",
+          "sl": "Sledi napovedim trga"
+        },
+        {
+          "en": "Borrow to invest early",
+          "sl": "Zadolži se, da zgodaj vlagaš"
+        },
+        {
+          "en": "Like risk but avoid ruin",
+          "sl": "Ljubi tveganje, a se izogni propadu"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 19,
+      "page": "chapters/19-all-together",
+      "q": {
+        "en": "Why does Housel offer principles rather than prescriptions?",
+        "sl": "Zakaj Housel ponudi načela namesto receptov?"
+      },
+      "o": [
+        {
+          "en": "Prescriptions are illegal",
+          "sl": "Ker so recepti prepovedani"
+        },
+        {
+          "en": "He has no opinions",
+          "sl": "Ker nima mnenja"
+        },
+        {
+          "en": "Advice depends on individual circumstances he doesn't know",
+          "sl": "Ker je nasvet odvisen od okoliščin posameznika, ki jih ne pozna"
+        },
+        {
+          "en": "Principles sell more books",
+          "sl": "Ker se načela bolje prodajajo"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 20,
+      "page": "chapters/20-confessions",
+      "q": {
+        "en": "Why did Housel pay off his house despite cheap mortgage rates?",
+        "sl": "Zakaj je Housel odplačal hišo kljub poceni hipoteki?"
+      },
+      "o": [
+        {
+          "en": "Mortgages were banned",
+          "sl": "Ker so bile hipoteke prepovedane"
+        },
+        {
+          "en": "The independence felt worth more than the extra return",
+          "sl": "Občutek neodvisnosti mu je vreden več kot dodatni donos"
+        },
+        {
+          "en": "He expected house prices to fall",
+          "sl": "Ker je pričakoval padec cen hiš"
+        },
+        {
+          "en": "It was the most rational choice",
+          "sl": "Ker je bila to najbolj racionalna izbira"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 20,
+      "page": "practices/money-rules",
+      "q": {
+        "en": "How does Housel invest, according to his confession?",
+        "sl": "Kako Housel vlaga po svoji izpovedi?"
+      },
+      "o": [
+        {
+          "en": "Low-cost index funds bought every month, plus a large cash cushion",
+          "sl": "V poceni indeksne sklade vsak mesec in ima veliko gotovinsko blazino"
+        },
+        {
+          "en": "Mostly individual tech stocks",
+          "sl": "Večinoma v posamezne tehnološke delnice"
+        },
+        {
+          "en": "Leveraged real estate",
+          "sl": "V nepremičnine z vzvodom"
+        },
+        {
+          "en": "Cryptocurrencies",
+          "sl": "V kriptovalute"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 21,
+      "page": "chapters/21-postscript",
+      "q": {
+        "en": "According to the postscript, how did Americans fill the gap between expectations and incomes after 1980?",
+        "sl": "Kako so po pripisu Američani po letu 1980 zapolnili razliko med pričakovanji in dohodki?"
+      },
+      "o": [
+        {
+          "en": "With higher savings",
+          "sl": "Z višjimi prihranki"
+        },
+        {
+          "en": "With lower expectations",
+          "sl": "Z nižjimi pričakovanji"
+        },
+        {
+          "en": "With government grants",
+          "sl": "Z državnimi subvencijami"
+        },
+        {
+          "en": "With debt",
+          "sl": "Z dolgom"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 21,
+      "page": "chapters/21-postscript",
+      "q": {
+        "en": "What changed about 'keeping up with the Joneses'?",
+        "sl": "Kaj se je spremenilo pri »biti v koraku s sosedi«?"
+      },
+      "o": [
+        {
+          "en": "People stopped comparing",
+          "sl": "Ljudje so se nehali primerjati"
+        },
+        {
+          "en": "It became illegal to advertise",
+          "sl": "Oglaševanje je postalo prepovedano"
+        },
+        {
+          "en": "TV and the internet widened comparison to the richest people",
+          "sl": "Televizija in internet sta primerjavo razširila na najbogatejše"
+        },
+        {
+          "en": "Neighbours became poorer",
+          "sl": "Sosedje so obubožali"
+        }
+      ],
+      "a": 2
+    }
+  ]
+}
