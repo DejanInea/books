@@ -106,6 +106,90 @@
    "a": "A longer healthy life: a shorter period of illness at the end of life."
   },
   {
+   "id": "chapters/04-longevity-now#1",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "Why does Sinclair recommend mild stress?",
+   "a": "Because it switches on the survival circuit (sirtuins, AMPK, lower mTOR) and with it the defences against aging, without causing much damage (hormesis)."
+  },
+  {
+   "id": "chapters/04-longevity-now#2",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "Which amino acids does Sinclair single out, and why?",
+   "a": "Leucine and methionine, because they switch on mTOR (the growth signal); less mTOR means more autophagy and repair."
+  },
+  {
+   "id": "chapters/04-longevity-now#3",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "For which intervention in this chapter is the human evidence strongest?",
+   "a": "Exercise."
+  },
+  {
+   "id": "chapters/04-longevity-now#4",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "Why be careful with the advice to eat \"less protein\" in older people?",
+   "a": "Because too little protein in older people can speed up muscle loss (sarcopenia)."
+  },
+  {
+   "id": "chapters/05-better-pill#1",
+   "page": "chapters/05-better-pill",
+   "kind": "recall",
+   "q": "Which nutrient sensor does each of the three main groups of molecules act on?",
+   "a": "Rapamycin inhibits mTOR, metformin activates AMPK, NAD⁺ boosters and resveratrol strengthen sirtuins."
+  },
+  {
+   "id": "chapters/05-better-pill#2",
+   "page": "chapters/05-better-pill",
+   "kind": "recall",
+   "q": "What is the ITP, and what did it show?",
+   "a": "A US National Institute on Aging programme that tests molecules in genetically diverse mice in three labs; rapamycin extended lifespan, resveratrol, metformin (alone) and NR didn't."
+  },
+  {
+   "id": "chapters/05-better-pill#3",
+   "page": "chapters/05-better-pill",
+   "kind": "recall",
+   "q": "Why isn't the story of Sinclair's father evidence for NMN?",
+   "a": "Because it's a single case without a control group (law of small numbers, placebo, regression to the mean)."
+  },
+  {
+   "id": "chapters/06-reprogramming#1",
+   "page": "chapters/06-reprogramming",
+   "kind": "recall",
+   "q": "What are the Yamanaka factors?",
+   "a": "Four transcription factors (Oct4, Sox2, Klf4, c-Myc) that turn a mature cell back into a pluripotent stem cell."
+  },
+  {
+   "id": "chapters/06-reprogramming#2",
+   "page": "chapters/06-reprogramming",
+   "kind": "recall",
+   "q": "Why does Sinclair's lab use OSK without c-Myc?",
+   "a": "Because c-Myc is an oncogene that raises cancer risk; without it and only briefly, the cell should rejuvenate without losing its identity."
+  },
+  {
+   "id": "chapters/06-reprogramming#3",
+   "page": "chapters/06-reprogramming",
+   "kind": "recall",
+   "q": "What did the optic nerve experiment show?",
+   "a": "That OSK lets the optic nerve regenerate in mice and restores sight to old mice and mice with glaucoma, which requires the TET enzymes."
+  },
+  {
+   "id": "chapters/07-innovation-engine#1",
+   "page": "chapters/07-innovation-engine",
+   "kind": "recall",
+   "q": "What is the chapter's central claim about innovation?",
+   "a": "That progress in several medical technologies (precision medicine, diagnostics, organs, gene editing) adds up and together can change the course of aging."
+  },
+  {
+   "id": "chapters/07-innovation-engine#2",
+   "page": "chapters/07-innovation-engine",
+   "kind": "recall",
+   "q": "Why isn't constant measurement of healthy people necessarily useful?",
+   "a": "Because when the base rate of disease is low, it brings many false positives and overtreatment."
+  },
+  {
    "id": "concepts/aging-as-disease#1",
    "page": "concepts/aging-as-disease",
    "kind": "recall",
@@ -232,6 +316,27 @@
    "a": "Because life expectancy has grown more than healthy years, meaning medicine mainly extends years of illness."
   },
   {
+   "id": "concepts/hormesis#1",
+   "page": "concepts/hormesis",
+   "kind": "recall",
+   "q": "What is hormesis?",
+   "a": "A biphasic response to stress: a small dose of a stressor switches on defences and strengthens the organism, a large dose harms."
+  },
+  {
+   "id": "concepts/hormesis#2",
+   "page": "concepts/hormesis",
+   "kind": "recall",
+   "q": "What is xenohormesis?",
+   "a": "The hypothesis of Sinclair and Howitz (2008) that animals perceive molecules made by stressed plants as a signal to switch on their own defences."
+  },
+  {
+   "id": "concepts/hormesis#3",
+   "page": "concepts/hormesis",
+   "kind": "recall",
+   "q": "Why can antioxidants reduce the benefits of exercise?",
+   "a": "Because part of the benefit comes from mild oxidative stress acting as a signal; antioxidants remove the signal."
+  },
+  {
    "id": "concepts/information-theory#1",
    "page": "concepts/information-theory",
    "kind": "recall",
@@ -258,6 +363,41 @@
    "kind": "recall",
    "q": "What does Shannon's theory add to Sinclair's hypothesis?",
    "a": "The idea that a noisy message can be restored if there's redundancy (a backup copy) and an observer who corrects errors."
+  },
+  {
+   "id": "concepts/partial-reprogramming#1",
+   "page": "concepts/partial-reprogramming",
+   "kind": "recall",
+   "q": "Who discovered the OSKM factors, and when?",
+   "a": "Shinya Yamanaka, 2006 (mouse) and 2007 (human); Nobel Prize 2012."
+  },
+  {
+   "id": "concepts/partial-reprogramming#2",
+   "page": "concepts/partial-reprogramming",
+   "kind": "recall",
+   "q": "How does partial reprogramming differ from full reprogramming?",
+   "a": "The factors are switched on only briefly, so epigenetic age resets while the cell keeps its identity."
+  },
+  {
+   "id": "concepts/partial-reprogramming#3",
+   "page": "concepts/partial-reprogramming",
+   "kind": "recall",
+   "q": "What are the main risks of reprogramming?",
+   "a": "Tumours (teratomas), loss of cell identity, and the unsolved delivery of gene therapy to every cell."
+  },
+  {
+   "id": "concepts/precision-medicine#1",
+   "page": "concepts/precision-medicine",
+   "kind": "recall",
+   "q": "What is a surrogate endpoint, and why does it matter for longevity research?",
+   "a": "A biomarker accepted in place of a hard outcome; without one, longevity trials would have to wait decades for results."
+  },
+  {
+   "id": "concepts/precision-medicine#2",
+   "page": "concepts/precision-medicine",
+   "kind": "recall",
+   "q": "Why doesn't an improved biomarker necessarily mean better health?",
+   "a": "Because an intervention can change the measure without changing the cause; we optimise the measure instead of the purpose."
   },
   {
    "id": "concepts/sirtuins-and-nad#1",
@@ -302,6 +442,202 @@
    "a": "Because the same circuit that loses information through repeated repairs can be switched on with mild stress or molecules to strengthen the defences."
   },
   {
+   "id": "interventions/eating-less#1",
+   "page": "interventions/eating-less",
+   "kind": "recall",
+   "q": "Why did the two monkey studies (Wisconsin and NIA) give different results?",
+   "a": "Mainly because of the control group's diet (in Wisconsin the controls ate a more processed diet freely) and different ages at the start; a joint analysis in 2017 showed benefits of restriction."
+  },
+  {
+   "id": "interventions/eating-less#2",
+   "page": "interventions/eating-less",
+   "kind": "recall",
+   "q": "What did the CALERIE study show?",
+   "a": "That two years of moderate calorie restriction in humans (about 12 % achieved) improves risk factors and slightly slows the pace of aging on an epigenetic clock."
+  },
+  {
+   "id": "interventions/eating-less#3",
+   "page": "interventions/eating-less",
+   "kind": "recall",
+   "q": "Why isn't Okinawa proof that fewer calories extend life?",
+   "a": "Because the data are observational and subject to confounding (other lifestyle factors, questionable age data)."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#1",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "According to Sinclair, what matters more in exercise than duration?",
+   "a": "Intensity: exercising to breathlessness creates an energy and oxygen shortage that switches on AMPK, sirtuins and mitochondrial formation."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#2",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "What did the Generation 100 trial show?",
+   "a": "In people over 70, the interval-training group had somewhat lower mortality over five years, but the difference wasn't statistically significant."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#3",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "Why doesn't the Finnish sauna study prove that saunas extend life?",
+   "a": "Because it's observational: healthy people use saunas more often (reverse causation and confounding)."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#4",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "How can metformin affect the benefits of exercise?",
+   "a": "In trials in older adults it reduced muscle gains and the improvement in aerobic capacity."
+  },
+  {
+   "id": "interventions/metformin#1",
+   "page": "interventions/metformin",
+   "kind": "recall",
+   "q": "Which plant does metformin come from, and what is it used for?",
+   "a": "Goat's rue (*Galega officinalis*); type 2 diabetes."
+  },
+  {
+   "id": "interventions/metformin#2",
+   "page": "interventions/metformin",
+   "kind": "recall",
+   "q": "What's the problem with Bannister's observational study?",
+   "a": "Bias: healthier patients get metformin (e.g. those without kidney failure), which can create an apparent benefit."
+  },
+  {
+   "id": "interventions/metformin#3",
+   "page": "interventions/metformin",
+   "kind": "recall",
+   "q": "What's the aim of the TAME trial?",
+   "a": "To test whether metformin delays several diseases of aging at once in older adults, and thereby get regulators to accept aging as a treatment target."
+  },
+  {
+   "id": "interventions/nad-boosters#1",
+   "page": "interventions/nad-boosters",
+   "kind": "recall",
+   "q": "Why are NMN and NR supposed to slow aging?",
+   "a": "Because they're precursors of NAD⁺, which sirtuins need and which declines with age."
+  },
+  {
+   "id": "interventions/nad-boosters#2",
+   "page": "interventions/nad-boosters",
+   "kind": "recall",
+   "q": "What's ironic about Charles Brenner?",
+   "a": "He discovered the NR-to-NAD⁺ pathway on which much of the interest in NAD boosters rests, and later became a sharp critic of Sinclair's claims."
+  },
+  {
+   "id": "interventions/nad-boosters#3",
+   "page": "interventions/nad-boosters",
+   "kind": "recall",
+   "q": "What have human trials shown?",
+   "a": "That NMN and NR reliably raise NAD⁺ in blood, while clinical effects are small (e.g. better insulin sensitivity in prediabetic women) or absent."
+  },
+  {
+   "id": "interventions/protein-and-mtor#1",
+   "page": "interventions/protein-and-mtor",
+   "kind": "recall",
+   "q": "What does mTOR sense, and what does it tell the cell?",
+   "a": "An abundance of food, especially amino acids and insulin; it tells the cell to grow and divide, while at low activity the cell switches to autophagy."
+  },
+  {
+   "id": "interventions/protein-and-mtor#2",
+   "page": "interventions/protein-and-mtor",
+   "kind": "recall",
+   "q": "Which three nutrient sensors make up Sinclair's survival circuit, and which molecule acts on each?",
+   "a": "mTOR (rapamycin), AMPK (metformin), sirtuins (NMN, NR, resveratrol)."
+  },
+  {
+   "id": "interventions/protein-and-mtor#3",
+   "page": "interventions/protein-and-mtor",
+   "kind": "recall",
+   "q": "What did the NHANES study find about protein and age?",
+   "a": "High protein intake was associated with higher mortality in people under 65 and lower mortality in those over 65."
+  },
+  {
+   "id": "interventions/rapamycin#1",
+   "page": "interventions/rapamycin",
+   "kind": "recall",
+   "q": "Where does rapamycin come from, and what does it inhibit?",
+   "a": "From a bacterium in Easter Island (Rapa Nui) soil; it inhibits mTOR (mainly mTORC1)."
+  },
+  {
+   "id": "interventions/rapamycin#2",
+   "page": "interventions/rapamycin",
+   "kind": "recall",
+   "q": "What did the ITP show in 2009?",
+   "a": "That rapamycin started in mice at an age of about 60 human years extended lifespan by about 9 % in males and 14 % in females."
+  },
+  {
+   "id": "interventions/rapamycin#3",
+   "page": "interventions/rapamycin",
+   "kind": "recall",
+   "q": "Why are there few human trials of rapamycin?",
+   "a": "Because it's a generic drug with little commercial interest, yet it has side effects that need supervision."
+  },
+  {
+   "id": "interventions/resveratrol#1",
+   "page": "interventions/resveratrol",
+   "kind": "recall",
+   "q": "What did Sinclair's lab publish in 2003?",
+   "a": "That resveratrol activates SIRT1 and extends yeast lifespan (Howitz et al., *Nature*)."
+  },
+  {
+   "id": "interventions/resveratrol#2",
+   "page": "interventions/resveratrol",
+   "kind": "recall",
+   "q": "What happened to Sirtris?",
+   "a": "GSK bought it in 2008 for $720 million and shut it down in 2013, after Pfizer claimed in 2010 that the activation was an artefact."
+  },
+  {
+   "id": "interventions/resveratrol#3",
+   "page": "interventions/resveratrol",
+   "kind": "recall",
+   "q": "What does xenohormesis mean?",
+   "a": "The idea that molecules plants make under stress trigger defensive responses in us, as if we were under stress ourselves."
+  },
+  {
+   "id": "interventions/senolytics#1",
+   "page": "interventions/senolytics",
+   "kind": "recall",
+   "q": "What are zombie cells, and why do they do harm?",
+   "a": "Senescent cells that no longer divide but don't die; they secrete inflammatory substances that harm neighbouring tissue."
+  },
+  {
+   "id": "interventions/senolytics#2",
+   "page": "interventions/senolytics",
+   "kind": "recall",
+   "q": "What did Baker's experiment show?",
+   "a": "That clearing senescent cells (with the p16 marker) in mice delays diseases of aging and extends median lifespan by about a quarter."
+  },
+  {
+   "id": "interventions/senolytics#3",
+   "page": "interventions/senolytics",
+   "kind": "recall",
+   "q": "Why are senolytics taken intermittently?",
+   "a": "Because they clear the cells all at once and the cells then slowly build up again, and intermittent dosing reduces side effects."
+  },
+  {
+   "id": "practices/evidence-ladder#1",
+   "page": "practices/evidence-ladder",
+   "kind": "recall",
+   "q": "Why do human trials with hard outcomes carry the most weight?",
+   "a": "Because they're closest to what we care about (disease and death in humans), and randomisation removes confounders."
+  },
+  {
+   "id": "practices/evidence-ladder#2",
+   "page": "practices/evidence-ladder",
+   "kind": "recall",
+   "q": "Which intervention in the book has the strongest human evidence?",
+   "a": "Exercise: it's the only one with human trial evidence on hard outcomes too."
+  },
+  {
+   "id": "practices/evidence-ladder#3",
+   "page": "practices/evidence-ladder",
+   "kind": "recall",
+   "q": "What does comparing rapamycin and exercise show?",
+   "a": "That the strongest animal evidence (rapamycin) doesn't mean the strongest human evidence (exercise)."
+  },
+  {
    "id": "studies/ice-mice#1",
    "page": "studies/ice-mice",
    "kind": "recall",
@@ -321,6 +657,27 @@
    "kind": "recall",
    "q": "Name two objections to the interpretation of the ICE mouse experiment.",
    "a": "The breaks are mostly in ribosomal DNA, which may have direct effects; breaks trigger senescence and inflammation, which can cause signs of aging by another route."
+  },
+  {
+   "id": "studies/optic-nerve#1",
+   "page": "studies/optic-nerve",
+   "kind": "recall",
+   "q": "How were the OSK genes switched on in the experiment?",
+   "a": "With doxycycline in the drinking water (a tet-on switch); without doxycycline the genes were off."
+  },
+  {
+   "id": "studies/optic-nerve#2",
+   "page": "studies/optic-nerve",
+   "kind": "recall",
+   "q": "Why did it matter that the effect required the TET enzymes?",
+   "a": "Because TET enzymes remove methyl groups; this suggests restoration of epigenetic information, not just a general growth boost."
+  },
+  {
+   "id": "studies/optic-nerve#3",
+   "page": "studies/optic-nerve",
+   "kind": "recall",
+   "q": "Why is the eye a good first target for reprogramming?",
+   "a": "It's enclosed, delivery is local, vision is measurable, and retinal nerve cells don't otherwise regenerate."
   },
   {
    "id": "studies/yeast-and-sir2#1",
@@ -451,6 +808,90 @@
    "a": "Daljše zdravo življenje: krajše obdobje bolezni ob koncu življenja."
   },
   {
+   "id": "chapters/04-longevity-now#1",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "Zakaj Sinclair priporoča blag stres?",
+   "a": "Ker vklopi krog preživetja (sirtuine, AMPK, nižji mTOR) in s tem obrambo pred staranjem, ne da bi povzročil veliko škode (hormeza)."
+  },
+  {
+   "id": "chapters/04-longevity-now#2",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "Katere aminokisline Sinclair izpostavi in zakaj?",
+   "a": "Levcin in metionin, ker vklopita mTOR (signal za rast); manj mTOR pomeni več avtofagije in popravil."
+  },
+  {
+   "id": "chapters/04-longevity-now#3",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "Za kateri ukrep iz tega poglavja so dokazi pri ljudeh najmočnejši?",
+   "a": "Za gibanje."
+  },
+  {
+   "id": "chapters/04-longevity-now#4",
+   "page": "chapters/04-longevity-now",
+   "kind": "recall",
+   "q": "Zakaj je treba biti pri priporočilu »manj beljakovin« previden pri starejših?",
+   "a": "Ker lahko premalo beljakovin pri starejših pospeši izgubo mišic (sarkopenijo)."
+  },
+  {
+   "id": "chapters/05-better-pill#1",
+   "page": "chapters/05-better-pill",
+   "kind": "recall",
+   "q": "Na kateri senzor hranil deluje vsaka od treh glavnih skupin molekul?",
+   "a": "Rapamicin zavira mTOR, metformin aktivira AMPK, spodbujevalci NAD⁺ in resveratrol okrepijo sirtuine."
+  },
+  {
+   "id": "chapters/05-better-pill#2",
+   "page": "chapters/05-better-pill",
+   "kind": "recall",
+   "q": "Kaj je program ITP in kaj je pokazal?",
+   "a": "Program Nacionalnega inštituta za staranje ZDA, ki molekule preizkuša pri genetsko raznolikih miših v treh laboratorijih; rapamicin je podaljšal življenje, resveratrol, metformin (sam) in NR ne."
+  },
+  {
+   "id": "chapters/05-better-pill#3",
+   "page": "chapters/05-better-pill",
+   "kind": "recall",
+   "q": "Zakaj zgodba o Sinclairjevem očetu ni dokaz za NMN?",
+   "a": "Ker je en primer brez kontrolne skupine (zakon malih števil, placebo, regresija k povprečju)."
+  },
+  {
+   "id": "chapters/06-reprogramming#1",
+   "page": "chapters/06-reprogramming",
+   "kind": "recall",
+   "q": "Kaj so Yamanakovi dejavniki?",
+   "a": "Štirje transkripcijski dejavniki (Oct4, Sox2, Klf4, c-Myc), ki zrelo celico vrnejo v pluripotentno matično celico."
+  },
+  {
+   "id": "chapters/06-reprogramming#2",
+   "page": "chapters/06-reprogramming",
+   "kind": "recall",
+   "q": "Zakaj Sinclairjev laboratorij uporablja OSK brez c-Myc?",
+   "a": "Ker je c-Myc onkogen in poveča tveganje za raka; brez njega in le za kratek čas naj bi se celica pomladila, ne da bi izgubila identiteto."
+  },
+  {
+   "id": "chapters/06-reprogramming#3",
+   "page": "chapters/06-reprogramming",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus z vidnim živcem?",
+   "a": "Da OSK pri miših omogoči regeneracijo vidnega živca in vrne vid starim mišim in mišim z glavkomom, kar zahteva encima TET."
+  },
+  {
+   "id": "chapters/07-innovation-engine#1",
+   "page": "chapters/07-innovation-engine",
+   "kind": "recall",
+   "q": "Kaj je osrednja trditev poglavja o inovacijah?",
+   "a": "Da se napredki v več medicinskih tehnologijah (precizna medicina, diagnostika, organi, urejanje genov) seštevajo in skupaj lahko spremenijo potek staranja."
+  },
+  {
+   "id": "chapters/07-innovation-engine#2",
+   "page": "chapters/07-innovation-engine",
+   "kind": "recall",
+   "q": "Zakaj stalno merjenje zdravih ljudi ni nujno koristno?",
+   "a": "Ker pri nizki osnovni pogostnosti bolezni prinese veliko lažno pozitivnih izidov in prekomernega zdravljenja."
+  },
+  {
    "id": "concepts/aging-as-disease#1",
    "page": "concepts/aging-as-disease",
    "kind": "recall",
@@ -577,6 +1018,27 @@
    "a": "Ker se je življenjska doba podaljšala bolj kot zdrava leta, kar pomeni, da medicina podaljšuje predvsem leta bolezni."
   },
   {
+   "id": "concepts/hormesis#1",
+   "page": "concepts/hormesis",
+   "kind": "recall",
+   "q": "Kaj je hormeza?",
+   "a": "Dvofazni odziv na stres: majhen odmerek stresorja vklopi obrambo in organizem okrepi, velik odmerek škoduje."
+  },
+  {
+   "id": "concepts/hormesis#2",
+   "page": "concepts/hormesis",
+   "kind": "recall",
+   "q": "Kaj je ksenohormeza?",
+   "a": "Hipoteza Sinclairja in Howitza (2008), da živali zaznamo molekule, ki jih rastline tvorijo v stresu, kot signal za vklop lastne obrambe."
+  },
+  {
+   "id": "concepts/hormesis#3",
+   "page": "concepts/hormesis",
+   "kind": "recall",
+   "q": "Zakaj lahko antioksidanti zmanjšajo koristi gibanja?",
+   "a": "Ker je del koristi posledica blagega oksidativnega stresa kot signala; antioksidanti signal odstranijo."
+  },
+  {
    "id": "concepts/information-theory#1",
    "page": "concepts/information-theory",
    "kind": "recall",
@@ -603,6 +1065,41 @@
    "kind": "recall",
    "q": "Kaj Shannonova teorija doda Sinclairjevi hipotezi?",
    "a": "Idejo, da je šumno sporočilo mogoče obnoviti, če obstaja redundanca (varnostna kopija) in opazovalec, ki popravlja napake."
+  },
+  {
+   "id": "concepts/partial-reprogramming#1",
+   "page": "concepts/partial-reprogramming",
+   "kind": "recall",
+   "q": "Kdo je odkril dejavnike OSKM in kdaj?",
+   "a": "Shinya Yamanaka, 2006 (miš) in 2007 (človek); Nobelova nagrada 2012."
+  },
+  {
+   "id": "concepts/partial-reprogramming#2",
+   "page": "concepts/partial-reprogramming",
+   "kind": "recall",
+   "q": "V čem se delno reprogramiranje razlikuje od popolnega?",
+   "a": "Dejavniki so vklopljeni le kratek čas, tako da se epigenetska starost ponastavi, celica pa ohrani identiteto."
+  },
+  {
+   "id": "concepts/partial-reprogramming#3",
+   "page": "concepts/partial-reprogramming",
+   "kind": "recall",
+   "q": "Katera so glavna tveganja reprogramiranja?",
+   "a": "Tumorji (teratomi), izguba identitete celic in nerešena dostava genske terapije v vse celice."
+  },
+  {
+   "id": "concepts/precision-medicine#1",
+   "page": "concepts/precision-medicine",
+   "kind": "recall",
+   "q": "Kaj je nadomestni izid in zakaj je pomemben za raziskave dolgoživosti?",
+   "a": "Biooznačevalec, ki ga sprejmemo namesto trdega izida; brez njega bi morali na izide poskusov dolgoživosti čakati desetletja."
+  },
+  {
+   "id": "concepts/precision-medicine#2",
+   "page": "concepts/precision-medicine",
+   "kind": "recall",
+   "q": "Zakaj izboljšan biooznačevalec ni nujno boljše zdravje?",
+   "a": "Ker lahko ukrep spremeni merilo, ne pa vzroka; optimiziramo merilo namesto namena."
   },
   {
    "id": "concepts/sirtuins-and-nad#1",
@@ -647,6 +1144,202 @@
    "a": "Ker isti krog, ki ob ponavljajočih se popravilih izgublja informacijo, lahko z blagim stresom ali molekulami vključimo in okrepimo obrambo."
   },
   {
+   "id": "interventions/eating-less#1",
+   "page": "interventions/eating-less",
+   "kind": "recall",
+   "q": "Zakaj sta opičji študiji (Wisconsin in NIA) dali različne rezultate?",
+   "a": "Predvsem zaradi prehrane kontrolne skupine (v Wisconsinu so kontrolne opice jedle po mili volji bolj predelano hrano) in različne starosti ob začetku; skupna analiza leta 2017 je pokazala koristi restrikcije."
+  },
+  {
+   "id": "interventions/eating-less#2",
+   "page": "interventions/eating-less",
+   "kind": "recall",
+   "q": "Kaj je pokazala študija CALERIE?",
+   "a": "Da dveletna zmerna kalorična restrikcija pri ljudeh (doseženih okoli 12 %) izboljša dejavnike tveganja in nekoliko upočasni hitrost staranja po epigenetski uri."
+  },
+  {
+   "id": "interventions/eating-less#3",
+   "page": "interventions/eating-less",
+   "kind": "recall",
+   "q": "Zakaj Okinava ni dokaz, da manj kalorij podaljša življenje?",
+   "a": "Ker so podatki opazovalni in imajo možne zmede (drugi dejavniki življenjskega sloga, vprašljivi podatki o starosti)."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#1",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "Kaj po Sinclairju pri gibanju šteje bolj kot trajanje?",
+   "a": "Intenzivnost: vadba do zadihanosti ustvari pomanjkanje energije in kisika, ki vklopi AMPK, sirtuine in nastajanje mitohondrijev."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#2",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus Generation 100?",
+   "a": "Pri starejših od 70 let je imela skupina z intervalno vadbo v petih letih nekoliko manjšo umrljivost, a razlika ni bila statistično značilna."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#3",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "Zakaj finska študija o savni ne dokazuje, da savna podaljša življenje?",
+   "a": "Ker je opazovalna: zdravi ljudje hodijo v savno pogosteje (obratna vzročnost in zmede)."
+  },
+  {
+   "id": "interventions/exercise-cold-heat#4",
+   "page": "interventions/exercise-cold-heat",
+   "kind": "recall",
+   "q": "Kako lahko metformin vpliva na koristi vadbe?",
+   "a": "Pri starejših je v poskusih zmanjšal pridobivanje mišične mase in izboljšanje aerobne zmogljivosti."
+  },
+  {
+   "id": "interventions/metformin#1",
+   "page": "interventions/metformin",
+   "kind": "recall",
+   "q": "Iz katere rastline izvira metformin in za kaj se uporablja?",
+   "a": "Iz žajbljevolistnega kozjaka (*Galega officinalis*); za sladkorno bolezen tipa 2."
+  },
+  {
+   "id": "interventions/metformin#2",
+   "page": "interventions/metformin",
+   "kind": "recall",
+   "q": "Kakšna je težava Bannisterjeve opazovalne študije?",
+   "a": "Pristranskost: metformin dobijo bolj zdravi bolniki (npr. brez okvare ledvic), kar lahko ustvari navidezno korist."
+  },
+  {
+   "id": "interventions/metformin#3",
+   "page": "interventions/metformin",
+   "kind": "recall",
+   "q": "Kaj je cilj poskusa TAME?",
+   "a": "Preveriti, ali metformin pri starejših odloži več bolezni staranja hkrati, in s tem doseči, da regulatorji sprejmejo staranje kot cilj zdravljenja."
+  },
+  {
+   "id": "interventions/nad-boosters#1",
+   "page": "interventions/nad-boosters",
+   "kind": "recall",
+   "q": "Zakaj naj bi NMN in NR upočasnila staranje?",
+   "a": "Ker sta predhodnika NAD⁺, ki ga sirtuini potrebujejo in ki s starostjo upada."
+  },
+  {
+   "id": "interventions/nad-boosters#2",
+   "page": "interventions/nad-boosters",
+   "kind": "recall",
+   "q": "Kaj je ironično pri Charlesu Brennerju?",
+   "a": "Odkril je pot NR do NAD⁺, na kateri temelji velik del zanimanja za spodbujevalce NAD, pozneje pa je postal oster kritik Sinclairjevih trditev."
+  },
+  {
+   "id": "interventions/nad-boosters#3",
+   "page": "interventions/nad-boosters",
+   "kind": "recall",
+   "q": "Kaj so pokazali poskusi pri ljudeh?",
+   "a": "Da NMN in NR zanesljivo dvigneta NAD⁺ v krvi, klinični učinki pa so majhni (npr. boljša občutljivost na inzulin pri ženskah s predsladkorno boleznijo) ali jih ni."
+  },
+  {
+   "id": "interventions/protein-and-mtor#1",
+   "page": "interventions/protein-and-mtor",
+   "kind": "recall",
+   "q": "Kaj zaznava mTOR in kaj ukaže celici?",
+   "a": "Obilje hrane, zlasti aminokislin in inzulina; ukaže rast in delitev, ob nizki aktivnosti pa celica preklopi na avtofagijo."
+  },
+  {
+   "id": "interventions/protein-and-mtor#2",
+   "page": "interventions/protein-and-mtor",
+   "kind": "recall",
+   "q": "Kateri trije senzorji hranil sestavljajo Sinclairjev krog preživetja in katera molekula deluje na vsakega?",
+   "a": "mTOR (rapamicin), AMPK (metformin), sirtuini (NMN, NR, resveratrol)."
+  },
+  {
+   "id": "interventions/protein-and-mtor#3",
+   "page": "interventions/protein-and-mtor",
+   "kind": "recall",
+   "q": "Kaj je pokazala študija NHANES o beljakovinah in starosti?",
+   "a": "Visok vnos beljakovin je bil pri mlajših od 65 let povezan z večjo umrljivostjo, pri starejših pa z manjšo."
+  },
+  {
+   "id": "interventions/rapamycin#1",
+   "page": "interventions/rapamycin",
+   "kind": "recall",
+   "q": "Od kod izvira rapamicin in kaj zavira?",
+   "a": "Iz bakterije v zemlji Velikonočnega otoka (Rapa Nui); zavira mTOR (predvsem mTORC1)."
+  },
+  {
+   "id": "interventions/rapamycin#2",
+   "page": "interventions/rapamycin",
+   "kind": "recall",
+   "q": "Kaj je pokazal ITP leta 2009?",
+   "a": "Da rapamicin, začet pri miših v starosti okoli 60 človeških let, podaljša življenje samcev za okoli 9 % in samic za 14 %."
+  },
+  {
+   "id": "interventions/rapamycin#3",
+   "page": "interventions/rapamycin",
+   "kind": "recall",
+   "q": "Zakaj je malo poskusov rapamicina pri ljudeh?",
+   "a": "Ker je generično zdravilo brez velikega komercialnega interesa, ima pa stranske učinke, ki zahtevajo nadzor."
+  },
+  {
+   "id": "interventions/resveratrol#1",
+   "page": "interventions/resveratrol",
+   "kind": "recall",
+   "q": "Kaj je Sinclairjev laboratorij objavil leta 2003?",
+   "a": "Da resveratrol aktivira SIRT1 in podaljša življenje kvasovk (Howitz in sod., *Nature*)."
+  },
+  {
+   "id": "interventions/resveratrol#2",
+   "page": "interventions/resveratrol",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo s podjetjem Sirtris?",
+   "a": "GSK ga je leta 2008 kupil za 720 milijonov dolarjev, leta 2013 pa ga je zaprl, potem ko je Pfizer leta 2010 trdil, da je bila aktivacija artefakt."
+  },
+  {
+   "id": "interventions/resveratrol#3",
+   "page": "interventions/resveratrol",
+   "kind": "recall",
+   "q": "Kaj pomeni ksenohormeza?",
+   "a": "Zamisel, da molekule, ki jih rastline tvorijo pod stresom, v nas sprožijo obrambne odzive, kot da bi bili pod stresom sami."
+  },
+  {
+   "id": "interventions/senolytics#1",
+   "page": "interventions/senolytics",
+   "kind": "recall",
+   "q": "Kaj so zombi celice in zakaj škodijo?",
+   "a": "Senescentne celice, ki se ne delijo več, a ne umrejo; izločajo vnetne snovi, ki škodijo sosednjim tkivom."
+  },
+  {
+   "id": "interventions/senolytics#2",
+   "page": "interventions/senolytics",
+   "kind": "recall",
+   "q": "Kaj je pokazal Bakerjev poskus?",
+   "a": "Da odstranitev senescentnih celic (z označevalcem p16) pri miših odloži bolezni staranja in podaljša mediano življenja za okoli četrtino."
+  },
+  {
+   "id": "interventions/senolytics#3",
+   "page": "interventions/senolytics",
+   "kind": "recall",
+   "q": "Zakaj se senolitiki jemljejo občasno?",
+   "a": "Ker celice odstranijo naenkrat in se nato počasi spet naberejo, občasno jemanje pa zmanjša stranske učinke."
+  },
+  {
+   "id": "practices/evidence-ladder#1",
+   "page": "practices/evidence-ladder",
+   "kind": "recall",
+   "q": "Zakaj imajo poskusi pri ljudeh s trdimi izidi največjo utež?",
+   "a": "Ker so najbližje temu, kar nas zanima (bolezen, smrt pri ljudeh), in randomizacija izloči zmede."
+  },
+  {
+   "id": "practices/evidence-ladder#2",
+   "page": "practices/evidence-ladder",
+   "kind": "recall",
+   "q": "Kateri ukrep iz knjige ima najmočnejše dokaze pri ljudeh?",
+   "a": "Gibanje: edino ima dokaze iz poskusov pri ljudeh tudi za trde izide."
+  },
+  {
+   "id": "practices/evidence-ladder#3",
+   "page": "practices/evidence-ladder",
+   "kind": "recall",
+   "q": "Kaj pove primerjava rapamicina in gibanja?",
+   "a": "Da najmočnejši dokazi pri živalih (rapamicin) ne pomenijo najmočnejših dokazov pri ljudeh (gibanje)."
+  },
+  {
    "id": "studies/ice-mice#1",
    "page": "studies/ice-mice",
    "kind": "recall",
@@ -666,6 +1359,27 @@
    "kind": "recall",
    "q": "Navedi dva ugovora proti razlagi poskusa z mišmi ICE.",
    "a": "Prelomi so večinoma v ribosomski DNK, kar lahko vpliva neposredno; prelomi sprožijo senescenco in vnetje, ki lahko povzročita znake staranja po drugi poti."
+  },
+  {
+   "id": "studies/optic-nerve#1",
+   "page": "studies/optic-nerve",
+   "kind": "recall",
+   "q": "Kako so v poskusu vklapljali gene OSK?",
+   "a": "Z doksiciklinom v pitni vodi (stikalo tet-on); brez doksiciklina so bili geni izklopljeni."
+  },
+  {
+   "id": "studies/optic-nerve#2",
+   "page": "studies/optic-nerve",
+   "kind": "recall",
+   "q": "Zakaj je bilo pomembno, da učinek zahteva encime TET?",
+   "a": "Ker TET odstranjujeta metilne skupine; to kaže, da gre za obnovo epigenetske informacije, ne le za splošno spodbudo rasti."
+  },
+  {
+   "id": "studies/optic-nerve#3",
+   "page": "studies/optic-nerve",
+   "kind": "recall",
+   "q": "Zakaj je oko dobra prva tarča za reprogramiranje?",
+   "a": "Je zaprto, dostava je lokalna, vid je merljiv, živčne celice mrežnice pa se sicer ne obnavljajo."
   },
   {
    "id": "studies/yeast-and-sir2#1",

@@ -37,6 +37,42 @@
    }
   },
   {
+   "id": "chapters/04-longevity-now",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 Longevity Now",
+    "sl": "4. pogl. Dolgoživost zdaj"
+   }
+  },
+  {
+   "id": "chapters/05-better-pill",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 A Better Pill to Swallow",
+    "sl": "5. pogl. Boljša tableta"
+   }
+  },
+  {
+   "id": "chapters/06-reprogramming",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Why You Haven't Seen Anything Yet",
+    "sl": "6. pogl. Še niste videli ničesar"
+   }
+  },
+  {
+   "id": "chapters/07-innovation-engine",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 The Innovation Engine",
+    "sl": "7. pogl. Motor inovacij"
+   }
+  },
+  {
    "id": "concepts/aging-as-disease",
    "type": "concept",
    "chapter": 3,
@@ -91,12 +127,39 @@
    }
   },
   {
+   "id": "concepts/hormesis",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Hormesis: what doesn't kill you",
+    "sl": "Hormeza: kar te ne ubije"
+   }
+  },
+  {
    "id": "concepts/information-theory",
    "type": "concept",
    "chapter": 1,
    "title": {
     "en": "The information theory of aging",
     "sl": "Informacijska teorija staranja"
+   }
+  },
+  {
+   "id": "concepts/partial-reprogramming",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Partial reprogramming",
+    "sl": "Delno reprogramiranje"
+   }
+  },
+  {
+   "id": "concepts/precision-medicine",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Precision medicine and biomarkers",
+    "sl": "Precizna medicina in biooznačevalci"
    }
   },
   {
@@ -127,12 +190,102 @@
    }
   },
   {
+   "id": "interventions/eating-less",
+   "type": "intervention",
+   "chapter": 4,
+   "title": {
+    "en": "Eating less and less often",
+    "sl": "Jesti manj in manj pogosto"
+   }
+  },
+  {
+   "id": "interventions/exercise-cold-heat",
+   "type": "intervention",
+   "chapter": 4,
+   "title": {
+    "en": "Exercise, cold and heat",
+    "sl": "Gibanje, mraz in vročina"
+   }
+  },
+  {
+   "id": "interventions/metformin",
+   "type": "intervention",
+   "chapter": 5,
+   "title": {
+    "en": "Metformin",
+    "sl": "Metformin"
+   }
+  },
+  {
+   "id": "interventions/nad-boosters",
+   "type": "intervention",
+   "chapter": 5,
+   "title": {
+    "en": "NAD boosters (NMN, NR)",
+    "sl": "Spodbujevalci NAD (NMN, NR)"
+   }
+  },
+  {
+   "id": "interventions/protein-and-mtor",
+   "type": "intervention",
+   "chapter": 4,
+   "title": {
+    "en": "Protein, amino acids and mTOR",
+    "sl": "Beljakovine, aminokisline in mTOR"
+   }
+  },
+  {
+   "id": "interventions/rapamycin",
+   "type": "intervention",
+   "chapter": 5,
+   "title": {
+    "en": "Rapamycin",
+    "sl": "Rapamicin"
+   }
+  },
+  {
+   "id": "interventions/resveratrol",
+   "type": "intervention",
+   "chapter": 5,
+   "title": {
+    "en": "Resveratrol and STACs",
+    "sl": "Resveratrol in STAC"
+   }
+  },
+  {
+   "id": "interventions/senolytics",
+   "type": "intervention",
+   "chapter": 5,
+   "title": {
+    "en": "Senolytics",
+    "sl": "Senolitiki"
+   }
+  },
+  {
+   "id": "practices/evidence-ladder",
+   "type": "practice",
+   "chapter": 5,
+   "title": {
+    "en": "The evidence ladder",
+    "sl": "Lestvica dokazov"
+   }
+  },
+  {
    "id": "studies/ice-mice",
    "type": "study",
    "chapter": 2,
    "title": {
     "en": "ICE mice",
     "sl": "Miši ICE"
+   }
+  },
+  {
+   "id": "studies/optic-nerve",
+   "type": "study",
+   "chapter": 6,
+   "title": {
+    "en": "The optic nerve experiment (Lu et al., 2020)",
+    "sl": "Poskus z vidnim živcem (Lu in sod., 2020)"
    }
   },
   {
@@ -199,6 +352,10 @@
    "concepts/information-theory"
   ],
   [
+   "chapters/02-demented-pianist",
+   "concepts/partial-reprogramming"
+  ],
+  [
    "chapters/03-overlooked-epidemic",
    "concepts/gompertz-law"
   ],
@@ -209,6 +366,98 @@
   [
    "chapters/03-overlooked-epidemic",
    "concepts/healthspan"
+  ],
+  [
+   "chapters/03-overlooked-epidemic",
+   "chapters/04-longevity-now"
+  ],
+  [
+   "chapters/04-longevity-now",
+   "concepts/hormesis"
+  ],
+  [
+   "chapters/04-longevity-now",
+   "interventions/eating-less"
+  ],
+  [
+   "chapters/04-longevity-now",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "chapters/04-longevity-now",
+   "interventions/exercise-cold-heat"
+  ],
+  [
+   "chapters/04-longevity-now",
+   "practices/evidence-ladder"
+  ],
+  [
+   "chapters/04-longevity-now",
+   "concepts/survival-circuit"
+  ],
+  [
+   "chapters/04-longevity-now",
+   "chapters/05-better-pill"
+  ],
+  [
+   "chapters/05-better-pill",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "chapters/05-better-pill",
+   "interventions/rapamycin"
+  ],
+  [
+   "chapters/05-better-pill",
+   "interventions/metformin"
+  ],
+  [
+   "chapters/05-better-pill",
+   "interventions/nad-boosters"
+  ],
+  [
+   "chapters/05-better-pill",
+   "interventions/resveratrol"
+  ],
+  [
+   "chapters/05-better-pill",
+   "interventions/senolytics"
+  ],
+  [
+   "chapters/05-better-pill",
+   "practices/evidence-ladder"
+  ],
+  [
+   "chapters/06-reprogramming",
+   "concepts/information-theory"
+  ],
+  [
+   "chapters/06-reprogramming",
+   "concepts/partial-reprogramming"
+  ],
+  [
+   "chapters/06-reprogramming",
+   "studies/optic-nerve"
+  ],
+  [
+   "chapters/06-reprogramming",
+   "practices/evidence-ladder"
+  ],
+  [
+   "chapters/02-demented-pianist",
+   "chapters/06-reprogramming"
+  ],
+  [
+   "chapters/06-reprogramming",
+   "chapters/07-innovation-engine"
+  ],
+  [
+   "chapters/07-innovation-engine",
+   "concepts/precision-medicine"
+  ],
+  [
+   "concepts/aging-as-disease",
+   "interventions/metformin"
   ],
   [
    "concepts/aging-as-disease",
@@ -227,8 +476,16 @@
    "studies/ice-mice"
   ],
   [
+   "concepts/epigenetic-clocks",
+   "concepts/precision-medicine"
+  ],
+  [
    "concepts/epigenetic-landscape",
    "concepts/information-theory"
+  ],
+  [
+   "concepts/epigenetic-landscape",
+   "concepts/partial-reprogramming"
   ],
   [
    "concepts/gompertz-law",
@@ -240,11 +497,55 @@
   ],
   [
    "concepts/hallmarks-of-aging",
+   "interventions/senolytics"
+  ],
+  [
+   "concepts/hallmarks-of-aging",
    "concepts/sirtuins-and-nad"
+  ],
+  [
+   "concepts/hormesis",
+   "concepts/survival-circuit"
+  ],
+  [
+   "concepts/hormesis",
+   "interventions/resveratrol"
+  ],
+  [
+   "concepts/hormesis",
+   "interventions/eating-less"
+  ],
+  [
+   "concepts/hormesis",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "concepts/hormesis",
+   "interventions/exercise-cold-heat"
+  ],
+  [
+   "concepts/hormesis",
+   "practices/evidence-ladder"
+  ],
+  [
+   "concepts/information-theory",
+   "concepts/partial-reprogramming"
   ],
   [
    "concepts/information-theory",
    "studies/ice-mice"
+  ],
+  [
+   "concepts/partial-reprogramming",
+   "studies/optic-nerve"
+  ],
+  [
+   "concepts/epigenetic-clocks",
+   "concepts/partial-reprogramming"
+  ],
+  [
+   "concepts/precision-medicine",
+   "practices/evidence-ladder"
   ],
   [
    "concepts/sirtuins-and-nad",
@@ -252,7 +553,19 @@
   ],
   [
    "concepts/sirtuins-and-nad",
+   "interventions/nad-boosters"
+  ],
+  [
+   "concepts/sirtuins-and-nad",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "concepts/sirtuins-and-nad",
    "studies/yeast-and-sir2"
+  ],
+  [
+   "concepts/sirtuins-and-nad",
+   "interventions/resveratrol"
   ],
   [
    "concepts/information-theory",
@@ -275,6 +588,22 @@
    "index"
   ],
   [
+   "chapters/04-longevity-now",
+   "index"
+  ],
+  [
+   "chapters/05-better-pill",
+   "index"
+  ],
+  [
+   "chapters/06-reprogramming",
+   "index"
+  ],
+  [
+   "chapters/07-innovation-engine",
+   "index"
+  ],
+  [
    "concepts/hallmarks-of-aging",
    "index"
   ],
@@ -293,6 +622,90 @@
   [
    "concepts/gompertz-law",
    "index"
+  ],
+  [
+   "concepts/hormesis",
+   "index"
+  ],
+  [
+   "index",
+   "practices/evidence-ladder"
+  ],
+  [
+   "concepts/partial-reprogramming",
+   "index"
+  ],
+  [
+   "interventions/eating-less",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "interventions/eating-less",
+   "practices/evidence-ladder"
+  ],
+  [
+   "interventions/exercise-cold-heat",
+   "practices/evidence-ladder"
+  ],
+  [
+   "interventions/exercise-cold-heat",
+   "interventions/metformin"
+  ],
+  [
+   "interventions/metformin",
+   "interventions/protein-and-mtor"
+  ],
+  [
+   "interventions/nad-boosters",
+   "practices/evidence-ladder"
+  ],
+  [
+   "interventions/protein-and-mtor",
+   "interventions/rapamycin"
+  ],
+  [
+   "interventions/rapamycin",
+   "practices/evidence-ladder"
+  ],
+  [
+   "concepts/information-theory",
+   "interventions/senolytics"
+  ],
+  [
+   "interventions/senolytics",
+   "practices/evidence-ladder"
+  ],
+  [
+   "interventions/protein-and-mtor",
+   "practices/evidence-ladder"
+  ],
+  [
+   "interventions/metformin",
+   "practices/evidence-ladder"
+  ],
+  [
+   "interventions/resveratrol",
+   "practices/evidence-ladder"
+  ],
+  [
+   "concepts/partial-reprogramming",
+   "practices/evidence-ladder"
+  ],
+  [
+   "practices/evidence-ladder",
+   "studies/ice-mice"
+  ],
+  [
+   "concepts/partial-reprogramming",
+   "studies/ice-mice"
+  ],
+  [
+   "concepts/information-theory",
+   "studies/optic-nerve"
+  ],
+  [
+   "studies/ice-mice",
+   "studies/optic-nerve"
   ],
   [
    "concepts/information-theory",

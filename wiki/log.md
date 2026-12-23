@@ -359,3 +359,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Nov študijski vodič `wiki/study/lifespan-why-we-ageand-why-we/` (SL + EN): načrt `book.json` (uvod, 9 poglavij v treh delih knjige), pregled, uvod in poglavja 1–3; pojmi (znaki staranja, krog preživetja, informacijska teorija staranja, sirtuini in NAD⁺, epigenetska pokrajina, epigenetske ure, staranje kot bolezen, Gompertzov zakon, zdrava leta), raziskavi (stare kvasovke in Sir2, miši ICE).
 - Modela `epigenome` in `gompertz` v `models.js` (6 grafov vedenja skozi čas); novi vrsti strani `intervention` in `critique` v `study.js`.
 - Kazalo delno preverjeno v Google Books (1. pogl. »Viva Primordium«, 8. »The Shape of Things to Come«, »A Path Forward«); ostali naslovi in podrobnosti označeni s ⚠️.
+
+## [2026-12-23] enrich | Lifespan – faza 2 (II. del, pogl. 4–7, orodje lestvica dokazov)
+- Poglavja 4–7 (SL+EN): dolgoživost zdaj, boljša tableta, reprogramiranje, motor inovacij.
+- Strani: hormeza; ukrepi (manj hrane, beljakovine in mTOR, gibanje/mraz/vročina, rapamicin, metformin, spodbujevalci NAD, resveratrol, senolitiki); delno reprogramiranje, poskus z vidnim živcem (Lu in sod. 2020), precizna medicina in biooznačevalci; praksa »lestvica dokazov«.
+- Novo orodje `evidence` (`app/public/study/ls-tools.js`): ukrepi po petih ravneh dokazov z utežmi (Claudova ocena, ne zdravniški nasvet); najvišje gibanje (23), nobena molekula nima dokazov o trdih izidih pri ljudeh.
+- Protislovji: »Ali resveratrol aktivira sirtuine?« (Sinclair 2003 / Pfizer 2010 / Hubbard 2013) in »Ali višji NAD⁺ pomeni počasnejše staranje?«. 7. poglavje je po spominu (zanesljivost nizka, ⚠️).

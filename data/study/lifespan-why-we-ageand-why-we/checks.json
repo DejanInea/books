@@ -83,9 +83,84 @@
    "inline": true
   },
   {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "The chapter title is from memory; the content (lifestyle for switching on the survival circuit) follows summaries."
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ check exactly what Sinclair lists",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-better-pill",
+   "chapter": 5,
+   "text": "⚠️ check the doses and list",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-better-pill",
+   "chapter": 5,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-reprogramming",
+   "chapter": 6,
+   "text": "The chapter title is written from memory (only the titles of chapters 1 and 8 and the start of Part II are confirmed)."
+  },
+  {
+   "page": "chapters/06-reprogramming",
+   "chapter": 6,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-innovation-engine",
+   "chapter": 7,
+   "text": "The title and content of this chapter are written from memory and are less reliable than the others; check the order of topics and the examples."
+  },
+  {
+   "page": "chapters/07-innovation-engine",
+   "chapter": 7,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "I could only partly verify the table of contents (Google Books): the introduction \"A Grandmother's Prayer\", three parts, chapter 1 \"Viva Primordium\", chapter 8 \"The Shape of Things to Come\" and \"A Path Forward\" at the end. The titles of chapters 2–7 are from memory and summaries (\"The Demented Pianist\" and \"A Better Pill to Swallow\" are also mentioned in a *Nature* review). The Slovenian titles are my own translations. Figures and stories I couldn't verify are marked ⚠️."
+  },
+  {
+   "page": "interventions/exercise-cold-heat",
+   "chapter": 4,
+   "text": "⚠️ check the exact recommendations",
+   "inline": true
+  },
+  {
+   "page": "interventions/metformin",
+   "chapter": 5,
+   "text": "⚠️ check the dose",
+   "inline": true
   },
   {
    "page": "studies/ice-mice",
@@ -178,9 +253,84 @@
    "inline": true
   },
   {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "Naslov poglavja je po spominu; vsebina (življenjski slog za vklop kroga preživetja) sledi povzetkom."
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ preveri, kaj vse Sinclair našteje",
+   "inline": true
+  },
+  {
+   "page": "chapters/04-longevity-now",
+   "chapter": 4,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-better-pill",
+   "chapter": 5,
+   "text": "⚠️ preveri odmerke in seznam",
+   "inline": true
+  },
+  {
+   "page": "chapters/05-better-pill",
+   "chapter": 5,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/06-reprogramming",
+   "chapter": 6,
+   "text": "Naslov poglavja je zapisan po spominu (potrjena sta le naslova 1. in 8. poglavja ter začetek II. dela)."
+  },
+  {
+   "page": "chapters/06-reprogramming",
+   "chapter": 6,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-innovation-engine",
+   "chapter": 7,
+   "text": "Naslov in vsebina tega poglavja sta zapisana po spominu in sta manj zanesljiva od drugih; preveri vrstni red tem in primere."
+  },
+  {
+   "page": "chapters/07-innovation-engine",
+   "chapter": 7,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Kazalo sem lahko preveril le delno (Google Books): uvod »A Grandmother's Prayer«, trije deli, 1. poglavje »Viva Primordium«, 8. poglavje »The Shape of Things to Come« in »A Path Forward« na koncu. Naslovi poglavij 2–7 so po spominu in povzetkih (»The Demented Pianist« in »A Better Pill to Swallow« omenja tudi recenzija v *Nature*). Slovenski naslovi so lastni prevodi. Številke in zgodbe, ki jih nisem mogel preveriti, so označene s ⚠️."
+  },
+  {
+   "page": "interventions/exercise-cold-heat",
+   "chapter": 4,
+   "text": "⚠️ preveri natančna priporočila",
+   "inline": true
+  },
+  {
+   "page": "interventions/metformin",
+   "chapter": 5,
+   "text": "⚠️ preveri odmerek",
+   "inline": true
   },
   {
    "page": "studies/ice-mice",

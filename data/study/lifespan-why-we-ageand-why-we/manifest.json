@@ -57,6 +57,62 @@
     "confidence": "medium"
    }
   },
+  "chapters/04-longevity-now": {
+   "en": {
+    "title": "Ch. 4 Longevity Now",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "4. pogl. Dolgoživost zdaj",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "chapters/05-better-pill": {
+   "en": {
+    "title": "Ch. 5 A Better Pill to Swallow",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "5. pogl. Boljša tableta",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "chapters/06-reprogramming": {
+   "en": {
+    "title": "Ch. 6 Why You Haven't Seen Anything Yet",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "6. pogl. Še niste videli ničesar",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "chapters/07-innovation-engine": {
+   "en": {
+    "title": "Ch. 7 The Innovation Engine",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "7. pogl. Motor inovacij",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "low"
+   }
+  },
   "concepts/aging-as-disease": {
    "en": {
     "title": "Aging as a disease",
@@ -141,6 +197,20 @@
     "confidence": "high"
    }
   },
+  "concepts/hormesis": {
+   "en": {
+    "title": "Hormesis: what doesn't kill you",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Hormeza: kar te ne ubije",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
   "concepts/information-theory": {
    "en": {
     "title": "The information theory of aging",
@@ -152,6 +222,34 @@
     "title": "Informacijska teorija staranja",
     "type": "concept",
     "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/partial-reprogramming": {
+   "en": {
+    "title": "Partial reprogramming",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Delno reprogramiranje",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "concepts/precision-medicine": {
+   "en": {
+    "title": "Precision medicine and biomarkers",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Precizna medicina in biooznačevalci",
+    "type": "concept",
+    "chapter": 7,
     "confidence": "medium"
    }
   },
@@ -197,6 +295,132 @@
     "confidence": "medium"
    }
   },
+  "interventions/eating-less": {
+   "en": {
+    "title": "Eating less and less often",
+    "type": "intervention",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Jesti manj in manj pogosto",
+    "type": "intervention",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "interventions/exercise-cold-heat": {
+   "en": {
+    "title": "Exercise, cold and heat",
+    "type": "intervention",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Gibanje, mraz in vročina",
+    "type": "intervention",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "interventions/metformin": {
+   "en": {
+    "title": "Metformin",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Metformin",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "interventions/nad-boosters": {
+   "en": {
+    "title": "NAD boosters (NMN, NR)",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Spodbujevalci NAD (NMN, NR)",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "interventions/protein-and-mtor": {
+   "en": {
+    "title": "Protein, amino acids and mTOR",
+    "type": "intervention",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Beljakovine, aminokisline in mTOR",
+    "type": "intervention",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "interventions/rapamycin": {
+   "en": {
+    "title": "Rapamycin",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Rapamicin",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "interventions/resveratrol": {
+   "en": {
+    "title": "Resveratrol and STACs",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Resveratrol in STAC",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "interventions/senolytics": {
+   "en": {
+    "title": "Senolytics",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Senolitiki",
+    "type": "intervention",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "practices/evidence-ladder": {
+   "en": {
+    "title": "The evidence ladder",
+    "type": "practice",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Lestvica dokazov",
+    "type": "practice",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
   "studies/ice-mice": {
    "en": {
     "title": "ICE mice",
@@ -209,6 +433,20 @@
     "type": "study",
     "chapter": 2,
     "confidence": "medium"
+   }
+  },
+  "studies/optic-nerve": {
+   "en": {
+    "title": "The optic nerve experiment (Lu et al., 2020)",
+    "type": "study",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Poskus z vidnim živcem (Lu in sod., 2020)",
+    "type": "study",
+    "chapter": 6,
+    "confidence": "high"
    }
   },
   "studies/yeast-and-sir2": {

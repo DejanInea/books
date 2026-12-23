@@ -7,6 +7,7 @@ import { THINK_TOOLS } from "./think-tools.js";
 import { GIVE_TOOLS } from "./give-tools.js";
 import { TFS_TOOLS } from "./tfs-tools.js";
 import { POM_TOOLS } from "./pom-tools.js";
+import { LS_TOOLS } from "./ls-tools.js";
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const pct = (x, d = 1) => (x * 100).toFixed(x * 100 < 1 && x > 0 ? 2 : d).replace(/\.0+$/, "") + " %";
 const slider = (id, label, min, max, step, value, unit = "") =>
@@ -723,4 +724,5 @@ export const TOOLS = {
   ...GIVE_TOOLS,
   ...TFS_TOOLS,
   ...POM_TOOLS,
+  ...LS_TOOLS,
 };
