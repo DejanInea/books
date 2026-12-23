@@ -808,6 +808,82 @@ export const MODELS = {
     },
   },
 
+  // ---------- The Psychology of Money (Morgan Housel) ----------
+  compound: {
+    title: L("Compounding: when you start and how long you stay", "Obrestno obrestovanje: kdaj začneš in kako dolgo vztrajaš"),
+    time: L("years after age 20", "leta po 20. letu starosti"), duration: 60, dt: 0.05,
+    params: [
+      { id: "delay", label: L("Years before you start saving", "Leta, preden začneš varčevati"), min: 0, max: 30, step: 1, value: 0 },
+      { id: "save", label: L("Saved per year (thousand €)", "Prihranek na leto (tisoč €)"), min: 1, max: 20, step: 1, value: 5 },
+      { id: "ret", label: L("Real return per year (%)", "Realni donos na leto (%)"), min: 0, max: 10, step: 0.5, value: 6 },
+      { id: "stop", label: L("Stop saving at age", "Nehaš varčevati pri starosti"), min: 40, max: 80, step: 1, value: 65 },
+    ],
+    // Wealth W (thousand €): dW/dt = ret·W + saving, saving = save while 20+delay ≤ age < stop. Continuous compounding,
+    // no withdrawals: the investments keep compounding to age 80. Illustrative only (Claude's model, not Housel's numbers).
+    init: () => ({ w: 0, paid: 0 }),
+    step(s, p, t, dt) {
+      const age = 20 + t, saving = age >= 20 + p.delay && age < p.stop ? p.save : 0;
+      const growth = (p.ret / 100) * s.w;
+      s.w += (growth + saving) * dt; s.paid += saving * dt;
+      return { growth, saving };
+    },
+    series: [
+      { id: "wealth", label: L("Wealth (thousand €)", "Premoženje (tisoč €)"), get: (s) => s.w, wiki: true },
+      { id: "paid", label: L("Money you put in (thousand €)", "Denar, ki si ga vložil (tisoč €)"), get: (s) => s.paid, wiki: true },
+      { id: "growth", label: L("Growth this year (thousand €/year)", "Rast v tem letu (tisoč €/leto)"), get: (s, f) => f.growth, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (5,000 € a year from age 20 to 65, 6 % real): you put in 225 thousand and have 1,152 thousand at 65. Keep the money invested to 80, without adding a cent, and it grows to 2,829 thousand: 59 % of the final sum appears after 65.", "Privzeto (5.000 € na leto od 20. do 65. leta, 6 % realno): vložiš 225 tisoč, pri 65 letih imaš 1.152 tisoč. Pusti denar naložen do 80. leta, ne da bi dodal en cent, in zraste na 2.829 tisoč: 59 % končne vsote nastane po 65. letu."),
+      L("Start 10 years later (delay 10): you put in 175 thousand, only 22 % less, but at 65 you have 595 thousand, barely half. The first ten years are worth more than the last twenty.", "Začni 10 let pozneje (zamik 10): vložiš 175 tisoč, le 22 % manj, pri 65 letih pa imaš 595 tisoč, komaj polovico. Prvih deset let je vrednih več kot zadnjih dvajset."),
+      L("Stop saving at 40 (stop 40, start at 20): 100 thousand put in, and at 65 you still have 862 thousand. Compare stopping at 65 but starting at 30 (delay 10): 175 thousand put in, 595 thousand at 65. Time beats amount.", "Nehaj varčevati pri 40 (konec 40, začetek pri 20): vložiš 100 tisoč, pri 65 letih pa imaš še vedno 862 tisoč. Primerjaj z začetkom pri 30 in koncem pri 65 (zamik 10): vložiš 175 tisoč, pri 65 imaš 595 tisoč. Čas premaga znesek."),
+      L("Set the return to 3 %: the same savings give only 476 thousand at 65. Compounding needs both a return and time; Housel's point is that most people underrate the time.", "Donos nastavi na 3 %: isti prihranki dajo pri 65 letih le 476 tisoč. Obrestno obrestovanje potrebuje donos in čas; Housel poudarja, da večina ljudi podceni čas."),
+    ],
+    scenarios: { baseline: {}, late: { delay: 10 } },
+    dominance(s, f, p) {
+      if (f.saving > 0 && f.growth < f.saving) return L("Saving drives it: what you put in still exceeds what the money earns.", "Poganja ga varčevanje: vložek je še večji od tega, kar zasluži denar.");
+      if (f.growth > 0) return L("Compounding drives it: the money now earns more each year than you put in.", "Poganja ga obrestovanje: denar zdaj vsako leto zasluži več, kot vložiš.");
+      return L("Waiting: nothing invested yet.", "Čakanje: še nič ni naloženo.");
+    },
+  },
+
+  goalposts: {
+    title: L("Never enough: income, expectations and satisfaction", "Nikoli dovolj: dohodek, pričakovanja in zadovoljstvo"),
+    time: L("years", "leta"), duration: 30, dt: 0.05,
+    params: [
+      { id: "growth", label: L("Income growth per year (%)", "Rast dohodka na leto (%)"), min: 0, max: 10, step: 0.5, value: 5 },
+      { id: "adapt", label: L("How fast expectations adapt (per year)", "Kako hitro se pričakovanja prilagodijo (na leto)"), min: 0.1, max: 1, step: 0.05, value: 0.5 },
+      { id: "peers", label: L("Who you compare yourself to (their income ÷ yours)", "S kom se primerjaš (njihov dohodek ÷ tvoj)"), min: 0.8, max: 1.5, step: 0.05, value: 1 },
+    ],
+    // Income I (index, starts at 100) grows at `growth`. Expectations E (= the lifestyle you feel you need, and spend) move
+    // toward the reference peers·I at rate `adapt`. Satisfaction = 100·(I − E)/I ("happiness is results minus expectations").
+    // Savings stock: dS/dt = I − E (negative = debt). Illustrative only (Claude's model of Housel's ch. 3 and 9).
+    init: () => ({ inc: 100, exp: 100, sav: 0 }),
+    step(s, p, t, dt) {
+      const raise = (p.growth / 100) * s.inc, adjust = p.adapt * (p.peers * s.inc - s.exp), saving = s.inc - s.exp;
+      s.inc += raise * dt; s.exp += adjust * dt; s.sav += saving * dt;
+      return { raise, adjust, saving };
+    },
+    series: [
+      { id: "income", label: L("Income (start = 100)", "Dohodek (začetek = 100)"), get: (s) => s.inc, wiki: true },
+      { id: "expect", label: L("Expectations and spending", "Pričakovanja in poraba"), get: (s) => s.exp, wiki: true },
+      { id: "satisfaction", label: L("Satisfaction (% of income left over)", "Zadovoljstvo (% dohodka, ki ostane)"), get: (s) => 100 * (s.inc - s.exp) / s.inc, axis: 2 },
+      { id: "savings", label: L("Savings (years of starting income)", "Prihranki (v letih začetnega dohodka)"), get: (s) => s.sav / 100, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (income +5 % a year, expectations adapt at 0.5, you compare yourself to people like you): income more than quadruples in 30 years (447), but satisfaction settles at only about 9 %: expectations run just behind income.", "Privzeto (dohodek +5 % na leto, pričakovanja se prilagajajo s hitrostjo 0,5, primerjaš se z ljudmi, kot si ti): dohodek se v 30 letih več kot početveri (447), zadovoljstvo pa se ustali pri le okoli 9 %: pričakovanja tečejo tik za dohodkom."),
+      L("Compare yourself to people who earn 20 % more (peers 1.2): the same income growth now leaves you at −9 %, always short, and after 30 years you are 6.1 years of starting income in debt. Housel's ladder of comparison: there is always someone above.", "Primerjaj se z ljudmi, ki zaslužijo 20 % več (primerjava 1,2): ista rast dohodka te zdaj pusti pri −9 %, vedno ti nekaj manjka, po 30 letih pa imaš za 6,1 leta začetnega dohodka dolga. Houslova lestev primerjanja: vedno je nekdo višje."),
+      L("Stop the comparison (peers 0.8, a lifestyle below your means): satisfaction 27 % and savings of 18 years of starting income. The saving comes from expectations, not from income.", "Ustavi primerjanje (primerjava 0,8, življenje pod svojimi zmožnostmi): zadovoljstvo 27 % in prihranki za 18 let začetnega dohodka. Prihranek pride iz pričakovanj, ne iz dohodka."),
+      L("Set income growth to 0 with the default settings: satisfaction falls to 0 and stays there. A raise feels good only while expectations haven't caught up.", "Rast dohodka nastavi na 0 pri privzetih nastavitvah: zadovoljstvo pade na 0 in tam ostane. Povišica prija le, dokler je pričakovanja ne dohitijo."),
+    ],
+    scenarios: { baseline: {}, ladder: { peers: 1.2 } },
+    dominance(s, f, p) {
+      const sat = (s.inc - s.exp) / s.inc;
+      if (sat < -0.02) return L("Never enough: expectations are ahead of income; the gap is paid with debt.", "Nikoli dovolj: pričakovanja so pred dohodkom; razliko plačuješ z dolgom.");
+      if (sat < 0.05) return L("Treadmill: expectations have caught up with income.", "Tekoči trak: pričakovanja so dohitela dohodek.");
+      return L("Enough: income stays ahead of expectations, and the difference becomes savings.", "Dovolj: dohodek ostaja pred pričakovanji, razlika postane prihranek.");
+    },
+  },
+
 };
 
 export function defaults(model) {

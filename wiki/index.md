@@ -3,7 +3,7 @@
 Viri: [[sources/seznam-knjig]] · [[sources/llm-wiki]] · Dnevnik: [[log]] · Shema: `CLAUDE.md` · Aplikacija: http://localhost:5178
 
 <!-- auto:index -->
-_Samodejno posodobljeno 2026-12-23 · 49 knjig · 40 avtorjev · 11 tem_
+_Samodejno posodobljeno 2026-12-23 · 50 knjig · 41 avtorjev · 11 tem_
 
 ## Teme
 
@@ -14,8 +14,8 @@ _Samodejno posodobljeno 2026-12-23 · 49 knjig · 40 avtorjev · 11 tem_
 - [[topics/izvor-zivljenja-biologija]] (4)
 - [[topics/mozgani-nevroznanost]] (9)
 - [[topics/odnosi-manipulacija]] (6)
-- [[topics/psihologija-custva]] (10)
-- [[topics/razmisljanje-racionalnost]] (6)
+- [[topics/psihologija-custva]] (11)
+- [[topics/razmisljanje-racionalnost]] (7)
 - [[topics/sistemsko-razmisljanje]] (4)
 - [[topics/uspeh-delo-ucenje]] (11)
 
@@ -35,7 +35,7 @@ _Samodejno posodobljeno 2026-12-23 · 49 knjig · 40 avtorjev · 11 tem_
 
 - [[books/emocije-razumevanje-custev-v-psihoterapiji|Emocije - Razumevanje čustev v psihoterapiji]] — Zoran Milivojević · V branju
 - [[books/neuromancer|Neuromancer]] — William Gibson · V branju
-### Čakalna lista (15)
+### Čakalna lista (16)
 
 - [[books/1984|1984]] — George Orwell · Čakalna lista
 - [[books/daemon|Daemon]] — Daniel Suarez · Čakalna lista
@@ -46,6 +46,7 @@ _Samodejno posodobljeno 2026-12-23 · 49 knjig · 40 avtorjev · 11 tem_
 - [[books/power-sex-suicide-mitochondria-and-the|Power, Sex, Suicide: Mitochondria and the Meaning of Life]] — Nick Lane · Čakalna lista
 - [[books/prikrito-neznano-zivljenje-cloveskih-mozganov|Prikrito: neznano življenje človeških možganov]] — David Eagleman · Čakalna lista
 - [[books/propad-civilizacij-kako-druzbe-izberejo-pot|Propad civilizacij: kako družbe izberejo pot do uspeha ali propada]] — Jared Diamond · Čakalna lista
+- [[books/psihologija-denarja-brezcasni-nauki-o-premozenju|Psihologija denarja: brezčasni nauki o premoženju, pohlepu in sreči]] — Morgan Housel · Čakalna lista
 - [[books/seeing-like-a-state-how-certain|Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed]] — James C. Scott · Čakalna lista
 - [[books/the-great-transformation-the-political-and|The Great Transformation: The Political and Economic Origins of Our Time]] — Karl Polanyi · Čakalna lista
 - [[books/the-vital-question-energy-evolution-and|The Vital Question: Energy, Evolution, and the Origins of Complex Life]] — Nick Lane · Čakalna lista

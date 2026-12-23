@@ -26,6 +26,7 @@ Praktična psihologija: kako razumeti in upravljati čustva, misli in bolečino.
 - [[books/zanos-psihologija-optimalnega-izkustva|Zanos: psihologija optimalnega izkustva]] — Mihaly Csikszentmihalyi · Čakalna lista
 - [[books/think-faster-talk-smarter|Think Faster, Talk Smarter: How to Speak Successfully When You're Put on the Spot]] — Matt Abrahams · Čakalna lista
 - [[books/thinking-fast-and-slow|Thinking, Fast and Slow]] — Daniel Kahneman · Čakalna lista
+- [[books/psihologija-denarja-brezcasni-nauki-o-premozenju|Psihologija denarja: brezčasni nauki o premoženju, pohlepu in sreči]] — Morgan Housel · Čakalna lista
 <!-- /auto:books -->
 
 ## Priporočila

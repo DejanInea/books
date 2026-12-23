@@ -334,3 +334,13 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Slovarček (59 izrazov, tabela EN↔SL), plonk listek; kviz 74 vprašanj; 277 kartic; 53 točk ⚠️; 77 strani v vsakem jeziku, 0 manjkajočih povezav.
 - Protislovja: plato blagostanja pri 75.000 $ (Killingsworth 2021, skupna raziskava 2023), ponovljivost učinka kovanca (Yap in sod. 2017).
 - `data/books.json`: opomba knjige kaže na dokončan vodič.
+
+## [2026-12-23] enrich | 1 knjig dopolnjenih
+
+- Psihologija denarja: brezčasni nauki o premoženju, pohlepu in sreči: cover, description, subjects, olKey
+
+## [2026-12-23] enrich | Psihologija denarja – faza 1 (knjiga na čakalni listi, ogrodje, uvod, pogl. 1–6)
+- Nova knjiga `psihologija-denarja-brezcasni-nauki-o-premozenju` (UMco 2021, prev. Niki Neubauer, ISBN 978-961-7136-12-8, COBISS 76509955), status `want`; obogatena z Open Library.
+- Nov študijski vodič `wiki/study/psihologija-denarja-brezcasni-nauki-o-premozenju/` (SL + EN): načrt `book.json` (uvod, 20 poglavij, pripis v sedmih skupinah vodiča), pregled, uvod in poglavja 1–6, pojmi (vedenje pred znanjem, lastna zgodovina, sreča in tveganje, dovolj, obrestovanje, preživetje, repni dogodki), zgodbe (Read in Fuscone, Gates in Evans, Livermore in Germansky).
+- Modela `compound` in `goalposts` v `models.js` (4 grafi vedenja skozi čas); orodja `luck`, `tails`, `ruin`, `runway`, `rules` v novem `pom-tools.js`.
+- Viri: Houslovi eseji na Collaborative Fund (2018 »The Psychology of Money«, »Tails, You Win«, »Getting Wealthy vs. Staying Wealthy«), povzetki; neprevreno označeno s ⚠️.

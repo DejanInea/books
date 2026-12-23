@@ -1,0 +1,257 @@
+{
+ "book": "psihologija-denarja-brezcasni-nauki-o-premozenju",
+ "pages": {
+  "chapters/00-greatest-show": {
+   "en": {
+    "title": "Introduction: The Greatest Show on Earth",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uvod: Največja predstava na svetu",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
+   }
+  },
+  "chapters/01-no-ones-crazy": {
+   "en": {
+    "title": "Ch. 1 No One's Crazy",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "1. pogl. Nihče ni nor",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "chapters/02-luck-risk": {
+   "en": {
+    "title": "Ch. 2 Luck & Risk",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "2. pogl. Sreča in tveganje",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "chapters/03-never-enough": {
+   "en": {
+    "title": "Ch. 3 Never Enough",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Nikoli dovolj",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "chapters/04-compounding": {
+   "en": {
+    "title": "Ch. 4 Confounding Compounding",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "4. pogl. Begajoče obrestno obrestovanje",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "chapters/05-staying-wealthy": {
+   "en": {
+    "title": "Ch. 5 Getting Wealthy vs. Staying Wealthy",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "5. pogl. Obogateti in ostati bogat",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "chapters/06-tails": {
+   "en": {
+    "title": "Ch. 6 Tails, You Win",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "6. pogl. Repi, zmagaš ti",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "concepts/behavior-over-knowledge": {
+   "en": {
+    "title": "Behavior beats knowledge",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Vedenje pred znanjem",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "medium"
+   }
+  },
+  "concepts/compounding": {
+   "en": {
+    "title": "Compounding and time",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Obrestno obrestovanje in čas",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "medium"
+   }
+  },
+  "concepts/enough": {
+   "en": {
+    "title": "Enough and the moving goalposts",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Dovolj in premični cilji",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/luck-and-risk": {
+   "en": {
+    "title": "Luck and risk",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Sreča in tveganje",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "concepts/personal-history": {
+   "en": {
+    "title": "Your own history with money",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Lastna zgodovina z denarjem",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/survival": {
+   "en": {
+    "title": "Survival: staying in the game",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Preživetje: ostati v igri",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "medium"
+   }
+  },
+  "concepts/tails": {
+   "en": {
+    "title": "Tail events",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Repni dogodki",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "The Psychology of Money: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Psihologija denarja: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
+  "studies/gates-and-evans": {
+   "en": {
+    "title": "Bill Gates and Kent Evans",
+    "type": "study",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Bill Gates in Kent Evans",
+    "type": "study",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "studies/livermore-and-germansky": {
+   "en": {
+    "title": "Jesse Livermore and Abraham Germansky (1929)",
+    "type": "study",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Jesse Livermore in Abraham Germansky (1929)",
+    "type": "study",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "studies/read-and-fuscone": {
+   "en": {
+    "title": "Ronald Read and Richard Fuscone",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Ronald Read in Richard Fuscone",
+    "type": "study",
+    "chapter": 0,
+    "confidence": "medium"
+   }
+  }
+ }
+}

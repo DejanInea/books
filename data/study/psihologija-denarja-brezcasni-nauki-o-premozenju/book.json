@@ -1,0 +1,429 @@
+{
+  "id": "psihologija-denarja-brezcasni-nauki-o-premozenju",
+  "title": {
+    "en": "The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness",
+    "sl": "Psihologija denarja: brezčasni nauki o premoženju, pohlepu in sreči"
+  },
+  "author": "Morgan Housel",
+  "year": 2020,
+  "cover": "https://covers.openlibrary.org/b/id/10389354-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    {
+      "title": {
+        "en": "Introduction",
+        "sl": "Uvod"
+      },
+      "chapters": [
+        "00-greatest-show"
+      ]
+    },
+    {
+      "title": {
+        "en": "I. Behavior, luck and enough",
+        "sl": "I. Vedenje, sreča in dovolj"
+      },
+      "chapters": [
+        "01-no-ones-crazy",
+        "02-luck-risk",
+        "03-never-enough"
+      ]
+    },
+    {
+      "title": {
+        "en": "II. Time: compounding, survival, tails",
+        "sl": "II. Čas: obrestovanje, preživetje, repi"
+      },
+      "chapters": [
+        "04-compounding",
+        "05-staying-wealthy",
+        "06-tails"
+      ]
+    },
+    {
+      "title": {
+        "en": "III. What money really buys",
+        "sl": "III. Kaj denar v resnici kupi"
+      },
+      "chapters": [
+        "07-freedom",
+        "08-man-in-the-car",
+        "09-wealth-unseen",
+        "10-save-money"
+      ]
+    },
+    {
+      "title": {
+        "en": "IV. Planning in an uncertain world",
+        "sl": "IV. Načrtovanje v negotovem svetu"
+      },
+      "chapters": [
+        "11-reasonable",
+        "12-surprise",
+        "13-room-for-error",
+        "14-youll-change",
+        "15-nothings-free"
+      ]
+    },
+    {
+      "title": {
+        "en": "V. Stories, games and pessimism",
+        "sl": "V. Zgodbe, igre in pesimizem"
+      },
+      "chapters": [
+        "16-you-and-me",
+        "17-pessimism",
+        "18-believe-anything"
+      ]
+    },
+    {
+      "title": {
+        "en": "Conclusion",
+        "sl": "Sklep"
+      },
+      "chapters": [
+        "19-all-together",
+        "20-confessions",
+        "21-postscript"
+      ]
+    }
+  ],
+  "chapters": {
+    "00-greatest-show": {
+      "n": 0,
+      "title": {
+        "en": "Introduction: The Greatest Show on Earth",
+        "sl": "Uvod: Največja predstava na svetu"
+      },
+      "pages": [
+        [
+          "studies/read-and-fuscone",
+          "Ronald Read and Richard Fuscone",
+          "Ronald Read in Richard Fuscone"
+        ],
+        [
+          "concepts/behavior-over-knowledge",
+          "Behavior beats knowledge",
+          "Vedenje pred znanjem"
+        ]
+      ]
+    },
+    "01-no-ones-crazy": {
+      "n": 1,
+      "title": {
+        "en": "No One's Crazy",
+        "sl": "Nihče ni nor"
+      },
+      "pages": [
+        [
+          "concepts/personal-history",
+          "Your own history with money",
+          "Lastna zgodovina z denarjem"
+        ]
+      ]
+    },
+    "02-luck-risk": {
+      "n": 2,
+      "title": {
+        "en": "Luck & Risk",
+        "sl": "Sreča in tveganje"
+      },
+      "pages": [
+        [
+          "concepts/luck-and-risk",
+          "Luck and risk",
+          "Sreča in tveganje",
+          "luck"
+        ],
+        [
+          "studies/gates-and-evans",
+          "Bill Gates and Kent Evans",
+          "Bill Gates in Kent Evans"
+        ]
+      ]
+    },
+    "03-never-enough": {
+      "n": 3,
+      "title": {
+        "en": "Never Enough",
+        "sl": "Nikoli dovolj"
+      },
+      "pages": [
+        [
+          "concepts/enough",
+          "Enough and the moving goalposts",
+          "Dovolj in premični cilji",
+          "goalposts"
+        ]
+      ]
+    },
+    "04-compounding": {
+      "n": 4,
+      "title": {
+        "en": "Confounding Compounding",
+        "sl": "Begajoče obrestno obrestovanje"
+      },
+      "pages": [
+        [
+          "concepts/compounding",
+          "Compounding and time",
+          "Obrestno obrestovanje in čas",
+          "compound"
+        ]
+      ]
+    },
+    "05-staying-wealthy": {
+      "n": 5,
+      "title": {
+        "en": "Getting Wealthy vs. Staying Wealthy",
+        "sl": "Obogateti in ostati bogat"
+      },
+      "pages": [
+        [
+          "concepts/survival",
+          "Survival: staying in the game",
+          "Preživetje: ostati v igri",
+          "ruin"
+        ],
+        [
+          "studies/livermore-and-germansky",
+          "Jesse Livermore and Abraham Germansky (1929)",
+          "Jesse Livermore in Abraham Germansky (1929)"
+        ]
+      ]
+    },
+    "06-tails": {
+      "n": 6,
+      "title": {
+        "en": "Tails, You Win",
+        "sl": "Repi, zmagaš ti"
+      },
+      "pages": [
+        [
+          "concepts/tails",
+          "Tail events",
+          "Repni dogodki",
+          "tails"
+        ]
+      ]
+    },
+    "07-freedom": {
+      "n": 7,
+      "title": {
+        "en": "Freedom",
+        "sl": "Svoboda"
+      },
+      "pages": [
+        [
+          "concepts/freedom",
+          "Control over your time",
+          "Nadzor nad lastnim časom",
+          "runway"
+        ]
+      ]
+    },
+    "08-man-in-the-car": {
+      "n": 8,
+      "title": {
+        "en": "Man in the Car Paradox",
+        "sl": "Paradoks moškega v avtomobilu"
+      },
+      "pages": [
+        [
+          "concepts/man-in-the-car",
+          "The man in the car paradox",
+          "Paradoks moškega v avtomobilu"
+        ]
+      ]
+    },
+    "09-wealth-unseen": {
+      "n": 9,
+      "title": {
+        "en": "Wealth Is What You Don't See",
+        "sl": "Bogastvo je tisto, česar ne vidiš"
+      },
+      "pages": [
+        [
+          "concepts/rich-vs-wealthy",
+          "Rich vs. wealthy",
+          "Bogat in premožen"
+        ]
+      ]
+    },
+    "10-save-money": {
+      "n": 10,
+      "title": {
+        "en": "Save Money",
+        "sl": "Varčuj"
+      },
+      "pages": [
+        [
+          "concepts/saving-without-a-goal",
+          "Saving without a goal",
+          "Varčevanje brez cilja"
+        ]
+      ]
+    },
+    "11-reasonable": {
+      "n": 11,
+      "title": {
+        "en": "Reasonable > Rational",
+        "sl": "Razumno > racionalno"
+      },
+      "pages": [
+        [
+          "concepts/reasonable-over-rational",
+          "Reasonable over rational",
+          "Razumno pred racionalnim"
+        ]
+      ]
+    },
+    "12-surprise": {
+      "n": 12,
+      "title": {
+        "en": "Surprise!",
+        "sl": "Presenečenje!"
+      },
+      "pages": [
+        [
+          "concepts/history-is-not-a-map",
+          "History is not a map",
+          "Zgodovina ni zemljevid"
+        ]
+      ]
+    },
+    "13-room-for-error": {
+      "n": 13,
+      "title": {
+        "en": "Room for Error",
+        "sl": "Prostor za napako"
+      },
+      "pages": [
+        [
+          "concepts/room-for-error",
+          "Room for error and the margin of safety",
+          "Prostor za napako in varnostna rezerva"
+        ]
+      ]
+    },
+    "14-youll-change": {
+      "n": 14,
+      "title": {
+        "en": "You'll Change",
+        "sl": "Spremenil se boš"
+      },
+      "pages": [
+        [
+          "concepts/end-of-history-illusion",
+          "The end-of-history illusion",
+          "Iluzija konca zgodovine"
+        ]
+      ]
+    },
+    "15-nothings-free": {
+      "n": 15,
+      "title": {
+        "en": "Nothing's Free",
+        "sl": "Nič ni zastonj"
+      },
+      "pages": [
+        [
+          "concepts/volatility-fee",
+          "Volatility is a fee, not a fine",
+          "Nihajnost je pristojbina, ne kazen"
+        ]
+      ]
+    },
+    "16-you-and-me": {
+      "n": 16,
+      "title": {
+        "en": "You & Me",
+        "sl": "Ti in jaz"
+      },
+      "pages": [
+        [
+          "concepts/different-games",
+          "Different games",
+          "Različne igre"
+        ]
+      ]
+    },
+    "17-pessimism": {
+      "n": 17,
+      "title": {
+        "en": "The Seduction of Pessimism",
+        "sl": "Zapeljivost pesimizma"
+      },
+      "pages": [
+        [
+          "concepts/seduction-of-pessimism",
+          "The seduction of pessimism",
+          "Zapeljivost pesimizma"
+        ]
+      ]
+    },
+    "18-believe-anything": {
+      "n": 18,
+      "title": {
+        "en": "When You'll Believe Anything",
+        "sl": "Ko boš verjel čemurkoli"
+      },
+      "pages": [
+        [
+          "concepts/stories-and-control",
+          "Stories and the illusion of control",
+          "Zgodbe in iluzija nadzora"
+        ]
+      ]
+    },
+    "19-all-together": {
+      "n": 19,
+      "title": {
+        "en": "All Together Now",
+        "sl": "Zdaj pa vse skupaj"
+      },
+      "pages": [
+        [
+          "practices/money-principles",
+          "The principles in one place",
+          "Načela na enem mestu"
+        ]
+      ]
+    },
+    "20-confessions": {
+      "n": 20,
+      "title": {
+        "en": "Confessions",
+        "sl": "Izpovedi"
+      },
+      "pages": [
+        [
+          "practices/money-rules",
+          "My money rules",
+          "Moja pravila o denarju",
+          "rules"
+        ]
+      ]
+    },
+    "21-postscript": {
+      "n": 21,
+      "title": {
+        "en": "Postscript: A Brief History of Why the U.S. Consumer Thinks the Way They Do",
+        "sl": "Pripis: kratka zgodovina, zakaj ameriški potrošnik razmišlja tako, kot razmišlja"
+      },
+      "pages": []
+    }
+  },
+  "sims": [
+    [
+      "compound",
+      "concepts/compounding"
+    ],
+    [
+      "goalposts",
+      "concepts/enough"
+    ]
+  ]
+}

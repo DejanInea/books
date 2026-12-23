@@ -1,0 +1,324 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/00-greatest-show",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Introduction: The Greatest Show on Earth",
+    "sl": "Uvod: Največja predstava na svetu"
+   }
+  },
+  {
+   "id": "chapters/01-no-ones-crazy",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 No One's Crazy",
+    "sl": "1. pogl. Nihče ni nor"
+   }
+  },
+  {
+   "id": "chapters/02-luck-risk",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 Luck & Risk",
+    "sl": "2. pogl. Sreča in tveganje"
+   }
+  },
+  {
+   "id": "chapters/03-never-enough",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 Never Enough",
+    "sl": "3. pogl. Nikoli dovolj"
+   }
+  },
+  {
+   "id": "chapters/04-compounding",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Ch. 4 Confounding Compounding",
+    "sl": "4. pogl. Begajoče obrestno obrestovanje"
+   }
+  },
+  {
+   "id": "chapters/05-staying-wealthy",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Ch. 5 Getting Wealthy vs. Staying Wealthy",
+    "sl": "5. pogl. Obogateti in ostati bogat"
+   }
+  },
+  {
+   "id": "chapters/06-tails",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Ch. 6 Tails, You Win",
+    "sl": "6. pogl. Repi, zmagaš ti"
+   }
+  },
+  {
+   "id": "concepts/behavior-over-knowledge",
+   "type": "concept",
+   "chapter": 0,
+   "title": {
+    "en": "Behavior beats knowledge",
+    "sl": "Vedenje pred znanjem"
+   }
+  },
+  {
+   "id": "concepts/compounding",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "Compounding and time",
+    "sl": "Obrestno obrestovanje in čas"
+   }
+  },
+  {
+   "id": "concepts/enough",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Enough and the moving goalposts",
+    "sl": "Dovolj in premični cilji"
+   }
+  },
+  {
+   "id": "concepts/luck-and-risk",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Luck and risk",
+    "sl": "Sreča in tveganje"
+   }
+  },
+  {
+   "id": "concepts/personal-history",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Your own history with money",
+    "sl": "Lastna zgodovina z denarjem"
+   }
+  },
+  {
+   "id": "concepts/survival",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Survival: staying in the game",
+    "sl": "Preživetje: ostati v igri"
+   }
+  },
+  {
+   "id": "concepts/tails",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "Tail events",
+    "sl": "Repni dogodki"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "The Psychology of Money: overview",
+    "sl": "Psihologija denarja: pregled"
+   }
+  },
+  {
+   "id": "studies/gates-and-evans",
+   "type": "study",
+   "chapter": 2,
+   "title": {
+    "en": "Bill Gates and Kent Evans",
+    "sl": "Bill Gates in Kent Evans"
+   }
+  },
+  {
+   "id": "studies/livermore-and-germansky",
+   "type": "study",
+   "chapter": 5,
+   "title": {
+    "en": "Jesse Livermore and Abraham Germansky (1929)",
+    "sl": "Jesse Livermore in Abraham Germansky (1929)"
+   }
+  },
+  {
+   "id": "studies/read-and-fuscone",
+   "type": "study",
+   "chapter": 0,
+   "title": {
+    "en": "Ronald Read and Richard Fuscone",
+    "sl": "Ronald Read in Richard Fuscone"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/00-greatest-show",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "chapters/00-greatest-show",
+   "concepts/behavior-over-knowledge"
+  ],
+  [
+   "chapters/00-greatest-show",
+   "chapters/02-luck-risk"
+  ],
+  [
+   "chapters/01-no-ones-crazy",
+   "concepts/personal-history"
+  ],
+  [
+   "chapters/02-luck-risk",
+   "studies/gates-and-evans"
+  ],
+  [
+   "chapters/02-luck-risk",
+   "concepts/luck-and-risk"
+  ],
+  [
+   "chapters/02-luck-risk",
+   "chapters/06-tails"
+  ],
+  [
+   "chapters/03-never-enough",
+   "concepts/enough"
+  ],
+  [
+   "chapters/04-compounding",
+   "concepts/compounding"
+  ],
+  [
+   "chapters/04-compounding",
+   "chapters/05-staying-wealthy"
+  ],
+  [
+   "chapters/05-staying-wealthy",
+   "concepts/survival"
+  ],
+  [
+   "chapters/05-staying-wealthy",
+   "studies/livermore-and-germansky"
+  ],
+  [
+   "chapters/06-tails",
+   "concepts/tails"
+  ],
+  [
+   "concepts/behavior-over-knowledge",
+   "concepts/enough"
+  ],
+  [
+   "concepts/behavior-over-knowledge",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "concepts/compounding",
+   "concepts/survival"
+  ],
+  [
+   "concepts/compounding",
+   "concepts/tails"
+  ],
+  [
+   "concepts/luck-and-risk",
+   "concepts/survival"
+  ],
+  [
+   "concepts/luck-and-risk",
+   "studies/gates-and-evans"
+  ],
+  [
+   "concepts/luck-and-risk",
+   "concepts/tails"
+  ],
+  [
+   "concepts/survival",
+   "studies/livermore-and-germansky"
+  ],
+  [
+   "chapters/00-greatest-show",
+   "index"
+  ],
+  [
+   "chapters/01-no-ones-crazy",
+   "index"
+  ],
+  [
+   "chapters/02-luck-risk",
+   "index"
+  ],
+  [
+   "chapters/03-never-enough",
+   "index"
+  ],
+  [
+   "chapters/04-compounding",
+   "index"
+  ],
+  [
+   "chapters/05-staying-wealthy",
+   "index"
+  ],
+  [
+   "chapters/06-tails",
+   "index"
+  ],
+  [
+   "concepts/behavior-over-knowledge",
+   "index"
+  ],
+  [
+   "concepts/personal-history",
+   "index"
+  ],
+  [
+   "concepts/luck-and-risk",
+   "index"
+  ],
+  [
+   "concepts/enough",
+   "index"
+  ],
+  [
+   "concepts/compounding",
+   "index"
+  ],
+  [
+   "concepts/survival",
+   "index"
+  ],
+  [
+   "concepts/tails",
+   "index"
+  ],
+  [
+   "concepts/compounding",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "concepts/enough",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "concepts/survival",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "concepts/tails",
+   "studies/read-and-fuscone"
+  ]
+ ]
+}

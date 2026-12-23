@@ -23,6 +23,7 @@ Kako misliti bolje — in zakaj pogosto ne.
 - [[books/vec-razumnosti-vodnik-za-boljso-uporabo|Več razumnosti: vodnik za boljšo uporabo uma]] — Steven Pinker · Prebrano
 - [[books/zajedavski-um-kako-nalezljive-ideje-ubijajo|Zajedavski um: kako nalezljive ideje ubijajo zdrav razum]] — Gad Saad · Prebrano
 - [[books/thinking-fast-and-slow|Thinking, Fast and Slow]] — Daniel Kahneman · Čakalna lista
+- [[books/psihologija-denarja-brezcasni-nauki-o-premozenju|Psihologija denarja: brezčasni nauki o premoženju, pohlepu in sreči]] — Morgan Housel · Čakalna lista
 <!-- /auto:books -->
 
 ## Priporočila

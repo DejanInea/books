@@ -1909,5 +1909,49 @@
     "olKey": "/works/OL15992072W",
     "myNotes": "",
     "enrichedAt": "2026-12-23"
+  },
+  {
+    "id": "psihologija-denarja-brezcasni-nauki-o-premozenju",
+    "status": "want",
+    "title": "Psihologija denarja: brezčasni nauki o premoženju, pohlepu in sreči",
+    "originalTitle": "The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness",
+    "author": "Morgan Housel",
+    "language": "Slovenian",
+    "year": "2021",
+    "publisher": "UMco",
+    "format": "Printed book",
+    "isbn": [
+      "978-961-7136-12-8"
+    ],
+    "pages": "321",
+    "source": "COBISS",
+    "url": "https://plus.cobiss.net/cobiss/si/sl/bib/76509955",
+    "notes": "Prevod: Niki Neubauer; zbirka Angažirano. Izvirnik: Harriman House, 2020, ISBN 978-0-85719-768-9. Študijski vodič: wiki/study/psihologija-denarja-brezcasni-nauki-o-premozenju/ (study.html#/b/psihologija-denarja-brezcasni-nauki-o-premozenju).",
+    "verification": "",
+    "topics": [
+      "psihologija-custva",
+      "razmisljanje-racionalnost"
+    ],
+    "rating": null,
+    "dateAdded": "2026-12-23",
+    "dateStarted": "",
+    "dateFinished": "",
+    "cover": "https://covers.openlibrary.org/b/id/10389354-M.jpg",
+    "description": "Timeless lessons on wealth, greed, and happiness doing well with money isn’t necessarily about what you know. It’s about how you behave. And behavior is hard to teach, even to really smart people. How to manage money, invest it, and make business decisions are typically considered to involve a lot of mathematical calculations, where data and formulae tell us exactly what to do. But in the real world, people don’t make financial decisions on a spreadsheet. They make them at the dinner table, or in a meeting room, where personal history, your unique view of the world, ego, pride, marketing, and odd incentives are scrambled together. In the psychology of money, the author shares 19 short stories exploring the strange ways people think about money and teaches you how to make better sense of one of life’s most important matters.",
+    "subjects": [
+      "Money",
+      "Consumption (Economics)",
+      "Quality of life",
+      "Attitude change",
+      "Accounting",
+      "Ethics",
+      "Self-help techniques",
+      "Psychology",
+      "Finance",
+      "Personal"
+    ],
+    "olKey": "/works/OL21640039W",
+    "myNotes": "",
+    "enrichedAt": "2026-12-23"
   }
 ]
