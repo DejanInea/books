@@ -37,6 +37,33 @@
    }
   },
   {
+   "id": "chapters/05-three-waves",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "Book V: The Three Waves",
+    "sl": "V. knjiga: Trije valovi"
+   }
+  },
+  {
+   "id": "chapters/06-ship-sun-line",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "Book VI: The Ship, the Sun and the Line",
+    "sl": "VI. knjiga: Ladja, sonce in črta"
+   }
+  },
+  {
+   "id": "chapters/07-the-cave",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Book VII: The Cave",
+    "sl": "VII. knjiga: Votlina"
+   }
+  },
+  {
    "id": "concepts/city-soul-analogy",
    "type": "concept",
    "chapter": 2,
@@ -52,6 +79,15 @@
    "title": {
     "en": "The Socratic elenchus",
     "sl": "Sokratovo pobijanje (elenchos)"
+   }
+  },
+  {
+   "id": "concepts/form-of-the-good",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "The Form of the Good and the sun",
+    "sl": "Ideja dobrega in sonce"
    }
   },
   {
@@ -82,6 +118,15 @@
    }
   },
   {
+   "id": "concepts/knowledge-and-opinion",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Knowledge and opinion",
+    "sl": "Spoznanje in mnenje"
+   }
+  },
+  {
    "id": "concepts/origin-of-the-city",
    "type": "concept",
    "chapter": 2,
@@ -91,12 +136,30 @@
    }
   },
   {
+   "id": "concepts/philosophers-curriculum",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "The education of philosopher-rulers",
+    "sl": "Vzgoja filozofov vladarjev"
+   }
+  },
+  {
    "id": "concepts/three-kinds-of-goods",
    "type": "concept",
    "chapter": 2,
    "title": {
     "en": "Three kinds of goods",
     "sl": "Tri vrste dobrin"
+   }
+  },
+  {
+   "id": "concepts/three-waves",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "Women guardians, common family, philosopher-kings",
+    "sl": "Ženske varuhinje, skupna družina, filozofi vladarji"
    }
   },
   {
@@ -118,6 +181,24 @@
    }
   },
   {
+   "id": "myths/cave",
+   "type": "myth",
+   "chapter": 7,
+   "title": {
+    "en": "The allegory of the cave",
+    "sl": "Prispodoba o votlini"
+   }
+  },
+  {
+   "id": "myths/divided-line",
+   "type": "myth",
+   "chapter": 6,
+   "title": {
+    "en": "The divided line",
+    "sl": "Razdeljena črta"
+   }
+  },
+  {
    "id": "myths/noble-lie",
    "type": "myth",
    "chapter": 3,
@@ -133,6 +214,15 @@
    "title": {
     "en": "The ring of Gyges",
     "sl": "Gigov prstan"
+   }
+  },
+  {
+   "id": "myths/ship-of-state",
+   "type": "myth",
+   "chapter": 6,
+   "title": {
+    "en": "The ship of state",
+    "sl": "Ladja države"
    }
   },
   {
@@ -224,7 +314,63 @@
   ],
   [
    "chapters/04-justice-defined",
+   "chapters/05-three-waves"
+  ],
+  [
+   "chapters/04-justice-defined",
    "concepts/city-soul-analogy"
+  ],
+  [
+   "chapters/05-three-waves",
+   "concepts/knowledge-and-opinion"
+  ],
+  [
+   "chapters/05-three-waves",
+   "concepts/three-waves"
+  ],
+  [
+   "chapters/05-three-waves",
+   "chapters/06-ship-sun-line"
+  ],
+  [
+   "chapters/06-ship-sun-line",
+   "myths/ship-of-state"
+  ],
+  [
+   "chapters/06-ship-sun-line",
+   "concepts/form-of-the-good"
+  ],
+  [
+   "chapters/06-ship-sun-line",
+   "myths/divided-line"
+  ],
+  [
+   "chapters/06-ship-sun-line",
+   "chapters/07-the-cave"
+  ],
+  [
+   "chapters/06-ship-sun-line",
+   "concepts/knowledge-and-opinion"
+  ],
+  [
+   "chapters/07-the-cave",
+   "myths/cave"
+  ],
+  [
+   "chapters/07-the-cave",
+   "concepts/philosophers-curriculum"
+  ],
+  [
+   "chapters/07-the-cave",
+   "index"
+  ],
+  [
+   "chapters/07-the-cave",
+   "myths/divided-line"
+  ],
+  [
+   "chapters/07-the-cave",
+   "concepts/form-of-the-good"
   ],
   [
    "concepts/city-soul-analogy",
@@ -240,11 +386,31 @@
   ],
   [
    "concepts/elenchus",
+   "concepts/philosophers-curriculum"
+  ],
+  [
+   "concepts/elenchus",
    "index"
   ],
   [
    "concepts/elenchus",
    "concepts/justice-definitions"
+  ],
+  [
+   "concepts/form-of-the-good",
+   "index"
+  ],
+  [
+   "concepts/form-of-the-good",
+   "myths/divided-line"
+  ],
+  [
+   "concepts/form-of-the-good",
+   "myths/cave"
+  ],
+  [
+   "concepts/form-of-the-good",
+   "concepts/knowledge-and-opinion"
   ],
   [
    "concepts/four-virtues",
@@ -259,12 +425,24 @@
    "concepts/justice-definitions"
   ],
   [
+   "concepts/guardian-education",
+   "concepts/philosophers-curriculum"
+  ],
+  [
    "concepts/justice-definitions",
    "myths/ring-of-gyges"
   ],
   [
    "concepts/justice-definitions",
    "index"
+  ],
+  [
+   "concepts/knowledge-and-opinion",
+   "index"
+  ],
+  [
+   "concepts/knowledge-and-opinion",
+   "myths/divided-line"
   ],
   [
    "concepts/four-virtues",
@@ -275,12 +453,28 @@
    "concepts/origin-of-the-city"
   ],
   [
+   "concepts/philosophers-curriculum",
+   "index"
+  ],
+  [
+   "concepts/philosophers-curriculum",
+   "myths/divided-line"
+  ],
+  [
    "concepts/three-kinds-of-goods",
    "index"
   ],
   [
    "concepts/three-kinds-of-goods",
    "myths/ring-of-gyges"
+  ],
+  [
+   "concepts/three-waves",
+   "myths/noble-lie"
+  ],
+  [
+   "concepts/philosophers-curriculum",
+   "concepts/three-waves"
   ],
   [
    "concepts/tripartite-soul",
@@ -292,6 +486,14 @@
   ],
   [
    "chapters/03-educating-guardians",
+   "index"
+  ],
+  [
+   "chapters/05-three-waves",
+   "index"
+  ],
+  [
+   "chapters/06-ship-sun-line",
    "index"
   ],
   [
@@ -309,6 +511,26 @@
   [
    "index",
    "myths/noble-lie"
+  ],
+  [
+   "concepts/three-waves",
+   "index"
+  ],
+  [
+   "index",
+   "myths/cave"
+  ],
+  [
+   "myths/cave",
+   "myths/divided-line"
+  ],
+  [
+   "concepts/philosophers-curriculum",
+   "myths/cave"
+  ],
+  [
+   "index",
+   "myths/ship-of-state"
   ],
   [
    "concepts/elenchus",

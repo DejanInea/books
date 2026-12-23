@@ -376,3 +376,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Nov študijski vodič `wiki/study/drzava/` (SL + EN): načrt `book.json` (10 knjig v petih delih), pregled, knjige I–IV; strani: kako brati Državo (Stephanus, osebe), tri opredelitve pravičnosti, Sokratovo pobijanje, tri vrste dobrin, Gigov prstan, primerjava mesta in duše, nastanek mesta, vzgoja varuhov, plemenita laž, štiri kreposti, trije deli duše.
 - Novo orodje `soul` (`app/public/study/rep-tools.js`: podoba duše, tip človeka in ureditev) in `line` (razdeljena črta, za fazo 2); model `regimes` (propad ureditev, za fazo 3) v `models.js`; nova vrsta strani `myth` (prispodoba) v `study.js`; build pozna peto barvo grafov.
 - Vsebina po izvirniku s Stephanusovimi mesti (zanesljivost visoka); slovenski izrazi morda drugačni kot v Košarjevem prevodu (⚠️).
+
+## [2026-12-23] enrich | Država – faza 2 (III. del: knjige V–VII, orodje razdeljena črta)
+- Knjige V–VII (SL+EN): trije valovi, ladja/sonce/črta, votlina.
+- Strani: ženske varuhinje, skupna družina in filozofi vladarji (uresničljivost, 592a–b), spoznanje in mnenje (branja »je«: Vlastos, Fine), ladja države (Aristotel, Popper, Landemore), ideja dobrega in sonce (»onkraj biti«), razdeljena črta (z orodjem `line`: srednja dela sta pri vsakem razmerju enaka), prispodoba o votlini (diagram stopenj), vzgoja filozofov vladarjev (učni načrt po starosti).
+- Orodje `line` izpisuje slovenske decimalne vejice; preverjeno v jsdom (orodji `soul` in `line`, vse strani).

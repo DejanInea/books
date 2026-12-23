@@ -162,6 +162,132 @@
    "a": "Socrates proved that inner order in the soul is good, but not that it leads to ordinary just conduct towards others."
   },
   {
+   "id": "chapters/05-three-waves#1",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "What are the three waves?",
+   "a": "Women guardians with the same education and tasks; wives and children in common, with no private family; philosopher-kings."
+  },
+  {
+   "id": "chapters/05-three-waves#2",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "With which example does Socrates show that a difference of sex isn't a difference of nature for a job?",
+   "a": "A bald man and a long-haired man differ, but both can be shoemakers; women differ from men only in that they bear children."
+  },
+  {
+   "id": "chapters/05-three-waves#3",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "How do the rulers arrange the guardians' marriages?",
+   "a": "With a rigged lottery: the best mate with the best, and the others blame chance for the outcome."
+  },
+  {
+   "id": "chapters/05-three-waves#4",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "Why does Socrates think abolishing the private family is good for the city?",
+   "a": "Because everyone says \"mine\" of the same things; the city is unified like one body, with no disputes over property and kin."
+  },
+  {
+   "id": "chapters/05-three-waves#5",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "What does Socrates say about philosophers and kings?",
+   "a": "That there will be no end to the evils of cities and of humankind until philosophers become kings or kings genuinely become philosophers."
+  },
+  {
+   "id": "chapters/05-three-waves#6",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "How does Aristotle object to the common family?",
+   "a": "What is common to all is cared for by no one; love for a thousand children is diluted like a little honey in a lot of water."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#1",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "How does Socrates answer the objection that philosophers are useless?",
+   "a": "With the image of the ship: the uselessness isn't the fault of the navigator (the philosopher) but of the sailors and the owner, who don't know how to use him."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#2",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "Who, according to Socrates, corrupts philosophical natures?",
+   "a": "The crowd, \"the greatest sophist\", with its noisy praise and blame in theatres, courts and assemblies; the sophists merely sell what pleases it."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#3",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "What does the sun give the visible world, and the Form of the Good the intelligible?",
+   "a": "The sun gives light (visibility) and growth; the Good gives intelligible things knowability and being, and is itself beyond being."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#4",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "What are the four states of mind on the divided line?",
+   "a": "Imagination (shadows, reflections), belief (visible things), thought (mathematics) and understanding (dialectic, the Forms)."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#5",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "Why doesn't Socrates explain the Form of the Good directly?",
+   "a": "Because he says he has no knowledge of it; he offers only its \"offspring\", the sun."
+  },
+  {
+   "id": "chapters/07-the-cave#1",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "What do the prisoners in the cave see, and what do they take for reality?",
+   "a": "The shadows of statues and objects carried behind a wall in front of the fire; they take the shadows and echoes for the only reality."
+  },
+  {
+   "id": "chapters/07-the-cave#2",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "In what order does the freed prisoner see things outside?",
+   "a": "First shadows, then reflections in water, then the things themselves, then the night sky, and finally the sun itself."
+  },
+  {
+   "id": "chapters/07-the-cave#3",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "What is education, according to Socrates?",
+   "a": "The turning of the whole soul from what becomes to what is; the capacity to know is already in the soul and doesn't need to be put in."
+  },
+  {
+   "id": "chapters/07-the-cave#4",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Why must the philosophers go back into the cave?",
+   "a": "Because the city raised them for the whole; and those who rule best are those who don't want power."
+  },
+  {
+   "id": "chapters/07-the-cave#5",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Which five mathematical studies prepare for dialectic?",
+   "a": "Arithmetic, plane geometry, solid geometry, astronomy and harmonics."
+  },
+  {
+   "id": "chapters/07-the-cave#6",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "At what age does dialectic begin, and why not earlier?",
+   "a": "At 30; the young abuse refutation for sport and lose respect for everything."
+  },
+  {
+   "id": "chapters/07-the-cave#7",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "What do the future rulers do from 35 to 50?",
+   "a": "Fifteen years of service in the \"cave\": commanding in war and holding offices, to gain experience and be tested."
+  },
+  {
    "id": "concepts/city-soul-analogy#1",
    "page": "concepts/city-soul-analogy",
    "kind": "recall",
@@ -202,6 +328,34 @@
    "kind": "recall",
    "q": "What does the elenchus prove, and what not?",
    "a": "It proves that the interlocutor's claims are inconsistent together, but doesn't say which of them is false."
+  },
+  {
+   "id": "concepts/form-of-the-good#1",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "In the analogy of the sun, what corresponds to light, and what to the eye?",
+   "a": "Truth corresponds to light, the soul (intellect) to the eye, knowledge to sight."
+  },
+  {
+   "id": "concepts/form-of-the-good#2",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "What does the Form of the Good give the Forms?",
+   "a": "Knowability and being; it is itself not being, but surpasses it in dignity and power."
+  },
+  {
+   "id": "concepts/form-of-the-good#3",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "Which two views of the good does Socrates reject?",
+   "a": "That the good is pleasure (since there are bad pleasures) and that it is wisdom (since that is circular: wisdom about the good)."
+  },
+  {
+   "id": "concepts/form-of-the-good#4",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "What are the features of the Forms?",
+   "a": "They are eternal and unchanging, intelligible (not visible), completely what they are, and the cause of things being as they are."
   },
   {
    "id": "concepts/four-virtues#1",
@@ -281,6 +435,34 @@
    "a": "Simonides."
   },
   {
+   "id": "concepts/knowledge-and-opinion#1",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "What are knowledge, opinion and ignorance set over?",
+   "a": "Knowledge over what is; ignorance over what is not; opinion over what lies between, what both is and is not (the many beautiful things)."
+  },
+  {
+   "id": "concepts/knowledge-and-opinion#2",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "Why are knowledge and opinion different capacities?",
+   "a": "Because they are set over different objects and do different things: knowledge is infallible, opinion fallible."
+  },
+  {
+   "id": "concepts/knowledge-and-opinion#3",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "Who are the \"lovers of sights and sounds\"?",
+   "a": "People who go to every festival and love beautiful sounds, colours and shapes, but don't admit the beautiful itself; they have opinion, not knowledge."
+  },
+  {
+   "id": "concepts/knowledge-and-opinion#4",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "What does Gail Fine's veridical reading propose?",
+   "a": "That knowledge is of true propositions, not of another world of objects; so we can have knowledge and opinion about the same things."
+  },
+  {
    "id": "concepts/origin-of-the-city#1",
    "page": "concepts/origin-of-the-city",
    "kind": "recall",
@@ -302,6 +484,34 @@
    "a": "From luxury: the city goes beyond the limit of the necessary, needs more land and reaches for its neighbour's."
   },
   {
+   "id": "concepts/philosophers-curriculum#1",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "Why do children learn mathematics through play?",
+   "a": "Because a free person should learn nothing like a slave; forced knowledge doesn't stay in the soul, and play also shows who is gifted for what."
+  },
+  {
+   "id": "concepts/philosophers-curriculum#2",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "What makes the senses wake up reason?",
+   "a": "Contradictions: the same finger is both large and small, so reason asks what large and small are themselves."
+  },
+  {
+   "id": "concepts/philosophers-curriculum#3",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "What does Plato demand of astronomy?",
+   "a": "That it study the mathematics of motion rather than gaze at the stars; \"let the heavens alone\"."
+  },
+  {
+   "id": "concepts/philosophers-curriculum#4",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "What is the \"overview\" (synopsis) that the chosen make from age 20?",
+   "a": "Bringing the studies together to see their kinship with each other and with the nature of what is; whoever sees the whole is a dialectician."
+  },
+  {
    "id": "concepts/three-kinds-of-goods#1",
    "page": "concepts/three-kinds-of-goods",
    "kind": "recall",
@@ -321,6 +531,34 @@
    "kind": "recall",
    "q": "How do defenders answer the objection that happiness is also just a \"consequence\"?",
    "a": "Glaucon's consequences are external rewards, while happiness is an internal effect that necessarily follows from a just soul."
+  },
+  {
+   "id": "concepts/three-waves#1",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "Why is each wave needed for the next?",
+   "a": "Without a common family the guardians would have private interests; without philosophers no one could manage marriages and recognise the children's metals."
+  },
+  {
+   "id": "concepts/three-waves#2",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "With which comparison does Socrates defend the value of the ideal city even if it can't be realised?",
+   "a": "A painter who paints the most beautiful man is no worse a painter for being unable to show that such a man exists."
+  },
+  {
+   "id": "concepts/three-waves#3",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "What does Socrates say about the city \"in heaven\" (592a–b)?",
+   "a": "That it may exist nowhere on earth, but it is a model laid up in heaven for whoever wishes to see it and order himself by it."
+  },
+  {
+   "id": "concepts/three-waves#4",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "How does Socrates illustrate the unity of the city?",
+   "a": "With a finger: when it hurts, the whole person feels the pain; so pains and pleasures should be shared by the whole city."
   },
   {
    "id": "concepts/tripartite-soul#1",
@@ -349,6 +587,62 @@
    "kind": "recall",
    "q": "What is the \"homunculus\" problem with the three parts of the soul?",
    "a": "If each part has its own desires and beliefs, it's like a little person with its own soul, which would again need three parts, and so on."
+  },
+  {
+   "id": "myths/cave#1",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "In the interpretation of the cave, what do the fire and the sun correspond to?",
+   "a": "The fire to the sun in the visible world, the sun outside the cave to the Form of the Good."
+  },
+  {
+   "id": "myths/cave#2",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "What happens when the freed prisoner goes back into the cave?",
+   "a": "He can't see well in the dark, the others laugh at him for having \"ruined his eyes\", and if they could, they would kill him."
+  },
+  {
+   "id": "myths/cave#3",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "What do the prisoners in the cave hand out honours for?",
+   "a": "For whoever best notices and remembers the shadows and predicts which will come next."
+  },
+  {
+   "id": "myths/cave#4",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "What four layers does the allegory of the cave have?",
+   "a": "Epistemological (stages of knowledge), educational (turning the soul), political (return and ruling) and existential (contentment with shadows)."
+  },
+  {
+   "id": "myths/divided-line#1",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "What are the four kinds of object on the divided line, from lowest to highest?",
+   "a": "Images (shadows, reflections), visible things, mathematical objects and Forms."
+  },
+  {
+   "id": "myths/divided-line#2",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "How does the mathematician differ from the dialectician?",
+   "a": "The mathematician reasons downward from hypotheses he doesn't justify and uses diagrams; the dialectician climbs from hypotheses to an unhypothetical first principle and then reasons with Forms alone."
+  },
+  {
+   "id": "myths/divided-line#3",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "Which two segments of the divided line are always the same length?",
+   "a": "The middle ones: visible things (belief) and mathematical objects (thought)."
+  },
+  {
+   "id": "myths/divided-line#4",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "By what does Socrates rank the four states of mind?",
+   "a": "By clarity, as their objects share in truth."
   },
   {
    "id": "myths/noble-lie#1",
@@ -398,6 +692,27 @@
    "kind": "recall",
    "q": "How does Herodotus' story of Gyges differ from Plato's?",
    "a": "Herodotus has no magic ring: King Candaules forces Gyges to watch the queen in secret, and she then orders him to kill the king or die."
+  },
+  {
+   "id": "myths/ship-of-state#1",
+   "page": "myths/ship-of-state",
+   "kind": "recall",
+   "q": "In the image of the ship, who is the owner and who are the sailors?",
+   "a": "The owner (big, deaf, short-sighted) is the people; the sailors fighting over the helm are politicians and demagogues."
+  },
+  {
+   "id": "myths/ship-of-state#2",
+   "page": "myths/ship-of-state",
+   "kind": "recall",
+   "q": "What do the sailors call the true navigator?",
+   "a": "A \"stargazer\" and a babbler; they don't consider him useful."
+  },
+  {
+   "id": "myths/ship-of-state#3",
+   "page": "myths/ship-of-state",
+   "kind": "recall",
+   "q": "What does Aristotle object to Plato's assumption that ruling is a skill?",
+   "a": "That the one who lives in a house judges it better than the builder; the people may not know how to steer, but they can judge the result."
   },
   {
    "id": "practices/reading-the-republic#1",
@@ -584,6 +899,132 @@
    "a": "Sokrat je dokazal, da je notranji red duše dober, ne pa, da vodi v navadno pravično ravnanje do drugih."
   },
   {
+   "id": "chapters/05-three-waves#1",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "Kateri so trije valovi?",
+   "a": "Ženske varuhinje z enako vzgojo in nalogami; skupne žene in otroci brez zasebne družine; filozofi vladarji."
+  },
+  {
+   "id": "chapters/05-three-waves#2",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "S katerim primerom Sokrat pokaže, da razlika med spoloma ni razlika v naravi za delo?",
+   "a": "Plešast in kosmat človek se razlikujeta, a sta lahko oba čevljarja; tudi ženske se od moških razlikujejo le po tem, da rojevajo."
+  },
+  {
+   "id": "chapters/05-three-waves#3",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "Kako vladarji prirejajo poroke varuhov?",
+   "a": "Z goljufivim žrebom: najboljši se parijo z najboljšimi, drugi pa za izid krivijo srečo."
+  },
+  {
+   "id": "chapters/05-three-waves#4",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "Zakaj je odprava zasebne družine po Sokratu dobra za mesto?",
+   "a": "Ker vsi rečejo »moje« o istih stvareh; mesto je enotno kot eno telo in ni sporov o lastnini in sorodnikih."
+  },
+  {
+   "id": "chapters/05-three-waves#5",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "Kaj pravi Sokrat o filozofih in kraljih?",
+   "a": "Da nesreč mest in človeštva ne bo konec, dokler filozofi ne postanejo kralji ali kralji resnično filozofi."
+  },
+  {
+   "id": "chapters/05-three-waves#6",
+   "page": "chapters/05-three-waves",
+   "kind": "recall",
+   "q": "Kako Aristotel ugovarja skupni družini?",
+   "a": "Kar je skupno vsem, za to nihče ne skrbi; ljubezen do tisoč otrok je razredčena kot malo medu v veliko vode."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#1",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "Kako Sokrat odgovori na ugovor, da so filozofi neuporabni?",
+   "a": "S prispodobo o ladji: neuporabnost ni krivda krmarja (filozofa), ampak mornarjev in lastnika, ki ga ne znajo uporabiti."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#2",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "Kdo po Sokratu pokvari filozofske narave?",
+   "a": "Množica, »največji sofist«, s hrupnim hvaljenjem in grajanjem v gledališčih, sodiščih in zborih; sofisti le prodajajo, kar ji je všeč."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#3",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "Kaj sonce daje vidnemu svetu in kaj ideja dobrega umljivemu?",
+   "a": "Sonce daje svetlobo (vidnost) in rast; dobro daje umljivim stvarem spoznavnost in bit, samo pa je onkraj biti."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#4",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "Katera so štiri stanja duha na razdeljeni črti?",
+   "a": "Domišljija (sence, odsevi), verjetje (vidne stvari), razumsko mišljenje (matematika) in umevanje (dialektika, ideje)."
+  },
+  {
+   "id": "chapters/06-ship-sun-line#5",
+   "page": "chapters/06-ship-sun-line",
+   "kind": "recall",
+   "q": "Zakaj Sokrat ideje dobrega ne razloži neposredno?",
+   "a": "Ker pravi, da nima znanja o njej; ponudi le njenega »potomca«, sonce."
+  },
+  {
+   "id": "chapters/07-the-cave#1",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Kaj vidijo jetniki v votlini in kaj imajo za resničnost?",
+   "a": "Sence kipov in predmetov, ki jih nosijo za zidom pred ognjem; sence in odmeve imajo za edino resničnost."
+  },
+  {
+   "id": "chapters/07-the-cave#2",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "V kakšnem vrstnem redu osvobojeni jetnik zunaj vidi stvari?",
+   "a": "Najprej sence, nato odseve v vodi, nato stvari same, nato nebo ponoči in nazadnje sonce samo."
+  },
+  {
+   "id": "chapters/07-the-cave#3",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Kaj je po Sokratu vzgoja?",
+   "a": "Obrat vse duše od nastajajočega k bivajočemu; zmožnost spoznanja je že v duši, ni je treba vstaviti."
+  },
+  {
+   "id": "chapters/07-the-cave#4",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Zakaj se morajo filozofi vrniti v votlino?",
+   "a": "Ker jih je mesto vzgojilo za celoto; najbolje vladajo tisti, ki si oblasti ne želijo."
+  },
+  {
+   "id": "chapters/07-the-cave#5",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Katerih pet matematičnih naukov pripravi na dialektiko?",
+   "a": "Aritmetika, ravninska geometrija, stereometrija, astronomija in harmonija."
+  },
+  {
+   "id": "chapters/07-the-cave#6",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Pri kateri starosti se začne dialektika in zakaj ne prej?",
+   "a": "Pri 30 letih; mladi zlorabijo pobijanje za zabavo in izgubijo spoštovanje do vsega."
+  },
+  {
+   "id": "chapters/07-the-cave#7",
+   "page": "chapters/07-the-cave",
+   "kind": "recall",
+   "q": "Kaj počnejo bodoči vladarji od 35. do 50. leta?",
+   "a": "Petnajst let služijo v »votlini«: vodijo vojsko in urade, da pridobijo izkušnje in se preizkusijo."
+  },
+  {
    "id": "concepts/city-soul-analogy#1",
    "page": "concepts/city-soul-analogy",
    "kind": "recall",
@@ -624,6 +1065,34 @@
    "kind": "recall",
    "q": "Kaj elenchos dokaže in česa ne?",
    "a": "Dokaže, da sogovornikove trditve skupaj niso dosledne, ne pove pa, katera je napačna."
+  },
+  {
+   "id": "concepts/form-of-the-good#1",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "Kaj v prispodobi o soncu ustreza svetlobi in kaj očesu?",
+   "a": "Svetlobi ustreza resnica, očesu duša (um), vidu spoznanje."
+  },
+  {
+   "id": "concepts/form-of-the-good#2",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "Kaj daje ideja dobrega idejam?",
+   "a": "Spoznavnost in bit; samo pa ni bit, ampak jo presega po dostojanstvu in moči."
+  },
+  {
+   "id": "concepts/form-of-the-good#3",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "Kateri dve mnenji o dobrem Sokrat zavrne?",
+   "a": "Da je dobro užitek (ker obstajajo slabi užitki) in da je razumnost (ker je to krožno: razumnost o dobrem)."
+  },
+  {
+   "id": "concepts/form-of-the-good#4",
+   "page": "concepts/form-of-the-good",
+   "kind": "recall",
+   "q": "Kakšne so lastnosti idej?",
+   "a": "So večne in nespremenljive, umljive (ne vidne), popolnoma tisto, kar so, in vzrok, da so stvari take, kot so."
   },
   {
    "id": "concepts/four-virtues#1",
@@ -703,6 +1172,34 @@
    "a": "Simonid."
   },
   {
+   "id": "concepts/knowledge-and-opinion#1",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "Na kaj se nanašajo spoznanje, mnenje in nevednost?",
+   "a": "Spoznanje na to, kar je; nevednost na to, česar ni; mnenje na tisto vmes, kar je in hkrati ni (mnoge lepe stvari)."
+  },
+  {
+   "id": "concepts/knowledge-and-opinion#2",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "Zakaj sta spoznanje in mnenje različni zmožnosti?",
+   "a": "Ker se nanašata na različne predmete in naredita različno: spoznanje je nezmotljivo, mnenje zmotljivo."
+  },
+  {
+   "id": "concepts/knowledge-and-opinion#3",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "Kdo so »ljubitelji prizorov in zvokov«?",
+   "a": "Ljudje, ki hodijo na vse praznike in ljubijo lepe glasove, barve in oblike, ne priznajo pa lepega samega; imajo mnenje, ne spoznanja."
+  },
+  {
+   "id": "concepts/knowledge-and-opinion#4",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "recall",
+   "q": "Kaj predlaga veridično branje Gail Fine?",
+   "a": "Da se spoznanje nanaša na resnične trditve, ne na drug svet predmetov; zato lahko imamo spoznanje in mnenje o istih stvareh."
+  },
+  {
    "id": "concepts/origin-of-the-city#1",
    "page": "concepts/origin-of-the-city",
    "kind": "recall",
@@ -724,6 +1221,34 @@
    "a": "Iz razkošja: mesto preseže meje nujnega, potrebuje več zemlje in poseže po sosedovi."
   },
   {
+   "id": "concepts/philosophers-curriculum#1",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "Zakaj otroci matematiko učijo z igro?",
+   "a": "Ker svoboden človek se ne sme ničesar učiti kot suženj; prisilno znanje ne ostane v duši, igra pa pokaže tudi, kdo je za kaj nadarjen."
+  },
+  {
+   "id": "concepts/philosophers-curriculum#2",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "Kaj povzroči, da čuti zbudijo razum?",
+   "a": "Protislovja: isti prst je hkrati velik in majhen, zato razum vpraša, kaj sta veliko in majhno sama."
+  },
+  {
+   "id": "concepts/philosophers-curriculum#3",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "Kaj zahteva Platon od astronomije?",
+   "a": "Da preučuje matematiko gibanja, ne pa gleda zvezd; »nebo naj pustimo pri miru«."
+  },
+  {
+   "id": "concepts/philosophers-curriculum#4",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "recall",
+   "q": "Kaj je »pregled« (synopsis), ki ga izbranci delajo od 20. leta?",
+   "a": "Povezovanje naukov, da vidijo njihovo sorodstvo med sabo in z naravo bivajočega; kdor vidi celoto, je dialektik."
+  },
+  {
    "id": "concepts/three-kinds-of-goods#1",
    "page": "concepts/three-kinds-of-goods",
    "kind": "recall",
@@ -743,6 +1268,34 @@
    "kind": "recall",
    "q": "Kako zagovorniki odgovorijo na ugovor, da je sreča tudi le »posledica«?",
    "a": "Glavkonove posledice so zunanje nagrade, sreča pa je notranji učinek, ki nujno izhaja iz pravične duše."
+  },
+  {
+   "id": "concepts/three-waves#1",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "Zakaj je vsak val nujen za naslednjega?",
+   "a": "Brez skupne družine bi varuhi imeli zasebne interese; brez filozofov ne bi bilo nikogar, ki bi znal voditi poroke in prepoznati kovine otrok."
+  },
+  {
+   "id": "concepts/three-waves#2",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "S katero primero Sokrat zagovarja vrednost idealnega mesta, tudi če ga ni mogoče uresničiti?",
+   "a": "S slikarjem, ki nariše najlepšega človeka; ni slabši slikar, če ne more pokazati, da tak človek obstaja."
+  },
+  {
+   "id": "concepts/three-waves#3",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "Kaj pravi Sokrat o mestu »v nebesih« (592a–b)?",
+   "a": "Da ga morda ni nikjer na zemlji, a je vzorec v nebesih za tistega, ki ga hoče videti in po njem urediti sebe."
+  },
+  {
+   "id": "concepts/three-waves#4",
+   "page": "concepts/three-waves",
+   "kind": "recall",
+   "q": "Kako Sokrat ponazori enotnost mesta?",
+   "a": "S prstom: ko ga boli, čuti bolečino ves človek; tako naj bodo bolečine in užitki skupni vsemu mestu."
   },
   {
    "id": "concepts/tripartite-soul#1",
@@ -771,6 +1324,62 @@
    "kind": "recall",
    "q": "Kaj je problem »homunkulov« pri treh delih duše?",
    "a": "Če ima vsak del svoje želje in mnenja, je kot majhen človek z lastno dušo, ki bi spet morala imeti tri dele, in tako naprej."
+  },
+  {
+   "id": "myths/cave#1",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "Čemu v razlagi votline ustrezata ogenj in sonce?",
+   "a": "Ogenj soncu v vidnem svetu, sonce zunaj votline ideji dobrega."
+  },
+  {
+   "id": "myths/cave#2",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "Kaj se zgodi, ko se osvobojeni jetnik vrne v votlino?",
+   "a": "V temi ne vidi dobro, drugi se mu smejijo, ker si je »pokvaril oči«, in če bi ga lahko, bi ga ubili."
+  },
+  {
+   "id": "myths/cave#3",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "Za kaj jetniki v votlini delijo časti?",
+   "a": "Za tistega, ki najbolje opazi in si zapomni sence ter napove, katera bo prišla naslednja."
+  },
+  {
+   "id": "myths/cave#4",
+   "page": "myths/cave",
+   "kind": "recall",
+   "q": "Katere štiri plasti ima prispodoba o votlini?",
+   "a": "Spoznavno (stopnje spoznanja), vzgojno (obrat duše), politično (vrnitev in vladanje) in eksistencialno (zadovoljstvo s sencami)."
+  },
+  {
+   "id": "myths/divided-line#1",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "Katere štiri vrste predmetov so na razdeljeni črti, od najnižje do najvišje?",
+   "a": "Podobe (sence, odsevi), vidne stvari, matematični predmeti in ideje."
+  },
+  {
+   "id": "myths/divided-line#2",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "Kako se matematik razlikuje od dialektika?",
+   "a": "Matematik sklepa navzdol iz predpostavk, ki jih ne utemelji, in uporablja risbe; dialektik se iz predpostavk dvigne do nepredpostavljenega počela in nato sklepa le z idejami."
+  },
+  {
+   "id": "myths/divided-line#3",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "Katera dva dela razdeljene črte sta vedno enako dolga?",
+   "a": "Srednja dela: vidne stvari (verjetje) in matematični predmeti (razumsko mišljenje)."
+  },
+  {
+   "id": "myths/divided-line#4",
+   "page": "myths/divided-line",
+   "kind": "recall",
+   "q": "Po čem Sokrat razvrsti štiri stanja duha?",
+   "a": "Po jasnosti, kot so predmeti deležni resnice."
   },
   {
    "id": "myths/noble-lie#1",
@@ -820,6 +1429,27 @@
    "kind": "recall",
    "q": "Kako se Herodotova zgodba o Gigu razlikuje od Platonove?",
    "a": "Pri Herodotu ni čarobnega prstana: kralj Kandavl prisili Giga, da skrivaj gleda kraljico, ta pa mu nato ukaže, naj ubije kralja ali umre."
+  },
+  {
+   "id": "myths/ship-of-state#1",
+   "page": "myths/ship-of-state",
+   "kind": "recall",
+   "q": "Kdo je v prispodobi o ladji lastnik in kdo mornarji?",
+   "a": "Lastnik (velik, gluh, kratkoviden) je ljudstvo; mornarji, ki se prepirajo za krmilo, so politiki in demagogi."
+  },
+  {
+   "id": "myths/ship-of-state#2",
+   "page": "myths/ship-of-state",
+   "kind": "recall",
+   "q": "Kako mornarji imenujejo pravega krmarja?",
+   "a": "»Zvezdogled« in klepetulo; nimajo ga za uporabnega."
+  },
+  {
+   "id": "myths/ship-of-state#3",
+   "page": "myths/ship-of-state",
+   "kind": "recall",
+   "q": "Kaj Aristotel ugovarja Platonovi predpostavki, da je vladanje veščina?",
+   "a": "Da o hiši bolje sodi tisti, ki v njej živi, kot zidar; ljudstvo morda ne zna krmariti, zna pa presoditi rezultat."
   },
   {
    "id": "practices/reading-the-republic#1",

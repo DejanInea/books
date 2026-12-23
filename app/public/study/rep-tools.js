@@ -134,6 +134,7 @@ const SEG_COL = { A: "#e3ddd2", B: "#e8b89a", C: "#a9c8d8", D: "#2f6f8f" };
 
 function mountLine(el, lang) {
   const tx = LINE_T[lang] || LINE_T.en;
+  const pc = (x) => (x * 100).toFixed(1).replace(".", lang === "sl" ? "," : ".") + " %";
   let k = 2, mode = 0;
   el.classList.add("simw", "toolw", "rep-line");
   el.innerHTML = `
@@ -149,16 +150,16 @@ function mountLine(el, lang) {
       const h = s[key] * H; y -= h;
       out += `<rect x="${x}" y="${y.toFixed(1)}" width="26" height="${h.toFixed(1)}" fill="${SEG_COL[key]}" stroke="#555"/>`;
       out += `<text x="${x + 13}" y="${(y + h / 2 + 4).toFixed(1)}" font-size="11" text-anchor="middle" fill="${key === "D" ? "#fff" : "#222"}">${key}</text>`;
-      out += `<text x="${x + 36}" y="${(y + h / 2 + 4).toFixed(1)}" font-size="10.5">${esc(tx.seg[key][mode])} · ${(s[key] * 100).toFixed(1)} %</text>`;
+      out += `<text x="${x + 36}" y="${(y + h / 2 + 4).toFixed(1)}" font-size="10.5">${esc(tx.seg[key][mode])} · ${pc(s[key])}</text>`;
     }
     const vis = (s.A + s.B) * H;
     out += `<text x="12" y="${(315 - vis / 2).toFixed(0)}" font-size="9" transform="rotate(-90 12 ${(315 - vis / 2).toFixed(0)})" text-anchor="middle">${esc(tx.visible)}</text>`;
     out += `<text x="12" y="${(15 + (H - vis) / 2).toFixed(0)}" font-size="9" transform="rotate(-90 12 ${(15 + (H - vis) / 2).toFixed(0)})" text-anchor="middle">${esc(tx.intel)}</text>`;
     el.querySelector("[data-svg]").innerHTML = out;
-    el.querySelector("[data-eq]").textContent = tx.eq((s.B * 100).toFixed(1) + " %", (s.C * 100).toFixed(1) + " %");
+    el.querySelector("[data-eq]").textContent = tx.eq(pc(s.B), pc(s.C));
     el.querySelectorAll("[data-m]").forEach((b) => b.classList.toggle("on", +b.dataset.m === mode));
   };
-  el.querySelector('[data-p="k"]').oninput = (e) => { k = +e.target.value; el.querySelector('[data-o="k"]').textContent = k; draw(); };
+  el.querySelector('[data-p="k"]').oninput = (e) => { k = +e.target.value; el.querySelector('[data-o="k"]').textContent = lang === "sl" ? String(k).replace(".", ",") : k; draw(); };
   el.querySelectorAll("[data-m]").forEach((b) => (b.onclick = () => { mode = +b.dataset.m; draw(); }));
   draw();
 }

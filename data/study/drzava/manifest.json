@@ -57,6 +57,48 @@
     "confidence": "high"
    }
   },
+  "chapters/05-three-waves": {
+   "en": {
+    "title": "Book V: The Three Waves",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "V. knjiga: Trije valovi",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
+  "chapters/06-ship-sun-line": {
+   "en": {
+    "title": "Book VI: The Ship, the Sun and the Line",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "VI. knjiga: Ladja, sonce in črta",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "chapters/07-the-cave": {
+   "en": {
+    "title": "Book VII: The Cave",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "VII. knjiga: Votlina",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
   "concepts/city-soul-analogy": {
    "en": {
     "title": "The city–soul analogy",
@@ -82,6 +124,20 @@
     "title": "Sokratovo pobijanje (elenchos)",
     "type": "concept",
     "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/form-of-the-good": {
+   "en": {
+    "title": "The Form of the Good and the sun",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Ideja dobrega in sonce",
+    "type": "concept",
+    "chapter": 6,
     "confidence": "high"
    }
   },
@@ -127,6 +183,20 @@
     "confidence": "high"
    }
   },
+  "concepts/knowledge-and-opinion": {
+   "en": {
+    "title": "Knowledge and opinion",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Spoznanje in mnenje",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "high"
+   }
+  },
   "concepts/origin-of-the-city": {
    "en": {
     "title": "The origin of the city",
@@ -141,6 +211,20 @@
     "confidence": "high"
    }
   },
+  "concepts/philosophers-curriculum": {
+   "en": {
+    "title": "The education of philosopher-rulers",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Vzgoja filozofov vladarjev",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
   "concepts/three-kinds-of-goods": {
    "en": {
     "title": "Three kinds of goods",
@@ -152,6 +236,20 @@
     "title": "Tri vrste dobrin",
     "type": "concept",
     "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/three-waves": {
+   "en": {
+    "title": "Women guardians, common family, philosopher-kings",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Ženske varuhinje, skupna družina, filozofi vladarji",
+    "type": "concept",
+    "chapter": 5,
     "confidence": "high"
    }
   },
@@ -183,6 +281,34 @@
     "confidence": "high"
    }
   },
+  "myths/cave": {
+   "en": {
+    "title": "The allegory of the cave",
+    "type": "myth",
+    "chapter": 7,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Prispodoba o votlini",
+    "type": "myth",
+    "chapter": 7,
+    "confidence": "high"
+   }
+  },
+  "myths/divided-line": {
+   "en": {
+    "title": "The divided line",
+    "type": "myth",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Razdeljena črta",
+    "type": "myth",
+    "chapter": 6,
+    "confidence": "high"
+   }
+  },
   "myths/noble-lie": {
    "en": {
     "title": "The noble lie (myth of the metals)",
@@ -208,6 +334,20 @@
     "title": "Gigov prstan",
     "type": "myth",
     "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "myths/ship-of-state": {
+   "en": {
+    "title": "The ship of state",
+    "type": "myth",
+    "chapter": 6,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Ladja države",
+    "type": "myth",
+    "chapter": 6,
     "confidence": "high"
    }
   },
