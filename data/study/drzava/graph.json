@@ -64,12 +64,57 @@
    }
   },
   {
+   "id": "chapters/08-decline-of-regimes",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Book VIII: The Decline of Constitutions",
+    "sl": "VIII. knjiga: Propad ureditev"
+   }
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Book IX: The Tyrant and Happiness",
+    "sl": "IX. knjiga: Tiran in sreča"
+   }
+  },
+  {
+   "id": "chapters/10-poetry-and-er",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "Book X: Poetry and the Myth of Er",
+    "sl": "X. knjiga: Pesništvo in mit o Eru"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/city-soul-analogy",
    "type": "concept",
    "chapter": 2,
    "title": {
     "en": "The city–soul analogy",
     "sl": "Primerjava mesta in duše"
+   }
+  },
+  {
+   "id": "concepts/democracy-critique",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Plato's critique of democracy",
+    "sl": "Platonova kritika demokracije"
    }
   },
   {
@@ -127,6 +172,15 @@
    }
   },
   {
+   "id": "concepts/mimesis-and-poetry",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Mimesis and the quarrel with poetry",
+    "sl": "Posnemanje in spor s pesništvom"
+   }
+  },
+  {
    "id": "concepts/origin-of-the-city",
    "type": "concept",
    "chapter": 2,
@@ -145,12 +199,30 @@
    }
   },
   {
+   "id": "concepts/regime-decline",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Five constitutions, five souls",
+    "sl": "Pet ureditev, pet duš"
+   }
+  },
+  {
    "id": "concepts/three-kinds-of-goods",
    "type": "concept",
    "chapter": 2,
    "title": {
     "en": "Three kinds of goods",
     "sl": "Tri vrste dobrin"
+   }
+  },
+  {
+   "id": "concepts/three-proofs",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Three proofs that the just are happier",
+    "sl": "Trije dokazi, da so pravični srečnejši"
    }
   },
   {
@@ -169,6 +241,33 @@
    "title": {
     "en": "The three parts of the soul",
     "sl": "Trije deli duše"
+   }
+  },
+  {
+   "id": "concepts/tyrannical-soul",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "The tyrannical soul",
+    "sl": "Tiranska duša"
+   }
+  },
+  {
+   "id": "critiques/criticism",
+   "type": "critique",
+   "chapter": 10,
+   "title": {
+    "en": "Critics of the Republic",
+    "sl": "Kritiki Države"
+   }
+  },
+  {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
    }
   },
   {
@@ -196,6 +295,15 @@
    "title": {
     "en": "The divided line",
     "sl": "Razdeljena črta"
+   }
+  },
+  {
+   "id": "myths/myth-of-er",
+   "type": "myth",
+   "chapter": 10,
+   "title": {
+    "en": "The myth of Er",
+    "sl": "Mit o Eru"
    }
   },
   {
@@ -290,6 +398,10 @@
   ],
   [
    "chapters/03-educating-guardians",
+   "concepts/mimesis-and-poetry"
+  ],
+  [
+   "chapters/03-educating-guardians",
    "myths/noble-lie"
   ],
   [
@@ -330,6 +442,10 @@
   ],
   [
    "chapters/05-three-waves",
+   "critiques/criticism"
+  ],
+  [
+   "chapters/05-three-waves",
    "chapters/06-ship-sun-line"
   ],
   [
@@ -343,6 +459,10 @@
   [
    "chapters/06-ship-sun-line",
    "myths/divided-line"
+  ],
+  [
+   "chapters/06-ship-sun-line",
+   "concepts/democracy-critique"
   ],
   [
    "chapters/06-ship-sun-line",
@@ -373,6 +493,118 @@
    "concepts/form-of-the-good"
   ],
   [
+   "chapters/07-the-cave",
+   "chapters/08-decline-of-regimes"
+  ],
+  [
+   "chapters/08-decline-of-regimes",
+   "concepts/regime-decline"
+  ],
+  [
+   "chapters/08-decline-of-regimes",
+   "concepts/democracy-critique"
+  ],
+  [
+   "chapters/08-decline-of-regimes",
+   "chapters/09-tyrant-and-happiness"
+  ],
+  [
+   "chapters/08-decline-of-regimes",
+   "myths/noble-lie"
+  ],
+  [
+   "chapters/09-tyrant-and-happiness",
+   "concepts/tyrannical-soul"
+  ],
+  [
+   "chapters/09-tyrant-and-happiness",
+   "concepts/three-proofs"
+  ],
+  [
+   "chapters/09-tyrant-and-happiness",
+   "concepts/tripartite-soul"
+  ],
+  [
+   "chapters/09-tyrant-and-happiness",
+   "index"
+  ],
+  [
+   "chapters/09-tyrant-and-happiness",
+   "chapters/10-poetry-and-er"
+  ],
+  [
+   "chapters/09-tyrant-and-happiness",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "chapters/10-poetry-and-er",
+   "concepts/mimesis-and-poetry"
+  ],
+  [
+   "chapters/10-poetry-and-er",
+   "myths/myth-of-er"
+  ],
+  [
+   "chapters/10-poetry-and-er",
+   "critiques/criticism"
+  ],
+  [
+   "chapters/10-poetry-and-er",
+   "concepts/guardian-education"
+  ],
+  [
+   "chapters/01-what-is-justice",
+   "chapters/10-poetry-and-er"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/justice-definitions"
+  ],
+  [
+   "cheat-sheet",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "cheat-sheet",
+   "myths/noble-lie"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/tripartite-soul"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/three-waves"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/form-of-the-good"
+  ],
+  [
+   "cheat-sheet",
+   "myths/cave"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/regime-decline"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/three-proofs"
+  ],
+  [
+   "cheat-sheet",
+   "myths/myth-of-er"
+  ],
+  [
+   "cheat-sheet",
+   "critiques/criticism"
+  ],
+  [
+   "cheat-sheet",
+   "myths/divided-line"
+  ],
+  [
    "concepts/city-soul-analogy",
    "index"
   ],
@@ -383,6 +615,26 @@
   [
    "concepts/city-soul-analogy",
    "concepts/four-virtues"
+  ],
+  [
+   "concepts/city-soul-analogy",
+   "concepts/regime-decline"
+  ],
+  [
+   "concepts/democracy-critique",
+   "index"
+  ],
+  [
+   "concepts/democracy-critique",
+   "myths/ship-of-state"
+  ],
+  [
+   "concepts/democracy-critique",
+   "concepts/regime-decline"
+  ],
+  [
+   "concepts/democracy-critique",
+   "critiques/criticism"
   ],
   [
    "concepts/elenchus",
@@ -426,6 +678,14 @@
   ],
   [
    "concepts/guardian-education",
+   "critiques/criticism"
+  ],
+  [
+   "concepts/guardian-education",
+   "concepts/mimesis-and-poetry"
+  ],
+  [
+   "concepts/guardian-education",
    "concepts/philosophers-curriculum"
   ],
   [
@@ -445,6 +705,18 @@
    "myths/divided-line"
   ],
   [
+   "concepts/form-of-the-good",
+   "concepts/mimesis-and-poetry"
+  ],
+  [
+   "concepts/mimesis-and-poetry",
+   "concepts/tripartite-soul"
+  ],
+  [
+   "concepts/democracy-critique",
+   "concepts/origin-of-the-city"
+  ],
+  [
    "concepts/four-virtues",
    "concepts/origin-of-the-city"
   ],
@@ -461,12 +733,40 @@
    "myths/divided-line"
   ],
   [
+   "concepts/regime-decline",
+   "index"
+  ],
+  [
+   "concepts/regime-decline",
+   "concepts/tripartite-soul"
+  ],
+  [
+   "concepts/regime-decline",
+   "concepts/tyrannical-soul"
+  ],
+  [
+   "concepts/three-kinds-of-goods",
+   "concepts/three-proofs"
+  ],
+  [
    "concepts/three-kinds-of-goods",
    "index"
   ],
   [
    "concepts/three-kinds-of-goods",
    "myths/ring-of-gyges"
+  ],
+  [
+   "concepts/three-proofs",
+   "index"
+  ],
+  [
+   "concepts/three-proofs",
+   "concepts/tyrannical-soul"
+  ],
+  [
+   "concepts/three-proofs",
+   "concepts/tripartite-soul"
   ],
   [
    "concepts/three-waves",
@@ -477,8 +777,148 @@
    "concepts/three-waves"
   ],
   [
+   "concepts/three-waves",
+   "critiques/criticism"
+  ],
+  [
    "concepts/tripartite-soul",
    "index"
+  ],
+  [
+   "concepts/tripartite-soul",
+   "concepts/tyrannical-soul"
+  ],
+  [
+   "concepts/tyrannical-soul",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "chapters/04-justice-defined",
+   "critiques/criticism"
+  ],
+  [
+   "concepts/city-soul-analogy",
+   "critiques/criticism"
+  ],
+  [
+   "concepts/form-of-the-good",
+   "critiques/criticism"
+  ],
+  [
+   "critiques/criticism",
+   "index"
+  ],
+  [
+   "critiques/criticism",
+   "myths/noble-lie"
+  ],
+  [
+   "critiques/criticism",
+   "myths/ship-of-state"
+  ],
+  [
+   "concepts/justice-definitions",
+   "glossary"
+  ],
+  [
+   "concepts/elenchus",
+   "glossary"
+  ],
+  [
+   "chapters/01-what-is-justice",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/reading-the-republic"
+  ],
+  [
+   "concepts/three-kinds-of-goods",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "concepts/city-soul-analogy",
+   "glossary"
+  ],
+  [
+   "concepts/origin-of-the-city",
+   "glossary"
+  ],
+  [
+   "concepts/guardian-education",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "myths/noble-lie"
+  ],
+  [
+   "concepts/four-virtues",
+   "glossary"
+  ],
+  [
+   "concepts/tripartite-soul",
+   "glossary"
+  ],
+  [
+   "concepts/three-waves",
+   "glossary"
+  ],
+  [
+   "concepts/knowledge-and-opinion",
+   "glossary"
+  ],
+  [
+   "concepts/form-of-the-good",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "myths/ship-of-state"
+  ],
+  [
+   "glossary",
+   "myths/divided-line"
+  ],
+  [
+   "glossary",
+   "myths/cave"
+  ],
+  [
+   "concepts/philosophers-curriculum",
+   "glossary"
+  ],
+  [
+   "chapters/08-decline-of-regimes",
+   "glossary"
+  ],
+  [
+   "concepts/regime-decline",
+   "glossary"
+  ],
+  [
+   "concepts/democracy-critique",
+   "glossary"
+  ],
+  [
+   "concepts/tyrannical-soul",
+   "glossary"
+  ],
+  [
+   "concepts/three-proofs",
+   "glossary"
+  ],
+  [
+   "concepts/mimesis-and-poetry",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "myths/myth-of-er"
   ],
   [
    "index",
@@ -494,6 +934,14 @@
   ],
   [
    "chapters/06-ship-sun-line",
+   "index"
+  ],
+  [
+   "chapters/08-decline-of-regimes",
+   "index"
+  ],
+  [
+   "chapters/10-poetry-and-er",
    "index"
   ],
   [
@@ -521,6 +969,10 @@
    "myths/cave"
   ],
   [
+   "index",
+   "myths/myth-of-er"
+  ],
+  [
    "myths/cave",
    "myths/divided-line"
   ],
@@ -529,8 +981,28 @@
    "myths/cave"
   ],
   [
+   "chapters/01-what-is-justice",
+   "myths/myth-of-er"
+  ],
+  [
+   "myths/myth-of-er",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "concepts/tyrannical-soul",
+   "myths/myth-of-er"
+  ],
+  [
+   "concepts/regime-decline",
+   "myths/noble-lie"
+  ],
+  [
    "index",
    "myths/ship-of-state"
+  ],
+  [
+   "critiques/criticism",
+   "practices/reading-the-republic"
   ],
   [
    "concepts/elenchus",

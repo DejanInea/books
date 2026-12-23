@@ -288,6 +288,132 @@
    "a": "Fifteen years of service in the \"cave\": commanding in war and holding offices, to gain experience and be tested."
   },
   {
+   "id": "chapters/08-decline-of-regimes#1",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "In what order do the constitutions degenerate?",
+   "a": "Aristocracy, timocracy, oligarchy, democracy, tyranny."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#2",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "Why, according to Plato, does even the ideal city decay?",
+   "a": "Because everything that comes into being passes away: the rulers get the nuptial number wrong, children of worse nature are born, the metals mix and faction arises."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#3",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "What does timocracy value, and which cities are its model?",
+   "a": "Honour and war instead of wisdom; Sparta and Crete are the model."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#4",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "Which fault of oligarchy does the comparison with the navigator expose?",
+   "a": "That power goes by wealth, as if a navigator were chosen by his riches rather than his knowledge."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#5",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "How does Plato describe the democratic man?",
+   "a": "He treats all desires as equal and lives day by day: drinking today, exercising tomorrow, then doing philosophy or politics; he has neither order nor necessity."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#6",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "How does democracy turn into tyranny?",
+   "a": "Excessive freedom becomes excessive slavery: the people choose a champion against the rich, he tastes blood, demands a guard, stirs up wars and enslaves the people."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#1",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "What are lawless desires, and when do they show themselves?",
+   "a": "Unnecessary desires that stop at nothing (sex with one's mother, murder); they show themselves in dreams, when reason sleeps."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#2",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "What is Eros in the tyrannical soul?",
+   "a": "\"A great winged drone\", a master passion that seducers plant in the soul and that leads all the other desires."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#3",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "What is Glaucon's verdict on the happiness of the five types of man?",
+   "a": "Happiest is the kingly (aristocratic) man, then the timocratic, oligarchic, democratic, and most wretched the tyrannical."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#4",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Why can only the philosopher judge which pleasure is best?",
+   "a": "Because he has tasted all three kinds of pleasure (learning, honour and gain) and has wisdom and argument; the others don't know the pleasure of learning."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#5",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "How many times more pleasantly does the king live than the tyrant?",
+   "a": "729 times (9³)."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#6",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Where is the ideal city at the end of Book IX?",
+   "a": "Perhaps nowhere on earth; it is a model laid up in heaven for whoever wishes to see it and order himself by it."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#1",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Which three beds does Socrates distinguish?",
+   "a": "The Form of bed (made by the god), the bed the carpenter makes, and the bed the painter paints; the painter is third from the truth."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#2",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "What is the greatest charge against poetry?",
+   "a": "That it corrupts even good people, because it feeds the emotions (grief, laughter) that reason should master."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#3",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "What is the \"ancient quarrel\"?",
+   "a": "The quarrel between philosophy and poetry; Socrates is ready to readmit poetry if someone shows in prose that it is useful."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#4",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "How does Socrates prove the immortality of the soul?",
+   "a": "Everything is destroyed by its own evil; the soul's own evil is injustice, which doesn't destroy it, so nothing destroys the soul."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#5",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Who tells the myth at the end of the Republic, and what happens to him?",
+   "a": "Er of Pamphylia, who falls in battle, revives on the pyre after twelve days and tells what he saw in the other world."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#6",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "How does Aristotle answer Plato's charge against tragedy?",
+   "a": "With catharsis: through pity and fear tragedy purges the emotions rather than feeding them."
+  },
+  {
    "id": "concepts/city-soul-analogy#1",
    "page": "concepts/city-soul-analogy",
    "kind": "recall",
@@ -307,6 +433,27 @@
    "kind": "recall",
    "q": "How does Plato himself handle people without ruling reason?",
    "a": "They should have the rule of reason from outside, from the philosophers (590c–d)."
+  },
+  {
+   "id": "concepts/democracy-critique#1",
+   "page": "concepts/democracy-critique",
+   "kind": "recall",
+   "q": "What are Plato's five objections to democracy?",
+   "a": "Ruling is a skill; the crowd can't tell the good from the pleasant; equality for equals and unequals; freedom without order; democracy breeds tyranny."
+  },
+  {
+   "id": "concepts/democracy-critique#2",
+   "page": "concepts/democracy-critique",
+   "kind": "recall",
+   "q": "Why does Plato call democracy \"a bazaar of constitutions\"?",
+   "a": "Because every kind of life and constitution is found there; whoever is looking for a model city can choose one there."
+  },
+  {
+   "id": "concepts/democracy-critique#3",
+   "page": "concepts/democracy-critique",
+   "kind": "recall",
+   "q": "Where does Popper see the advantage of democracy?",
+   "a": "In being able to remove bad rulers without violence, not in picking the best."
   },
   {
    "id": "concepts/elenchus#1",
@@ -463,6 +610,34 @@
    "a": "That knowledge is of true propositions, not of another world of objects; so we can have knowledge and opinion about the same things."
   },
   {
+   "id": "concepts/mimesis-and-poetry#1",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "How does the meaning of imitation differ between Book III and Book X?",
+   "a": "In Book III imitation is a mode of narration (speaking as a character); in Book X it is making images that imitate the appearance of things."
+  },
+  {
+   "id": "concepts/mimesis-and-poetry#2",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "Why, according to Plato, does the user know more than the maker?",
+   "a": "Because the user (the rider) knows what a bridle must be like; the maker has only right opinion from him, and the imitator not even that."
+  },
+  {
+   "id": "concepts/mimesis-and-poetry#3",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "What does Socrates offer the defenders of poetry?",
+   "a": "That they show in prose that poetry is not only pleasant but also beneficial to the city and to life; then they will gladly admit it."
+  },
+  {
+   "id": "concepts/mimesis-and-poetry#4",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "How does Nehamas read Plato's attack on poetry?",
+   "a": "As an attack on the mass culture of his day (Homer as the source of all knowledge), not on art as such."
+  },
+  {
    "id": "concepts/origin-of-the-city#1",
    "page": "concepts/origin-of-the-city",
    "kind": "recall",
@@ -512,6 +687,34 @@
    "a": "Bringing the studies together to see their kinship with each other and with the nature of what is; whoever sees the whole is a dialectician."
   },
   {
+   "id": "concepts/regime-decline#1",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "Why does each constitution fall?",
+   "a": "Through what it takes to be the highest good, pushed to excess: honour, wealth, freedom."
+  },
+  {
+   "id": "concepts/regime-decline#2",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "Which part of the soul rules the oligarchic man, and which the democratic?",
+   "a": "In the oligarchic man the necessary desires (money, saving); in the democratic man all desires equally, necessary and unnecessary."
+  },
+  {
+   "id": "concepts/regime-decline#3",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "What does changing the speed of corruption show in the simulation?",
+   "a": "That speed changes only when tyranny arrives, not the order of the constitutions."
+  },
+  {
+   "id": "concepts/regime-decline#4",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "How does Polybius' cycle differ from Plato's sequence?",
+   "a": "In Polybius the sequence repeats in a cycle (tyranny falls and it starts again); in Plato tyranny is the end state."
+  },
+  {
    "id": "concepts/three-kinds-of-goods#1",
    "page": "concepts/three-kinds-of-goods",
    "kind": "recall",
@@ -531,6 +734,34 @@
    "kind": "recall",
    "q": "How do defenders answer the objection that happiness is also just a \"consequence\"?",
    "a": "Glaucon's consequences are external rewards, while happiness is an internal effect that necessarily follows from a just soul."
+  },
+  {
+   "id": "concepts/three-proofs#1",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "What are the three proofs of Book IX?",
+   "a": "Structure (the tyrannical soul is enslaved like the tyrannical city), the judge (only the philosopher knows all three pleasures) and true pleasure (the pleasure of reason is being filled with what more truly is)."
+  },
+  {
+   "id": "concepts/three-proofs#2",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "How does Plato arrive at the number 729?",
+   "a": "The tyrant is third from the oligarch, the oligarch third from the king: 3 × 3 = 9; cubed, 729."
+  },
+  {
+   "id": "concepts/three-proofs#3",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "Why isn't relief from pain a true pleasure, according to Plato?",
+   "a": "Because it's only calm, which seems pleasant compared with pain; like a man who climbs from the bottom to the middle of a path and thinks he's at the top."
+  },
+  {
+   "id": "concepts/three-proofs#4",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "Which proof does Plato consider the most decisive?",
+   "a": "The third, about true and apparent pleasure."
   },
   {
    "id": "concepts/three-waves#1",
@@ -589,6 +820,370 @@
    "a": "If each part has its own desires and beliefs, it's like a little person with its own soul, which would again need three parts, and so on."
   },
   {
+   "id": "concepts/tyrannical-soul#1",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "Which three kinds of desire does Plato distinguish?",
+   "a": "Necessary (needed for life and health), unnecessary (luxurious, can be unlearned) and lawless (show themselves in dreams, stop at nothing)."
+  },
+  {
+   "id": "concepts/tyrannical-soul#2",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "Why is the tyrant, for Plato, the greatest slave?",
+   "a": "Because in his soul the worst part rules the best; he does least what he really wants and is always insatiable and afraid."
+  },
+  {
+   "id": "concepts/tyrannical-soul#3",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "What can't the tyrant do that everyone else can?",
+   "a": "He can't travel or watch the festivals; he lives shut up in his house among enemies."
+  },
+  {
+   "id": "concepts/tyrannical-soul#4",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "How does the account of the tyrannical soul answer the ring of Gyges?",
+   "a": "The ring would give power over others, but the tyrant has no power over himself; so power doesn't make him happy."
+  },
+  {
+   "id": "critiques/criticism#1",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "What does Popper charge Plato with?",
+   "a": "Historicism, holism, the wrong question \"who should rule?\" and the use of lies and censorship; for him Plato's city is a design for a closed, totalitarian society."
+  },
+  {
+   "id": "critiques/criticism#2",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "How does Aristotle object to common property and family?",
+   "a": "Too much unity destroys a city, which is by nature a plurality; what is common to all is cared for by no one."
+  },
+  {
+   "id": "critiques/criticism#3",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "What does the ironic reading of Strauss and Bloom claim?",
+   "a": "That the ideal city is deliberately impossible and ridiculous; the book shows the limits of politics and defends philosophy."
+  },
+  {
+   "id": "critiques/criticism#4",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "What do Popper's critics accuse him of?",
+   "a": "Anachronism, selective quotation, and overlooking the irony and the city \"in heaven\"."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/justice-definitions",
+   "kind": "term",
+   "q": "Justice (pravičnost)",
+   "a": "Greek *dikaiosynē*: in Book I right conduct towards others, in Book IV an inner order in which each part of the soul and the city does its own."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/justice-definitions",
+   "kind": "term",
+   "q": "The advantage of the stronger (korist močnejšega)",
+   "a": "Thrasymachus' definition of justice: every government makes laws in its own interest and calls them just (338c)."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/elenchus",
+   "kind": "term",
+   "q": "Elenchus (elenchos)",
+   "a": "Socrates' method of refutation: using the interlocutor's own claims, he exposes a contradiction in his definition."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/elenchus",
+   "kind": "term",
+   "q": "Aporia (aporija)",
+   "a": "perplexity, \"no way through\": the end of a conversation in which no definition has survived."
+  },
+  {
+   "id": "term#5",
+   "page": "chapters/01-what-is-justice",
+   "kind": "term",
+   "q": "Function argument (argument iz funkcije)",
+   "a": "everything has a work and a virtue by which it does it well; the soul's virtue is justice, so the just man lives well (352d–354a)."
+  },
+  {
+   "id": "term#6",
+   "page": "practices/reading-the-republic",
+   "kind": "term",
+   "q": "Stephanus pagination (stephanusova paginacija)",
+   "a": "page and section numbers (e.g. 514a) from Henri Estienne's edition (1578), the same in every translation."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "term",
+   "q": "Three kinds of goods (tri vrste dobrin)",
+   "a": "goods for their own sake, for their own sake and their consequences, only for their consequences; justice belongs to the second (357b–358a)."
+  },
+  {
+   "id": "term#8",
+   "page": "myths/ring-of-gyges",
+   "kind": "term",
+   "q": "Ring of Gyges (gigov prstan)",
+   "a": "Glaucon's thought experiment with a ring of invisibility: without fear of consequences anyone would be unjust (359c–360d)."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/city-soul-analogy",
+   "kind": "term",
+   "q": "Large letters (velike črke)",
+   "a": "Socrates' method: look for justice first in the city, where it is more visible, then in the soul (368c–369a)."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/origin-of-the-city",
+   "kind": "term",
+   "q": "One-job principle (načelo ene naloge)",
+   "a": "each should do the one job he is by nature suited for (370a–c); the basis of Plato's justice."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/origin-of-the-city",
+   "kind": "term",
+   "q": "City of pigs (mesto prašičev)",
+   "a": "Glaucon's mockery of Socrates' first, simple and \"healthy\" city (372d)."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/guardian-education",
+   "kind": "term",
+   "q": "Guardians (varuhi)",
+   "a": "the ruling class of the ideal city; in the narrow sense the rulers, in the broad sense also the auxiliaries (soldiers)."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/guardian-education",
+   "kind": "term",
+   "q": "Music and gymnastics (glasba in gimnastika)",
+   "a": "the two parts of the guardians' education; \"music\" covers everything under the Muses, stories included; together they tune the soul."
+  },
+  {
+   "id": "term#14",
+   "page": "myths/noble-lie",
+   "kind": "term",
+   "q": "Noble lie (plemenita laž)",
+   "a": "the myth of autochthony and the metals (gold, silver, iron and bronze) that justifies the division into classes (414b–415d)."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/four-virtues",
+   "kind": "term",
+   "q": "Four virtues (štiri kreposti)",
+   "a": "wisdom, courage, moderation and justice; in the same places in city and soul."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/four-virtues",
+   "kind": "term",
+   "q": "Moderation (razumnost)",
+   "a": "Greek *sōphrosynē*: the agreement of all parts of the city or soul about who should rule."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Principle of opposites (načelo nasprotij)",
+   "a": "the same thing cannot at once, in the same respect, act or be acted on in opposite ways (436b); the proof that the soul has parts."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Reasoning part (razumni del)",
+   "a": "Greek *logistikon*: the part of the soul that loves truth and knows what is good for the whole; in the image of the soul, the man."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Spirited part (srčni del)",
+   "a": "Greek *thymoeides*: the part of the soul that loves honour and victory and is angered by injustice; in the image of the soul, the lion."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Appetitive part (poželjivi del)",
+   "a": "Greek *epithymētikon*: the part of the soul with desires for food, drink, sex and money; in the image of the soul, the many-headed beast."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/three-waves",
+   "kind": "term",
+   "q": "Three waves (trije valovi)",
+   "a": "the three \"ridiculous\" proposals of Book V: women guardians, wives and children in common, philosopher-kings."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/three-waves",
+   "kind": "term",
+   "q": "Philosopher-king (filozof vladar)",
+   "a": "a ruler who knows the Good itself; without them \"there will be no rest from evils for cities\" (473c–d)."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "term",
+   "q": "Knowledge and opinion (spoznanje in mnenje)",
+   "a": "*epistēmē* is set over what is and is infallible; *doxa* over what is and is not, and is fallible (476e–480a)."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/form-of-the-good",
+   "kind": "term",
+   "q": "Form (ideja)",
+   "a": "Greek *idea*, *eidos*: the eternal, unchanging, intelligible nature of a thing (the beautiful itself), the cause of things being as they are."
+  },
+  {
+   "id": "term#25",
+   "page": "concepts/form-of-the-good",
+   "kind": "term",
+   "q": "Form of the Good (ideja dobrega)",
+   "a": "the greatest study: it gives the Forms knowability and being, and is itself \"beyond being\" (505a, 509b)."
+  },
+  {
+   "id": "term#26",
+   "page": "myths/ship-of-state",
+   "kind": "term",
+   "q": "Ship of state (ladja države)",
+   "a": "an image in which the sailors (politicians) ignore the true navigator (the philosopher) and drug the owner (the people) (488a–489a)."
+  },
+  {
+   "id": "term#27",
+   "page": "myths/divided-line",
+   "kind": "term",
+   "q": "Divided line (razdeljena črta)",
+   "a": "a line divided into four segments (images, things, mathematical objects, Forms) with four states of mind; the middle two are always equal (509d–511e)."
+  },
+  {
+   "id": "term#28",
+   "page": "myths/divided-line",
+   "kind": "term",
+   "q": "Understanding and thought (umevanje in razumsko mišljenje)",
+   "a": "*noēsis* (dialectic, rising to an unhypothetical first principle) and *dianoia* (mathematics, reasoning from hypotheses)."
+  },
+  {
+   "id": "term#29",
+   "page": "myths/cave",
+   "kind": "term",
+   "q": "Cave (votlina)",
+   "a": "the image of prisoners who see only shadows, and of the freed one who climbs to the sun and goes back (514a–521b)."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "term",
+   "q": "Turning of the soul (obrat duše)",
+   "a": "Greek *periagōgē*: education isn't putting knowledge in but turning the whole soul from what becomes to what is (518c–d)."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "term",
+   "q": "Dialectic (dialektika)",
+   "a": "the summit of the curriculum: by reason without the senses to find what each thing is, up to the Good itself; only after 30 (532a–539e)."
+  },
+  {
+   "id": "term#32",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "term",
+   "q": "Nuptial number (poročno število)",
+   "a": "a mysterious number fixing the favourable times for conception; when the rulers get it wrong, the ideal city starts to decay (546a–d)."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/regime-decline",
+   "kind": "term",
+   "q": "Timocracy (timokracija)",
+   "a": "rule by lovers of honour and war (model: Sparta and Crete); the first degenerate constitution."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/regime-decline",
+   "kind": "term",
+   "q": "Oligarchy (oligarhija)",
+   "a": "rule of the rich by property qualification; the city splits into two cities, of the rich and the poor."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/democracy-critique",
+   "kind": "term",
+   "q": "Democracy (demokracija)",
+   "a": "rule of the poor by lot, \"a bazaar of constitutions\" handing out equality to equals and unequals; through excessive freedom it turns into tyranny."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/tyrannical-soul",
+   "kind": "term",
+   "q": "Tyranny (tiranija)",
+   "a": "rule by one man mastered by lawless passion; the worst constitution and the most wretched soul."
+  },
+  {
+   "id": "term#37",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "term",
+   "q": "Drones (troti)",
+   "a": "people without work or property in oligarchy and democracy; some with stings (criminals), some without (beggars)."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/tyrannical-soul",
+   "kind": "term",
+   "q": "Necessary, unnecessary and lawless desires (nujne, nenujne in brezzakonske želje)",
+   "a": "desires needed for life; luxurious desires that can be unlearned; and desires that show themselves in dreams and stop at nothing."
+  },
+  {
+   "id": "term#39",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Image of the soul (podoba duše)",
+   "a": "a man (reason), a lion (spirit) and a many-headed beast (appetite) in one body (588b–589b)."
+  },
+  {
+   "id": "term#40",
+   "page": "concepts/three-proofs",
+   "kind": "term",
+   "q": "729 times (729-krat)",
+   "a": "Plato's calculation of how much more pleasantly the king lives than the tyrant: (3 × 3)³ (587e)."
+  },
+  {
+   "id": "term#41",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "term",
+   "q": "Imitation (posnemanje)",
+   "a": "Greek *mimēsis*: in Book III speaking as a character, in Book X making images that are \"third from the truth\"."
+  },
+  {
+   "id": "term#42",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "term",
+   "q": "Ancient quarrel (stari spor)",
+   "a": "the quarrel between philosophy and poetry (607b); poetry may return if someone shows in prose that it is useful."
+  },
+  {
+   "id": "term#43",
+   "page": "myths/myth-of-er",
+   "kind": "term",
+   "q": "Myth of Er (mit o Eru)",
+   "a": "the story of a soldier who returns from the other world: judgement, the thousand-year journey, the spindle of Necessity, the choice of lives and forgetting (614b–621d)."
+  },
+  {
+   "id": "term#44",
+   "page": "myths/myth-of-er",
+   "kind": "term",
+   "q": "Choice of lives (izbira življenja)",
+   "a": "souls choose their next life themselves; \"the responsibility lies with the chooser; the god is blameless\" (617e)."
+  },
+  {
    "id": "myths/cave#1",
    "page": "myths/cave",
    "kind": "recall",
@@ -643,6 +1238,41 @@
    "kind": "recall",
    "q": "By what does Socrates rank the four states of mind?",
    "a": "By clarity, as their objects share in truth."
+  },
+  {
+   "id": "myths/myth-of-er#1",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "What is the punishment for injustice in the myth of Er?",
+   "a": "Tenfold: a hundred years for every hundred years of life, a thousand-year journey."
+  },
+  {
+   "id": "myths/myth-of-er#2",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Who are the three Fates, and what do they sing of?",
+   "a": "Lachesis sings of the past, Clotho of the present and Atropos of the future; they sit around the spindle of Necessity."
+  },
+  {
+   "id": "myths/myth-of-er#3",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Why does the first chooser pick a tyranny?",
+   "a": "Because he had been virtuous only by habit, without philosophy, and so couldn't tell a good life from a bad one."
+  },
+  {
+   "id": "myths/myth-of-er#4",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Which life does Odysseus choose?",
+   "a": "The quiet life of a private man who stays out of public affairs; he is cured of ambition."
+  },
+  {
+   "id": "myths/myth-of-er#5",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "What does \"the responsibility lies with the chooser; the god is blameless\" mean?",
+   "a": "That we ourselves are responsible for the choice of our life; fate isn't to blame for our bad choices."
   },
   {
    "id": "myths/noble-lie#1",
@@ -1025,6 +1655,132 @@
    "a": "Petnajst let služijo v »votlini«: vodijo vojsko in urade, da pridobijo izkušnje in se preizkusijo."
   },
   {
+   "id": "chapters/08-decline-of-regimes#1",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "V kakšnem vrstnem redu se ureditve izrodijo?",
+   "a": "Aristokracija, timokracija, oligarhija, demokracija, tiranija."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#2",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "Zakaj se po Platonu pokvari celo idealno mesto?",
+   "a": "Ker vse, kar nastane, propade: vladarji se zmotijo pri poročnem številu, rodijo se otroci slabše narave, kovine se pomešajo in nastane razkol."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#3",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "Kaj ceni timokracija in kateri mesti sta zgled?",
+   "a": "Čast in vojno namesto modrosti; zgled sta Šparta in Kreta."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#4",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "Katera napaka oligarhije je najhujša po primeri s krmarjem?",
+   "a": "Da oblast dobijo po premoženju, kot bi krmarja izbrali po bogastvu, ne po znanju."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#5",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "Kako Platon opiše demokratičnega človeka?",
+   "a": "Vse želje ima za enakovredne in živi dan za dnem: danes pije, jutri telovadi, nato filozofira ali se ukvarja s politiko; nima reda ne nujnosti."
+  },
+  {
+   "id": "chapters/08-decline-of-regimes#6",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "recall",
+   "q": "Kako demokracija preide v tiranijo?",
+   "a": "Pretirana svoboda postane pretirano suženjstvo: ljudstvo si izbere zaščitnika proti bogatim, ta okusi kri, zahteva stražo, zaneti vojne in zasužnji ljudstvo."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#1",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Kaj so brezzakonske želje in kdaj se pokažejo?",
+   "a": "Nenujne želje, ki se ne ustavijo pred ničimer (spolnost z materjo, umor); pokažejo se v sanjah, ko razum spi."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#2",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Kaj je Eros v tiranski duši?",
+   "a": "»Veliki krilati trot«, gospodovalna strast, ki jo zapeljivci vsadijo v dušo in ki vodi vse druge želje."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#3",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Kako se glasi Glavkonova razsodba o sreči petih tipov človeka?",
+   "a": "Najsrečnejši je kraljevski (aristokratski), nato timokratski, oligarhični, demokratični, najnesrečnejši tiranski."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#4",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Zakaj lahko le filozof presodi, kateri užitek je najboljši?",
+   "a": "Ker je okusil vse tri vrste užitka (učenja, časti in dobička) in ima razumnost in argumente; drugi ne poznajo užitka učenja."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#5",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Kolikokrat prijetneje živi kralj kot tiran?",
+   "a": "729-krat (9³)."
+  },
+  {
+   "id": "chapters/09-tyrant-and-happiness#6",
+   "page": "chapters/09-tyrant-and-happiness",
+   "kind": "recall",
+   "q": "Kje je idealno mesto po koncu IX. knjige?",
+   "a": "Morda nikjer na zemlji; je vzorec v nebesih za tistega, ki ga hoče videti in po njem urediti sebe."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#1",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Katere tri postelje loči Sokrat?",
+   "a": "Idejo postelje (ustvari jo bog), posteljo, ki jo naredi mizar, in posteljo, ki jo naslika slikar; slikar je tretji od resnice."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#2",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Kaj je največja obtožba proti pesništvu?",
+   "a": "Da pokvari celo dobre ljudi, ker hrani čustva (žalost, smeh), ki bi jih moral razum obvladati."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#3",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Kaj je »stari spor«?",
+   "a": "Spor med filozofijo in pesništvom; Sokrat je pripravljen pesništvo vrniti, če bi kdo v prozi dokazal, da je koristno."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#4",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Kako Sokrat dokaže nesmrtnost duše?",
+   "a": "Vsaka stvar propade zaradi lastnega zla; lastno zlo duše je krivičnost, ki je ne uniči, zato je duše ne uniči nič."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#5",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Kdo pripoveduje mit na koncu Države in kaj se mu zgodi?",
+   "a": "Er iz Pamfilije, ki pade v boju, po dvanajstih dneh oživi na grmadi in pove, kaj je videl na onem svetu."
+  },
+  {
+   "id": "chapters/10-poetry-and-er#6",
+   "page": "chapters/10-poetry-and-er",
+   "kind": "recall",
+   "q": "Kako Aristotel odgovori na Platonovo obtožbo tragedije?",
+   "a": "S katarzo: tragedija s sočutjem in strahom čustva očisti, ne hrani."
+  },
+  {
    "id": "concepts/city-soul-analogy#1",
    "page": "concepts/city-soul-analogy",
    "kind": "recall",
@@ -1044,6 +1800,27 @@
    "kind": "recall",
    "q": "Kako Platon sam reši položaj ljudi brez vladajočega razuma?",
    "a": "Naj imajo vlado razuma od zunaj, od filozofov (590c–d)."
+  },
+  {
+   "id": "concepts/democracy-critique#1",
+   "page": "concepts/democracy-critique",
+   "kind": "recall",
+   "q": "Katerih pet ugovorov ima Platon proti demokraciji?",
+   "a": "Vladanje je veščina; množica ne loči dobrega od prijetnega; enakost enakim in neenakim; svoboda brez reda; demokracija rodi tiranijo."
+  },
+  {
+   "id": "concepts/democracy-critique#2",
+   "page": "concepts/democracy-critique",
+   "kind": "recall",
+   "q": "Zakaj Platon demokracijo imenuje »tržnica ureditev«?",
+   "a": "Ker so v njej vse vrste življenj in ureditev; kdor išče vzorec mesta, ga lahko izbere tam."
+  },
+  {
+   "id": "concepts/democracy-critique#3",
+   "page": "concepts/democracy-critique",
+   "kind": "recall",
+   "q": "V čem vidi Popper prednost demokracije?",
+   "a": "V tem, da lahko slabe vladarje odstavimo brez nasilja, ne v tem, da izbere najboljše."
   },
   {
    "id": "concepts/elenchus#1",
@@ -1200,6 +1977,34 @@
    "a": "Da se spoznanje nanaša na resnične trditve, ne na drug svet predmetov; zato lahko imamo spoznanje in mnenje o istih stvareh."
   },
   {
+   "id": "concepts/mimesis-and-poetry#1",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "Kako se pomen posnemanja razlikuje med III. in X. knjigo?",
+   "a": "V III. knjigi je posnemanje način pripovedi (govoriti kot lik); v X. knjigi je ustvarjanje podob, ki posnemajo videz stvari."
+  },
+  {
+   "id": "concepts/mimesis-and-poetry#2",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "Zakaj je po Platonu uporabnik vedel več kot izdelovalec?",
+   "a": "Ker uporabnik (jezdec) ve, kakšna mora biti uzda; izdelovalec ima le pravo mnenje od njega, posnemovalec pa nima niti tega."
+  },
+  {
+   "id": "concepts/mimesis-and-poetry#3",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "Kaj Sokrat ponudi zagovornikom pesništva?",
+   "a": "Da v prozi pokažejo, da je pesništvo ne le prijetno, ampak tudi koristno za mesto in življenje; potem ga bodo radi sprejeli."
+  },
+  {
+   "id": "concepts/mimesis-and-poetry#4",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "recall",
+   "q": "Kako Nehamas razlaga Platonov napad na pesništvo?",
+   "a": "Kot napad na množično kulturo njegovega časa (Homer kot vir vsega znanja), ne na umetnost kot tako."
+  },
+  {
    "id": "concepts/origin-of-the-city#1",
    "page": "concepts/origin-of-the-city",
    "kind": "recall",
@@ -1249,6 +2054,34 @@
    "a": "Povezovanje naukov, da vidijo njihovo sorodstvo med sabo in z naravo bivajočega; kdor vidi celoto, je dialektik."
   },
   {
+   "id": "concepts/regime-decline#1",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "Zakaj vsaka ureditev propade?",
+   "a": "Zaradi tega, kar ima za najvišje dobro, prignanega do skrajnosti: čast, bogastvo, svoboda."
+  },
+  {
+   "id": "concepts/regime-decline#2",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "Kateri del duše vlada v oligarhičnem in kateri v demokratičnem človeku?",
+   "a": "V oligarhičnem nujne želje (denar, varčevanje), v demokratičnem vse želje enako, nujne in nenujne."
+  },
+  {
+   "id": "concepts/regime-decline#3",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "Kaj v simulaciji pokaže spreminjanje hitrosti kvarjenja?",
+   "a": "Da hitrost spremeni le, kdaj pride tiranija, vrstnega reda ureditev pa ne."
+  },
+  {
+   "id": "concepts/regime-decline#4",
+   "page": "concepts/regime-decline",
+   "kind": "recall",
+   "q": "Kako se Polibijev krog razlikuje od Platonovega zaporedja?",
+   "a": "Pri Polibiju se zaporedje ponavlja v krogu (tiranija pade in začne se znova), pri Platonu je tiranija končno stanje."
+  },
+  {
    "id": "concepts/three-kinds-of-goods#1",
    "page": "concepts/three-kinds-of-goods",
    "kind": "recall",
@@ -1268,6 +2101,34 @@
    "kind": "recall",
    "q": "Kako zagovorniki odgovorijo na ugovor, da je sreča tudi le »posledica«?",
    "a": "Glavkonove posledice so zunanje nagrade, sreča pa je notranji učinek, ki nujno izhaja iz pravične duše."
+  },
+  {
+   "id": "concepts/three-proofs#1",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "Kateri so trije dokazi IX. knjige?",
+   "a": "Zgradba (tiranska duša je zasužnjena kot tiransko mesto), sodnik (le filozof pozna vse tri užitke) in pravi užitek (užitek razuma je napolnitev s tem, kar bolj je)."
+  },
+  {
+   "id": "concepts/three-proofs#2",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "Kako Platon pride do števila 729?",
+   "a": "Tiran je tretji od oligarha, oligarh tretji od kralja: 3 × 3 = 9; na kub je 729."
+  },
+  {
+   "id": "concepts/three-proofs#3",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "Zakaj olajšanje bolečine po Platonu ni pravi užitek?",
+   "a": "Ker je to le mir, ki se zdi užitek v primerjavi z bolečino; kot človek, ki z dna pride na sredino poti in misli, da je na vrhu."
+  },
+  {
+   "id": "concepts/three-proofs#4",
+   "page": "concepts/three-proofs",
+   "kind": "recall",
+   "q": "Kateri dokaz je po Platonu najodločilnejši?",
+   "a": "Tretji, o pravem in navideznem užitku."
   },
   {
    "id": "concepts/three-waves#1",
@@ -1326,6 +2187,370 @@
    "a": "Če ima vsak del svoje želje in mnenja, je kot majhen človek z lastno dušo, ki bi spet morala imeti tri dele, in tako naprej."
   },
   {
+   "id": "concepts/tyrannical-soul#1",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "Katere tri vrste želja loči Platon?",
+   "a": "Nujne (potrebne za življenje in zdravje), nenujne (razkošne, odvadljive) in brezzakonske (pokažejo se v sanjah, ne ustavijo se pred ničimer)."
+  },
+  {
+   "id": "concepts/tyrannical-soul#2",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "Zakaj je tiran po Platonu najbolj suženj?",
+   "a": "Ker v njegovi duši najslabši del vlada najboljšim; dela najmanj, kar resnično hoče, in je vedno nenasiten in prestrašen."
+  },
+  {
+   "id": "concepts/tyrannical-soul#3",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "Kaj tiran ne more, kar lahko vsi drugi?",
+   "a": "Ne more potovati ne gledati praznikov; živi zaprt v hiši med sovražniki."
+  },
+  {
+   "id": "concepts/tyrannical-soul#4",
+   "page": "concepts/tyrannical-soul",
+   "kind": "recall",
+   "q": "Kako opis tiranske duše odgovori na Gigov prstan?",
+   "a": "Prstan bi dal moč nad drugimi, tiran pa nima moči nad samim seboj; zato ga moč ne osreči."
+  },
+  {
+   "id": "critiques/criticism#1",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "Kaj Popper očita Platonu?",
+   "a": "Historicizem, holizem, napačno vprašanje »kdo naj vlada?« in uporabo laži ter cenzure; Platonovo mesto je zanj zasnova zaprte, totalitarne družbe."
+  },
+  {
+   "id": "critiques/criticism#2",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "Kako Aristotel ugovarja skupni lastnini in družini?",
+   "a": "Prevelika enotnost uniči mesto, ki je po naravi množica; kar je skupno vsem, za to nihče ne skrbi."
+  },
+  {
+   "id": "critiques/criticism#3",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "Kaj trdi ironično branje Straussa in Blooma?",
+   "a": "Da je idealno mesto namerno nemogoče in smešno; knjiga pokaže meje politike in zagovarja filozofijo."
+  },
+  {
+   "id": "critiques/criticism#4",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "Kaj očitajo Popperju njegovi kritiki?",
+   "a": "Anahronizem, izbirčno navajanje in spregledanje ironije ter mesta »v nebesih«."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/justice-definitions",
+   "kind": "term",
+   "q": "Pravičnost (justice)",
+   "a": "gr. *dikaiosynē*: v I. knjigi pravilno ravnanje z drugimi, v IV. knjigi notranji red, v katerem vsak del duše in mesta dela svoje."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/justice-definitions",
+   "kind": "term",
+   "q": "Korist močnejšega (the advantage of the stronger)",
+   "a": "Trazimahova opredelitev pravičnosti: vsaka vlada piše zakone sebi v korist in jih imenuje pravične (338c)."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/elenchus",
+   "kind": "term",
+   "q": "Elenchos (elenchus)",
+   "a": "Sokratova metoda pobijanja: s sogovornikovimi lastnimi trditvami pokaže protislovje v njegovi opredelitvi."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/elenchus",
+   "kind": "term",
+   "q": "Aporija (aporia)",
+   "a": "zadrega, »brez izhoda«: konec pogovora, v katerem nobena opredelitev ni obstala."
+  },
+  {
+   "id": "term#5",
+   "page": "chapters/01-what-is-justice",
+   "kind": "term",
+   "q": "Argument iz funkcije (function argument)",
+   "a": "vsaka stvar ima delo in krepost, s katero ga dobro opravlja; krepost duše je pravičnost, zato pravični živi dobro (352d–354a)."
+  },
+  {
+   "id": "term#6",
+   "page": "practices/reading-the-republic",
+   "kind": "term",
+   "q": "Stephanusova paginacija (Stephanus pagination)",
+   "a": "številke strani in razdelkov (npr. 514a) iz izdaje Henrija Estienna (1578), enake v vseh prevodih."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "term",
+   "q": "Tri vrste dobrin (three kinds of goods)",
+   "a": "dobrine zaradi njih samih, zaradi njih samih in posledic, le zaradi posledic; pravičnost sodi v drugo skupino (357b–358a)."
+  },
+  {
+   "id": "term#8",
+   "page": "myths/ring-of-gyges",
+   "kind": "term",
+   "q": "Gigov prstan (ring of Gyges)",
+   "a": "Glavkonov miselni poskus s prstanom nevidnosti: brez strahu pred posledicami bi bil vsak krivičen (359c–360d)."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/city-soul-analogy",
+   "kind": "term",
+   "q": "Velike črke (large letters)",
+   "a": "Sokratova metoda: pravičnost najprej poiskati v mestu, kjer je vidnejša, nato v duši (368c–369a)."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/origin-of-the-city",
+   "kind": "term",
+   "q": "Načelo ene naloge (one-job principle)",
+   "a": "vsak naj opravlja eno delo, za katero je po naravi primeren (370a–c); osnova Platonove pravičnosti."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/origin-of-the-city",
+   "kind": "term",
+   "q": "Mesto prašičev (city of pigs)",
+   "a": "Glavkonov posmeh Sokratovemu prvemu, preprostemu in »zdravemu« mestu (372d)."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/guardian-education",
+   "kind": "term",
+   "q": "Varuhi (guardians)",
+   "a": "vladajoči sloj idealnega mesta; ožje vladarji, širše tudi pomočniki (vojaki)."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/guardian-education",
+   "kind": "term",
+   "q": "Glasba in gimnastika (music and gymnastics)",
+   "a": "dva dela vzgoje varuhov; »glasba« obsega vse, kar je pod varstvom Muz, tudi zgodbe; skupaj uglasita dušo."
+  },
+  {
+   "id": "term#14",
+   "page": "myths/noble-lie",
+   "kind": "term",
+   "q": "Plemenita laž (noble lie)",
+   "a": "mit o avtohtonosti in kovinah (zlato, srebro, železo in bron), ki upraviči razdelitev slojev (414b–415d)."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/four-virtues",
+   "kind": "term",
+   "q": "Štiri kreposti (four virtues)",
+   "a": "modrost, pogum, razumnost (zmernost) in pravičnost; v mestu in v duši na istih mestih."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/four-virtues",
+   "kind": "term",
+   "q": "Razumnost (moderation)",
+   "a": "gr. *sōphrosynē*: soglasje vseh delov mesta ali duše o tem, kdo naj vlada."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Načelo nasprotij (principle of opposites)",
+   "a": "ista stvar ne more hkrati v istem pogledu delovati ali trpeti nasprotnega (436b); dokaz, da ima duša dele."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Razumni del (reasoning part)",
+   "a": "gr. *logistikon*: del duše, ki ljubi resnico in ve, kaj je dobro za celoto; v podobi duše človek."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Srčni del (spirited part)",
+   "a": "gr. *thymoeides*: del duše, ki ljubi čast in zmago in se jezi nad krivico; v podobi duše lev."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Poželjivi del (appetitive part)",
+   "a": "gr. *epithymētikon*: del duše z željami po hrani, pijači, spolnosti in denarju; v podobi duše mnogoglava zver."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/three-waves",
+   "kind": "term",
+   "q": "Trije valovi (three waves)",
+   "a": "trije »smešni« predlogi V. knjige: ženske varuhinje, skupne žene in otroci, filozofi vladarji."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/three-waves",
+   "kind": "term",
+   "q": "Filozof vladar (philosopher-king)",
+   "a": "vladar, ki pozna dobro samo; brez njih »ne bo konca nesreč za mesta« (473c–d)."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/knowledge-and-opinion",
+   "kind": "term",
+   "q": "Spoznanje in mnenje (knowledge and opinion)",
+   "a": "*epistēmē* se nanaša na to, kar je, in je nezmotljivo; *doxa* na to, kar je in ni, in je zmotljivo (476e–480a)."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/form-of-the-good",
+   "kind": "term",
+   "q": "Ideja (Form)",
+   "a": "gr. *idea*, *eidos*: večna, nespremenljiva, umljiva narava stvari (lepo samo), vzrok, da so stvari take, kot so."
+  },
+  {
+   "id": "term#25",
+   "page": "concepts/form-of-the-good",
+   "kind": "term",
+   "q": "Ideja dobrega (Form of the Good)",
+   "a": "najvišji nauk: daje idejam spoznavnost in bit, samo pa je »onkraj biti« (505a, 509b)."
+  },
+  {
+   "id": "term#26",
+   "page": "myths/ship-of-state",
+   "kind": "term",
+   "q": "Ladja države (ship of state)",
+   "a": "prispodoba, v kateri mornarji (politiki) zanemarijo pravega krmarja (filozofa) in omamijo lastnika (ljudstvo) (488a–489a)."
+  },
+  {
+   "id": "term#27",
+   "page": "myths/divided-line",
+   "kind": "term",
+   "q": "Razdeljena črta (divided line)",
+   "a": "črta, razdeljena na štiri dele (podobe, stvari, matematični predmeti, ideje) s štirimi stanji duha; srednja dela sta vedno enaka (509d–511e)."
+  },
+  {
+   "id": "term#28",
+   "page": "myths/divided-line",
+   "kind": "term",
+   "q": "Umevanje in razumsko mišljenje (understanding and thought)",
+   "a": "*noēsis* (dialektika, ki se dvigne do nepredpostavljenega počela) in *dianoia* (matematika, ki sklepa iz predpostavk)."
+  },
+  {
+   "id": "term#29",
+   "page": "myths/cave",
+   "kind": "term",
+   "q": "Votlina (cave)",
+   "a": "prispodoba o jetnikih, ki vidijo le sence, in o osvobojenem, ki se dvigne do sonca in se vrne (514a–521b)."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "term",
+   "q": "Obrat duše (turning of the soul)",
+   "a": "gr. *periagōgē*: vzgoja ni vstavljanje znanja, ampak obrnitev vse duše od nastajajočega k bivajočemu (518c–d)."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/philosophers-curriculum",
+   "kind": "term",
+   "q": "Dialektika (dialectic)",
+   "a": "vrh učnega načrta: z razumom brez čutov poiskati, kaj je vsaka stvar, do dobrega samega; šele po 30. letu (532a–539e)."
+  },
+  {
+   "id": "term#32",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "term",
+   "q": "Poročno število (nuptial number)",
+   "a": "skrivnostno število, ki določa ugodne čase za spočetje; ko se vladarji zmotijo, se idealno mesto začne kvariti (546a–d)."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/regime-decline",
+   "kind": "term",
+   "q": "Timokracija (timocracy)",
+   "a": "vlada ljubiteljev časti in vojne (zgled Šparta in Kreta); prva izrojena ureditev."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/regime-decline",
+   "kind": "term",
+   "q": "Oligarhija (oligarchy)",
+   "a": "vlada bogatih po cenzusu; mesto razpade na dve mesti, bogatih in revnih."
+  },
+  {
+   "id": "term#35",
+   "page": "concepts/democracy-critique",
+   "kind": "term",
+   "q": "Demokracija (democracy)",
+   "a": "vlada revnih z žrebom, »tržnica ureditev«, ki deli enakost enakim in neenakim; zaradi pretirane svobode preide v tiranijo."
+  },
+  {
+   "id": "term#36",
+   "page": "concepts/tyrannical-soul",
+   "kind": "term",
+   "q": "Tiranija (tyranny)",
+   "a": "vlada enega, ki ga obvlada brezzakonska strast; najslabša ureditev in najnesrečnejša duša."
+  },
+  {
+   "id": "term#37",
+   "page": "chapters/08-decline-of-regimes",
+   "kind": "term",
+   "q": "Troti (drones)",
+   "a": "ljudje brez dela in imetja v oligarhiji in demokraciji; nekateri z želom (zločinci), nekateri brez (berači)."
+  },
+  {
+   "id": "term#38",
+   "page": "concepts/tyrannical-soul",
+   "kind": "term",
+   "q": "Nujne, nenujne in brezzakonske želje (necessary, unnecessary and lawless desires)",
+   "a": "želje, potrebne za življenje; odvadljive, razkošne želje; in želje, ki se pokažejo v sanjah in se ne ustavijo pred ničimer."
+  },
+  {
+   "id": "term#39",
+   "page": "concepts/tripartite-soul",
+   "kind": "term",
+   "q": "Podoba duše (image of the soul)",
+   "a": "človek (razum), lev (srčnost) in mnogoglava zver (želje) v enem telesu (588b–589b)."
+  },
+  {
+   "id": "term#40",
+   "page": "concepts/three-proofs",
+   "kind": "term",
+   "q": "729-krat (729 times)",
+   "a": "Platonov izračun, za koliko prijetneje živi kralj kot tiran: (3 × 3)³ (587e)."
+  },
+  {
+   "id": "term#41",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "term",
+   "q": "Posnemanje (imitation)",
+   "a": "gr. *mimēsis*: v III. knjigi govorjenje kot lik, v X. knjigi ustvarjanje podob, ki so »tretje od resnice«."
+  },
+  {
+   "id": "term#42",
+   "page": "concepts/mimesis-and-poetry",
+   "kind": "term",
+   "q": "Stari spor (ancient quarrel)",
+   "a": "spor med filozofijo in pesništvom (607b); pesništvo se lahko vrne, če kdo v prozi dokaže, da je koristno."
+  },
+  {
+   "id": "term#43",
+   "page": "myths/myth-of-er",
+   "kind": "term",
+   "q": "Mit o Eru (myth of Er)",
+   "a": "zgodba vojaka, ki se vrne z onega sveta: sodba, tisočletna pot, vreteno Nujnosti, izbira življenj in pozaba (614b–621d)."
+  },
+  {
+   "id": "term#44",
+   "page": "myths/myth-of-er",
+   "kind": "term",
+   "q": "Izbira življenja (choice of lives)",
+   "a": "duše same izberejo naslednje življenje; »vzrok je v izbirajočem, bog je brez krivde« (617e)."
+  },
+  {
    "id": "myths/cave#1",
    "page": "myths/cave",
    "kind": "recall",
@@ -1380,6 +2605,41 @@
    "kind": "recall",
    "q": "Po čem Sokrat razvrsti štiri stanja duha?",
    "a": "Po jasnosti, kot so predmeti deležni resnice."
+  },
+  {
+   "id": "myths/myth-of-er#1",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Kolikšna je kazen za krivico v mitu o Eru?",
+   "a": "Desetkratna: sto let za vsakih sto let življenja, tisočletna pot."
+  },
+  {
+   "id": "myths/myth-of-er#2",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Kdo so tri Usode in kaj pojejo?",
+   "a": "Laheza poje o preteklosti, Kloto o sedanjosti in Atropa o prihodnosti; sedijo okrog vretena Nujnosti."
+  },
+  {
+   "id": "myths/myth-of-er#3",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Zakaj prvi izbiralec izbere tiranijo?",
+   "a": "Ker je bil krepostan le po navadi, brez filozofije, in zato ni znal ločiti dobrega in slabega življenja."
+  },
+  {
+   "id": "myths/myth-of-er#4",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Katero življenje izbere Odisej?",
+   "a": "Tiho življenje zasebnika, ki se ne ukvarja z javnimi zadevami; ozdravljen je častihlepja."
+  },
+  {
+   "id": "myths/myth-of-er#5",
+   "page": "myths/myth-of-er",
+   "kind": "recall",
+   "q": "Kaj pomeni »vzrok je v izbirajočem, bog je brez krivde«?",
+   "a": "Da smo za izbiro svojega življenja odgovorni sami; usoda ni kriva za naše slabe izbire."
   },
   {
    "id": "myths/noble-lie#1",

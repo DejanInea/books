@@ -99,6 +99,62 @@
     "confidence": "high"
    }
   },
+  "chapters/08-decline-of-regimes": {
+   "en": {
+    "title": "Book VIII: The Decline of Constitutions",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "VIII. knjiga: Propad ureditev",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "high"
+   }
+  },
+  "chapters/09-tyrant-and-happiness": {
+   "en": {
+    "title": "Book IX: The Tyrant and Happiness",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "IX. knjiga: Tiran in sreča",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "high"
+   }
+  },
+  "chapters/10-poetry-and-er": {
+   "en": {
+    "title": "Book X: Poetry and the Myth of Er",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "X. knjiga: Pesništvo in mit o Eru",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "high"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "high"
+   }
+  },
   "concepts/city-soul-analogy": {
    "en": {
     "title": "The city–soul analogy",
@@ -110,6 +166,20 @@
     "title": "Primerjava mesta in duše",
     "type": "concept",
     "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/democracy-critique": {
+   "en": {
+    "title": "Plato's critique of democracy",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Platonova kritika demokracije",
+    "type": "concept",
+    "chapter": 8,
     "confidence": "high"
    }
   },
@@ -197,6 +267,20 @@
     "confidence": "high"
    }
   },
+  "concepts/mimesis-and-poetry": {
+   "en": {
+    "title": "Mimesis and the quarrel with poetry",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Posnemanje in spor s pesništvom",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "high"
+   }
+  },
   "concepts/origin-of-the-city": {
    "en": {
     "title": "The origin of the city",
@@ -225,6 +309,20 @@
     "confidence": "high"
    }
   },
+  "concepts/regime-decline": {
+   "en": {
+    "title": "Five constitutions, five souls",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pet ureditev, pet duš",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "high"
+   }
+  },
   "concepts/three-kinds-of-goods": {
    "en": {
     "title": "Three kinds of goods",
@@ -236,6 +334,20 @@
     "title": "Tri vrste dobrin",
     "type": "concept",
     "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/three-proofs": {
+   "en": {
+    "title": "Three proofs that the just are happier",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Trije dokazi, da so pravični srečnejši",
+    "type": "concept",
+    "chapter": 9,
     "confidence": "high"
    }
   },
@@ -264,6 +376,48 @@
     "title": "Trije deli duše",
     "type": "concept",
     "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/tyrannical-soul": {
+   "en": {
+    "title": "The tyrannical soul",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tiranska duša",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "high"
+   }
+  },
+  "critiques/criticism": {
+   "en": {
+    "title": "Critics of the Republic",
+    "type": "critique",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Kritiki Države",
+    "type": "critique",
+    "chapter": 10,
+    "confidence": "high"
+   }
+  },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
     "confidence": "high"
    }
   },
@@ -306,6 +460,20 @@
     "title": "Razdeljena črta",
     "type": "myth",
     "chapter": 6,
+    "confidence": "high"
+   }
+  },
+  "myths/myth-of-er": {
+   "en": {
+    "title": "The myth of Er",
+    "type": "myth",
+    "chapter": 10,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Mit o Eru",
+    "type": "myth",
+    "chapter": 10,
     "confidence": "high"
    }
   },

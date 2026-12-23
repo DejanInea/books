@@ -381,3 +381,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Knjige V–VII (SL+EN): trije valovi, ladja/sonce/črta, votlina.
 - Strani: ženske varuhinje, skupna družina in filozofi vladarji (uresničljivost, 592a–b), spoznanje in mnenje (branja »je«: Vlastos, Fine), ladja države (Aristotel, Popper, Landemore), ideja dobrega in sonce (»onkraj biti«), razdeljena črta (z orodjem `line`: srednja dela sta pri vsakem razmerju enaka), prispodoba o votlini (diagram stopenj), vzgoja filozofov vladarjev (učni načrt po starosti).
 - Orodje `line` izpisuje slovenske decimalne vejice; preverjeno v jsdom (orodji `soul` in `line`, vse strani).
+
+## [2026-12-23] enrich | Država – faza 3 (knjige VIII–X, kritike, slovarček, plonk listek, kviz)
+- Knjige VIII–X (SL+EN): propad ureditev, tiran in sreča, pesništvo in mit o Eru.
+- Strani: pet ureditev in pet duš (s simulacijo `regimes` in tremi grafi: izhodišče, vzgoja, krog), kritika demokracije (Popper, Landemore), tiranska duša, trije dokazi (729), mimesis in pesništvo, mit o Eru, kritike (Popper, Aristotel, ironično branje Straussa in Blooma, Sachsova težava, sužnji in ženske).
+- Slovarček (44 izrazov + tabela EN↔SL), plonk listek, kviz (53 vprašanj).
+- Preverjeno: build 0 težav, 195/195 kartic, vse strani, kartice, kviz, zemljevid in simulacije v jsdom.

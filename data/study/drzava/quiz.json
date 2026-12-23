@@ -1,0 +1,1436 @@
+{
+  "note": "Vprašanja izbirnega tipa o Platonovi Državi, napisana za ta vodič. / Multiple-choice questions on Plato's Republic, written for this guide.",
+  "items": [
+    {
+      "chapter": 1,
+      "page": "concepts/justice-definitions",
+      "q": {
+        "en": "Which counterexample refutes Cephalus' definition of justice?",
+        "sl": "Kateri protiprimer ovrže Kefalovo opredelitev pravičnosti?"
+      },
+      "o": [
+        {
+          "en": "Lying to an enemy in war",
+          "sl": "Laž sovražniku v vojni"
+        },
+        {
+          "en": "Returning weapons to a friend who has gone mad",
+          "sl": "Vrnitev orožja prijatelju, ki je ponorel"
+        },
+        {
+          "en": "Paying a debt late",
+          "sl": "Pozno plačilo dolga"
+        },
+        {
+          "en": "Giving a gift to a stranger",
+          "sl": "Darilo neznancu"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/justice-definitions",
+      "q": {
+        "en": "What does Thrasymachus say justice is?",
+        "sl": "Kaj je po Trazimahu pravičnost?"
+      },
+      "o": [
+        {
+          "en": "The advantage of the stronger",
+          "sl": "Korist močnejšega"
+        },
+        {
+          "en": "Helping friends and harming enemies",
+          "sl": "Koristiti prijateljem in škodovati sovražnikom"
+        },
+        {
+          "en": "Each doing his own",
+          "sl": "Da vsak dela svoje"
+        },
+        {
+          "en": "Obedience to the gods",
+          "sl": "Pokorščina bogovom"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-what-is-justice",
+      "q": {
+        "en": "Why, according to Socrates, can a just man harm no one?",
+        "sl": "Zakaj po Sokratu pravičen človek ne more nikomur škodovati?"
+      },
+      "o": [
+        {
+          "en": "Because the law forbids it",
+          "sl": "Ker to prepoveduje zakon"
+        },
+        {
+          "en": "Because the gods punish it",
+          "sl": "Ker to kaznujejo bogovi"
+        },
+        {
+          "en": "Because enemies may become friends",
+          "sl": "Ker sovražniki lahko postanejo prijatelji"
+        },
+        {
+          "en": "Harming makes someone less just, and justice can't produce injustice",
+          "sl": "Škodovati pomeni narediti koga manj pravičnega, pravičnost pa ne more ustvarjati krivičnosti"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/elenchus",
+      "q": {
+        "en": "What does the Socratic elenchus prove?",
+        "sl": "Kaj dokaže Sokratovo pobijanje (elenchos)?"
+      },
+      "o": [
+        {
+          "en": "Which of the claims is false",
+          "sl": "Katera od trditev je napačna"
+        },
+        {
+          "en": "That Socrates knows the answer",
+          "sl": "Da Sokrat pozna odgovor"
+        },
+        {
+          "en": "That the interlocutor's claims are inconsistent together",
+          "sl": "Da sogovornikove trditve skupaj niso dosledne"
+        },
+        {
+          "en": "That justice is impossible",
+          "sl": "Da je pravičnost nemogoča"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "practices/reading-the-republic",
+      "q": {
+        "en": "What does the reference \"514a\" denote?",
+        "sl": "Kaj pomeni oznaka »514a«?"
+      },
+      "o": [
+        {
+          "en": "Line 514 of Book I",
+          "sl": "514. vrstico I. knjige"
+        },
+        {
+          "en": "A page and section in Stephanus' 1578 edition",
+          "sl": "Stran in razdelek v Stephanusovi izdaji iz leta 1578"
+        },
+        {
+          "en": "The year the dialogue is set",
+          "sl": "Leto, v katerem se dialog dogaja"
+        },
+        {
+          "en": "A page number in the Slovenian edition",
+          "sl": "Stran v slovenski izdaji"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/three-kinds-of-goods",
+      "q": {
+        "en": "In which class of goods does Socrates place justice?",
+        "sl": "V katero skupino dobrin Sokrat uvrsti pravičnost?"
+      },
+      "o": [
+        {
+          "en": "Good for its own sake and for its consequences",
+          "sl": "Dobro zaradi sebe in zaradi posledic"
+        },
+        {
+          "en": "Good only for its consequences",
+          "sl": "Dobro le zaradi posledic"
+        },
+        {
+          "en": "Good only for its own sake",
+          "sl": "Dobro le zaradi sebe"
+        },
+        {
+          "en": "Not a good at all",
+          "sl": "Sploh ni dobrina"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 2,
+      "page": "myths/ring-of-gyges",
+      "q": {
+        "en": "What does the ring of Gyges do?",
+        "sl": "Kaj naredi Gigov prstan?"
+      },
+      "o": [
+        {
+          "en": "It grants eternal life",
+          "sl": "Podeli večno življenje"
+        },
+        {
+          "en": "It reveals the Form of the Good",
+          "sl": "Razkrije idejo dobrega"
+        },
+        {
+          "en": "It forces others to obey",
+          "sl": "Prisili druge v pokorščino"
+        },
+        {
+          "en": "It makes its wearer invisible",
+          "sl": "Naredi nosilca nevidnega"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-gyges-and-the-city",
+      "q": {
+        "en": "How does Glaucon explain the origin of justice?",
+        "sl": "Kako Glavkon razloži izvor pravičnosti?"
+      },
+      "o": [
+        {
+          "en": "As a gift of the gods",
+          "sl": "Kot dar bogov"
+        },
+        {
+          "en": "As the rule of philosophers",
+          "sl": "Kot vlado filozofov"
+        },
+        {
+          "en": "As an agreement of the weak to neither do nor suffer injustice",
+          "sl": "Kot dogovor šibkih, da krivice ne bodo ne delali ne trpeli"
+        },
+        {
+          "en": "As a law of nature",
+          "sl": "Kot naravni zakon"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/city-soul-analogy",
+      "q": {
+        "en": "Why does Socrates look for justice first in the city?",
+        "sl": "Zakaj Sokrat pravičnost išče najprej v mestu?"
+      },
+      "o": [
+        {
+          "en": "Cities are older than souls",
+          "sl": "Ker so mesta starejša od duš"
+        },
+        {
+          "en": "It is written there in \"large letters\"",
+          "sl": "Ker je tam zapisana »z velikimi črkami«"
+        },
+        {
+          "en": "Glaucon refuses to talk about souls",
+          "sl": "Ker Glavkon noče govoriti o duši"
+        },
+        {
+          "en": "The soul has no parts",
+          "sl": "Ker duša nima delov"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/origin-of-the-city",
+      "q": {
+        "en": "What does Glaucon call Socrates' first, simple city?",
+        "sl": "Kako Glavkon imenuje Sokratovo prvo, preprosto mesto?"
+      },
+      "o": [
+        {
+          "en": "A city of pigs",
+          "sl": "Mesto prašičev"
+        },
+        {
+          "en": "A city in heaven",
+          "sl": "Mesto v nebesih"
+        },
+        {
+          "en": "A feverish city",
+          "sl": "Vročično mesto"
+        },
+        {
+          "en": "A bazaar of constitutions",
+          "sl": "Tržnica ureditev"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/origin-of-the-city",
+      "q": {
+        "en": "Where does war come from in Socrates' account?",
+        "sl": "Od kod po Sokratu izvira vojna?"
+      },
+      "o": [
+        {
+          "en": "From the gods' anger",
+          "sl": "Iz jeze bogov"
+        },
+        {
+          "en": "From the philosophers' ambition",
+          "sl": "Iz častihlepja filozofov"
+        },
+        {
+          "en": "From the division of labour",
+          "sl": "Iz delitve dela"
+        },
+        {
+          "en": "From luxury: the city wants more land",
+          "sl": "Iz razkošja: mesto hoče več zemlje"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/guardian-education",
+      "q": {
+        "en": "What does \"music\" mean in the guardians' education?",
+        "sl": "Kaj pomeni »glasba« v vzgoji varuhov?"
+      },
+      "o": [
+        {
+          "en": "Only instrumental music",
+          "sl": "Le glasbo na instrumentih"
+        },
+        {
+          "en": "Only hymns to the gods",
+          "sl": "Le himne bogovom"
+        },
+        {
+          "en": "Everything under the Muses, stories and poetry included",
+          "sl": "Vse, kar je pod varstvom Muz, tudi zgodbe in pesništvo"
+        },
+        {
+          "en": "Dancing",
+          "sl": "Ples"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/guardian-education",
+      "q": {
+        "en": "What happens to a soul trained only in gymnastics?",
+        "sl": "Kaj se zgodi z dušo, ki jo vzgaja le gimnastika?"
+      },
+      "o": [
+        {
+          "en": "It becomes soft",
+          "sl": "Postane mehka"
+        },
+        {
+          "en": "It becomes savage and hostile to reason",
+          "sl": "Postane divja in sovražna do razuma"
+        },
+        {
+          "en": "It becomes wise",
+          "sl": "Postane modra"
+        },
+        {
+          "en": "Nothing; gymnastics is enough",
+          "sl": "Nič; gimnastika zadošča"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "myths/noble-lie",
+      "q": {
+        "en": "Which metal is mixed into the auxiliaries in the noble lie?",
+        "sl": "Katero kovino v plemeniti laži bog primeša pomočnikom?"
+      },
+      "o": [
+        {
+          "en": "Silver",
+          "sl": "Srebro"
+        },
+        {
+          "en": "Gold",
+          "sl": "Zlato"
+        },
+        {
+          "en": "Iron",
+          "sl": "Železo"
+        },
+        {
+          "en": "Bronze",
+          "sl": "Bron"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "myths/noble-lie",
+      "q": {
+        "en": "What does the prophecy in the myth of the metals say?",
+        "sl": "Kaj pravi prerokba v mitu o kovinah?"
+      },
+      "o": [
+        {
+          "en": "Gold will run out",
+          "sl": "Zlata bo zmanjkalo"
+        },
+        {
+          "en": "Philosophers will be killed",
+          "sl": "Filozofe bodo ubili"
+        },
+        {
+          "en": "The city will last forever",
+          "sl": "Mesto bo trajalo večno"
+        },
+        {
+          "en": "The city will fall when a guardian of iron or bronze rules",
+          "sl": "Mesto bo propadlo, ko bo vladal varuh iz železa ali brona"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 3,
+      "page": "chapters/03-educating-guardians",
+      "q": {
+        "en": "Why may the guardians own no property?",
+        "sl": "Zakaj varuhi ne smejo imeti lastnine?"
+      },
+      "o": [
+        {
+          "en": "Property is forbidden by the gods",
+          "sl": "Lastnino prepovedujejo bogovi"
+        },
+        {
+          "en": "They are too poor to buy any",
+          "sl": "Prerevni so, da bi jo kupili"
+        },
+        {
+          "en": "They would become masters and enemies of the citizens",
+          "sl": "Postali bi gospodarji in sovražniki državljanov"
+        },
+        {
+          "en": "They live outside the city",
+          "sl": "Živijo zunaj mesta"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/four-virtues",
+      "q": {
+        "en": "What is justice in the city according to Book IV?",
+        "sl": "Kaj je pravičnost v mestu po IV. knjigi?"
+      },
+      "o": [
+        {
+          "en": "Equal shares for everyone",
+          "sl": "Enak delež za vse"
+        },
+        {
+          "en": "Each class doing its own work",
+          "sl": "Da vsak sloj opravlja svoje delo"
+        },
+        {
+          "en": "Obedience to the law",
+          "sl": "Spoštovanje zakona"
+        },
+        {
+          "en": "The agreement on who rules",
+          "sl": "Soglasje o tem, kdo vlada"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/four-virtues",
+      "q": {
+        "en": "Which virtue is the agreement of all parts about who should rule?",
+        "sl": "Katera krepost je soglasje vseh delov o tem, kdo naj vlada?"
+      },
+      "o": [
+        {
+          "en": "Moderation (sōphrosynē)",
+          "sl": "Razumnost (sōphrosynē)"
+        },
+        {
+          "en": "Courage",
+          "sl": "Pogum"
+        },
+        {
+          "en": "Wisdom",
+          "sl": "Modrost"
+        },
+        {
+          "en": "Piety",
+          "sl": "Pobožnost"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/tripartite-soul",
+      "q": {
+        "en": "What does the story of Leontius show?",
+        "sl": "Kaj pokaže zgodba o Leontiju?"
+      },
+      "o": [
+        {
+          "en": "That reason always wins",
+          "sl": "Da razum vedno zmaga"
+        },
+        {
+          "en": "That corpses are impure",
+          "sl": "Da so trupla nečista"
+        },
+        {
+          "en": "That the soul is immortal",
+          "sl": "Da je duša nesmrtna"
+        },
+        {
+          "en": "That anger can fight desire, so spirit is a separate part",
+          "sl": "Da se jeza lahko bori z željo, zato je srčni del ločen"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/tripartite-soul",
+      "q": {
+        "en": "In the image of the soul, what represents the appetites?",
+        "sl": "Kaj v podobi duše predstavlja želje?"
+      },
+      "o": [
+        {
+          "en": "A lion",
+          "sl": "Lev"
+        },
+        {
+          "en": "A man",
+          "sl": "Človek"
+        },
+        {
+          "en": "A many-headed beast",
+          "sl": "Mnogoglava zver"
+        },
+        {
+          "en": "A horse",
+          "sl": "Konj"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 4,
+      "page": "chapters/04-justice-defined",
+      "q": {
+        "en": "What is the \"Sachs problem\"?",
+        "sl": "Kaj je »Sachsova težava«?"
+      },
+      "o": [
+        {
+          "en": "The city–soul analogy has five parts",
+          "sl": "Analogija mesta in duše ima pet delov"
+        },
+        {
+          "en": "Inner order of the soul doesn't obviously lead to just conduct towards others",
+          "sl": "Notranji red duše ne vodi očitno v pravično ravnanje do drugih"
+        },
+        {
+          "en": "Plato contradicts Aristotle",
+          "sl": "Platon nasprotuje Aristotelu"
+        },
+        {
+          "en": "The ring of Gyges is impossible",
+          "sl": "Gigov prstan je nemogoč"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/three-waves",
+      "q": {
+        "en": "What is the first wave of Book V?",
+        "sl": "Kaj je prvi val V. knjige?"
+      },
+      "o": [
+        {
+          "en": "Women guardians with the same education as men",
+          "sl": "Ženske varuhinje z enako vzgojo kot moški"
+        },
+        {
+          "en": "Philosopher-kings",
+          "sl": "Filozofi vladarji"
+        },
+        {
+          "en": "Wives and children in common",
+          "sl": "Skupne žene in otroci"
+        },
+        {
+          "en": "Banishing the poets",
+          "sl": "Izgon pesnikov"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-three-waves",
+      "q": {
+        "en": "How do the rulers arrange the guardians' marriages?",
+        "sl": "Kako vladarji prirejajo poroke varuhov?"
+      },
+      "o": [
+        {
+          "en": "By free choice",
+          "sl": "S svobodno izbiro"
+        },
+        {
+          "en": "By public vote",
+          "sl": "Z javnim glasovanjem"
+        },
+        {
+          "en": "By the parents' wishes",
+          "sl": "Po željah staršev"
+        },
+        {
+          "en": "With a rigged lottery",
+          "sl": "Z goljufivim žrebom"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/three-waves",
+      "q": {
+        "en": "Where, at the end of Book IX, is the ideal city?",
+        "sl": "Kje je idealno mesto na koncu IX. knjige?"
+      },
+      "o": [
+        {
+          "en": "In Sparta",
+          "sl": "V Šparti"
+        },
+        {
+          "en": "In Athens after reform",
+          "sl": "V Atenah po reformi"
+        },
+        {
+          "en": "A model laid up in heaven",
+          "sl": "Vzorec v nebesih"
+        },
+        {
+          "en": "On Sicily",
+          "sl": "Na Siciliji"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/knowledge-and-opinion",
+      "q": {
+        "en": "What is opinion (doxa) set over?",
+        "sl": "Na kaj se nanaša mnenje (doxa)?"
+      },
+      "o": [
+        {
+          "en": "What is",
+          "sl": "Na to, kar je"
+        },
+        {
+          "en": "What both is and is not",
+          "sl": "Na tisto, kar je in hkrati ni"
+        },
+        {
+          "en": "What is not",
+          "sl": "Na to, česar ni"
+        },
+        {
+          "en": "The Form of the Good",
+          "sl": "Na idejo dobrega"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-three-waves",
+      "q": {
+        "en": "How does Aristotle object to the common family?",
+        "sl": "Kako Aristotel ugovarja skupni družini?"
+      },
+      "o": [
+        {
+          "en": "What is common to all is cared for by no one",
+          "sl": "Za tisto, kar je skupno vsem, nihče ne skrbi"
+        },
+        {
+          "en": "It is too expensive",
+          "sl": "Predraga je"
+        },
+        {
+          "en": "Women would refuse it",
+          "sl": "Ženske bi jo zavrnile"
+        },
+        {
+          "en": "It contradicts the gods",
+          "sl": "Nasprotuje bogovom"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 6,
+      "page": "myths/ship-of-state",
+      "q": {
+        "en": "In the ship of state, who is the deaf, short-sighted owner?",
+        "sl": "Kdo je v prispodobi o ladji gluhi, kratkovidni lastnik?"
+      },
+      "o": [
+        {
+          "en": "The philosopher",
+          "sl": "Filozof"
+        },
+        {
+          "en": "The tyrant",
+          "sl": "Tiran"
+        },
+        {
+          "en": "The gods",
+          "sl": "Bogovi"
+        },
+        {
+          "en": "The people",
+          "sl": "Ljudstvo"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 6,
+      "page": "myths/ship-of-state",
+      "q": {
+        "en": "What do the sailors call the true navigator?",
+        "sl": "Kako mornarji imenujejo pravega krmarja?"
+      },
+      "o": [
+        {
+          "en": "A tyrant",
+          "sl": "Tiran"
+        },
+        {
+          "en": "A sophist",
+          "sl": "Sofist"
+        },
+        {
+          "en": "A stargazer",
+          "sl": "Zvezdogled"
+        },
+        {
+          "en": "A drone",
+          "sl": "Trot"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/form-of-the-good",
+      "q": {
+        "en": "In the analogy of the sun, what does the Good give the Forms besides knowability?",
+        "sl": "Kaj v prispodobi o soncu dobro daje idejam poleg spoznavnosti?"
+      },
+      "o": [
+        {
+          "en": "Colour",
+          "sl": "Barvo"
+        },
+        {
+          "en": "Being",
+          "sl": "Bit"
+        },
+        {
+          "en": "Motion",
+          "sl": "Gibanje"
+        },
+        {
+          "en": "Pleasure",
+          "sl": "Užitek"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/form-of-the-good",
+      "q": {
+        "en": "Why does Socrates explain the Good only through an image?",
+        "sl": "Zakaj Sokrat dobro razloži le s podobo?"
+      },
+      "o": [
+        {
+          "en": "He says he has no knowledge of it",
+          "sl": "Pravi, da nima znanja o njem"
+        },
+        {
+          "en": "It is forbidden by law",
+          "sl": "Ker to prepoveduje zakon"
+        },
+        {
+          "en": "Glaucon already knows it",
+          "sl": "Ker ga Glavkon že pozna"
+        },
+        {
+          "en": "The Good doesn't exist",
+          "sl": "Ker dobro ne obstaja"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 6,
+      "page": "myths/divided-line",
+      "q": {
+        "en": "Which state of mind belongs to mathematics on the divided line?",
+        "sl": "Katero stanje duha na razdeljeni črti pripada matematiki?"
+      },
+      "o": [
+        {
+          "en": "Imagination (eikasia)",
+          "sl": "Domišljija (eikasia)"
+        },
+        {
+          "en": "Belief (pistis)",
+          "sl": "Verjetje (pistis)"
+        },
+        {
+          "en": "Understanding (noēsis)",
+          "sl": "Umevanje (noēsis)"
+        },
+        {
+          "en": "Thought (dianoia)",
+          "sl": "Razumsko mišljenje (dianoia)"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 6,
+      "page": "myths/divided-line",
+      "q": {
+        "en": "Which segments of the divided line are always equal, whatever the ratio?",
+        "sl": "Kateri deli razdeljene črte so vedno enaki, ne glede na razmerje?"
+      },
+      "o": [
+        {
+          "en": "The two lowest",
+          "sl": "Spodnja dva"
+        },
+        {
+          "en": "The two highest",
+          "sl": "Zgornja dva"
+        },
+        {
+          "en": "The two middle ones",
+          "sl": "Srednja dva"
+        },
+        {
+          "en": "None",
+          "sl": "Nobena"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 7,
+      "page": "myths/cave",
+      "q": {
+        "en": "What do the prisoners in the cave take for reality?",
+        "sl": "Kaj imajo jetniki v votlini za resničnost?"
+      },
+      "o": [
+        {
+          "en": "The fire",
+          "sl": "Ogenj"
+        },
+        {
+          "en": "Shadows on the wall",
+          "sl": "Sence na steni"
+        },
+        {
+          "en": "The sun",
+          "sl": "Sonce"
+        },
+        {
+          "en": "Their own reflections",
+          "sl": "Svoje odseve"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "myths/cave",
+      "q": {
+        "en": "What would the prisoners do to the one who returns, if they could?",
+        "sl": "Kaj bi jetniki storili s tistim, ki se vrne, če bi lahko?"
+      },
+      "o": [
+        {
+          "en": "Kill him",
+          "sl": "Ubili bi ga"
+        },
+        {
+          "en": "Make him king",
+          "sl": "Postavili bi ga za kralja"
+        },
+        {
+          "en": "Follow him out",
+          "sl": "Šli bi z njim ven"
+        },
+        {
+          "en": "Ignore him",
+          "sl": "Ne bi se zmenili zanj"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "chapters/07-the-cave",
+      "q": {
+        "en": "What is education, according to Book VII?",
+        "sl": "Kaj je vzgoja po VII. knjigi?"
+      },
+      "o": [
+        {
+          "en": "Putting knowledge into empty souls",
+          "sl": "Vstavljanje znanja v prazne duše"
+        },
+        {
+          "en": "Memorising Homer",
+          "sl": "Učenje Homerja na pamet"
+        },
+        {
+          "en": "Military training",
+          "sl": "Vojaško urjenje"
+        },
+        {
+          "en": "Turning the whole soul towards what is",
+          "sl": "Obrat vse duše k bivajočemu"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 7,
+      "page": "chapters/07-the-cave",
+      "q": {
+        "en": "Who, according to Socrates, rule best?",
+        "sl": "Kdo po Sokratu najbolje vlada?"
+      },
+      "o": [
+        {
+          "en": "Those who want it most",
+          "sl": "Tisti, ki si je najbolj želijo"
+        },
+        {
+          "en": "The richest",
+          "sl": "Najbogatejši"
+        },
+        {
+          "en": "Those who don't want power",
+          "sl": "Tisti, ki si oblasti ne želijo"
+        },
+        {
+          "en": "Those chosen by lot",
+          "sl": "Tisti, izbrani z žrebom"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/philosophers-curriculum",
+      "q": {
+        "en": "At what age do future rulers begin dialectic?",
+        "sl": "Pri kateri starosti bodoči vladarji začnejo z dialektiko?"
+      },
+      "o": [
+        {
+          "en": "18",
+          "sl": "Pri 18"
+        },
+        {
+          "en": "30",
+          "sl": "Pri 30"
+        },
+        {
+          "en": "50",
+          "sl": "Pri 50"
+        },
+        {
+          "en": "10",
+          "sl": "Pri 10"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/philosophers-curriculum",
+      "q": {
+        "en": "Which of these is NOT one of the five mathematical studies?",
+        "sl": "Kateri od teh NI eden od petih matematičnih naukov?"
+      },
+      "o": [
+        {
+          "en": "Rhetoric",
+          "sl": "Retorika"
+        },
+        {
+          "en": "Solid geometry",
+          "sl": "Stereometrija"
+        },
+        {
+          "en": "Astronomy",
+          "sl": "Astronomija"
+        },
+        {
+          "en": "Harmonics",
+          "sl": "Harmonija"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/regime-decline",
+      "q": {
+        "en": "What is the order of decline after aristocracy?",
+        "sl": "Kakšen je vrstni red propada po aristokraciji?"
+      },
+      "o": [
+        {
+          "en": "Oligarchy, timocracy, tyranny, democracy",
+          "sl": "Oligarhija, timokracija, tiranija, demokracija"
+        },
+        {
+          "en": "Democracy, oligarchy, timocracy, tyranny",
+          "sl": "Demokracija, oligarhija, timokracija, tiranija"
+        },
+        {
+          "en": "Tyranny, democracy, oligarchy, timocracy",
+          "sl": "Tiranija, demokracija, oligarhija, timokracija"
+        },
+        {
+          "en": "Timocracy, oligarchy, democracy, tyranny",
+          "sl": "Timokracija, oligarhija, demokracija, tiranija"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-decline-of-regimes",
+      "q": {
+        "en": "Why does even the ideal city decay?",
+        "sl": "Zakaj propade celo idealno mesto?"
+      },
+      "o": [
+        {
+          "en": "An enemy conquers it",
+          "sl": "Zavzame ga sovražnik"
+        },
+        {
+          "en": "The poets corrupt it",
+          "sl": "Pokvarijo ga pesniki"
+        },
+        {
+          "en": "The rulers miscalculate the nuptial number",
+          "sl": "Vladarji se zmotijo pri poročnem številu"
+        },
+        {
+          "en": "A plague kills the rulers",
+          "sl": "Kuga pobije vladarje"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/regime-decline",
+      "q": {
+        "en": "In the regimes simulation (default), when does tyranny take over?",
+        "sl": "Kdaj v simulaciji propada ureditev (privzeto) prevlada tiranija?"
+      },
+      "o": [
+        {
+          "en": "After 1 generation",
+          "sl": "Po 1 rodu"
+        },
+        {
+          "en": "After about 6.5 generations",
+          "sl": "Po približno 6,5 roda"
+        },
+        {
+          "en": "Never",
+          "sl": "Nikoli"
+        },
+        {
+          "en": "After 50 generations",
+          "sl": "Po 50 rodovih"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/democracy-critique",
+      "q": {
+        "en": "Why does Plato call democracy \"a bazaar of constitutions\"?",
+        "sl": "Zakaj Platon demokracijo imenuje »tržnica ureditev«?"
+      },
+      "o": [
+        {
+          "en": "Every kind of constitution and life is found in it",
+          "sl": "Ker so v njej vse vrste ureditev in življenj"
+        },
+        {
+          "en": "It sells offices",
+          "sl": "Ker prodaja službe"
+        },
+        {
+          "en": "It was invented by traders",
+          "sl": "Ker so jo izumili trgovci"
+        },
+        {
+          "en": "It has no laws",
+          "sl": "Ker nima zakonov"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/democracy-critique",
+      "q": {
+        "en": "Where does Popper see democracy's advantage?",
+        "sl": "V čem Popper vidi prednost demokracije?"
+      },
+      "o": [
+        {
+          "en": "It always picks the best",
+          "sl": "Vedno izbere najboljše"
+        },
+        {
+          "en": "It needs no laws",
+          "sl": "Ne potrebuje zakonov"
+        },
+        {
+          "en": "It is the oldest constitution",
+          "sl": "Je najstarejša ureditev"
+        },
+        {
+          "en": "Bad rulers can be removed without violence",
+          "sl": "Slabe vladarje lahko odstavimo brez nasilja"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/tyrannical-soul",
+      "q": {
+        "en": "When do lawless desires show themselves?",
+        "sl": "Kdaj se pokažejo brezzakonske želje?"
+      },
+      "o": [
+        {
+          "en": "Only in old age",
+          "sl": "Le v starosti"
+        },
+        {
+          "en": "During festivals",
+          "sl": "Ob praznikih"
+        },
+        {
+          "en": "In dreams, when reason sleeps",
+          "sl": "V sanjah, ko razum spi"
+        },
+        {
+          "en": "Never in good people",
+          "sl": "Pri dobrih ljudeh nikoli"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/tyrannical-soul",
+      "q": {
+        "en": "Why is the tyrant the greatest slave?",
+        "sl": "Zakaj je tiran največji suženj?"
+      },
+      "o": [
+        {
+          "en": "He has a master in another city",
+          "sl": "Ima gospodarja v drugem mestu"
+        },
+        {
+          "en": "The worst part of his soul rules the best",
+          "sl": "Najslabši del njegove duše vlada najboljšim"
+        },
+        {
+          "en": "He must obey the philosophers",
+          "sl": "Ubogati mora filozofe"
+        },
+        {
+          "en": "The law binds him",
+          "sl": "Veže ga zakon"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/three-proofs",
+      "q": {
+        "en": "How many times more pleasantly does the king live than the tyrant?",
+        "sl": "Kolikokrat prijetneje živi kralj kot tiran?"
+      },
+      "o": [
+        {
+          "en": "729",
+          "sl": "729"
+        },
+        {
+          "en": "9",
+          "sl": "9"
+        },
+        {
+          "en": "100",
+          "sl": "100"
+        },
+        {
+          "en": "1000",
+          "sl": "1000"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/three-proofs",
+      "q": {
+        "en": "Why can only the philosopher judge which pleasure is best?",
+        "sl": "Zakaj lahko le filozof presodi, kateri užitek je najboljši?"
+      },
+      "o": [
+        {
+          "en": "He is the richest",
+          "sl": "Ker je najbogatejši"
+        },
+        {
+          "en": "He has never felt pleasure",
+          "sl": "Ker nikoli ni čutil užitka"
+        },
+        {
+          "en": "The gods tell him",
+          "sl": "Ker mu to povedo bogovi"
+        },
+        {
+          "en": "He has experienced all three kinds of pleasure",
+          "sl": "Ker je okusil vse tri vrste užitka"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/mimesis-and-poetry",
+      "q": {
+        "en": "How far is the painter's bed from the truth?",
+        "sl": "Kako daleč od resnice je slikarjeva postelja?"
+      },
+      "o": [
+        {
+          "en": "It is the truth",
+          "sl": "Je resnica"
+        },
+        {
+          "en": "Second from the truth",
+          "sl": "Druga od resnice"
+        },
+        {
+          "en": "Third from the truth",
+          "sl": "Tretja od resnice"
+        },
+        {
+          "en": "Tenth from the truth",
+          "sl": "Deseta od resnice"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/mimesis-and-poetry",
+      "q": {
+        "en": "What is the greatest charge against poetry?",
+        "sl": "Kaj je največja obtožba proti pesništvu?"
+      },
+      "o": [
+        {
+          "en": "It is badly written",
+          "sl": "Slabo je napisano"
+        },
+        {
+          "en": "It corrupts even good people by feeding their emotions",
+          "sl": "Pokvari celo dobre ljudi, ker hrani njihova čustva"
+        },
+        {
+          "en": "It praises philosophers",
+          "sl": "Hvali filozofe"
+        },
+        {
+          "en": "It is too short",
+          "sl": "Prekratko je"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 10,
+      "page": "myths/myth-of-er",
+      "q": {
+        "en": "What does Odysseus choose in the myth of Er?",
+        "sl": "Kaj izbere Odisej v mitu o Eru?"
+      },
+      "o": [
+        {
+          "en": "The quiet life of a private man",
+          "sl": "Tiho življenje zasebnika"
+        },
+        {
+          "en": "A tyranny",
+          "sl": "Tiranijo"
+        },
+        {
+          "en": "The life of an eagle",
+          "sl": "Orlovo življenje"
+        },
+        {
+          "en": "The life of a king",
+          "sl": "Kraljevo življenje"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 10,
+      "page": "myths/myth-of-er",
+      "q": {
+        "en": "Why does the first chooser pick a tyranny?",
+        "sl": "Zakaj prvi izbiralec izbere tiranijo?"
+      },
+      "o": [
+        {
+          "en": "He was forced by the Fates",
+          "sl": "Prisilile so ga Usode"
+        },
+        {
+          "en": "It was the only life left",
+          "sl": "To je bilo edino preostalo življenje"
+        },
+        {
+          "en": "He had been a tyrant before",
+          "sl": "Prej je bil že tiran"
+        },
+        {
+          "en": "He was virtuous only by habit, without philosophy",
+          "sl": "Bil je krepostan le po navadi, brez filozofije"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 10,
+      "page": "critiques/criticism",
+      "q": {
+        "en": "Which book by Karl Popper attacks Plato as an enemy of the open society?",
+        "sl": "Katera knjiga Karla Popperja napade Platona kot sovražnika odprte družbe?"
+      },
+      "o": [
+        {
+          "en": "The Poverty of Historicism only",
+          "sl": "Le Revščina historicizma"
+        },
+        {
+          "en": "A Theory of Justice",
+          "sl": "Teorija pravičnosti"
+        },
+        {
+          "en": "The Open Society and Its Enemies",
+          "sl": "Odprta družba in njeni sovražniki"
+        },
+        {
+          "en": "Politics",
+          "sl": "Politika"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 10,
+      "page": "critiques/criticism",
+      "q": {
+        "en": "What does the ironic reading (Strauss, Bloom) claim?",
+        "sl": "Kaj trdi ironično branje (Strauss, Bloom)?"
+      },
+      "o": [
+        {
+          "en": "Plato was a democrat",
+          "sl": "Platon je bil demokrat"
+        },
+        {
+          "en": "The ideal city is deliberately impossible",
+          "sl": "Idealno mesto je namerno nemogoče"
+        },
+        {
+          "en": "Book X was written by someone else",
+          "sl": "X. knjigo je napisal nekdo drug"
+        },
+        {
+          "en": "Socrates never existed",
+          "sl": "Sokrat ni nikoli obstajal"
+        }
+      ],
+      "a": 1
+    }
+  ]
+}

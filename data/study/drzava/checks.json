@@ -1,6 +1,12 @@
 {
  "en": [
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ check against the Slovenian edition",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "⚠️ check their roles in the colophon",
@@ -13,6 +19,12 @@
   }
  ],
  "sl": [
+  {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ preveri v knjigi",
+   "inline": true
+  },
   {
    "page": "index",
    "chapter": null,
