@@ -1,0 +1,318 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/01-what-is-justice",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Book I: What Is Justice?",
+    "sl": "I. knjiga: Kaj je pravičnost?"
+   }
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Book II: Gyges' Ring and the Birth of the City",
+    "sl": "II. knjiga: Gigov prstan in nastanek mesta"
+   }
+  },
+  {
+   "id": "chapters/03-educating-guardians",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Book III: Educating the Guardians",
+    "sl": "III. knjiga: Vzgoja varuhov"
+   }
+  },
+  {
+   "id": "chapters/04-justice-defined",
+   "type": "chapter",
+   "chapter": 4,
+   "title": {
+    "en": "Book IV: Justice in the City and the Soul",
+    "sl": "IV. knjiga: Pravičnost v mestu in duši"
+   }
+  },
+  {
+   "id": "concepts/city-soul-analogy",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "The city–soul analogy",
+    "sl": "Primerjava mesta in duše"
+   }
+  },
+  {
+   "id": "concepts/elenchus",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "The Socratic elenchus",
+    "sl": "Sokratovo pobijanje (elenchos)"
+   }
+  },
+  {
+   "id": "concepts/four-virtues",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "The four virtues",
+    "sl": "Štiri kreposti"
+   }
+  },
+  {
+   "id": "concepts/guardian-education",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Music, gymnastics and censorship",
+    "sl": "Glasba, gimnastika in cenzura"
+   }
+  },
+  {
+   "id": "concepts/justice-definitions",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Three definitions of justice",
+    "sl": "Tri opredelitve pravičnosti"
+   }
+  },
+  {
+   "id": "concepts/origin-of-the-city",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "The origin of the city",
+    "sl": "Nastanek mesta"
+   }
+  },
+  {
+   "id": "concepts/three-kinds-of-goods",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Three kinds of goods",
+    "sl": "Tri vrste dobrin"
+   }
+  },
+  {
+   "id": "concepts/tripartite-soul",
+   "type": "concept",
+   "chapter": 4,
+   "title": {
+    "en": "The three parts of the soul",
+    "sl": "Trije deli duše"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "The Republic: overview",
+    "sl": "Država: pregled"
+   }
+  },
+  {
+   "id": "myths/noble-lie",
+   "type": "myth",
+   "chapter": 3,
+   "title": {
+    "en": "The noble lie (myth of the metals)",
+    "sl": "Plemenita laž (mit o kovinah)"
+   }
+  },
+  {
+   "id": "myths/ring-of-gyges",
+   "type": "myth",
+   "chapter": 2,
+   "title": {
+    "en": "The ring of Gyges",
+    "sl": "Gigov prstan"
+   }
+  },
+  {
+   "id": "practices/reading-the-republic",
+   "type": "practice",
+   "chapter": 1,
+   "title": {
+    "en": "How to read the Republic",
+    "sl": "Kako brati Državo"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/01-what-is-justice",
+   "concepts/justice-definitions"
+  ],
+  [
+   "chapters/01-what-is-justice",
+   "concepts/elenchus"
+  ],
+  [
+   "chapters/01-what-is-justice",
+   "practices/reading-the-republic"
+  ],
+  [
+   "chapters/01-what-is-justice",
+   "index"
+  ],
+  [
+   "chapters/01-what-is-justice",
+   "chapters/02-gyges-and-the-city"
+  ],
+  [
+   "chapters/01-what-is-justice",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "chapters/02-gyges-and-the-city",
+   "concepts/three-kinds-of-goods"
+  ],
+  [
+   "chapters/02-gyges-and-the-city",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "chapters/02-gyges-and-the-city",
+   "concepts/city-soul-analogy"
+  ],
+  [
+   "chapters/02-gyges-and-the-city",
+   "concepts/origin-of-the-city"
+  ],
+  [
+   "chapters/02-gyges-and-the-city",
+   "concepts/guardian-education"
+  ],
+  [
+   "chapters/02-gyges-and-the-city",
+   "chapters/03-educating-guardians"
+  ],
+  [
+   "chapters/02-gyges-and-the-city",
+   "index"
+  ],
+  [
+   "chapters/03-educating-guardians",
+   "myths/noble-lie"
+  ],
+  [
+   "chapters/03-educating-guardians",
+   "concepts/guardian-education"
+  ],
+  [
+   "chapters/03-educating-guardians",
+   "chapters/04-justice-defined"
+  ],
+  [
+   "chapters/04-justice-defined",
+   "concepts/four-virtues"
+  ],
+  [
+   "chapters/04-justice-defined",
+   "concepts/tripartite-soul"
+  ],
+  [
+   "chapters/04-justice-defined",
+   "index"
+  ],
+  [
+   "chapters/04-justice-defined",
+   "concepts/city-soul-analogy"
+  ],
+  [
+   "concepts/city-soul-analogy",
+   "index"
+  ],
+  [
+   "concepts/city-soul-analogy",
+   "concepts/tripartite-soul"
+  ],
+  [
+   "concepts/city-soul-analogy",
+   "concepts/four-virtues"
+  ],
+  [
+   "concepts/elenchus",
+   "index"
+  ],
+  [
+   "concepts/elenchus",
+   "concepts/justice-definitions"
+  ],
+  [
+   "concepts/four-virtues",
+   "index"
+  ],
+  [
+   "concepts/four-virtues",
+   "concepts/tripartite-soul"
+  ],
+  [
+   "concepts/four-virtues",
+   "concepts/justice-definitions"
+  ],
+  [
+   "concepts/justice-definitions",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "concepts/justice-definitions",
+   "index"
+  ],
+  [
+   "concepts/four-virtues",
+   "concepts/origin-of-the-city"
+  ],
+  [
+   "concepts/guardian-education",
+   "concepts/origin-of-the-city"
+  ],
+  [
+   "concepts/three-kinds-of-goods",
+   "index"
+  ],
+  [
+   "concepts/three-kinds-of-goods",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "concepts/tripartite-soul",
+   "index"
+  ],
+  [
+   "index",
+   "practices/reading-the-republic"
+  ],
+  [
+   "chapters/03-educating-guardians",
+   "index"
+  ],
+  [
+   "index",
+   "myths/ring-of-gyges"
+  ],
+  [
+   "concepts/origin-of-the-city",
+   "index"
+  ],
+  [
+   "concepts/guardian-education",
+   "index"
+  ],
+  [
+   "index",
+   "myths/noble-lie"
+  ],
+  [
+   "concepts/elenchus",
+   "practices/reading-the-republic"
+  ]
+ ]
+}

@@ -1,0 +1,846 @@
+{
+ "en": [
+  {
+   "id": "chapters/01-what-is-justice#1",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "With which counterexample does Socrates refute Cephalus' definition of justice?",
+   "a": "We wouldn't return weapons we had borrowed to a friend who has gone mad, even though that would be \"returning what you owe\"."
+  },
+  {
+   "id": "chapters/01-what-is-justice#2",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "Why, according to Socrates, can a just man harm no one?",
+   "a": "To harm is to make someone worse, that is, less just; and justice cannot produce injustice, just as a musician cannot make people unmusical through music."
+  },
+  {
+   "id": "chapters/01-what-is-justice#3",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "What does Thrasymachus claim?",
+   "a": "That justice is the advantage of the stronger: every government makes laws in its own interest and calls them just; perfect injustice (tyranny) is the happiest life."
+  },
+  {
+   "id": "chapters/01-what-is-justice#4",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "How does the function argument go?",
+   "a": "Everything has a work and a virtue by which it does that work well; the work of the soul is living, its virtue is justice; so the just soul lives well and is happy."
+  },
+  {
+   "id": "chapters/01-what-is-justice#5",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "Why is Socrates dissatisfied at the end of Book I?",
+   "a": "Because they discussed whether justice is profitable without first establishing what justice is."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#1",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Which three kinds of goods does Glaucon distinguish, and where does Socrates put justice?",
+   "a": "Goods for their own sake, for their own sake and their consequences, and only for their consequences; Socrates puts justice in the second class, among the finest."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#2",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "How does Glaucon explain the origin of justice?",
+   "a": "As an agreement of the weak: doing injustice is good, suffering it worse, so they agree neither to do nor suffer it; justice is a compromise."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#3",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "What does Adeimantus demand?",
+   "a": "That Socrates show what justice itself does to the soul, without reputation or rewards, because parents and poets praise justice only for its consequences."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#4",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Why does Socrates look for justice first in the city?",
+   "a": "Because in the city it is written \"in large letters\" and is easier to see; then they compare it with the soul, where it is written \"in small letters\"."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#5",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "What is the \"city of pigs\"?",
+   "a": "Glaucon's mockery of Socrates' first, simple city that meets only necessary needs; Socrates calls it true and healthy."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#6",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Which two patterns must poets follow in stories about the gods?",
+   "a": "God is good and causes only good; god does not change and does not lie."
+  },
+  {
+   "id": "chapters/03-educating-guardians#1",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Why should the guardians imitate only good people?",
+   "a": "Because imitation begun in youth turns into habit and character."
+  },
+  {
+   "id": "chapters/03-educating-guardians#2",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Which musical modes stay in the city, and why?",
+   "a": "The Dorian, which imitates courage, and the Phrygian, which imitates moderation; the mournful and soft ones go."
+  },
+  {
+   "id": "chapters/03-educating-guardians#3",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Why are music and gymnastics needed together?",
+   "a": "Music alone makes a man soft, gymnastics alone savage; together they tune the spirited and the philosophical part of the soul."
+  },
+  {
+   "id": "chapters/03-educating-guardians#4",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "What is the noble lie?",
+   "a": "The myth that all citizens are brothers, formed under the earth, and that the god mixed different metals into them: gold into rulers, silver into auxiliaries, iron and bronze into producers."
+  },
+  {
+   "id": "chapters/03-educating-guardians#5",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Why may the guardians own no property?",
+   "a": "Because otherwise they would become masters and enemies of the citizens instead of their allies, wolves instead of dogs."
+  },
+  {
+   "id": "chapters/04-justice-defined#1",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "How does Socrates answer the objection that the guardians aren't happy?",
+   "a": "They aren't building the city for the happiness of one class but of the whole; as with a statue, where the eyes aren't painted purple but the whole statue is made beautiful."
+  },
+  {
+   "id": "chapters/04-justice-defined#2",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "What is justice in the city according to Book IV?",
+   "a": "Each class and each person doing his own and not meddling in another's work."
+  },
+  {
+   "id": "chapters/04-justice-defined#3",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "What is the principle of opposites?",
+   "a": "The same thing cannot at the same time, in the same respect and in relation to the same thing act or be acted on in opposite ways; so a soul that both wants and doesn't want must have several parts."
+  },
+  {
+   "id": "chapters/04-justice-defined#4",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "What does the story of Leontius show?",
+   "a": "That anger (the spirited part) can fight desire, so the spirited part is distinct from the appetitive."
+  },
+  {
+   "id": "chapters/04-justice-defined#5",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "How does the spirited part differ from the reasoning part?",
+   "a": "Children and animals have it before they have reason; and reason can rebuke the spirited part, as Odysseus strikes his breast and rebukes his heart (441b)."
+  },
+  {
+   "id": "chapters/04-justice-defined#6",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "What is justice in the soul?",
+   "a": "The condition in which each part of the soul does its own: reason rules, spirit helps it, appetite obeys; it is like the health of the body."
+  },
+  {
+   "id": "chapters/04-justice-defined#7",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "What is the Sachs problem?",
+   "a": "Socrates proved that inner order in the soul is good, but not that it leads to ordinary just conduct towards others."
+  },
+  {
+   "id": "concepts/city-soul-analogy#1",
+   "page": "concepts/city-soul-analogy",
+   "kind": "recall",
+   "q": "Which part of the soul corresponds to which class of the city?",
+   "a": "The reasoning part to the rulers, the spirited part to the auxiliaries (soldiers), the appetitive part to the producers."
+  },
+  {
+   "id": "concepts/city-soul-analogy#2",
+   "page": "concepts/city-soul-analogy",
+   "kind": "recall",
+   "q": "What is Williams' problem?",
+   "a": "If the city is just because its people are just, and the producers are people ruled by their desires, then the just city contains unjust people; the analogy gets tangled."
+  },
+  {
+   "id": "concepts/city-soul-analogy#3",
+   "page": "concepts/city-soul-analogy",
+   "kind": "recall",
+   "q": "How does Plato himself handle people without ruling reason?",
+   "a": "They should have the rule of reason from outside, from the philosophers (590c–d)."
+  },
+  {
+   "id": "concepts/elenchus#1",
+   "page": "concepts/elenchus",
+   "kind": "recall",
+   "q": "How does the elenchus work?",
+   "a": "The interlocutor proposes a definition, Socrates gets him to accept further claims, then shows that together they lead to a contradiction; the definition falls and the conversation often ends in aporia."
+  },
+  {
+   "id": "concepts/elenchus#2",
+   "page": "concepts/elenchus",
+   "kind": "recall",
+   "q": "Why does Plato in Book VII advise against dialectic for the young?",
+   "a": "Because young people who see early that every opinion can be refuted become contemptuous of law and lose trust in everything; they should learn dialectic only after 30."
+  },
+  {
+   "id": "concepts/elenchus#3",
+   "page": "concepts/elenchus",
+   "kind": "recall",
+   "q": "What does the elenchus prove, and what not?",
+   "a": "It proves that the interlocutor's claims are inconsistent together, but doesn't say which of them is false."
+  },
+  {
+   "id": "concepts/four-virtues#1",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "What are the four virtues, and where are they in the city?",
+   "a": "Wisdom (rulers), courage (auxiliaries), moderation (the agreement of all classes about who rules) and justice (each class doing its own)."
+  },
+  {
+   "id": "concepts/four-virtues#2",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "How does moderation differ from justice?",
+   "a": "Moderation is agreement about who should rule; justice is each part actually doing its task."
+  },
+  {
+   "id": "concepts/four-virtues#3",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "What does Socrates compare courage to?",
+   "a": "To dye in wool that no lye can wash out: education \"dyes in\" the right belief about what to fear so that pleasure, pain, fear or desire can't wash it away."
+  },
+  {
+   "id": "concepts/four-virtues#4",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "Why isn't Plato's justice equality?",
+   "a": "Because the just city consists of three unequal classes; justice is each getting and doing his own place, not an equal share."
+  },
+  {
+   "id": "concepts/guardian-education#1",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "What does \"music\" mean in Plato's education?",
+   "a": "Everything under the patronage of the Muses: stories, poetry, modes and rhythms, not just music in the narrow sense."
+  },
+  {
+   "id": "concepts/guardian-education#2",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "What happens to a soul educated only by gymnastics?",
+   "a": "It becomes savage, hostile to reason and persuasion, like a beast that settles everything by force."
+  },
+  {
+   "id": "concepts/guardian-education#3",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "Why does beauty matter before reason for Plato?",
+   "a": "Because a young person raised in beauty comes to love the good before he can explain why; when reason comes, he recognises it as a kinsman."
+  },
+  {
+   "id": "concepts/guardian-education#4",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "Which censorship rule assumes the answer to the book's main question?",
+   "a": "The ban on stories in which the unjust are happy and the just unhappy, before they have found out what justice is."
+  },
+  {
+   "id": "concepts/justice-definitions#1",
+   "page": "concepts/justice-definitions",
+   "kind": "recall",
+   "q": "What do the three definitions in Book I have in common?",
+   "a": "They all look at justice from the outside, as actions and their consequences; Socrates will define it as an inner condition of the soul."
+  },
+  {
+   "id": "concepts/justice-definitions#2",
+   "page": "concepts/justice-definitions",
+   "kind": "recall",
+   "q": "Which three versions of Thrasymachus' claim do commentators distinguish?",
+   "a": "Conventionalism (just is what the ruler decrees), the other's-good thesis (justice benefits others and harms me) and immoralism (injustice is cleverer and stronger)."
+  },
+  {
+   "id": "concepts/justice-definitions#3",
+   "page": "concepts/justice-definitions",
+   "kind": "recall",
+   "q": "Which poet is the source of Polemarchus' definition?",
+   "a": "Simonides."
+  },
+  {
+   "id": "concepts/origin-of-the-city#1",
+   "page": "concepts/origin-of-the-city",
+   "kind": "recall",
+   "q": "Why does a city arise, according to Socrates?",
+   "a": "Because no one is self-sufficient; people need one another and divide the work."
+  },
+  {
+   "id": "concepts/origin-of-the-city#2",
+   "page": "concepts/origin-of-the-city",
+   "kind": "recall",
+   "q": "What is the one-job principle?",
+   "a": "Each should do one job, the one he is by nature best suited for; in Book IV this becomes the definition of justice."
+  },
+  {
+   "id": "concepts/origin-of-the-city#3",
+   "page": "concepts/origin-of-the-city",
+   "kind": "recall",
+   "q": "Where does war come from in Socrates' city?",
+   "a": "From luxury: the city goes beyond the limit of the necessary, needs more land and reaches for its neighbour's."
+  },
+  {
+   "id": "concepts/three-kinds-of-goods#1",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "recall",
+   "q": "Which class of goods is the finest according to Socrates?",
+   "a": "The second: goods we want for their own sake and for their consequences, like health and sight; justice belongs there."
+  },
+  {
+   "id": "concepts/three-kinds-of-goods#2",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "recall",
+   "q": "Where do \"the many\" put justice?",
+   "a": "In the third class: among burdensome goods we bear only for pay and reputation."
+  },
+  {
+   "id": "concepts/three-kinds-of-goods#3",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "recall",
+   "q": "How do defenders answer the objection that happiness is also just a \"consequence\"?",
+   "a": "Glaucon's consequences are external rewards, while happiness is an internal effect that necessarily follows from a just soul."
+  },
+  {
+   "id": "concepts/tripartite-soul#1",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "What are the three parts of the soul, and what does each love?",
+   "a": "The reasoning part (loves wisdom and truth), the spirited part (loves honour and victory) and the appetitive part (loves gain, because money is the means to its desires)."
+  },
+  {
+   "id": "concepts/tripartite-soul#2",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "Which three images does Plato use in Book IX for the parts of the soul?",
+   "a": "A man (reason), a lion (spirit) and a many-headed beast (appetite)."
+  },
+  {
+   "id": "concepts/tripartite-soul#3",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "Why does resisted thirst prove that the soul has at least two parts?",
+   "a": "Because by the principle of opposites the same thing cannot at once want and not want to drink; the part that pulls and the part that holds back must be different."
+  },
+  {
+   "id": "concepts/tripartite-soul#4",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "What is the \"homunculus\" problem with the three parts of the soul?",
+   "a": "If each part has its own desires and beliefs, it's like a little person with its own soul, which would again need three parts, and so on."
+  },
+  {
+   "id": "myths/noble-lie#1",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "What are the two parts of the noble lie?",
+   "a": "Autochthony (all were formed under the earth and are brothers) and the metals (the god mixed gold into rulers, silver into auxiliaries, iron and bronze into producers)."
+  },
+  {
+   "id": "myths/noble-lie#2",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "What happens to a child of golden parents born with iron?",
+   "a": "The rulers move it, without pity, among the farmers and craftsmen; the reverse applies too."
+  },
+  {
+   "id": "myths/noble-lie#3",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "How does Plato distinguish the \"true lie\" from a lie in words?",
+   "a": "The true lie is ignorance in the soul about what matters most and is hateful; a lie in words can be useful as medicine or in myths about an unknown past."
+  },
+  {
+   "id": "myths/noble-lie#4",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "What is the prophecy in the myth?",
+   "a": "The city will fall when a guardian of iron or bronze rules it."
+  },
+  {
+   "id": "myths/ring-of-gyges#1",
+   "page": "myths/ring-of-gyges",
+   "kind": "recall",
+   "q": "What does Gyges do when he discovers the ring's power?",
+   "a": "He becomes a messenger at court, seduces the queen, kills the king with her and seizes power in Lydia."
+  },
+  {
+   "id": "myths/ring-of-gyges#2",
+   "page": "myths/ring-of-gyges",
+   "kind": "recall",
+   "q": "What does Glaucon want the story of the ring to prove?",
+   "a": "That no one is just willingly: remove the fear of consequences and the just and the unjust would act the same."
+  },
+  {
+   "id": "myths/ring-of-gyges#3",
+   "page": "myths/ring-of-gyges",
+   "kind": "recall",
+   "q": "How does Herodotus' story of Gyges differ from Plato's?",
+   "a": "Herodotus has no magic ring: King Candaules forces Gyges to watch the queen in secret, and she then orders him to kill the king or die."
+  },
+  {
+   "id": "practices/reading-the-republic#1",
+   "page": "practices/reading-the-republic",
+   "kind": "recall",
+   "q": "What does the reference 514a mean?",
+   "a": "Page 514, section a, of Henri Estienne's (Stephanus') edition of 1578; the numbers are the same in all editions and translations."
+  },
+  {
+   "id": "practices/reading-the-republic#2",
+   "page": "practices/reading-the-republic",
+   "kind": "recall",
+   "q": "Who are Glaucon and Adeimantus?",
+   "a": "Plato's brothers, Socrates' main interlocutors from Book II on."
+  },
+  {
+   "id": "practices/reading-the-republic#3",
+   "page": "practices/reading-the-republic",
+   "kind": "recall",
+   "q": "Why can't we simply read Plato's opinion off the text?",
+   "a": "Because the *Republic* is a dialogue narrated by Socrates; Plato never speaks in his own name."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/01-what-is-justice#1",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "S katerim protiprimerom Sokrat ovrže Kefalovo opredelitev pravičnosti?",
+   "a": "Prijatelju, ki je ponorel, ne bi vrnili orožja, ki smo si ga od njega izposodili, čeprav je »vračati, kar dolguješ«."
+  },
+  {
+   "id": "chapters/01-what-is-justice#2",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "Zakaj po Sokratu pravičen človek ne more nikomur škodovati?",
+   "a": "Škodovati pomeni narediti nekoga slabšega, torej manj pravičnega; pravičnost pa ne more ustvarjati krivičnosti, tako kot glasbenik z glasbo ne more ustvarjati neglasbenosti."
+  },
+  {
+   "id": "chapters/01-what-is-justice#3",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "Kaj trdi Trazimah?",
+   "a": "Da je pravičnost korist močnejšega: vsaka vlada piše zakone sebi v korist in jih imenuje pravične; popolna krivičnost (tiranija) je najsrečnejša."
+  },
+  {
+   "id": "chapters/01-what-is-justice#4",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "Kako se glasi argument iz funkcije?",
+   "a": "Vsaka stvar ima delo in krepost, s katero ga dobro opravlja; delo duše je živeti, njena krepost je pravičnost; torej pravična duša živi dobro in je srečna."
+  },
+  {
+   "id": "chapters/01-what-is-justice#5",
+   "page": "chapters/01-what-is-justice",
+   "kind": "recall",
+   "q": "Zakaj je Sokrat na koncu I. knjige nezadovoljen?",
+   "a": "Ker so razpravljali, ali je pravičnost koristna, ne da bi najprej ugotovili, kaj pravičnost je."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#1",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Katere tri vrste dobrin loči Glavkon in kam Sokrat uvrsti pravičnost?",
+   "a": "Dobrine zaradi njih samih, zaradi njih samih in posledic ter le zaradi posledic; Sokrat uvrsti pravičnost v drugo skupino, med najlepše."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#2",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Kako Glavkon razloži izvor pravičnosti?",
+   "a": "Kot dogovor šibkih: krivico delati je dobro, trpeti jo slabše, zato se dogovorijo, da je ne bodo ne delali ne trpeli; pravičnost je kompromis."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#3",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Kaj zahteva Adejmant?",
+   "a": "Naj Sokrat pokaže, kaj pravičnost sama naredi duši, brez ugleda in nagrad, ker starši in pesniki pravičnost hvalijo le zaradi posledic."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#4",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Zakaj Sokrat pravičnost išče najprej v mestu?",
+   "a": "Ker je v mestu zapisana »z velikimi črkami« in jo je lažje videti; nato jo primerjajo z dušo, kjer je zapisana »z malimi«."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#5",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Kaj je »mesto prašičev«?",
+   "a": "Glavkonov posmeh Sokratovemu prvemu, preprostemu mestu, ki zadovoljuje le nujne potrebe; Sokrat ga imenuje resnično in zdravo."
+  },
+  {
+   "id": "chapters/02-gyges-and-the-city#6",
+   "page": "chapters/02-gyges-and-the-city",
+   "kind": "recall",
+   "q": "Katera dva vzorca morajo upoštevati pesniki pri zgodbah o bogovih?",
+   "a": "Bog je dober in povzroča le dobro; bog se ne spreminja in ne laže."
+  },
+  {
+   "id": "chapters/03-educating-guardians#1",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Zakaj morajo varuhi posnemati le dobre ljudi?",
+   "a": "Ker posnemanje, ki se začne v mladosti, preide v navado in značaj."
+  },
+  {
+   "id": "chapters/03-educating-guardians#2",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Katere glasbene lestvice ostanejo v mestu in zakaj?",
+   "a": "Dorska, ki posnema pogum, in frigijska, ki posnema zmernost; žalostne in mehke se izločijo."
+  },
+  {
+   "id": "chapters/03-educating-guardians#3",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Zakaj sta potrebni glasba in gimnastika skupaj?",
+   "a": "Glasba sama naredi človeka mehkega, gimnastika sama divjega; skupaj uglasita srčni in filozofski del duše."
+  },
+  {
+   "id": "chapters/03-educating-guardians#4",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Kaj je plemenita laž?",
+   "a": "Mit, da so vsi državljani bratje, oblikovani pod zemljo, bog pa jim je primešal različne kovine: vladarjem zlato, pomočnikom srebro, pridobitnikom železo in bron."
+  },
+  {
+   "id": "chapters/03-educating-guardians#5",
+   "page": "chapters/03-educating-guardians",
+   "kind": "recall",
+   "q": "Zakaj varuhi ne smejo imeti lastnine?",
+   "a": "Ker bi sicer postali gospodarji in sovražniki državljanov namesto njihovi zavezniki, volkovi namesto psov."
+  },
+  {
+   "id": "chapters/04-justice-defined#1",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "Kako Sokrat odgovori na ugovor, da varuhi niso srečni?",
+   "a": "Mesto ne gradijo za srečo enega sloja, ampak celote; kot pri kipu, kjer oči niso pobarvane s škrlatom, ampak je lep ves kip."
+  },
+  {
+   "id": "chapters/04-justice-defined#2",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "Kaj je pravičnost v mestu po IV. knjigi?",
+   "a": "Da vsak sloj in vsak človek dela svoje in se ne vmešava v tuje delo."
+  },
+  {
+   "id": "chapters/04-justice-defined#3",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "Kaj je načelo nasprotij?",
+   "a": "Ista stvar ne more hkrati, v istem pogledu in glede iste stvari delovati ali trpeti nasprotnega; zato mora imeti duša, ki hkrati hoče in noče, več delov."
+  },
+  {
+   "id": "chapters/04-justice-defined#4",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "Kaj pokaže zgodba o Leontiju?",
+   "a": "Da se jeza (srčni del) lahko bori z željo, zato je srčni del ločen od poželjivega."
+  },
+  {
+   "id": "chapters/04-justice-defined#5",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "Kako se srčni del razlikuje od razumnega?",
+   "a": "Imajo ga tudi otroci in živali, ki še nimajo razuma; razum pa lahko graja srčni del, kot Odisej, ki se udari po prsih in graja svoje srce (441b)."
+  },
+  {
+   "id": "chapters/04-justice-defined#6",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "Kaj je pravičnost duše?",
+   "a": "Stanje, v katerem vsak del duše opravlja svoje: razum vlada, srčni del mu pomaga, poželjivi uboga; je kot zdravje telesa."
+  },
+  {
+   "id": "chapters/04-justice-defined#7",
+   "page": "chapters/04-justice-defined",
+   "kind": "recall",
+   "q": "Kaj je Sachsova težava?",
+   "a": "Sokrat je dokazal, da je notranji red duše dober, ne pa, da vodi v navadno pravično ravnanje do drugih."
+  },
+  {
+   "id": "concepts/city-soul-analogy#1",
+   "page": "concepts/city-soul-analogy",
+   "kind": "recall",
+   "q": "Kateri del duše ustreza kateremu sloju mesta?",
+   "a": "Razumni del vladarjem, srčni del pomočnikom (vojakom), poželjivi del pridobitnikom."
+  },
+  {
+   "id": "concepts/city-soul-analogy#2",
+   "page": "concepts/city-soul-analogy",
+   "kind": "recall",
+   "q": "V čem je Williamsova težava?",
+   "a": "Če je mesto pravično, ker so pravični njegovi ljudje, pridobitniki pa so ljudje, v katerih vladajo želje, potem pravično mesto vsebuje nepravične ljudi; analogija se zaplete."
+  },
+  {
+   "id": "concepts/city-soul-analogy#3",
+   "page": "concepts/city-soul-analogy",
+   "kind": "recall",
+   "q": "Kako Platon sam reši položaj ljudi brez vladajočega razuma?",
+   "a": "Naj imajo vlado razuma od zunaj, od filozofov (590c–d)."
+  },
+  {
+   "id": "concepts/elenchus#1",
+   "page": "concepts/elenchus",
+   "kind": "recall",
+   "q": "Kako poteka elenchos?",
+   "a": "Sogovornik predlaga opredelitev, Sokrat ga pripravi, da sprejme še druge trditve, nato pokaže, da skupaj vodijo v protislovje; opredelitev pade, pogovor se pogosto konča v aporiji."
+  },
+  {
+   "id": "concepts/elenchus#2",
+   "page": "concepts/elenchus",
+   "kind": "recall",
+   "q": "Zakaj v VII. knjigi Platon odsvetuje dialektiko mladim?",
+   "a": "Ker mladi, ki zgodaj vidijo, da se da vsako mnenje ovreči, postanejo zaničevalci zakonov in izgubijo zaupanje v vse; dialektike naj se učijo šele po 30. letu."
+  },
+  {
+   "id": "concepts/elenchus#3",
+   "page": "concepts/elenchus",
+   "kind": "recall",
+   "q": "Kaj elenchos dokaže in česa ne?",
+   "a": "Dokaže, da sogovornikove trditve skupaj niso dosledne, ne pove pa, katera je napačna."
+  },
+  {
+   "id": "concepts/four-virtues#1",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "Katere so štiri kreposti in kje so v mestu?",
+   "a": "Modrost (vladarji), pogum (pomočniki), razumnost (soglasje vseh slojev, kdo vlada) in pravičnost (vsak sloj dela svoje)."
+  },
+  {
+   "id": "concepts/four-virtues#2",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "Kako se razumnost razlikuje od pravičnosti?",
+   "a": "Razumnost je soglasje o tem, kdo naj vlada; pravičnost je, da vsak del dejansko opravlja svojo nalogo."
+  },
+  {
+   "id": "concepts/four-virtues#3",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "S čim Sokrat primerja pogum?",
+   "a": "Z barvo na volni, ki je ne spere noben lug: pravo mnenje o tem, česa se je treba bati, vzgoja »vbarva« tako, da ga ne odplaknejo užitek, bolečina, strah ali želja."
+  },
+  {
+   "id": "concepts/four-virtues#4",
+   "page": "concepts/four-virtues",
+   "kind": "recall",
+   "q": "Zakaj Platonova pravičnost ni enakost?",
+   "a": "Ker pravično mesto sestavljajo trije neenaki sloji; pravičnost je, da vsak dobi in opravlja svoje mesto, ne enak delež."
+  },
+  {
+   "id": "concepts/guardian-education#1",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "Kaj pomeni »glasba« v Platonovi vzgoji?",
+   "a": "Vse, kar je pod varstvom Muz: zgodbe, pesništvo, harmonije in ritme, ne le glasbo v ožjem pomenu."
+  },
+  {
+   "id": "concepts/guardian-education#2",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "Kaj se zgodi z dušo, ki jo vzgaja samo gimnastika?",
+   "a": "Postane divja, sovražna do razuma in prepričevanja, kot zver, ki vse rešuje s silo."
+  },
+  {
+   "id": "concepts/guardian-education#3",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "Zakaj je za Platona lepota pomembna pred razumom?",
+   "a": "Ker mlad človek, vzgojen v lepoti, vzljubi dobro, še preden zna razložiti zakaj; ko pride razum, ga prepozna kot sorodnika."
+  },
+  {
+   "id": "concepts/guardian-education#4",
+   "page": "concepts/guardian-education",
+   "kind": "recall",
+   "q": "Katero pravilo cenzure predpostavi odgovor na glavno vprašanje knjige?",
+   "a": "Prepoved zgodb, v katerih so krivični srečni in pravični nesrečni, preden ugotovijo, kaj je pravičnost."
+  },
+  {
+   "id": "concepts/justice-definitions#1",
+   "page": "concepts/justice-definitions",
+   "kind": "recall",
+   "q": "Kaj imajo tri opredelitve iz I. knjige skupnega?",
+   "a": "Vse gledajo na pravičnost od zunaj, kot na dejanja in njihove posledice; Sokrat jo bo opredelil kot notranje stanje duše."
+  },
+  {
+   "id": "concepts/justice-definitions#2",
+   "page": "concepts/justice-definitions",
+   "kind": "recall",
+   "q": "Katere tri različice Trazimahove trditve ločijo razlagalci?",
+   "a": "Konvencionalizem (pravično je, kar določi vladar), tezo o koristi drugega (pravičnost koristi drugim, škodi meni) in imoralizem (krivičnost je pametnejša in močnejša)."
+  },
+  {
+   "id": "concepts/justice-definitions#3",
+   "page": "concepts/justice-definitions",
+   "kind": "recall",
+   "q": "Kateri pesnik je vir Polemarhove opredelitve?",
+   "a": "Simonid."
+  },
+  {
+   "id": "concepts/origin-of-the-city#1",
+   "page": "concepts/origin-of-the-city",
+   "kind": "recall",
+   "q": "Zakaj po Sokratu nastane mesto?",
+   "a": "Ker nihče ni samozadosten; ljudje potrebujejo drug drugega in delo si razdelijo."
+  },
+  {
+   "id": "concepts/origin-of-the-city#2",
+   "page": "concepts/origin-of-the-city",
+   "kind": "recall",
+   "q": "Kaj je načelo ene naloge?",
+   "a": "Vsak naj opravlja eno delo, za katero je po naravi najbolj primeren; v IV. knjigi to postane opredelitev pravičnosti."
+  },
+  {
+   "id": "concepts/origin-of-the-city#3",
+   "page": "concepts/origin-of-the-city",
+   "kind": "recall",
+   "q": "Od kod v Sokratovem mestu izvira vojna?",
+   "a": "Iz razkošja: mesto preseže meje nujnega, potrebuje več zemlje in poseže po sosedovi."
+  },
+  {
+   "id": "concepts/three-kinds-of-goods#1",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "recall",
+   "q": "Katera skupina dobrin je po Sokratu najlepša?",
+   "a": "Druga: dobrine, ki jih želimo zaradi njih samih in zaradi posledic, kot zdravje in vid; vanjo sodi pravičnost."
+  },
+  {
+   "id": "concepts/three-kinds-of-goods#2",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "recall",
+   "q": "Kam uvršča pravičnost »množica«?",
+   "a": "V tretjo skupino: med naporne dobrine, ki jih prenašamo le zaradi plačila in ugleda."
+  },
+  {
+   "id": "concepts/three-kinds-of-goods#3",
+   "page": "concepts/three-kinds-of-goods",
+   "kind": "recall",
+   "q": "Kako zagovorniki odgovorijo na ugovor, da je sreča tudi le »posledica«?",
+   "a": "Glavkonove posledice so zunanje nagrade, sreča pa je notranji učinek, ki nujno izhaja iz pravične duše."
+  },
+  {
+   "id": "concepts/tripartite-soul#1",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "Kateri so trije deli duše in kaj ljubijo?",
+   "a": "Razumni (ljubi modrost in resnico), srčni (ljubi čast in zmago) in poželjivi (ljubi dobiček, ker je denar sredstvo za želje)."
+  },
+  {
+   "id": "concepts/tripartite-soul#2",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "Katere tri podobe uporabi Platon v IX. knjigi za dele duše?",
+   "a": "Človeka (razum), leva (srčnost) in mnogoglavo zver (želje)."
+  },
+  {
+   "id": "concepts/tripartite-soul#3",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "Zakaj žeja, ki se ji upremo, dokaže, da ima duša vsaj dva dela?",
+   "a": "Ker po načelu nasprotij ista stvar ne more hkrati hoteti in nočeti piti; del, ki vleče, in del, ki zadržuje, morata biti različna."
+  },
+  {
+   "id": "concepts/tripartite-soul#4",
+   "page": "concepts/tripartite-soul",
+   "kind": "recall",
+   "q": "Kaj je problem »homunkulov« pri treh delih duše?",
+   "a": "Če ima vsak del svoje želje in mnenja, je kot majhen človek z lastno dušo, ki bi spet morala imeti tri dele, in tako naprej."
+  },
+  {
+   "id": "myths/noble-lie#1",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "Katera dva dela ima plemenita laž?",
+   "a": "Avtohtonost (vsi so bili oblikovani pod zemljo in so bratje) in kovine (bog je vladarjem primešal zlato, pomočnikom srebro, pridobitnikom železo in bron)."
+  },
+  {
+   "id": "myths/noble-lie#2",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "Kaj se zgodi z otrokom zlatih staršev, ki se rodi z železom?",
+   "a": "Vladarji ga brez usmiljenja premestijo med kmete in obrtnike; velja tudi obratno."
+  },
+  {
+   "id": "myths/noble-lie#3",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "Kako Platon loči »pravo laž« od laži v besedah?",
+   "a": "Prava laž je nevednost o najpomembnejšem v duši in je zavržna; laž v besedah je lahko koristna kot zdravilo ali v mitih o neznani preteklosti."
+  },
+  {
+   "id": "myths/noble-lie#4",
+   "page": "myths/noble-lie",
+   "kind": "recall",
+   "q": "Kakšna je prerokba v mitu?",
+   "a": "Mesto bo propadlo, ko mu bo vladal varuh iz železa ali brona."
+  },
+  {
+   "id": "myths/ring-of-gyges#1",
+   "page": "myths/ring-of-gyges",
+   "kind": "recall",
+   "q": "Kaj stori Gig, ko odkrije moč prstana?",
+   "a": "Postane sel na dvoru, zapelje kraljico, z njo ubije kralja in prevzame oblast v Lidiji."
+  },
+  {
+   "id": "myths/ring-of-gyges#2",
+   "page": "myths/ring-of-gyges",
+   "kind": "recall",
+   "q": "Kaj hoče Glavkon z zgodbo o prstanu dokazati?",
+   "a": "Da nihče ni pravičen prostovoljno: če bi odstranili strah pred posledicami, bi pravični in krivični ravnala enako."
+  },
+  {
+   "id": "myths/ring-of-gyges#3",
+   "page": "myths/ring-of-gyges",
+   "kind": "recall",
+   "q": "Kako se Herodotova zgodba o Gigu razlikuje od Platonove?",
+   "a": "Pri Herodotu ni čarobnega prstana: kralj Kandavl prisili Giga, da skrivaj gleda kraljico, ta pa mu nato ukaže, naj ubije kralja ali umre."
+  },
+  {
+   "id": "practices/reading-the-republic#1",
+   "page": "practices/reading-the-republic",
+   "kind": "recall",
+   "q": "Kaj pomeni oznaka 514a?",
+   "a": "Stran 514, razdelek a, v izdaji Henrija Estienna (Stephanusa) iz leta 1578; številke so enake v vseh izdajah in prevodih."
+  },
+  {
+   "id": "practices/reading-the-republic#2",
+   "page": "practices/reading-the-republic",
+   "kind": "recall",
+   "q": "Kdo sta Glavkon in Adejmant?",
+   "a": "Platonova brata, glavna Sokratova sogovornika od II. knjige naprej."
+  },
+  {
+   "id": "practices/reading-the-republic#3",
+   "page": "practices/reading-the-republic",
+   "kind": "recall",
+   "q": "Zakaj Platonovega mnenja ne moremo kar prebrati iz besedila?",
+   "a": "Ker je *Država* dialog, ki ga pripoveduje Sokrat; Platon nikoli ne govori v svojem imenu."
+  }
+ ]
+}

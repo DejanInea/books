@@ -1,0 +1,291 @@
+{
+  "id": "drzava",
+  "title": {
+    "en": "The Republic",
+    "sl": "Država"
+  },
+  "author": "Platon",
+  "year": 1995,
+  "cover": "https://covers.openlibrary.org/b/id/14409178-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    {
+      "title": {
+        "en": "I. The Challenge (Book I)",
+        "sl": "I. Izziv (I. knjiga)"
+      },
+      "chapters": [
+        "01-what-is-justice"
+      ]
+    },
+    {
+      "title": {
+        "en": "II. City and Soul (Books II–IV)",
+        "sl": "II. Mesto in duša (knjige II–IV)"
+      },
+      "chapters": [
+        "02-gyges-and-the-city",
+        "03-educating-guardians",
+        "04-justice-defined"
+      ]
+    },
+    {
+      "title": {
+        "en": "III. The Philosopher-Ruler (Books V–VII)",
+        "sl": "III. Filozof vladar (knjige V–VII)"
+      },
+      "chapters": [
+        "05-three-waves",
+        "06-ship-sun-line",
+        "07-the-cave"
+      ]
+    },
+    {
+      "title": {
+        "en": "IV. Decline (Books VIII–IX)",
+        "sl": "IV. Propad (knjigi VIII–IX)"
+      },
+      "chapters": [
+        "08-decline-of-regimes",
+        "09-tyrant-and-happiness"
+      ]
+    },
+    {
+      "title": {
+        "en": "V. Poetry and Immortality (Book X)",
+        "sl": "V. Pesništvo in nesmrtnost (X. knjiga)"
+      },
+      "chapters": [
+        "10-poetry-and-er"
+      ]
+    }
+  ],
+  "chapters": {
+    "01-what-is-justice": {
+      "n": 1,
+      "title": {
+        "en": "Book I: What Is Justice?",
+        "sl": "I. knjiga: Kaj je pravičnost?"
+      },
+      "pages": [
+        [
+          "practices/reading-the-republic",
+          "How to read the Republic",
+          "Kako brati Državo"
+        ],
+        [
+          "concepts/justice-definitions",
+          "Three definitions of justice",
+          "Tri opredelitve pravičnosti"
+        ],
+        [
+          "concepts/elenchus",
+          "The Socratic elenchus",
+          "Sokratovo pobijanje (elenchos)"
+        ]
+      ]
+    },
+    "02-gyges-and-the-city": {
+      "n": 2,
+      "title": {
+        "en": "Book II: Gyges' Ring and the Birth of the City",
+        "sl": "II. knjiga: Gigov prstan in nastanek mesta"
+      },
+      "pages": [
+        [
+          "concepts/three-kinds-of-goods",
+          "Three kinds of goods",
+          "Tri vrste dobrin"
+        ],
+        [
+          "myths/ring-of-gyges",
+          "The ring of Gyges",
+          "Gigov prstan"
+        ],
+        [
+          "concepts/city-soul-analogy",
+          "The city–soul analogy",
+          "Primerjava mesta in duše"
+        ],
+        [
+          "concepts/origin-of-the-city",
+          "The origin of the city",
+          "Nastanek mesta"
+        ]
+      ]
+    },
+    "03-educating-guardians": {
+      "n": 3,
+      "title": {
+        "en": "Book III: Educating the Guardians",
+        "sl": "III. knjiga: Vzgoja varuhov"
+      },
+      "pages": [
+        [
+          "concepts/guardian-education",
+          "Music, gymnastics and censorship",
+          "Glasba, gimnastika in cenzura"
+        ],
+        [
+          "myths/noble-lie",
+          "The noble lie (myth of the metals)",
+          "Plemenita laž (mit o kovinah)"
+        ]
+      ]
+    },
+    "04-justice-defined": {
+      "n": 4,
+      "title": {
+        "en": "Book IV: Justice in the City and the Soul",
+        "sl": "IV. knjiga: Pravičnost v mestu in duši"
+      },
+      "pages": [
+        [
+          "concepts/four-virtues",
+          "The four virtues",
+          "Štiri kreposti"
+        ],
+        [
+          "concepts/tripartite-soul",
+          "The three parts of the soul",
+          "Trije deli duše",
+          "soul"
+        ]
+      ]
+    },
+    "05-three-waves": {
+      "n": 5,
+      "title": {
+        "en": "Book V: The Three Waves",
+        "sl": "V. knjiga: Trije valovi"
+      },
+      "pages": [
+        [
+          "concepts/three-waves",
+          "Women guardians, common family, philosopher-kings",
+          "Ženske varuhinje, skupna družina, filozofi vladarji"
+        ],
+        [
+          "concepts/knowledge-and-opinion",
+          "Knowledge and opinion",
+          "Spoznanje in mnenje"
+        ]
+      ]
+    },
+    "06-ship-sun-line": {
+      "n": 6,
+      "title": {
+        "en": "Book VI: The Ship, the Sun and the Line",
+        "sl": "VI. knjiga: Ladja, sonce in črta"
+      },
+      "pages": [
+        [
+          "myths/ship-of-state",
+          "The ship of state",
+          "Ladja države"
+        ],
+        [
+          "concepts/form-of-the-good",
+          "The Form of the Good and the sun",
+          "Ideja dobrega in sonce"
+        ],
+        [
+          "myths/divided-line",
+          "The divided line",
+          "Razdeljena črta",
+          "line"
+        ]
+      ]
+    },
+    "07-the-cave": {
+      "n": 7,
+      "title": {
+        "en": "Book VII: The Cave",
+        "sl": "VII. knjiga: Votlina"
+      },
+      "pages": [
+        [
+          "myths/cave",
+          "The allegory of the cave",
+          "Prispodoba o votlini"
+        ],
+        [
+          "concepts/philosophers-curriculum",
+          "The education of philosopher-rulers",
+          "Vzgoja filozofov vladarjev"
+        ]
+      ]
+    },
+    "08-decline-of-regimes": {
+      "n": 8,
+      "title": {
+        "en": "Book VIII: The Decline of Constitutions",
+        "sl": "VIII. knjiga: Propad ureditev"
+      },
+      "pages": [
+        [
+          "concepts/regime-decline",
+          "Five constitutions, five souls",
+          "Pet ureditev, pet duš",
+          "regimes"
+        ],
+        [
+          "concepts/democracy-critique",
+          "Plato's critique of democracy",
+          "Platonova kritika demokracije"
+        ]
+      ]
+    },
+    "09-tyrant-and-happiness": {
+      "n": 9,
+      "title": {
+        "en": "Book IX: The Tyrant and Happiness",
+        "sl": "IX. knjiga: Tiran in sreča"
+      },
+      "pages": [
+        [
+          "concepts/tyrannical-soul",
+          "The tyrannical soul",
+          "Tiranska duša"
+        ],
+        [
+          "concepts/three-proofs",
+          "Three proofs that the just are happier",
+          "Trije dokazi, da so pravični srečnejši"
+        ]
+      ]
+    },
+    "10-poetry-and-er": {
+      "n": 10,
+      "title": {
+        "en": "Book X: Poetry and the Myth of Er",
+        "sl": "X. knjiga: Pesništvo in mit o Eru"
+      },
+      "pages": [
+        [
+          "concepts/mimesis-and-poetry",
+          "Mimesis and the quarrel with poetry",
+          "Posnemanje in spor s pesništvom"
+        ],
+        [
+          "myths/myth-of-er",
+          "The myth of Er",
+          "Mit o Eru"
+        ],
+        [
+          "critiques/criticism",
+          "Critics of the Republic",
+          "Kritiki Države"
+        ]
+      ]
+    }
+  },
+  "sims": [
+    [
+      "regimes",
+      "concepts/regime-decline"
+    ]
+  ]
+}

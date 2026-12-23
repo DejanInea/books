@@ -962,6 +962,50 @@ export const MODELS = {
       return L("Aging dominates: the death rate doubles every few years.", "Prevladuje staranje: umrljivost se podvoji vsakih nekaj let.");
     },
   },
+  regimes: {
+    title: L("The decline of constitutions (Republic VIII–IX)", "Propad državnih ureditev (Država VIII–IX)"),
+    time: L("generations", "rodovi"), duration: 16, dt: 0.02,
+    params: [
+      { id: "drift", label: L("Corruption: sons who turn against their fathers' type (%/generation)", "Kvarjenje: sinovi, ki se obrnejo proti očetovemu tipu (%/rod)"), min: 1, max: 30, step: 1, value: 10 },
+      { id: "edu", label: L("Strength of philosophical education (pull back to the best type)", "Moč filozofske vzgoje (vleče nazaj k najboljšemu tipu)"), min: 0, max: 2, step: 0.1, value: 0 },
+      { id: "cycle", label: L("Tyranny overthrown, rule of the best restored (Polybius' cycle, %/generation)", "Tiranija strmoglavljena, vlada najboljših obnovljena (Polibijev krog, %/rod)"), min: 0, max: 100, step: 5, value: 0 },
+    ],
+    // Five stocks (% of citizens whose soul is ruled by each element): aristocratic (reason), timocratic (honour),
+    // oligarchic (necessary desires, money), democratic (all desires equal), tyrannical (lawless desire).
+    // Plato's story of father and son (545c–576b): each type's sons move to the next type at rate drift + 2·(share of the
+    // next type), i.e. by spontaneous corruption plus imitation of the rising type, so each regime takes over in turn.
+    // Education (Claude's addition) converts others back in proportion to the share of aristocrats: edu·a·x.
+    // Cycle (Polybius, Histories VI, not Plato): tyrants are overthrown and the best take over again.
+    // The regime of the city is the type with the largest share. Illustrative only (Claude's model).
+    init: () => ({ a: 100, t: 0, o: 0, d: 0, y: 0 }),
+    step(s, p, t, dt) {
+      const m = p.drift / 100, c = p.cycle / 100, e = p.edu, f = (x, next) => x * (m + 2 * next / 100);
+      const fa = f(s.a, s.t), ft = f(s.t, s.o), fo = f(s.o, s.d), fd = f(s.d, s.y), fy = c * s.y;
+      const ga = s.a / 100, bt = e * ga * s.t, bo = e * ga * s.o, bd = e * ga * s.d, by = e * ga * s.y;
+      s.a += (fy + bt + bo + bd + by - fa) * dt;
+      s.t += (fa - ft - bt) * dt; s.o += (ft - fo - bo) * dt; s.d += (fo - fd - bd) * dt; s.y += (fd - fy - by) * dt;
+      return {};
+    },
+    series: [
+      { id: "a", label: L("Aristocratic (reason)", "Aristokratski (razum)"), get: (s) => s.a, wiki: true },
+      { id: "t", label: L("Timocratic (honour)", "Timokratski (čast)"), get: (s) => s.t, wiki: true },
+      { id: "o", label: L("Oligarchic (money)", "Oligarhični (denar)"), get: (s) => s.o, wiki: true },
+      { id: "d", label: L("Democratic (freedom)", "Demokratični (svoboda)"), get: (s) => s.d, wiki: true },
+      { id: "y", label: L("Tyrannical (lawless desire)", "Tiranski (brezzakonska strast)"), get: (s) => s.y, wiki: true },
+    ],
+    tryThis: [
+      L("Default (10 % of sons turn each generation, and more follow the rising type): timocracy takes over after about 1.7 generations, oligarchy at 3.4, democracy at 5, tyranny at 6.5; by the end 95 % of souls are tyrannical, and nothing undoes it.", "Privzeto (v vsakem rodu se obrne 10 % sinov, več jih sledi tipu v vzponu): timokracija prevlada po približno 1,7 roda, oligarhija pri 3,4, demokracija pri 5, tiranija pri 6,5; na koncu je 95 % duš tiranskih in nič tega ne odpravi."),
+      L("Set education to 1: the city slides into timocracy and oligarchy, but the remaining philosophers pull it back to aristocracy (around generation 7); it never reaches democracy or tyranny. Plato thinks even this cannot last, because rulers will one day miscalculate the nuptial number (546a–d).", "Vzgojo nastavi na 1: mesto zdrsne v timokracijo in oligarhijo, a preostali filozofi ga potegnejo nazaj v aristokracijo (okoli 7. roda); do demokracije in tiranije nikoli ne pride. Platon meni, da niti to ne more trajati, ker se bodo vladarji nekoč zmotili pri poročnem številu (546a–d)."),
+      L("Set the cycle to 30 instead: after tyranny the best take over again and the sequence restarts (timocracy and oligarchy return around generation 11), as in Polybius' cycle of constitutions. Plato's own story has no way back.", "Raje nastavi krog na 30: po tiraniji znova prevzamejo oblast najboljši in zaporedje se začne od začetka (timokracija in oligarhija se vrneta okoli 11. roda), kot v Polibijevem krogu ureditev. Platonova zgodba nima poti nazaj."),
+      L("Change the corruption rate (3 % or 25 %): tyranny arrives at generation 8.9 or 4.8, but the order never changes. In this model speed decides when, never which regime comes next; that is Plato's claim too.", "Spremeni stopnjo kvarjenja (3 % ali 25 %): tiranija pride v 8,9. ali 4,8. rodu, vrstni red pa se nikoli ne spremeni. V tem modelu hitrost odloča, kdaj, nikoli pa, katera ureditev pride naslednja; to trdi tudi Platon."),
+    ],
+    scenarios: { baseline: {}, education: { edu: 1 }, cycle: { cycle: 30 } },
+    dominance(s) {
+      const names = { a: L("an aristocracy", "aristokracija"), t: L("a timocracy", "timokracija"), o: L("an oligarchy", "oligarhija"), d: L("a democracy", "demokracija"), y: L("a tyranny", "tiranija") };
+      const k = Object.keys(names).reduce((b, x) => (s[x] > s[b] ? x : b), "a");
+      return L("The city is now " + names[k].en + ".", "Mesto je zdaj " + names[k].sl + ".");
+    },
+  },
 };
 
 export function defaults(model) {

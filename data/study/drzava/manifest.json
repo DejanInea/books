@@ -1,0 +1,229 @@
+{
+ "book": "drzava",
+ "pages": {
+  "chapters/01-what-is-justice": {
+   "en": {
+    "title": "Book I: What Is Justice?",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "I. knjiga: Kaj je pravičnost?",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "chapters/02-gyges-and-the-city": {
+   "en": {
+    "title": "Book II: Gyges' Ring and the Birth of the City",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "II. knjiga: Gigov prstan in nastanek mesta",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "chapters/03-educating-guardians": {
+   "en": {
+    "title": "Book III: Educating the Guardians",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "III. knjiga: Vzgoja varuhov",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "chapters/04-justice-defined": {
+   "en": {
+    "title": "Book IV: Justice in the City and the Soul",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "IV. knjiga: Pravičnost v mestu in duši",
+    "type": "chapter",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/city-soul-analogy": {
+   "en": {
+    "title": "The city–soul analogy",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Primerjava mesta in duše",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/elenchus": {
+   "en": {
+    "title": "The Socratic elenchus",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Sokratovo pobijanje (elenchos)",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/four-virtues": {
+   "en": {
+    "title": "The four virtues",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Štiri kreposti",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "concepts/guardian-education": {
+   "en": {
+    "title": "Music, gymnastics and censorship",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Glasba, gimnastika in cenzura",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "concepts/justice-definitions": {
+   "en": {
+    "title": "Three definitions of justice",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tri opredelitve pravičnosti",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/origin-of-the-city": {
+   "en": {
+    "title": "The origin of the city",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Nastanek mesta",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/three-kinds-of-goods": {
+   "en": {
+    "title": "Three kinds of goods",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Tri vrste dobrin",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/tripartite-soul": {
+   "en": {
+    "title": "The three parts of the soul",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Trije deli duše",
+    "type": "concept",
+    "chapter": 4,
+    "confidence": "high"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "The Republic: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Država: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "high"
+   }
+  },
+  "myths/noble-lie": {
+   "en": {
+    "title": "The noble lie (myth of the metals)",
+    "type": "myth",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Plemenita laž (mit o kovinah)",
+    "type": "myth",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "myths/ring-of-gyges": {
+   "en": {
+    "title": "The ring of Gyges",
+    "type": "myth",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Gigov prstan",
+    "type": "myth",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "practices/reading-the-republic": {
+   "en": {
+    "title": "How to read the Republic",
+    "type": "practice",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Kako brati Državo",
+    "type": "practice",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  }
+ }
+}

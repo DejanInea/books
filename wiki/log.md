@@ -370,3 +370,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavji 8–9 (SL+EN) in strani: prebivalstvo in viri, ekonomija daljšega življenja, etika/enakost/smrt, kaj počne Sinclair (z opozorilom »ni zdravniški nasvet«), znanstvene kritike knjige (Brenner 2023, Burnett 2011, Pfizer 2010, navzkrižje interesov).
 - Slovarček (37 izrazov + tabela EN↔SL), plonk listek, `quiz.json` (51 vprašanj izbirnega tipa, oba jezika). Vodič skupaj: 42 strani na jezik, 153 kartic, 55 točk za preverjanje, 2 modela + 1 orodje.
 - Neoznačene ⚠️ v straneh faz 2–3 spremenjene v »(⚠️ preveri)«, da jih zajame stran `checks`. 9. poglavje (zgradba sklepa) in 7. poglavje sta po spominu (zanesljivost nizka).
+
+## [2026-12-23] enrich | Država – faza 1 (ogrodje, I. in II. del: knjige I–IV, orodje podoba duše)
+- Knjiga `drzava` je že v knjižnici (status `want`, Mihelač 1995); v opombo dodan študijski vodič in podatek o prevodu (COBISS navaja Jožeta Košarja in Valentina Kalana, vlogi ⚠️).
+- Nov študijski vodič `wiki/study/drzava/` (SL + EN): načrt `book.json` (10 knjig v petih delih), pregled, knjige I–IV; strani: kako brati Državo (Stephanus, osebe), tri opredelitve pravičnosti, Sokratovo pobijanje, tri vrste dobrin, Gigov prstan, primerjava mesta in duše, nastanek mesta, vzgoja varuhov, plemenita laž, štiri kreposti, trije deli duše.
+- Novo orodje `soul` (`app/public/study/rep-tools.js`: podoba duše, tip človeka in ureditev) in `line` (razdeljena črta, za fazo 2); model `regimes` (propad ureditev, za fazo 3) v `models.js`; nova vrsta strani `myth` (prispodoba) v `study.js`; build pozna peto barvo grafov.
+- Vsebina po izvirniku s Stephanusovimi mesti (zanesljivost visoka); slovenski izrazi morda drugačni kot v Košarjevem prevodu (⚠️).

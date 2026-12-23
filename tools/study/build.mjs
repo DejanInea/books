@@ -12,8 +12,8 @@ const BOOK = process.argv.slice(2).find((a) => !a.startsWith("--")) || "thinking
 const DIR = path.join(ROOT, "wiki", "study", BOOK);
 const { MODELS, run } = await import(pathToFileURL(path.join(ROOT, "app/public/study/models.js")).href);
 
-export const COLORS = ["#2f6f8f", "#c0632d", "#3d7a4a", "#8a6d1f"];
-const COLOR_NAMES = { en: ["blue", "orange", "green", "ochre"], sl: ["modra", "oranžna", "zelena", "okrasta"] };
+export const COLORS = ["#2f6f8f", "#c0632d", "#3d7a4a", "#8a6d1f", "#7a5c99"];
+const COLOR_NAMES = { en: ["blue", "orange", "green", "ochre", "purple"], sl: ["modra", "oranžna", "zelena", "okrasta", "vijolična"] };
 
 function walk(dir) {
   if (!fs.existsSync(dir)) return [];
