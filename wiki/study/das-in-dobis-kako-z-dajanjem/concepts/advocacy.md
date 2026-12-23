@@ -30,11 +30,11 @@ Dajalci se slabo pogajajo **zase**, a dobro **za druge**. Grantova rešitev v [[
 ## Druga orodja iz poglavja
 
 - **Odnosni računi** (*relational accounts*): ko dajalec postavi mejo, jo pojasni s skrbjo za druge (»to bi bilo nepošteno do drugih strank«), ne z osebnim interesom. Tako ohrani odnos in prepreči izkoriščanje (⚠️ izraz po povzetkih).
-- **Zavzemanje perspektive pred empatijo** (glej [[study/das-in-dobis-kako-z-dajanjem/concepts/sincerity-screening|preverjanje iskrenosti]]): razumeti interese druge strane, ne pa prevzeti njenih čustev.
+- **Prevzem perspektive pred empatijo** (glej [[study/das-in-dobis-kako-z-dajanjem/concepts/sincerity-screening|preverjanje iskrenosti]]): razumeti interese druge strane, ne pa prevzeti njenih čustev.
 
 ## Analiza
 
-**Moč preokvirjanja.** Zagovorništvo ne spremeni dajalčevih vrednot; le premakne, **čemu** služi zahteva. To je skladno s Grantovo splošno tezo, da so uspešni dajalci »drugoljubni«, ne nesebični ([[study/das-in-dobis-kako-z-dajanjem/concepts/otherish-giving|drugoljubno dajanje]]): lastni interes priznajo, a ga uokvirijo v skrb za druge. *(Claudova povezava)*
+**Moč preokvirjanja.** Zagovorništvo ne spremeni dajalčevih vrednot; le premakne, **čemu** služi zahteva. To je skladno s Grantovo splošno tezo, da so uspešni dajalci »preudarni«, ne nesebični ([[study/das-in-dobis-kako-z-dajanjem/concepts/otherish-giving|preudarno dajanje]]): lastni interes priznajo, a ga uokvirijo v skrb za druge. *(Claudova povezava)*
 
 **Meja.** Če zagovorništvo postane le trik (»za družino bi rad«, ko ne gre zanjo), se zlomi verodostojnost. Deluje, ker je pri dajalcih zares res. *(Claudova ocena)*
 
@@ -51,7 +51,7 @@ Dajalci se slabo pogajajo **zase**, a dobro **za druge**. Grantova rešitev v [[
 
 ## Povezave
 
-- **V tej knjigi:** [[study/das-in-dobis-kako-z-dajanjem/concepts/sincerity-screening|preverjanje iskrenosti]], [[study/das-in-dobis-kako-z-dajanjem/concepts/otherish-giving|drugoljubno dajanje]], [[study/das-in-dobis-kako-z-dajanjem/concepts/powerless-communication|nemočna komunikacija]].
+- **V tej knjigi:** [[study/das-in-dobis-kako-z-dajanjem/concepts/sincerity-screening|preverjanje iskrenosti]], [[study/das-in-dobis-kako-z-dajanjem/concepts/otherish-giving|preudarno dajanje]], [[study/das-in-dobis-kako-z-dajanjem/concepts/powerless-communication|nemočna komunikacija]].
 
 ## Zanesljivost
 

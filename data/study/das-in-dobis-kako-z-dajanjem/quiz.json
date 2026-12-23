@@ -37,12 +37,12 @@
       },
       "o": [
         {
-          "en": "Giving",
-          "sl": "Dajanje"
-        },
-        {
           "en": "Matching",
           "sl": "Izravnavanje"
+        },
+        {
+          "en": "Giving",
+          "sl": "Dajanje"
         },
         {
           "en": "Taking",
@@ -53,7 +53,7 @@
           "sl": "Enakomerno razdeljeno"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 1,
@@ -72,15 +72,15 @@
           "sl": "Le na dnu"
         },
         {
-          "en": "At both the bottom and the top",
-          "sl": "Na dnu in na vrhu"
-        },
-        {
           "en": "In the middle",
           "sl": "V sredini"
+        },
+        {
+          "en": "At both the bottom and the top",
+          "sl": "Na dnu in na vrhu"
         }
       ],
-      "a": 2
+      "a": 3
     },
     {
       "chapter": 1,
@@ -122,19 +122,19 @@
           "sl": "Najboljše ocene ves čas"
         },
         {
-          "en": "Lower grades early, best grades by the end",
-          "sl": "Sprva nižje ocene, do konca najboljše"
-        },
-        {
           "en": "Worst grades throughout",
           "sl": "Najslabše ocene ves čas"
+        },
+        {
+          "en": "Lower grades early, best grades by the end",
+          "sl": "Sprva nižje ocene, do konca najboljše"
         },
         {
           "en": "No difference",
           "sl": "Brez razlike"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 1,
@@ -145,12 +145,12 @@
       },
       "o": [
         {
-          "en": "He falls below the matcher within months",
-          "sl": "V nekaj mesecih pade pod izravnalca"
-        },
-        {
           "en": "He stays on top, because his reputation never spreads",
           "sl": "Ostane na vrhu, ker se njegov sloves ne širi"
+        },
+        {
+          "en": "He falls below the matcher within months",
+          "sl": "V nekaj mesecih pade pod izravnalca"
         },
         {
           "en": "He becomes a giver",
@@ -161,7 +161,7 @@
           "sl": "Pade na nič"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 2,
@@ -176,19 +176,19 @@
           "sl": "Kako dajalci ravnajo s šefi"
         },
         {
-          "en": "Takers being nice to superiors and exploiting those below them",
-          "sl": "Jemalce, ki so prijazni do nadrejenih in izkoriščajo podrejene"
+          "en": "A negotiation tactic",
+          "sl": "Pogajalsko taktiko"
         },
         {
           "en": "Matchers repaying favors",
           "sl": "Izravnalce, ki vračajo usluge"
         },
         {
-          "en": "A negotiation tactic",
-          "sl": "Pogajalsko taktiko"
+          "en": "Takers being nice to superiors and exploiting those below them",
+          "sl": "Jemalce, ki so prijazni do nadrejenih in izkoriščajo podrejene"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 2,
@@ -230,19 +230,19 @@
           "sl": "So najbližji prijatelji"
         },
         {
-          "en": "They combine retained trust with fresh information",
-          "sl": "Združujejo ohranjeno zaupanje in sveže informacije"
-        },
-        {
           "en": "They never ask for anything",
           "sl": "Nikoli ničesar ne prosijo"
+        },
+        {
+          "en": "They combine retained trust with fresh information",
+          "sl": "Združujejo ohranjeno zaupanje in sveže informacije"
         },
         {
           "en": "They are always more senior",
           "sl": "So vedno na višjih položajih"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 2,
@@ -253,23 +253,23 @@
       },
       "o": [
         {
-          "en": "A small photo in the annual report",
-          "sl": "Majhna fotografija v letnem poročilu"
+          "en": "Pay far above the second-highest-paid executive",
+          "sl": "Plača, ki je veliko višja od plače drugega najbolje plačanega vodilnega"
         },
         {
           "en": "Frequent use of 'we' in interviews",
           "sl": "Pogosta raba »mi« v intervjujih"
         },
         {
-          "en": "Pay far above the second-highest-paid executive",
-          "sl": "Plača, ki je veliko višja od plače drugega najbolje plačanega vodilnega"
+          "en": "A small photo in the annual report",
+          "sl": "Majhna fotografija v letnem poročilu"
         },
         {
           "en": "Long tenure",
           "sl": "Dolg mandat"
         }
       ],
-      "a": 2
+      "a": 0
     },
     {
       "chapter": 2,
@@ -284,19 +284,19 @@
           "sl": "Iz kazalnikov zadolženosti"
         },
         {
-          "en": "From signs of a taker at the top",
-          "sl": "Iz znakov jemalca na vrhu"
+          "en": "It couldn't have been",
+          "sl": "Ni bilo mogoče"
         },
         {
           "en": "From the stock price",
           "sl": "Iz cene delnice"
         },
         {
-          "en": "It couldn't have been",
-          "sl": "Ni bilo mogoče"
+          "en": "From signs of a taker at the top",
+          "sl": "Iz znakov jemalca na vrhu"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 3,
@@ -338,19 +338,19 @@
           "sl": "Najprej oceni svoj delež"
         },
         {
-          "en": "List others' contributions before estimating your own",
-          "sl": "Pred oceno svojega deleža naštej prispevke drugih"
-        },
-        {
           "en": "Let the boss decide shares",
           "sl": "Naj deleže določi šef"
+        },
+        {
+          "en": "List others' contributions before estimating your own",
+          "sl": "Pred oceno svojega deleža naštej prispevke drugih"
         },
         {
           "en": "Never estimate shares",
           "sl": "Nikoli ne ocenjuj deležev"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 3,
@@ -361,12 +361,12 @@
       },
       "o": [
         {
-          "en": "Their performance improved",
-          "sl": "Njihova uspešnost se je izboljšala"
-        },
-        {
           "en": "Their performance declined",
           "sl": "Njihova uspešnost je upadla"
+        },
+        {
+          "en": "Their performance improved",
+          "sl": "Njihova uspešnost se je izboljšala"
         },
         {
           "en": "Nothing changed",
@@ -377,7 +377,7 @@
           "sl": "Vsi so se vrnili"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 3,
@@ -392,19 +392,19 @@
           "sl": "Daroval je plačo"
         },
         {
-          "en": "He improved others' scripts without claiming credit",
-          "sl": "Izboljševal je scenarije drugih brez zahteve po zaslugah"
+          "en": "He refused all awards publicly",
+          "sl": "Javno je zavrnil vse nagrade"
         },
         {
           "en": "He hired his friends",
           "sl": "Zaposlil je prijatelje"
         },
         {
-          "en": "He refused all awards publicly",
-          "sl": "Javno je zavrnil vse nagrade"
+          "en": "He improved others' scripts without claiming credit",
+          "sl": "Izboljševal je scenarije drugih brez zahteve po zaslugah"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 4,
@@ -446,19 +446,19 @@
           "sl": "So ogromni in trajni"
         },
         {
-          "en": "They are real but usually small and often fade",
-          "sl": "So resnični, a običajno majhni in pogosto zbledijo"
-        },
-        {
           "en": "They don't exist",
           "sl": "Ne obstajajo"
+        },
+        {
+          "en": "They are real but usually small and often fade",
+          "sl": "So resnični, a običajno majhni in pogosto zbledijo"
         },
         {
           "en": "They only work on adults",
           "sl": "Delujejo le pri odraslih"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 4,
@@ -469,12 +469,12 @@
       },
       "o": [
         {
-          "en": "Selected only top students",
-          "sl": "Izbiral je le najboljše študente"
-        },
-        {
           "en": "Saw potential in all students and drew it out",
           "sl": "V vseh študentih je videl potencial in ga prebudil"
+        },
+        {
+          "en": "Selected only top students",
+          "sl": "Izbiral je le najboljše študente"
         },
         {
           "en": "Gave no feedback",
@@ -485,7 +485,7 @@
           "sl": "Ocenjeval je po strogi krivulji"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 4,
@@ -500,19 +500,19 @@
           "sl": "Dokončanje projekta"
         },
         {
-          "en": "Ego threat",
-          "sl": "Grožnja egu"
+          "en": "Lack of information",
+          "sl": "Pomanjkanje informacij"
         },
         {
           "en": "Anticipated regret",
           "sl": "Pričakovano obžalovanje"
         },
         {
-          "en": "Lack of information",
-          "sl": "Pomanjkanje informacij"
+          "en": "Ego threat",
+          "sl": "Grožnja egu"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 4,
@@ -554,19 +554,19 @@
           "sl": "Hiter in odločen govor"
         },
         {
-          "en": "Asking questions and admitting doubt",
-          "sl": "Postavljanje vprašanj in priznavanje dvoma"
-        },
-        {
           "en": "Avoiding eye contact",
           "sl": "Izogibanje očesnemu stiku"
+        },
+        {
+          "en": "Asking questions and admitting doubt",
+          "sl": "Postavljanje vprašanj in priznavanje dvoma"
         },
         {
           "en": "Interrupting to show expertise",
           "sl": "Prekinjanje, da pokažeš strokovnost"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 5,
@@ -577,12 +577,12 @@
       },
       "o": [
         {
-          "en": "Dominance",
-          "sl": "Dominanco"
-        },
-        {
           "en": "Prestige",
           "sl": "Prestiž"
+        },
+        {
+          "en": "Dominance",
+          "sl": "Dominanco"
         },
         {
           "en": "Fear",
@@ -593,7 +593,7 @@
           "sl": "Formalno avtoriteto"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 5,
@@ -608,19 +608,19 @@
           "sl": "Vedno"
         },
         {
-          "en": "When their competence is already established",
-          "sl": "Ko je njegova kompetenca že vzpostavljena"
+          "en": "Never",
+          "sl": "Nikoli"
         },
         {
           "en": "When they are average",
           "sl": "Ko je povprečen"
         },
         {
-          "en": "Never",
-          "sl": "Nikoli"
+          "en": "When their competence is already established",
+          "sl": "Ko je njegova kompetenca že vzpostavljena"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 5,
@@ -635,19 +635,19 @@
           "sl": "Prevzem perspektive"
         },
         {
-          "en": "Commitment",
-          "sl": "Zaveza"
+          "en": "Guaranteed agreement",
+          "sl": "Zagotovljen dogovor"
         },
         {
           "en": "Flattery",
           "sl": "Laskanje"
         },
         {
-          "en": "Guaranteed agreement",
-          "sl": "Zagotovljen dogovor"
+          "en": "Commitment",
+          "sl": "Zaveza"
         }
       ],
-      "a": 3
+      "a": 1
     },
     {
       "chapter": 5,
@@ -662,19 +662,19 @@
           "sl": "Kot manj kompetentne"
         },
         {
-          "en": "As more competent",
-          "sl": "Kot bolj kompetentne"
-        },
-        {
           "en": "As manipulative",
           "sl": "Kot manipulativne"
+        },
+        {
+          "en": "As more competent",
+          "sl": "Kot bolj kompetentne"
         },
         {
           "en": "No difference",
           "sl": "Brez razlike"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 6,
@@ -685,12 +685,12 @@
       },
       "o": [
         {
-          "en": "Otherish givers",
-          "sl": "Drugoljubni dajalci"
-        },
-        {
           "en": "Selfless givers",
           "sl": "Nesebični dajalci"
+        },
+        {
+          "en": "Otherish givers",
+          "sl": "Preudarni dajalci"
         },
         {
           "en": "Givers who chunk their giving",
@@ -701,14 +701,14 @@
           "sl": "Dajalci, ki vidijo svoj učinek"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 6,
       "page": "concepts/otherish-giving",
       "q": {
         "en": "How do otherish givers compare with selfless givers in how much they give?",
-        "sl": "Koliko dajejo drugoljubni dajalci v primerjavi z nesebičnimi?"
+        "sl": "Koliko dajejo preudarni dajalci v primerjavi z nesebičnimi?"
       },
       "o": [
         {
@@ -716,19 +716,19 @@
           "sl": "Dajejo manj"
         },
         {
-          "en": "They give more",
-          "sl": "Dajejo več"
+          "en": "They stop giving",
+          "sl": "Nehajo dajati"
         },
         {
           "en": "They give the same",
           "sl": "Dajejo enako"
         },
         {
-          "en": "They stop giving",
-          "sl": "Nehajo dajati"
+          "en": "They give more",
+          "sl": "Dajejo več"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 6,
@@ -793,12 +793,12 @@
       },
       "o": [
         {
-          "en": "About 10 hours a year",
-          "sl": "Približno 10 ur na leto"
-        },
-        {
           "en": "About 100 hours a year",
           "sl": "Približno 100 ur na leto"
+        },
+        {
+          "en": "About 10 hours a year",
+          "sl": "Približno 10 ur na leto"
         },
         {
           "en": "About 500 hours a year",
@@ -809,7 +809,7 @@
           "sl": "Čim več"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 6,
@@ -824,19 +824,19 @@
           "sl": "Vzame manj časa skupaj"
         },
         {
-          "en": "The impact is more visible and the boost to well-being bigger",
-          "sl": "Učinek je bolj viden in dobro počutje večje"
+          "en": "It is easier to forget",
+          "sl": "Lažje ga pozabiš"
         },
         {
           "en": "Others notice it more",
           "sl": "Drugi to bolj opazijo"
         },
         {
-          "en": "It is easier to forget",
-          "sl": "Lažje ga pozabiš"
+          "en": "The impact is more visible and the boost to well-being bigger",
+          "sl": "Učinek je bolj viden in dobro počutje večje"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 6,
@@ -878,19 +878,19 @@
           "sl": "Vedno in za vedno se maščuje"
         },
         {
-          "en": "Usually retaliates but forgives about a third of the time",
-          "sl": "Praviloma vrne, a približno tretjino izdaj odpusti"
-        },
-        {
           "en": "Always forgives",
           "sl": "Vedno odpusti"
+        },
+        {
+          "en": "Usually retaliates but forgives about a third of the time",
+          "sl": "Praviloma vrne, a približno tretjino izdaj odpusti"
         },
         {
           "en": "Ends the relationship",
           "sl": "Prekine odnos"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 7,
@@ -901,12 +901,12 @@
       },
       "o": [
         {
-          "en": "It defects more often",
-          "sl": "Pogosteje izda"
-        },
-        {
           "en": "It breaks chains of retaliation caused by mistakes",
           "sl": "Prekine verige maščevanja, ki jih sprožijo napake"
+        },
+        {
+          "en": "It defects more often",
+          "sl": "Pogosteje izda"
         },
         {
           "en": "It never cooperates first",
@@ -917,7 +917,7 @@
           "sl": "Ker v svetu ni napak"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 7,
@@ -932,43 +932,43 @@
           "sl": "Zmaga še bolj prepričljivo"
         },
         {
-          "en": "It becomes a selfless giver and plain tit for tat takes over",
-          "sl": "Postane nesebični dajalec in prevlado prevzame navadno milo za drago"
+          "en": "Nothing changes",
+          "sl": "Nič se ne spremeni"
         },
         {
           "en": "Takers disappear immediately",
           "sl": "Jemalci takoj izginejo"
         },
         {
-          "en": "Nothing changes",
-          "sl": "Nič se ne spremeni"
+          "en": "It becomes a selfless giver and plain tit for tat takes over",
+          "sl": "Postane nesebični dajalec in prevlado prevzame navadno milo za drago"
         }
       ],
-      "a": 1
+      "a": 3
     },
     {
       "chapter": 7,
       "page": "concepts/sincerity-screening",
       "q": {
         "en": "Who is the most dangerous type in the agreeableness × style matrix?",
-        "sl": "Kdo je najnevarnejši v matriki prijetnosti in sloga?"
+        "sl": "Kdo je najnevarnejši v matriki prijaznosti in sloga?"
       },
       "o": [
         {
           "en": "Disagreeable giver",
-          "sl": "Neprijeten dajalec"
+          "sl": "Neprijazen dajalec"
         },
         {
           "en": "Agreeable taker (faker)",
-          "sl": "Prijeten jemalec (hinavec)"
+          "sl": "Prijazen jemalec (prevarant)"
         },
         {
           "en": "Disagreeable taker",
-          "sl": "Neprijeten jemalec"
+          "sl": "Neprijazen jemalec"
         },
         {
           "en": "Agreeable giver",
-          "sl": "Prijeten dajalec"
+          "sl": "Prijazen dajalec"
         }
       ],
       "a": 1
@@ -978,7 +978,7 @@
       "page": "concepts/sincerity-screening",
       "q": {
         "en": "What does 'empathetic in the head, not the heart' mean?",
-        "sl": "Kaj pomeni »empatičen z glavo, ne s srcem«?"
+        "sl": "Kaj pomeni empatičen »v glavi, ne v srcu«?"
       },
       "o": [
         {
@@ -986,19 +986,19 @@
           "sl": "Prezreti interese drugih"
         },
         {
-          "en": "Understanding what others think and want without taking on their feelings",
-          "sl": "Razumeti, kaj drugi mislijo in hočejo, ne da bi prevzel njihova čustva"
-        },
-        {
           "en": "Feeling others' pain deeply",
           "sl": "Globoko čutiti bolečino drugih"
+        },
+        {
+          "en": "Understanding what others think and want without taking on their feelings",
+          "sl": "Razumeti, kaj drugi mislijo in hočejo, ne da bi prevzel njihova čustva"
         },
         {
           "en": "Pretending to care",
           "sl": "Pretvarjati se, da ti je mar"
         }
       ],
-      "a": 1
+      "a": 2
     },
     {
       "chapter": 7,
@@ -1009,12 +1009,12 @@
       },
       "o": [
         {
-          "en": "By pretending to be takers",
-          "sl": "Tako, da se delajo jemalce"
-        },
-        {
           "en": "By thinking of themselves as advocates for others affected (e.g. family)",
           "sl": "Tako, da se vidijo kot zagovorniki drugih, na katere izid vpliva (npr. družine)"
+        },
+        {
+          "en": "By pretending to be takers",
+          "sl": "Tako, da se delajo jemalce"
         },
         {
           "en": "By avoiding negotiation",
@@ -1025,7 +1025,7 @@
           "sl": "Tako, da popustijo zgodaj"
         }
       ],
-      "a": 1
+      "a": 0
     },
     {
       "chapter": 7,
@@ -1040,16 +1040,259 @@
           "sl": "Skupni bančni račun"
         },
         {
-          "en": "Explaining a limit through concern for others, not self-interest",
-          "sl": "Pojasnilo meje s skrbjo za druge, ne z lastnim interesom"
+          "en": "A performance review",
+          "sl": "Ocena uspešnosti"
         },
         {
           "en": "A record of favors owed",
           "sl": "Seznam dolgovanih uslug"
         },
         {
-          "en": "A performance review",
-          "sl": "Ocena uspešnosti"
+          "en": "Explaining a limit through concern for others, not self-interest",
+          "sl": "Pojasnilo meje s skrbjo za druge, ne z lastnim interesom"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/common-identity",
+      "q": {
+        "en": "In the Manchester United study, what made fans help a runner in a Liverpool shirt?",
+        "sl": "Kaj je v raziskavi z navijači Manchester Uniteda pripravilo navijače, da so pomagali tekaču v dresu Liverpoola?"
+      },
+      "o": [
+        {
+          "en": "Being paid",
+          "sl": "Plačilo"
+        },
+        {
+          "en": "Being reminded that they were soccer fans in general",
+          "sl": "Opomnik, da so nogometni navijači nasploh"
+        },
+        {
+          "en": "Seeing others help",
+          "sl": "To, da so videli, da drugi pomagajo"
+        },
+        {
+          "en": "Nothing; they never helped",
+          "sl": "Nič; nikoli niso pomagali"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/common-identity",
+      "q": {
+        "en": "What does optimal distinctiveness say about which identities motivate most?",
+        "sl": "Kaj pravi optimalna razločnost o tem, katere identitete najbolj motivirajo?"
+      },
+      "o": [
+        {
+          "en": "The broadest ones",
+          "sl": "Najširše"
+        },
+        {
+          "en": "Purely individual ones",
+          "sl": "Povsem individualne"
+        },
+        {
+          "en": "Ones that are shared and rare at the same time",
+          "sl": "Tiste, ki so hkrati skupne in redke"
+        },
+        {
+          "en": "Ones imposed by leaders",
+          "sl": "Tiste, ki jih vsilijo vodje"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/common-identity",
+      "q": {
+        "en": "In the energy-conservation study, which message did people rate as least influential?",
+        "sl": "Katero sporočilo so ljudje v raziskavi varčevanja z energijo ocenili kot najmanj vplivno?"
+      },
+      "o": [
+        {
+          "en": "What their neighbors were doing, which in fact worked best",
+          "sl": "Kaj počnejo sosedje, ki je v resnici delovalo najbolje"
+        },
+        {
+          "en": "Protecting the environment",
+          "sl": "Varovanje okolja"
+        },
+        {
+          "en": "Saving money",
+          "sl": "Prihranek denarja"
+        },
+        {
+          "en": "Social responsibility",
+          "sl": "Družbena odgovornost"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-scrooge-shift",
+      "q": {
+        "en": "According to Grant, what changes a taker's style more reliably than rewards or public pledges?",
+        "sl": "Kaj po Grantu zanesljiveje spremeni slog jemalca kot nagrade ali javne zaobljube?"
+      },
+      "o": [
+        {
+          "en": "Lectures on morality",
+          "sl": "Pridige o morali"
+        },
+        {
+          "en": "Personality tests",
+          "sl": "Osebnostni testi"
+        },
+        {
+          "en": "Punishments",
+          "sl": "Kazni"
+        },
+        {
+          "en": "Getting them to start giving, so attitudes follow behavior",
+          "sl": "To, da začne dajati, saj stališča sledijo vedenju"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 8,
+      "page": "practices/reciprocity-ring",
+      "q": {
+        "en": "What happens in a Reciprocity Ring?",
+        "sl": "Kaj se zgodi v krogu vzajemnosti?"
+      },
+      "o": [
+        {
+          "en": "Members rate each other's style",
+          "sl": "Člani ocenijo slog drug drugega"
+        },
+        {
+          "en": "Each person makes a request and the others offer help",
+          "sl": "Vsak izreče prošnjo, drugi ponudijo pomoč"
+        },
+        {
+          "en": "Members exchange gifts of equal value",
+          "sl": "Člani si izmenjajo darila enake vrednosti"
+        },
+        {
+          "en": "Takers are identified and excluded",
+          "sl": "Jemalce prepoznajo in izključijo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "practices/reciprocity-ring",
+      "q": {
+        "en": "What is generalized reciprocity?",
+        "sl": "Kaj je posplošena vzajemnost?"
+      },
+      "o": [
+        {
+          "en": "Paying back exactly what you received",
+          "sl": "Vrneš natanko to, kar si dobil"
+        },
+        {
+          "en": "Giving only to strangers",
+          "sl": "Daješ le neznancem"
+        },
+        {
+          "en": "Giving to a community and expecting help from anyone in it",
+          "sl": "Daješ skupnosti in pričakuješ pomoč od kogarkoli v njej"
+        },
+        {
+          "en": "Refusing all help",
+          "sl": "Zavrneš vso pomoč"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 9,
+      "page": "chapters/09-out-of-shadows",
+      "q": {
+        "en": "What does Grant say about success in groups of givers?",
+        "sl": "Kaj Grant pravi o uspehu v skupinah dajalcev?"
+      },
+      "o": [
+        {
+          "en": "The whole may be greater than the sum of the parts",
+          "sl": "Celota je lahko večja od vsote delov"
+        },
+        {
+          "en": "It is zero-sum",
+          "sl": "Je igra z ničelno vsoto"
+        },
+        {
+          "en": "It depends only on the leader",
+          "sl": "Odvisen je le od vodje"
+        },
+        {
+          "en": "It is lower than in groups of takers",
+          "sl": "Je manjši kot v skupinah jemalcev"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 9,
+      "page": "practices/actions-for-impact",
+      "q": {
+        "en": "What is a 'Love Machine' among the actions for impact?",
+        "sl": "Kaj je »stroj za ljubezen« med koraki za učinek?"
+      },
+      "o": [
+        {
+          "en": "A dating app",
+          "sl": "Aplikacija za zmenke"
+        },
+        {
+          "en": "A personality test",
+          "sl": "Osebnostni test"
+        },
+        {
+          "en": "A charity lottery",
+          "sl": "Dobrodelna loterija"
+        },
+        {
+          "en": "A system for colleagues to send each other public thanks",
+          "sl": "Sistem, v katerem sodelavci drug drugemu javno pošiljajo zahvale"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 9,
+      "page": "practices/actions-for-impact",
+      "q": {
+        "en": "Which of these is one of the ten actions for impact?",
+        "sl": "Kateri od teh je eden od desetih korakov za učinek?"
+      },
+      "o": [
+        {
+          "en": "Never ask for help",
+          "sl": "Nikoli ne prosi za pomoč"
+        },
+        {
+          "en": "Seek help more often",
+          "sl": "Pogosteje prosi za pomoč"
+        },
+        {
+          "en": "Give only to those who give back",
+          "sl": "Daj le tistim, ki vrnejo"
+        },
+        {
+          "en": "Keep your giving secret",
+          "sl": "Svoje dajanje drži v tajnosti"
         }
       ],
       "a": 1

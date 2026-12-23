@@ -99,6 +99,48 @@
     "confidence": "medium"
    }
   },
+  "chapters/08-scrooge-shift": {
+   "en": {
+    "title": "Ch. 8 The Scrooge Shift",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "8. pogl. Skrudžev preobrat",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "chapters/09-out-of-shadows": {
+   "en": {
+    "title": "Ch. 9 Out of the Shadows",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "9. pogl. Iz senc",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "low"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "concepts/advocacy": {
    "en": {
     "title": "Advocacy",
@@ -110,6 +152,20 @@
     "title": "Zagovorništvo",
     "type": "concept",
     "chapter": 7,
+    "confidence": "medium"
+   }
+  },
+  "concepts/common-identity": {
+   "en": {
+    "title": "Common identity and optimal distinctiveness",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Skupna identiteta in optimalna razločnost",
+    "type": "concept",
+    "chapter": 8,
     "confidence": "medium"
    }
   },
@@ -267,6 +323,20 @@
     "confidence": "medium"
    }
   },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "Give and Take: overview",
@@ -278,6 +348,20 @@
     "title": "Daš in dobiš: pregled",
     "type": "overview",
     "chapter": null,
+    "confidence": "medium"
+   }
+  },
+  "practices/actions-for-impact": {
+   "en": {
+    "title": "Actions for impact",
+    "type": "practice",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Koraki za učinek",
+    "type": "practice",
+    "chapter": 9,
     "confidence": "medium"
    }
   },
@@ -320,6 +404,20 @@
     "title": "Pravilo 100 ur in združevanje v bloke",
     "type": "practice",
     "chapter": 6,
+    "confidence": "medium"
+   }
+  },
+  "practices/reciprocity-ring": {
+   "en": {
+    "title": "The Reciprocity Ring",
+    "type": "practice",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Krog vzajemnosti",
+    "type": "practice",
+    "chapter": 8,
     "confidence": "medium"
    }
   },

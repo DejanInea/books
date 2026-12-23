@@ -64,12 +64,48 @@
    }
   },
   {
+   "id": "chapters/08-scrooge-shift",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Ch. 8 The Scrooge Shift",
+    "sl": "8. pogl. Skrudžev preobrat"
+   }
+  },
+  {
+   "id": "chapters/09-out-of-shadows",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Ch. 9 Out of the Shadows",
+    "sl": "9. pogl. Iz senc"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/advocacy",
    "type": "concept",
    "chapter": 7,
    "title": {
     "en": "Advocacy",
     "sl": "Zagovorništvo"
+   }
+  },
+  {
+   "id": "concepts/common-identity",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "Common identity and optimal distinctiveness",
+    "sl": "Skupna identiteta in optimalna razločnost"
    }
   },
   {
@@ -172,12 +208,30 @@
    }
   },
   {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
    "title": {
     "en": "Give and Take: overview",
     "sl": "Daš in dobiš: pregled"
+   }
+  },
+  {
+   "id": "practices/actions-for-impact",
+   "type": "practice",
+   "chapter": 9,
+   "title": {
+    "en": "Actions for impact",
+    "sl": "Koraki za učinek"
    }
   },
   {
@@ -205,6 +259,15 @@
    "title": {
     "en": "The 100-hour rule and chunking",
     "sl": "Pravilo 100 ur in združevanje v bloke"
+   }
+  },
+  {
+   "id": "practices/reciprocity-ring",
+   "type": "practice",
+   "chapter": 8,
+   "title": {
+    "en": "The Reciprocity Ring",
+    "sl": "Krog vzajemnosti"
    }
   },
   {
@@ -321,6 +384,158 @@
    "concepts/success-ladder"
   ],
   [
+   "chapters/08-scrooge-shift",
+   "concepts/common-identity"
+  ],
+  [
+   "chapters/08-scrooge-shift",
+   "practices/reciprocity-ring"
+  ],
+  [
+   "chapters/08-scrooge-shift",
+   "concepts/success-ladder"
+  ],
+  [
+   "chapters/09-out-of-shadows",
+   "practices/actions-for-impact"
+  ],
+  [
+   "chapters/09-out-of-shadows",
+   "concepts/common-identity"
+  ],
+  [
+   "chapters/09-out-of-shadows",
+   "concepts/success-ladder"
+  ],
+  [
+   "chapters/09-out-of-shadows",
+   "index"
+  ],
+  [
+   "chapters/01-good-returns",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/reciprocity-styles"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/success-ladder"
+  ],
+  [
+   "chapters/02-peacock-panda",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/five-minute-favor"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/dormant-ties"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/taker-signals"
+  ],
+  [
+   "chapters/03-ripple-effect",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "studies/stars-and-teams"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/responsibility-bias"
+  ],
+  [
+   "chapters/04-diamond",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/pygmalion-effect"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/escalation-of-commitment"
+  ],
+  [
+   "chapters/05-powerless",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/powerless-communication"
+  ],
+  [
+   "cheat-sheet",
+   "practices/advice-seeking"
+  ],
+  [
+   "chapters/06-motivation",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/otherish-giving"
+  ],
+  [
+   "cheat-sheet",
+   "studies/impact-contact"
+  ],
+  [
+   "cheat-sheet",
+   "practices/hundred-hour-rule"
+  ],
+  [
+   "chapters/07-chump-change",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/sincerity-screening"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/generous-tit-for-tat"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/advocacy"
+  ],
+  [
+   "chapters/08-scrooge-shift",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/common-identity"
+  ],
+  [
+   "cheat-sheet",
+   "practices/reciprocity-ring"
+  ],
+  [
+   "chapters/09-out-of-shadows",
+   "cheat-sheet"
+  ],
+  [
+   "cheat-sheet",
+   "practices/actions-for-impact"
+  ],
+  [
+   "cheat-sheet",
+   "glossary"
+  ],
+  [
+   "cheat-sheet",
+   "index"
+  ],
+  [
    "concepts/advocacy",
    "concepts/sincerity-screening"
   ],
@@ -331,6 +546,14 @@
   [
    "concepts/advocacy",
    "concepts/powerless-communication"
+  ],
+  [
+   "concepts/common-identity",
+   "practices/reciprocity-ring"
+  ],
+  [
+   "concepts/common-identity",
+   "concepts/reciprocity-styles"
   ],
   [
    "concepts/dormant-ties",
@@ -409,6 +632,86 @@
    "concepts/taker-signals"
   ],
   [
+   "concepts/reciprocity-styles",
+   "glossary"
+  ],
+  [
+   "concepts/success-ladder",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/five-minute-favor"
+  ],
+  [
+   "concepts/dormant-ties",
+   "glossary"
+  ],
+  [
+   "concepts/taker-signals",
+   "glossary"
+  ],
+  [
+   "concepts/responsibility-bias",
+   "glossary"
+  ],
+  [
+   "concepts/pygmalion-effect",
+   "glossary"
+  ],
+  [
+   "concepts/escalation-of-commitment",
+   "glossary"
+  ],
+  [
+   "concepts/powerless-communication",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/advice-seeking"
+  ],
+  [
+   "concepts/otherish-giving",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "studies/impact-contact"
+  ],
+  [
+   "glossary",
+   "practices/hundred-hour-rule"
+  ],
+  [
+   "chapters/07-chump-change",
+   "glossary"
+  ],
+  [
+   "concepts/generous-tit-for-tat",
+   "glossary"
+  ],
+  [
+   "concepts/sincerity-screening",
+   "glossary"
+  ],
+  [
+   "concepts/advocacy",
+   "glossary"
+  ],
+  [
+   "concepts/common-identity",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/reciprocity-ring"
+  ],
+  [
+   "glossary",
+   "practices/actions-for-impact"
+  ],
+  [
    "chapters/01-good-returns",
    "index"
   ],
@@ -434,6 +737,10 @@
   ],
   [
    "chapters/07-chump-change",
+   "index"
+  ],
+  [
+   "chapters/08-scrooge-shift",
    "index"
   ],
   [
@@ -477,6 +784,66 @@
    "index"
   ],
   [
+   "concepts/common-identity",
+   "index"
+  ],
+  [
+   "index",
+   "practices/reciprocity-ring"
+  ],
+  [
+   "concepts/reciprocity-styles",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/reciprocity-ring"
+  ],
+  [
+   "practices/actions-for-impact",
+   "studies/impact-contact"
+  ],
+  [
+   "concepts/responsibility-bias",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/five-minute-favor"
+  ],
+  [
+   "concepts/powerless-communication",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/advocacy",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/common-identity",
+   "practices/actions-for-impact"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/hundred-hour-rule"
+  ],
+  [
+   "practices/actions-for-impact",
+   "practices/advice-seeking"
+  ],
+  [
+   "concepts/otherish-giving",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/sincerity-screening",
+   "practices/actions-for-impact"
+  ],
+  [
+   "concepts/generous-tit-for-tat",
+   "practices/actions-for-impact"
+  ],
+  [
    "practices/advice-seeking",
    "practices/five-minute-favor"
   ],
@@ -487,6 +854,14 @@
   [
    "practices/five-minute-favor",
    "practices/hundred-hour-rule"
+  ],
+  [
+   "practices/five-minute-favor",
+   "practices/reciprocity-ring"
+  ],
+  [
+   "practices/advice-seeking",
+   "practices/reciprocity-ring"
   ],
   [
    "concepts/reciprocity-styles",

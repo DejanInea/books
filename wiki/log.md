@@ -296,3 +296,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 ## [2026-12-23] enrich | Daš in dobiš: faza 4, pogl. 6–7 (motivacija, preverjanje)
 - 6. pogl. Umetnost ohranjanja motivacije in 7. pogl. Drobiž za naivneže (SL + EN); pojem drugoljubno dajanje (simulacija burnout), raziskava stik z upravičenci (klicni center), praksa pravilo 100 ur (orodje giving), pojem velikodušno milo za drago (orodje tft, turnir z replikatorsko dinamiko), preverjanje iskrenosti (matrika prijetnost × slog), zagovorništvo.
 - Kviz: 39 vprašanj; 90 kartic; 37 točk za preverjanje (⚠️).
+
+## [2026-12-23] enrich | Daš in dobiš: faza 5, pogl. 8–9, slovarček, plonk listek (zaključek)
+- 8. pogl. Skrudžev preobrat in 9. pogl. Iz senc (SL + EN); pojem skupna identiteta in optimalna razločnost (raziskave kluba, prstnega odtisa in imena kot ozadje, ⚠️), praksa krog vzajemnosti, koraki za učinek (deset korakov po povzetku, ⚠️) z načrtom za 30 dni.
+- Slovarček s tabelo izrazov EN↔SL, plonk listek; poenoteni izrazi (prijaznost, prevarant, prevzem perspektive, preudarno dajanje); naslov orodja tft »Turnir velikodušnega mila za drago«; pravilni odgovori v kvizu enakomerno razporejeni.
+- Skupaj: 33 strani na jezik, 2 simulaciji, 5 orodij, 48 vprašanj v kvizu, 141 kartic, 48 točk za preverjanje (⚠️).

@@ -239,6 +239,62 @@
    "a": "Because it's easier for them to be assertive when standing up for others (family, team) than when asking for themselves."
   },
   {
+   "id": "chapters/08-scrooge-shift#1",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "Which three studies does the chapter title hint at?",
+   "a": "Common-identity studies: fans of the same soccer club, people with the same (rare) fingerprint type and people with similar names help each other more often."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#2",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "What is optimal distinctiveness?",
+   "a": "The theory that people want to belong and be special at the same time, so an identity that is shared and rare motivates most."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#3",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "What did the energy-conservation study show?",
+   "a": "People said money and the environment drove them, but what actually moved them most was the message that their neighbors were saving energy."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#4",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "What is generalized reciprocity?",
+   "a": "You give to a community and expect help from anyone in it, not necessarily from the person you helped."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#5",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "Why does Grant recommend \"behavior first, attitudes second\"?",
+   "a": "Because people who start giving begin to see themselves as givers, while external rewards and public pledges work poorly."
+  },
+  {
+   "id": "chapters/09-out-of-shadows#1",
+   "page": "chapters/09-out-of-shadows",
+   "kind": "recall",
+   "q": "What does Grant claim about success in groups of takers and of givers?",
+   "a": "In a group of takers success is zero-sum; in a group of givers the whole may be greater than the sum of the parts."
+  },
+  {
+   "id": "chapters/09-out-of-shadows#2",
+   "page": "chapters/09-out-of-shadows",
+   "kind": "recall",
+   "q": "With which three phrases does Grant describe the giver's path?",
+   "a": "Greater success, richer meaning and more lasting impact."
+  },
+  {
+   "id": "chapters/09-out-of-shadows#3",
+   "page": "chapters/09-out-of-shadows",
+   "kind": "recall",
+   "q": "Why shouldn't givers hide their giving?",
+   "a": "Because visible giving by similar others spreads the norm of giving; hidden giving encourages no one."
+  },
+  {
    "id": "concepts/advocacy#1",
    "page": "concepts/advocacy",
    "kind": "recall",
@@ -258,6 +314,34 @@
    "kind": "recall",
    "q": "What is a relational account?",
    "a": "Explaining a limit or refusal through concern for others rather than self-interest, so the relationship stays good."
+  },
+  {
+   "id": "concepts/common-identity#1",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "What did the Manchester United fan experiment show?",
+   "a": "They helped a runner in their club's shirt but not one in a Liverpool shirt; when reminded that they were soccer fans in general, they helped the runner in the Liverpool shirt too. Common identity can be widened."
+  },
+  {
+   "id": "concepts/common-identity#2",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "Why does a rare similarity (e.g. a rare fingerprint type) work more strongly than a common one?",
+   "a": "Because it meets both needs in optimal distinctiveness: belonging and distinctiveness."
+  },
+  {
+   "id": "concepts/common-identity#3",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "Which message cut energy use most, and how did people rate it?",
+   "a": "The message that their neighbors were saving; people rated it as the least influential."
+  },
+  {
+   "id": "concepts/common-identity#4",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "Which psychological mechanism explains why behavior changes self-image?",
+   "a": "Self-perception theory: we infer our attitudes from our own behavior."
   },
   {
    "id": "concepts/dormant-ties#1",
@@ -505,6 +589,251 @@
    "a": "More extreme ones (big wins and big losses) because of bold, volatile strategies, but not better on average."
   },
   {
+   "id": "term#1",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Giver (dajalec)",
+   "a": "someone who gives more than they get in relationships without keeping score; focused on what others need."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Taker (jemalec)",
+   "a": "someone who wants to get more than they give; helps others strategically when the benefit outweighs the cost."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Matcher (izravnalec)",
+   "a": "someone who aims for a balance between giving and taking (tit for tat); the most common style at work."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Reciprocity style (slog vzajemnosti)",
+   "a": "a person's dominant way of giving and taking in relationships; it changes with role and setting."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/success-ladder",
+   "kind": "term",
+   "q": "Success ladder (lestvica uspeha)",
+   "a": "Grant's finding that givers are at both the bottom and the top of success measures, with takers and matchers in the middle."
+  },
+  {
+   "id": "term#6",
+   "page": "practices/five-minute-favor",
+   "kind": "term",
+   "q": "Five-minute favor (petminutna usluga)",
+   "a": "help that takes you at most five minutes but benefits the other person a lot (an introduction, feedback, advice)."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/dormant-ties",
+   "kind": "term",
+   "q": "Dormant ties (speče vezi)",
+   "a": "contacts you haven't talked to for a long time; when revived they bring fresher information than current contacts, along with trust."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/taker-signals",
+   "kind": "term",
+   "q": "Taker signals (pavovi znaki)",
+   "a": "signs of a taker, e.g. \"kiss up, kick down,\" self-flattering photos, \"I\" instead of \"we.\""
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/responsibility-bias",
+   "kind": "term",
+   "q": "Responsibility bias (pristranost odgovornosti)",
+   "a": "overestimating your own contribution to shared work because you see your own work in detail and others' only in outline."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/pygmalion-effect",
+   "kind": "term",
+   "q": "Pygmalion effect (Pigmalionov učinek)",
+   "a": "a leader's high expectations raise others' performance; givers see potential in people."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "term",
+   "q": "Escalation of commitment (stopnjevanje zaveze)",
+   "a": "sticking with a bad decision to justify resources already invested; givers are less prone because they defend their ego less."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/powerless-communication",
+   "kind": "term",
+   "q": "Powerless communication (nemočna komunikacija)",
+   "a": "influence through questions, admitting uncertainty and asking for advice instead of a confident performance."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/powerless-communication",
+   "kind": "term",
+   "q": "Prestige (prestiž)",
+   "a": "influence you gain because others respect and trust you, as opposed to **dominance**, which rests on power."
+  },
+  {
+   "id": "term#14",
+   "page": "practices/advice-seeking",
+   "kind": "term",
+   "q": "Advice seeking (prošnja za nasvet)",
+   "a": "the other person takes your perspective, commits to your success and feels valued."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/otherish-giving",
+   "kind": "term",
+   "q": "Otherish giver (preudarni dajalec)",
+   "a": "a giver with high concern for others and high concern for self; burns out less and gives more in the long run."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/otherish-giving",
+   "kind": "term",
+   "q": "Selfless giver (nesebični dajalec)",
+   "a": "a giver with high concern for others and low concern for self; most likely to burn out and land at the bottom."
+  },
+  {
+   "id": "term#17",
+   "page": "studies/impact-contact",
+   "kind": "term",
+   "q": "Beneficiary contact (stik z upravičenci)",
+   "a": "meeting the people your work benefits; in the call center it raised phone time by 142 % and money raised by 171 %."
+  },
+  {
+   "id": "term#18",
+   "page": "practices/hundred-hour-rule",
+   "kind": "term",
+   "q": "100-hour rule (pravilo 100 ur)",
+   "a": "the well-being benefits of volunteering show up at about 100 hours a year (around 2 hours a week)."
+  },
+  {
+   "id": "term#19",
+   "page": "practices/hundred-hour-rule",
+   "kind": "term",
+   "q": "Chunking (združevanje v bloke)",
+   "a": "concentrating giving into one day instead of spreading it out; the impact is more visible and the boost to well-being bigger."
+  },
+  {
+   "id": "term#20",
+   "page": "chapters/07-chump-change",
+   "kind": "term",
+   "q": "Doormat effect (učinek predpražnika)",
+   "a": "givers get exploited because they're too trusting, too empathetic and too timid."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "term",
+   "q": "Generous tit for tat (velikodušno milo za drago)",
+   "a": "start by cooperating, usually answer a defection in kind, but forgive about a third of defections."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Sincerity screening (preverjanje iskrenosti)",
+   "a": "judging whether someone is a giver or a taker by how they treat others, not by how agreeable they are."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Faker (prevarant)",
+   "a": "an agreeable taker; warm on the surface, exploitative in motive; the most dangerous type."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Disagreeable giver (neprijazen dajalec)",
+   "a": "gruff on the surface but cares about your success; the most undervalued type."
+  },
+  {
+   "id": "term#25",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Perspective taking (prevzem perspektive)",
+   "a": "understanding what another person thinks and wants without taking on their feelings (\"empathetic in the head, not the heart\")."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/advocacy",
+   "kind": "term",
+   "q": "Advocacy (zagovorništvo)",
+   "a": "givers negotiate better when representing others, so even when negotiating for themselves they see themselves as someone's advocate."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/advocacy",
+   "kind": "term",
+   "q": "Relational account (odnosni račun)",
+   "a": "explaining a limit or refusal through concern for others rather than self-interest."
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/common-identity",
+   "kind": "term",
+   "q": "Common identity (skupna identiteta)",
+   "a": "people help those they share group membership with more often; the circle of \"us\" can be widened."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/common-identity",
+   "kind": "term",
+   "q": "Optimal distinctiveness (optimalna razločnost)",
+   "a": "people want to belong and be special at the same time; a shared and rare identity motivates most."
+  },
+  {
+   "id": "term#30",
+   "page": "practices/reciprocity-ring",
+   "kind": "term",
+   "q": "Reciprocity Ring (krog vzajemnosti)",
+   "a": "a group exercise in which each person makes a request and the others offer help; giving and asking become visible and normal."
+  },
+  {
+   "id": "term#31",
+   "page": "practices/reciprocity-ring",
+   "kind": "term",
+   "q": "Generalized reciprocity (posplošena vzajemnost)",
+   "a": "you give to a community and expect help from anyone in it, not from the same person."
+  },
+  {
+   "id": "term#32",
+   "page": "practices/actions-for-impact",
+   "kind": "term",
+   "q": "Job crafting (preoblikovanje dela)",
+   "a": "changing tasks, relationships or how you see your work so it includes more giving and visible impact."
+  },
+  {
+   "id": "practices/actions-for-impact#1",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "What is a \"Love Machine\"?",
+   "a": "A system in which colleagues publicly send each other thanks, so giving becomes visible and recognized."
+  },
+  {
+   "id": "practices/actions-for-impact#2",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "What is job crafting in terms of giving?",
+   "a": "Changing tasks, relationships or how you see your work so it includes more giving and visible impact on others."
+  },
+  {
+   "id": "practices/actions-for-impact#3",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Why is \"seek help more often\" one of the actions?",
+   "a": "Because without requests givers have no one to give to, and asking offers someone else a chance to give."
+  },
+  {
    "id": "practices/advice-seeking#1",
    "page": "practices/advice-seeking",
    "kind": "recall",
@@ -566,6 +895,34 @@
    "kind": "recall",
    "q": "Is more than 100 hours a year better?",
    "a": "Not necessarily: the benefits don't grow much above that level, and with very large amounts they may even decline."
+  },
+  {
+   "id": "practices/reciprocity-ring#1",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "How does a Reciprocity Ring work?",
+   "a": "Each participant makes one request to the group, and the others offer knowledge, contacts, time or resources."
+  },
+  {
+   "id": "practices/reciprocity-ring#2",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "Which mistaken belief does the ring break?",
+   "a": "That givers are a minority and that asking is a sign of weakness."
+  },
+  {
+   "id": "practices/reciprocity-ring#3",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "Why do takers give in the ring too?",
+   "a": "Because giving is the group's visible norm and contributing earns reputation."
+  },
+  {
+   "id": "practices/reciprocity-ring#4",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "What makes a good request for the ring?",
+   "a": "Concreteness: clear about what you need, by when, and who might help."
   },
   {
    "id": "studies/givers-at-both-ends#1",
@@ -871,6 +1228,62 @@
    "a": "Ker jim je laže biti odločen, ko se zavzemajo za druge (družino, ekipo), kot ko prosijo zase."
   },
   {
+   "id": "chapters/08-scrooge-shift#1",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "Na katere tri raziskave namiguje naslov poglavja?",
+   "a": "Na raziskave skupne identitete: navijači istega nogometnega kluba, ljudje z isto (redko) vrsto prstnega odtisa in ljudje s podobnim imenom pogosteje pomagajo drug drugemu."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#2",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "Kaj je optimalna razločnost?",
+   "a": "Teorija, da ljudje želijo hkrati pripadati in biti posebni; zato najmočneje motivira identiteta, ki je skupna in redka."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#3",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "Kaj je pokazala raziskava varčevanja z energijo?",
+   "a": "Ljudje so trdili, da jih vodijo denar in okolje, v resnici pa jih je najbolj spodbudilo sporočilo, da varčujejo sosedje."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#4",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "Kaj je posplošena vzajemnost?",
+   "a": "Daješ skupnosti in pričakuješ pomoč od kogarkoli v njej, ne nujno od tistega, ki si mu pomagal."
+  },
+  {
+   "id": "chapters/08-scrooge-shift#5",
+   "page": "chapters/08-scrooge-shift",
+   "kind": "recall",
+   "q": "Zakaj Grant priporoča »najprej vedenje, nato stališča«?",
+   "a": "Ker se ljudje, ki začnejo dajati, začnejo videti kot dajalci; zunanje nagrade in javne zaobljube pa slabo delujejo."
+  },
+  {
+   "id": "chapters/09-out-of-shadows#1",
+   "page": "chapters/09-out-of-shadows",
+   "kind": "recall",
+   "q": "Kaj Grant trdi o uspehu v skupinah jemalcev in dajalcev?",
+   "a": "V skupini jemalcev je uspeh igra z ničelno vsoto; v skupini dajalcev je lahko celota večja od vsote delov."
+  },
+  {
+   "id": "chapters/09-out-of-shadows#2",
+   "page": "chapters/09-out-of-shadows",
+   "kind": "recall",
+   "q": "S katerimi tremi besedami Grant opiše pot dajalca?",
+   "a": "Večji uspeh, bogatejši smisel in trajnejši učinek."
+  },
+  {
+   "id": "chapters/09-out-of-shadows#3",
+   "page": "chapters/09-out-of-shadows",
+   "kind": "recall",
+   "q": "Zakaj naj dajalci dajanja ne skrivajo?",
+   "a": "Ker vidno dajanje pri podobnih drugih širi normo dajanja; skrito dajanje ne spodbudi nikogar."
+  },
+  {
    "id": "concepts/advocacy#1",
    "page": "concepts/advocacy",
    "kind": "recall",
@@ -890,6 +1303,34 @@
    "kind": "recall",
    "q": "Kaj je odnosni račun?",
    "a": "Pojasnilo meje ali zavrnitve s skrbjo za druge, ne z osebnim interesom, da odnos ostane dober."
+  },
+  {
+   "id": "concepts/common-identity#1",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "Kaj je pokazal poskus z navijači Manchester Uniteda?",
+   "a": "Pomagali so tekaču v dresu svojega kluba, ne pa v dresu Liverpoola; ko so jih spomnili, da so nogometni navijači nasploh, so pomagali tudi tekaču v dresu Liverpoola. Skupno identiteto lahko razširimo."
+  },
+  {
+   "id": "concepts/common-identity#2",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "Zakaj redka podobnost (npr. redka vrsta prstnega odtisa) deluje močneje kot pogosta?",
+   "a": "Ker zadovolji obe potrebi iz optimalne razločnosti: pripadnost in posebnost."
+  },
+  {
+   "id": "concepts/common-identity#3",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "Katero sporočilo je najbolj zmanjšalo porabo energije in kako so ga ljudje ocenili?",
+   "a": "Sporočilo, da sosedje varčujejo; ljudje so ga ocenili kot najmanj vplivno."
+  },
+  {
+   "id": "concepts/common-identity#4",
+   "page": "concepts/common-identity",
+   "kind": "recall",
+   "q": "Kateri psihološki mehanizem razloži, da vedenje spremeni samopodobo?",
+   "a": "Teorija samozaznave: svoja stališča sklepamo iz lastnega vedenja."
   },
   {
    "id": "concepts/dormant-ties#1",
@@ -1070,22 +1511,22 @@
    "id": "concepts/sincerity-screening#1",
    "page": "concepts/sincerity-screening",
    "kind": "recall",
-   "q": "Zakaj prijetnost ni zanesljiv znak dajalca?",
-   "a": "Ker je prijetnost zunanja podoba, slog dajanja pa notranja motivacija; sta neodvisni, zato obstajajo prijetni jemalci in neprijetni dajalci."
+   "q": "Zakaj prijaznost ni zanesljiv znak dajalca?",
+   "a": "Ker je prijaznost zunanja podoba, slog dajanja pa notranja motivacija; sta neodvisni, zato obstajajo prijazni jemalci in neprijazni dajalci."
   },
   {
    "id": "concepts/sincerity-screening#2",
    "page": "concepts/sincerity-screening",
    "kind": "recall",
-   "q": "Kdo je v matriki prijetnosti in sloga najnevarnejši in kdo najbolj podcenjen?",
-   "a": "Najnevarnejši je prijeten jemalec (hinavec), najbolj podcenjen pa neprijeten dajalec."
+   "q": "Kdo je v matriki prijaznosti in sloga najnevarnejši in kdo najbolj podcenjen?",
+   "a": "Najnevarnejši je prijazen jemalec (prevarant), najbolj podcenjen pa neprijazen dajalec."
   },
   {
    "id": "concepts/sincerity-screening#3",
    "page": "concepts/sincerity-screening",
    "kind": "recall",
-   "q": "Kaj pomeni »empatičen z glavo, ne s srcem«?",
-   "a": "Razumeš, kaj drugi misli in hoče (zavzemanje perspektive), ne da bi prevzel njegova čustva, zato ti jemalec ne more manipulirati z usmiljenjem."
+   "q": "Kaj pomeni empatičen »v glavi, ne v srcu«?",
+   "a": "Razumeš, kaj drugi misli in hoče (prevzem perspektive), ne da bi prevzel njegova čustva, zato ti jemalec ne more manipulirati z usmiljenjem."
   },
   {
    "id": "concepts/sincerity-screening#4",
@@ -1135,6 +1576,251 @@
    "kind": "recall",
    "q": "Kakšne rezultate so imeli narcisoidni direktorji?",
    "a": "Bolj ekstremne (velike zmage in velike izgube) zaradi drznih, nestanovitnih strategij, ne pa v povprečju boljših."
+  },
+  {
+   "id": "term#1",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Dajalec (giver)",
+   "a": "kdor v odnosih daje več, kot dobi, in pri tem ne šteje; osredinjen je na to, kaj potrebujejo drugi."
+  },
+  {
+   "id": "term#2",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Jemalec (taker)",
+   "a": "kdor želi dobiti več, kot da; drugim pomaga strateško, ko korist presega strošek."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Izravnalec (matcher)",
+   "a": "kdor teži k ravnovesju med dajanjem in jemanjem (milo za drago); najpogostejši slog na delu."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/reciprocity-styles",
+   "kind": "term",
+   "q": "Slog vzajemnosti (reciprocity style)",
+   "a": "prevladujoč način, kako nekdo v odnosih daje in jemlje; spreminja se z vlogo in okoljem."
+  },
+  {
+   "id": "term#5",
+   "page": "concepts/success-ladder",
+   "kind": "term",
+   "q": "Lestvica uspeha (success ladder)",
+   "a": "Grantova ugotovitev, da so dajalci tako na dnu kot na vrhu meril uspeha, jemalci in izravnalci pa v sredini."
+  },
+  {
+   "id": "term#6",
+   "page": "practices/five-minute-favor",
+   "kind": "term",
+   "q": "Petminutna usluga (five-minute favor)",
+   "a": "pomoč, ki tebi vzame največ pet minut, drugemu pa veliko koristi (predstavitev, povratna informacija, nasvet)."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/dormant-ties",
+   "kind": "term",
+   "q": "Speče vezi (dormant ties)",
+   "a": "stiki, s katerimi že dolgo nisi govoril; ob obuditvi prinesejo svežejše informacije kot sedanji stiki in hkrati zaupanje."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/taker-signals",
+   "kind": "term",
+   "q": "Pavovi znaki (taker signals)",
+   "a": "znaki jemalca, npr. »gor se dobrika, dol brca«, samovšečne fotografije, »jaz« namesto »mi«."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/responsibility-bias",
+   "kind": "term",
+   "q": "Pristranost odgovornosti (responsibility bias)",
+   "a": "precenjevanje lastnega prispevka k skupnemu delu, ker svoje delo vidimo podrobno, tuje pa le v obrisih."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/pygmalion-effect",
+   "kind": "term",
+   "q": "Pigmalionov učinek (Pygmalion effect)",
+   "a": "visoka pričakovanja vodje izboljšajo dosežke drugih; dajalci v ljudeh vidijo potencial."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/escalation-of-commitment",
+   "kind": "term",
+   "q": "Stopnjevanje zaveze (escalation of commitment)",
+   "a": "vztrajanje pri slabi odločitvi, da bi upravičili že vložene vire; dajalci so manj dovzetni, ker manj branijo svoj ego."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/powerless-communication",
+   "kind": "term",
+   "q": "Nemočna komunikacija (powerless communication)",
+   "a": "vpliv z vprašanji, priznavanjem negotovosti in prošnjami za nasvet namesto s samozavestnim nastopom."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/powerless-communication",
+   "kind": "term",
+   "q": "Prestiž (prestige)",
+   "a": "vpliv, ki ga dobiš, ker te drugi spoštujejo in ti zaupajo, v nasprotju z **dominanco**, ki temelji na moči."
+  },
+  {
+   "id": "term#14",
+   "page": "practices/advice-seeking",
+   "kind": "term",
+   "q": "Prošnja za nasvet (advice seeking)",
+   "a": "sogovornik prevzame tvojo perspektivo, se zaveže tvojemu uspehu in se počuti cenjenega."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/otherish-giving",
+   "kind": "term",
+   "q": "Preudarni dajalec (otherish giver)",
+   "a": "dajalec z visoko skrbjo za druge in visoko skrbjo zase; manj izgoreva in dolgoročno da več."
+  },
+  {
+   "id": "term#16",
+   "page": "concepts/otherish-giving",
+   "kind": "term",
+   "q": "Nesebični dajalec (selfless giver)",
+   "a": "dajalec z visoko skrbjo za druge in nizko skrbjo zase; najpogosteje izgori in pristane na dnu."
+  },
+  {
+   "id": "term#17",
+   "page": "studies/impact-contact",
+   "kind": "term",
+   "q": "Stik z upravičenci (beneficiary contact)",
+   "a": "srečanje z ljudmi, ki jim tvoje delo koristi; v klicnem centru je povečal čas na telefonu za 142 % in zbrani denar za 171 %."
+  },
+  {
+   "id": "term#18",
+   "page": "practices/hundred-hour-rule",
+   "kind": "term",
+   "q": "Pravilo 100 ur (100-hour rule)",
+   "a": "koristi prostovoljstva za dobro počutje se pokažejo pri približno 100 urah na leto (okoli 2 uri na teden)."
+  },
+  {
+   "id": "term#19",
+   "page": "practices/hundred-hour-rule",
+   "kind": "term",
+   "q": "Združevanje v bloke (chunking)",
+   "a": "dajanje strneš v en dan namesto da ga razpršiš; učinek je bolj viden in dobro počutje večje."
+  },
+  {
+   "id": "term#20",
+   "page": "chapters/07-chump-change",
+   "kind": "term",
+   "q": "Učinek predpražnika (doormat effect)",
+   "a": "dajalce izkoriščajo, ker so preveč zaupljivi, preveč empatični in preveč plašni."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/generous-tit-for-tat",
+   "kind": "term",
+   "q": "Velikodušno milo za drago (generous tit for tat)",
+   "a": "začni s sodelovanjem, na izdajo praviloma odgovori enako, a približno tretjino izdaj odpusti."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Preverjanje iskrenosti (sincerity screening)",
+   "a": "presoja, ali je kdo dajalec ali jemalec, po tem, kako ravna z drugimi, ne po tem, kako prijazen je."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Prevarant (faker)",
+   "a": "prijazen jemalec; topel na površini, izkoriščevalski v motivih; najnevarnejši tip."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Neprijazen dajalec (disagreeable giver)",
+   "a": "osoren na površini, a mu je mar za tvoj uspeh; najbolj podcenjen tip."
+  },
+  {
+   "id": "term#25",
+   "page": "concepts/sincerity-screening",
+   "kind": "term",
+   "q": "Prevzem perspektive (perspective taking)",
+   "a": "razumeti, kaj drugi misli in hoče, ne da bi prevzel njegova čustva (»empatija v glavi, ne v srcu«)."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/advocacy",
+   "kind": "term",
+   "q": "Zagovorništvo (advocacy)",
+   "a": "dajalec se bolje pogaja, ko zastopa druge; zato se tudi pri pogajanju zase vidi kot zagovornik nekoga drugega."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/advocacy",
+   "kind": "term",
+   "q": "Odnosni račun (relational account)",
+   "a": "pojasnilo meje ali zavrnitve s skrbjo za druge, ne z lastnim interesom."
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/common-identity",
+   "kind": "term",
+   "q": "Skupna identiteta (common identity)",
+   "a": "ljudje pogosteje pomagajo tistim, s katerimi delijo pripadnost skupini; krog »mi« se da razširiti."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/common-identity",
+   "kind": "term",
+   "q": "Optimalna razločnost (optimal distinctiveness)",
+   "a": "ljudje želijo hkrati pripadati in biti posebni; najmočneje motivira skupna in redka identiteta."
+  },
+  {
+   "id": "term#30",
+   "page": "practices/reciprocity-ring",
+   "kind": "term",
+   "q": "Krog vzajemnosti (Reciprocity Ring)",
+   "a": "skupinska vaja, v kateri vsak izreče prošnjo, drugi pa ponudijo pomoč; dajanje in prošnje postanejo vidni in normalni."
+  },
+  {
+   "id": "term#31",
+   "page": "practices/reciprocity-ring",
+   "kind": "term",
+   "q": "Posplošena vzajemnost (generalized reciprocity)",
+   "a": "daješ skupnosti in pričakuješ pomoč od kogarkoli v njej, ne od istega človeka."
+  },
+  {
+   "id": "term#32",
+   "page": "practices/actions-for-impact",
+   "kind": "term",
+   "q": "Preoblikovanje dela (job crafting)",
+   "a": "sprememba nalog, odnosov ali pogleda na delo, da vključuje več dajanja in viden učinek."
+  },
+  {
+   "id": "practices/actions-for-impact#1",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Kaj je »stroj za ljubezen«?",
+   "a": "Sistem, v katerem sodelavci javno pošiljajo zahvale drug drugemu, da postane dajanje vidno in priznano."
+  },
+  {
+   "id": "practices/actions-for-impact#2",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Kaj je preoblikovanje dela (job crafting) v luči dajanja?",
+   "a": "Sprememba nalog, odnosov ali pogleda na delo tako, da vključuje več dajanja in viden učinek na druge."
+  },
+  {
+   "id": "practices/actions-for-impact#3",
+   "page": "practices/actions-for-impact",
+   "kind": "recall",
+   "q": "Zakaj je med koraki tudi »pogosteje prosi za pomoč«?",
+   "a": "Ker brez prošenj dajalci nimajo komu dati, prošnja pa drugemu ponudi priložnost za dajanje."
   },
   {
    "id": "practices/advice-seeking#1",
@@ -1198,6 +1884,34 @@
    "kind": "recall",
    "q": "Ali je več kot 100 ur na leto bolje?",
    "a": "Ne nujno: koristi nad to mejo ne rastejo bistveno, pri zelo veliki količini lahko celo upadejo."
+  },
+  {
+   "id": "practices/reciprocity-ring#1",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "Kako poteka krog vzajemnosti?",
+   "a": "Vsak udeleženec pred skupino izreče eno prošnjo, drugi ponudijo znanje, stike, čas ali vire."
+  },
+  {
+   "id": "practices/reciprocity-ring#2",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "Katero napačno prepričanje krog razbije?",
+   "a": "Da so dajalci manjšina in da je prošnja znak šibkosti."
+  },
+  {
+   "id": "practices/reciprocity-ring#3",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "Zakaj v krogu dajejo tudi jemalci?",
+   "a": "Ker je dajanje vidna norma skupine in prispevek prinaša ugled."
+  },
+  {
+   "id": "practices/reciprocity-ring#4",
+   "page": "practices/reciprocity-ring",
+   "kind": "recall",
+   "q": "Kaj naredi prošnjo za krog dobro?",
+   "a": "Konkretnost: jasno, kaj potrebuješ, do kdaj in kdo bi lahko pomagal."
   },
   {
    "id": "studies/givers-at-both-ends#1",

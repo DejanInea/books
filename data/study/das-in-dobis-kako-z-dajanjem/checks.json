@@ -115,6 +115,48 @@
    "inline": true
   },
   {
+   "page": "chapters/08-scrooge-shift",
+   "chapter": 8,
+   "text": "⚠️ check the details",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-scrooge-shift",
+   "chapter": 8,
+   "text": "⚠️ from memory Wayne Baker; the summaries don't name him",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-out-of-shadows",
+   "chapter": 9,
+   "text": "⚠️ the reading of the title is Claude's; check against the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-out-of-shadows",
+   "chapter": 9,
+   "text": "⚠️ check the name and story against the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-out-of-shadows",
+   "chapter": 9,
+   "text": "⚠️ from memory Derek Sorensen; check",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ one summary only",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ one summary only",
+   "inline": true
+  },
+  {
    "page": "concepts/advocacy",
    "chapter": 7,
    "text": "⚠️ we don't know the book's numbers; check against the book",
@@ -130,6 +172,11 @@
    "chapter": 7,
    "text": "⚠️ term from summaries",
    "inline": true
+  },
+  {
+   "page": "concepts/common-identity",
+   "chapter": 8,
+   "text": "Summaries give the chapter title but don't name the studies. The attributions above are Claude's identification from the known literature; check which studies Grant cites and with what numbers."
   },
   {
    "page": "concepts/dormant-ties",
@@ -173,9 +220,20 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ the Slovenian translation published by Učila may use different terms; check your edition",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "The Slovenian chapter titles in this guide are our own translations of the English originals; the titles in the Učila edition may differ. The book isn't divided into parts; the four parts below are this guide's grouping."
+  },
+  {
+   "page": "practices/actions-for-impact",
+   "chapter": 9,
+   "text": "The list and its order come from one summary. Alongside the actions the book gives websites from 2013 (e.g. the test on giveandtake.com, Humax, Kickstarter, Kiva, Freecycle); many may no longer exist or may have changed."
   },
   {
    "page": "practices/advice-seeking",
@@ -194,6 +252,11 @@
    "chapter": 6,
    "text": "⚠️ check whether Grant cites this example in this chapter",
    "inline": true
+  },
+  {
+   "page": "practices/reciprocity-ring",
+   "chapter": 8,
+   "text": "Summaries don't say who runs the ring in the book or with what results; check the name Wayne Baker and the details."
   },
   {
    "page": "studies/givers-at-both-ends",
@@ -336,6 +399,48 @@
    "inline": true
   },
   {
+   "page": "chapters/08-scrooge-shift",
+   "chapter": 8,
+   "text": "⚠️ preveri podrobnosti",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-scrooge-shift",
+   "chapter": 8,
+   "text": "⚠️ po spominu Wayne Baker; povzetki imena ne navajajo",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-out-of-shadows",
+   "chapter": 9,
+   "text": "⚠️ razlaga naslova je Claudova; preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-out-of-shadows",
+   "chapter": 9,
+   "text": "⚠️ preveri ime in zgodbo v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-out-of-shadows",
+   "chapter": 9,
+   "text": "⚠️ po spominu Derek Sorensen; preveri",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ le en povzetek",
+   "inline": true
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "⚠️ le en povzetek",
+   "inline": true
+  },
+  {
    "page": "concepts/advocacy",
    "chapter": 7,
    "text": "⚠️ številk iz knjige ne poznamo, preveri v knjigi",
@@ -351,6 +456,11 @@
    "chapter": 7,
    "text": "⚠️ izraz po povzetkih",
    "inline": true
+  },
+  {
+   "page": "concepts/common-identity",
+   "chapter": 8,
+   "text": "Povzetki naslov poglavja navajajo, raziskav pa ne poimenujejo. Pripisi zgoraj so Claudova identifikacija iz znane literature; preveri, katere študije Grant navaja in s katerimi številkami."
   },
   {
    "page": "concepts/dormant-ties",
@@ -394,9 +504,20 @@
    "inline": true
   },
   {
+   "page": "glossary",
+   "chapter": null,
+   "text": "⚠️ prevod pri založbi Učila lahko uporablja druge izraze; preveri v svoji izdaji",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Slovenski naslovi poglavij v tem vodiču so lastni prevodi angleških izvirnikov; naslovi v izdaji Učila so lahko drugačni. Knjiga ni razdeljena na dele; spodnja razvrstitev v štiri dele je razvrstitev tega vodiča."
+  },
+  {
+   "page": "practices/actions-for-impact",
+   "chapter": 9,
+   "text": "Seznam in vrstni red sta iz enega povzetka. Knjiga ob korakih navaja spletne strani iz leta 2013 (npr. test na giveandtake.com, Humax, Kickstarter, Kiva, Freecycle); mnoge morda ne obstajajo več ali so se spremenile."
   },
   {
    "page": "practices/advice-seeking",
@@ -415,6 +536,11 @@
    "chapter": 6,
    "text": "⚠️ preveri, ali Grant ta primer navaja v tem poglavju",
    "inline": true
+  },
+  {
+   "page": "practices/reciprocity-ring",
+   "chapter": 8,
+   "text": "Povzetki ne navajajo, kdo v knjigi vodi krog in s kakšnimi izidi; ime Wayne Baker in podrobnosti preveri."
   },
   {
    "page": "studies/givers-at-both-ends",
