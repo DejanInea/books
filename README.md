@@ -2,7 +2,7 @@
 
 Osebna knjižnica: lokalna spletna aplikacija + wiki, ki ga vzdržuje Claude (vzorec iz [llm-wiki.md](llm-wiki.md)).
 
-**Spletna različica:** https://dejaninea.github.io/books/ (GitHub Pages — spremembe se shranijo v brskalniku; *Izvozi JSON* → zamenjaj `data/books.json`).
+**Spletna različica:** [https://dejaninea.github.io/books/](https://dejanban.github.io/books/) (GitHub Pages — spremembe se shranijo v brskalniku; *Izvozi JSON* → zamenjaj `data/books.json`).
 
 ## Zagon lokalno (shranjuje v datoteke in posodablja wiki)
 
