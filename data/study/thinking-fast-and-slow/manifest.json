@@ -29,6 +29,34 @@
     "confidence": "high"
    }
   },
+  "biases/hindsight-narrative": {
+   "en": {
+    "title": "Narrative fallacy, hindsight and outcome bias",
+    "type": "bias",
+    "chapter": 19,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Narativna zmota, pristranost za nazaj in pristranost izida",
+    "type": "bias",
+    "chapter": 19,
+    "confidence": "high"
+   }
+  },
+  "biases/illusion-of-validity": {
+   "en": {
+    "title": "The illusion of validity and skill",
+    "type": "bias",
+    "chapter": 20,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Iluzija veljavnosti in spretnosti",
+    "type": "bias",
+    "chapter": 20,
+    "confidence": "medium"
+   }
+  },
   "biases/law-of-small-numbers": {
    "en": {
     "title": "The law of small numbers",
@@ -351,6 +379,90 @@
     "confidence": "high"
    }
   },
+  "chapters/19-illusion-understanding": {
+   "en": {
+    "title": "Ch. 19 The Illusion of Understanding",
+    "type": "chapter",
+    "chapter": 19,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "19. pogl. Iluzija razumevanja",
+    "type": "chapter",
+    "chapter": 19,
+    "confidence": "high"
+   }
+  },
+  "chapters/20-illusion-validity": {
+   "en": {
+    "title": "Ch. 20 The Illusion of Validity",
+    "type": "chapter",
+    "chapter": 20,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "20. pogl. Iluzija veljavnosti",
+    "type": "chapter",
+    "chapter": 20,
+    "confidence": "medium"
+   }
+  },
+  "chapters/21-intuitions-formulas": {
+   "en": {
+    "title": "Ch. 21 Intuitions vs. Formulas",
+    "type": "chapter",
+    "chapter": 21,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "21. pogl. Intuicija proti formulam",
+    "type": "chapter",
+    "chapter": 21,
+    "confidence": "high"
+   }
+  },
+  "chapters/22-expert-intuition": {
+   "en": {
+    "title": "Ch. 22 Expert Intuition: When Can We Trust It?",
+    "type": "chapter",
+    "chapter": 22,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "22. pogl. Intuicija strokovnjakov: kdaj ji lahko zaupamo?",
+    "type": "chapter",
+    "chapter": 22,
+    "confidence": "high"
+   }
+  },
+  "chapters/23-outside-view": {
+   "en": {
+    "title": "Ch. 23 The Outside View",
+    "type": "chapter",
+    "chapter": 23,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "23. pogl. Pogled od zunaj",
+    "type": "chapter",
+    "chapter": 23,
+    "confidence": "medium"
+   }
+  },
+  "chapters/24-engine-capitalism": {
+   "en": {
+    "title": "Ch. 24 The Engine of Capitalism",
+    "type": "chapter",
+    "chapter": 24,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "24. pogl. Motor kapitalizma",
+    "type": "chapter",
+    "chapter": 24,
+    "confidence": "medium"
+   }
+  },
   "concepts/availability-cascade": {
    "en": {
     "title": "Availability cascades",
@@ -377,6 +489,20 @@
     "type": "concept",
     "chapter": 5,
     "confidence": "medium"
+   }
+  },
+  "concepts/expert-intuition": {
+   "en": {
+    "title": "When expert intuition can be trusted",
+    "type": "concept",
+    "chapter": 22,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Kdaj lahko zaupamo intuiciji strokovnjakov",
+    "type": "concept",
+    "chapter": 22,
+    "confidence": "high"
    }
   },
   "concepts/lazy-controller": {
@@ -477,6 +603,34 @@
     "confidence": "high"
    }
   },
+  "practices/outside-view": {
+   "en": {
+    "title": "The outside view and the planning fallacy",
+    "type": "practice",
+    "chapter": 23,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Pogled od zunaj in zmota načrtovanja",
+    "type": "practice",
+    "chapter": 23,
+    "confidence": "high"
+   }
+  },
+  "practices/premortem": {
+   "en": {
+    "title": "Optimism and the premortem",
+    "type": "practice",
+    "chapter": 24,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Optimizem in predhodna obdukcija",
+    "type": "practice",
+    "chapter": 24,
+    "confidence": "high"
+   }
+  },
   "studies/cab-problem": {
    "en": {
     "title": "The cab problem",
@@ -488,6 +642,20 @@
     "title": "Problem taksijev",
     "type": "study",
     "chapter": 16,
+    "confidence": "high"
+   }
+  },
+  "studies/meehl-formulas": {
+   "en": {
+    "title": "Meehl: simple formulas beat experts",
+    "type": "study",
+    "chapter": 21,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Meehl: preproste formule premagajo strokovnjake",
+    "type": "study",
+    "chapter": 21,
     "confidence": "high"
    }
   }

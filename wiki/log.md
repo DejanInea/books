@@ -318,3 +318,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 10–18 (SL+EN) in strani: zakon malih števil, sidranje (orodje `anchor`), hevristika razpoložljivosti, kaskade razpoložljivosti (diagram zanke), reprezentativnost, problem Linde (orodje `linda`), problem taksijev (orodje `bayes`, 41 %), regresija k povprečju (orodje `regression`), popravljanje intuitivnih napovedi.
 - Kviz: 38 vprašanj (pogl. 0–18); 108 kartic; 16 točk ⚠️.
 - Protislovja: vroča roka (Miller in Sanjurjo 2018), ponovljivost lahkosti priklica, razlaga konjunkcijske zmote (Hertwig in Gigerenzer), Love Canal.
+
+## [2026-12-23] enrich | Razmišljanje, hitro in počasi – faza 3 (III. del)
+- Poglavja 19–24 (SL+EN) in strani: narativna zmota in pristranost za nazaj/izida, iluzija veljavnosti, Meehlove formule (strukturiran razgovor), intuicija strokovnjakov (simulacija `intuition`, grafa za privzeti scenarij in borznega analitika), pogled od zunaj (orodje `outside`, Kahnemanov učbenik 7,5/8,8 leta), optimizem in predhodna obdukcija.
+- Kviz: 50 vprašanj; 144 kartic; 31 točk ⚠️ (večinoma številke v pogl. 20, 23, 24).
+- Protislovja: Tetlockovi supernapovedovalci proti iluziji veljavnosti; Meehlov »primer zlomljene noge«.

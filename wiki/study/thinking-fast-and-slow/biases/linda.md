@@ -69,7 +69,7 @@ Sistem 1 presoja po **povprečju** (prototip), ne po **vsoti**. Ko vidimo oba ko
 
 ## Povezave
 
-- **V tej knjigi:** [[study/thinking-fast-and-slow/biases/representativeness|reprezentativnost]], [[study/thinking-fast-and-slow/practices/premortem|predsmrtna analiza]].
+- **V tej knjigi:** [[study/thinking-fast-and-slow/biases/representativeness|reprezentativnost]], [[study/thinking-fast-and-slow/practices/premortem|predhodna obdukcija]].
 - **Vodiči:** [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/conjunction-fallacy|Konjunkcijska zmota]] (Pinker).
 
 ## Zanesljivost

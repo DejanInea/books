@@ -19,7 +19,7 @@ updated: "2026-12-23"
 | Mehanizem | Sistem | Kako deluje | Primer |
 |---|---|---|---|
 | **Sidranje in prilagajanje** | 2 | od sidra se premikamo, a prezgodaj ustavimo | ocena, kdaj je bil izumljen parni stroj, iz znanega datuma |
-| **Učinek spodbujanja** | 1 | sidro prikliče skladne informacije | ob visokem sidru se spomnimo dokazov za visoko vrednost |
+| **Učinek predhodnega spodbujanja** | 1 | sidro prikliče skladne informacije | ob visokem sidru se spomnimo dokazov za visoko vrednost |
 
 **Kolo sreče (Tversky in Kahneman, 1974).** Kolo se je ustavilo na 10 ali 65; nato so udeleženci ocenjevali delež afriških držav v OZN. Povprečni oceni sta bili 25 % in 45 %.
 
@@ -44,12 +44,12 @@ updated: "2026-12-23"
 
 ## Analiza
 
-**Najzanesljivejši učinek v knjigi.** Za razliko od spodbujanja se je sidranje v velikih ponovitvah (Many Labs, 2014) dobro ponovilo, čeprav so učinki pri naključnih sidrih manjši kot pri informativnih. *(ozadje)*
+**Najzanesljivejši učinek v knjigi.** Za razliko od predhodnega spodbujanja se je sidranje v velikih ponovitvah (Many Labs, 2014) dobro ponovilo, čeprav so učinki pri naključnih sidrih manjši kot pri informativnih. *(ozadje)*
 
 ## Vprašanja za samopreverjanje
 
 > [!question]- Katera dva mehanizma ustvarjata sidranje?
-> Prilagajanje od sidra, ki se prezgodaj ustavi (sistem 2), in spodbujanje, pri katerem sidro prikliče skladne informacije (sistem 1).
+> Prilagajanje od sidra, ki se prezgodaj ustavi (sistem 2), in predhodno spodbujanje, pri katerem sidro prikliče skladne informacije (sistem 1).
 
 > [!question]- Kako izračunamo indeks sidranja?
 > Razliko med povprečnima ocenama dveh skupin delimo z razliko med sidroma.
@@ -59,7 +59,7 @@ updated: "2026-12-23"
 
 ## Povezave
 
-- **V tej knjigi:** [[study/thinking-fast-and-slow/concepts/priming|spodbujanje]], [[study/thinking-fast-and-slow/concepts/two-systems|sistema 1 in 2]].
+- **V tej knjigi:** [[study/thinking-fast-and-slow/concepts/priming|predhodno spodbujanje]], [[study/thinking-fast-and-slow/concepts/two-systems|sistema 1 in 2]].
 - **Vodiči:** [[study/think-faster-talk-smarter/index|Hitreje misli, pametneje govori]] (pogajanja in improvizacija).
 
 ## Zanesljivost

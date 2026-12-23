@@ -19,6 +19,24 @@
    }
   },
   {
+   "id": "biases/hindsight-narrative",
+   "type": "bias",
+   "chapter": 19,
+   "title": {
+    "en": "Narrative fallacy, hindsight and outcome bias",
+    "sl": "Narativna zmota, pristranost za nazaj in pristranost izida"
+   }
+  },
+  {
+   "id": "biases/illusion-of-validity",
+   "type": "bias",
+   "chapter": 20,
+   "title": {
+    "en": "The illusion of validity and skill",
+    "sl": "Iluzija veljavnosti in spretnosti"
+   }
+  },
+  {
    "id": "biases/law-of-small-numbers",
    "type": "bias",
    "chapter": 10,
@@ -226,6 +244,60 @@
    }
   },
   {
+   "id": "chapters/19-illusion-understanding",
+   "type": "chapter",
+   "chapter": 19,
+   "title": {
+    "en": "Ch. 19 The Illusion of Understanding",
+    "sl": "19. pogl. Iluzija razumevanja"
+   }
+  },
+  {
+   "id": "chapters/20-illusion-validity",
+   "type": "chapter",
+   "chapter": 20,
+   "title": {
+    "en": "Ch. 20 The Illusion of Validity",
+    "sl": "20. pogl. Iluzija veljavnosti"
+   }
+  },
+  {
+   "id": "chapters/21-intuitions-formulas",
+   "type": "chapter",
+   "chapter": 21,
+   "title": {
+    "en": "Ch. 21 Intuitions vs. Formulas",
+    "sl": "21. pogl. Intuicija proti formulam"
+   }
+  },
+  {
+   "id": "chapters/22-expert-intuition",
+   "type": "chapter",
+   "chapter": 22,
+   "title": {
+    "en": "Ch. 22 Expert Intuition: When Can We Trust It?",
+    "sl": "22. pogl. Intuicija strokovnjakov: kdaj ji lahko zaupamo?"
+   }
+  },
+  {
+   "id": "chapters/23-outside-view",
+   "type": "chapter",
+   "chapter": 23,
+   "title": {
+    "en": "Ch. 23 The Outside View",
+    "sl": "23. pogl. Pogled od zunaj"
+   }
+  },
+  {
+   "id": "chapters/24-engine-capitalism",
+   "type": "chapter",
+   "chapter": 24,
+   "title": {
+    "en": "Ch. 24 The Engine of Capitalism",
+    "sl": "24. pogl. Motor kapitalizma"
+   }
+  },
+  {
    "id": "concepts/availability-cascade",
    "type": "concept",
    "chapter": 13,
@@ -241,6 +313,15 @@
    "title": {
     "en": "Cognitive ease",
     "sl": "Kognitivna lahkotnost"
+   }
+  },
+  {
+   "id": "concepts/expert-intuition",
+   "type": "concept",
+   "chapter": 22,
+   "title": {
+    "en": "When expert intuition can be trusted",
+    "sl": "Kdaj lahko zaupamo intuiciji strokovnjakov"
    }
   },
   {
@@ -307,12 +388,39 @@
    }
   },
   {
+   "id": "practices/outside-view",
+   "type": "practice",
+   "chapter": 23,
+   "title": {
+    "en": "The outside view and the planning fallacy",
+    "sl": "Pogled od zunaj in zmota načrtovanja"
+   }
+  },
+  {
+   "id": "practices/premortem",
+   "type": "practice",
+   "chapter": 24,
+   "title": {
+    "en": "Optimism and the premortem",
+    "sl": "Optimizem in predhodna obdukcija"
+   }
+  },
+  {
    "id": "studies/cab-problem",
    "type": "study",
    "chapter": 16,
    "title": {
     "en": "The cab problem",
     "sl": "Problem taksijev"
+   }
+  },
+  {
+   "id": "studies/meehl-formulas",
+   "type": "study",
+   "chapter": 21,
+   "title": {
+    "en": "Meehl: simple formulas beat experts",
+    "sl": "Meehl: preproste formule premagajo strokovnjake"
    }
   }
  ],
@@ -350,6 +458,30 @@
    "concepts/cognitive-ease"
   ],
   [
+   "biases/hindsight-narrative",
+   "biases/wysiati"
+  ],
+  [
+   "biases/hindsight-narrative",
+   "chapters/19-illusion-understanding"
+  ],
+  [
+   "biases/hindsight-narrative",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "biases/hindsight-narrative",
+   "biases/illusion-of-validity"
+  ],
+  [
+   "biases/illusion-of-validity",
+   "chapters/20-illusion-validity"
+  ],
+  [
+   "biases/illusion-of-validity",
+   "concepts/expert-intuition"
+  ],
+  [
    "biases/law-of-small-numbers",
    "chapters/10-small-numbers"
   ],
@@ -374,6 +506,10 @@
    "biases/representativeness"
   ],
   [
+   "biases/linda",
+   "practices/premortem"
+  ],
+  [
    "biases/representativeness",
    "chapters/14-tom-w"
   ],
@@ -394,12 +530,24 @@
    "chapters/07-jumping-conclusions"
   ],
   [
+   "biases/wysiati",
+   "studies/meehl-formulas"
+  ],
+  [
+   "biases/illusion-of-validity",
+   "biases/wysiati"
+  ],
+  [
    "chapters/00-introduction",
    "chapters/10-small-numbers"
   ],
   [
    "biases/representativeness",
    "chapters/00-introduction"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/22-expert-intuition"
   ],
   [
    "chapters/01-characters",
@@ -432,6 +580,10 @@
   [
    "chapters/05-cognitive-ease",
    "concepts/cognitive-ease"
+  ],
+  [
+   "biases/hindsight-narrative",
+   "chapters/06-norms-surprises"
   ],
   [
    "chapters/06-norms-surprises",
@@ -491,11 +643,91 @@
   ],
   [
    "chapters/18-taming-predictions",
+   "practices/outside-view"
+  ],
+  [
+   "chapters/18-taming-predictions",
    "concepts/regression-to-the-mean"
+  ],
+  [
+   "biases/wysiati",
+   "chapters/19-illusion-understanding"
+  ],
+  [
+   "chapters/19-illusion-understanding",
+   "concepts/regression-to-the-mean"
+  ],
+  [
+   "biases/wysiati",
+   "chapters/20-illusion-validity"
+  ],
+  [
+   "chapters/20-illusion-validity",
+   "concepts/expert-intuition"
+  ],
+  [
+   "chapters/21-intuitions-formulas",
+   "studies/meehl-formulas"
+  ],
+  [
+   "chapters/21-intuitions-formulas",
+   "concepts/expert-intuition"
+  ],
+  [
+   "chapters/22-expert-intuition",
+   "concepts/expert-intuition"
+  ],
+  [
+   "biases/illusion-of-validity",
+   "chapters/22-expert-intuition"
+  ],
+  [
+   "chapters/22-expert-intuition",
+   "studies/meehl-formulas"
+  ],
+  [
+   "chapters/22-expert-intuition",
+   "index"
+  ],
+  [
+   "chapters/23-outside-view",
+   "practices/outside-view"
+  ],
+  [
+   "chapters/23-outside-view",
+   "practices/corrected-prediction"
+  ],
+  [
+   "chapters/23-outside-view",
+   "practices/premortem"
+  ],
+  [
+   "chapters/24-engine-capitalism",
+   "practices/premortem"
+  ],
+  [
+   "chapters/24-engine-capitalism",
+   "practices/outside-view"
+  ],
+  [
+   "biases/illusion-of-validity",
+   "chapters/24-engine-capitalism"
   ],
   [
    "concepts/cognitive-ease",
    "concepts/substitution"
+  ],
+  [
+   "concepts/expert-intuition",
+   "index"
+  ],
+  [
+   "concepts/expert-intuition",
+   "studies/meehl-formulas"
+  ],
+  [
+   "concepts/expert-intuition",
+   "concepts/two-systems"
   ],
   [
    "concepts/lazy-controller",
@@ -546,8 +778,24 @@
    "index"
   ],
   [
+   "biases/illusion-of-validity",
+   "index"
+  ],
+  [
+   "index",
+   "practices/outside-view"
+  ],
+  [
    "concepts/priming",
    "index"
+  ],
+  [
+   "practices/corrected-prediction",
+   "practices/outside-view"
+  ],
+  [
+   "practices/outside-view",
+   "practices/premortem"
   ]
  ]
 }

@@ -1026,6 +1026,330 @@
         }
       ],
       "a": 0
+    },
+    {
+      "chapter": 19,
+      "page": "biases/hindsight-narrative",
+      "q": {
+        "en": "What is outcome bias?",
+        "sl": "Kaj je pristranost izida?"
+      },
+      "o": [
+        {
+          "en": "Preferring options with certain outcomes",
+          "sl": "Dajanje prednosti možnostim z gotovim izidom"
+        },
+        {
+          "en": "Remembering only good outcomes",
+          "sl": "Pomnjenje le dobrih izidov"
+        },
+        {
+          "en": "Overweighting the most recent outcome",
+          "sl": "Precenjevanje zadnjega izida"
+        },
+        {
+          "en": "Judging a decision by its outcome rather than by the quality of the decision process",
+          "sl": "Ocenjevanje odločitve po izidu namesto po kakovosti odločanja"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 19,
+      "page": "chapters/19-illusion-understanding",
+      "q": {
+        "en": "Why do 'recipes for success' from studies of excellent companies disappoint?",
+        "sl": "Zakaj recepti za uspeh iz raziskav odličnih podjetij razočarajo?"
+      },
+      "o": [
+        {
+          "en": "The companies were chosen at random",
+          "sl": "Podjetja so bila izbrana naključno"
+        },
+        {
+          "en": "Halo effects and regression: the gap between 'excellent' and other firms shrinks later",
+          "sl": "Zaradi haloja in regresije: razlika med »odličnimi« in drugimi podjetji se pozneje skrči"
+        },
+        {
+          "en": "Managers stopped following the recipes",
+          "sl": "Vodje so recepte nehali upoštevati"
+        },
+        {
+          "en": "The books exaggerated the profits",
+          "sl": "Knjige so dobičke pretiravale"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 20,
+      "page": "biases/illusion-of-validity",
+      "q": {
+        "en": "The year-to-year correlation of wealth advisers' rankings was about …",
+        "sl": "Korelacija med letnimi razvrstitvami finančnih svetovalcev je bila okoli …"
+      },
+      "o": [
+        {
+          "en": "0.5",
+          "sl": "0,5"
+        },
+        {
+          "en": "0.3",
+          "sl": "0,3"
+        },
+        {
+          "en": "0.01",
+          "sl": "0,01"
+        },
+        {
+          "en": "0.9",
+          "sl": "0,9"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 20,
+      "page": "chapters/20-illusion-validity",
+      "q": {
+        "en": "Which forecasters did better in Tetlock's study?",
+        "sl": "Kateri napovedovalci so bili v Tetlockovi raziskavi boljši?"
+      },
+      "o": [
+        {
+          "en": "Foxes, who draw on many small ideas",
+          "sl": "Lisice, ki uporabljajo veliko majhnih idej"
+        },
+        {
+          "en": "Hedgehogs, who have one big theory",
+          "sl": "Ježi, ki imajo eno veliko teorijo"
+        },
+        {
+          "en": "The most famous experts",
+          "sl": "Najbolj znani strokovnjaki"
+        },
+        {
+          "en": "The most confident experts",
+          "sl": "Najbolj samozavestni strokovnjaki"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 21,
+      "page": "studies/meehl-formulas",
+      "q": {
+        "en": "What is the main reason simple formulas beat expert judgment?",
+        "sl": "Kateri je glavni razlog, da preproste formule premagajo presojo strokovnjakov?"
+      },
+      "o": [
+        {
+          "en": "Formulas use more data",
+          "sl": "Formule uporabljajo več podatkov"
+        },
+        {
+          "en": "Experts are poorly trained",
+          "sl": "Strokovnjaki so slabo izobraženi"
+        },
+        {
+          "en": "Formulas are written by statisticians",
+          "sl": "Formule pišejo statistiki"
+        },
+        {
+          "en": "Formulas are consistent; experts are inconsistent and try to be clever",
+          "sl": "Formule so dosledne; strokovnjaki so nedosledni in skušajo biti pametni"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 21,
+      "page": "chapters/21-intuitions-formulas",
+      "q": {
+        "en": "In Kahneman's army interview, when did the interviewers' intuitive rating become useful?",
+        "sl": "Kdaj je bila v Kahnemanovem razgovoru v vojski intuitivna ocena izpraševalcev koristna?"
+      },
+      "o": [
+        {
+          "en": "When it replaced the structured ratings",
+          "sl": "Ko je nadomestila strukturirane ocene"
+        },
+        {
+          "en": "When it came after structured ratings of the separate traits",
+          "sl": "Ko je prišla po strukturiranih ocenah posameznih lastnosti"
+        },
+        {
+          "en": "Only for the most experienced interviewers",
+          "sl": "Le pri najbolj izkušenih izpraševalcih"
+        },
+        {
+          "en": "Never",
+          "sl": "Nikoli"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 22,
+      "page": "concepts/expert-intuition",
+      "q": {
+        "en": "According to Kahneman and Klein, valid intuition requires …",
+        "sl": "Po Kahnemanu in Kleinu veljavna intuicija zahteva …"
+      },
+      "o": [
+        {
+          "en": "high intelligence and confidence",
+          "sl": "visoko inteligenco in samozavest"
+        },
+        {
+          "en": "formal training and credentials",
+          "sl": "formalno izobrazbo in nazive"
+        },
+        {
+          "en": "a regular environment and prolonged practice with fast, clear feedback",
+          "sl": "pravilno okolje in dolgo prakso s hitro in jasno povratno informacijo"
+        },
+        {
+          "en": "many years in any profession",
+          "sl": "veliko let v katerem koli poklicu"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 22,
+      "page": "chapters/22-expert-intuition",
+      "q": {
+        "en": "How does Herbert Simon define intuition?",
+        "sl": "Kako Herbert Simon definira intuicijo?"
+      },
+      "o": [
+        {
+          "en": "Nothing more and nothing less than recognition",
+          "sl": "Nič več in nič manj kot prepoznavanje"
+        },
+        {
+          "en": "A sixth sense",
+          "sl": "Šesti čut"
+        },
+        {
+          "en": "Unconscious calculation of probabilities",
+          "sl": "Nezavedno računanje verjetnosti"
+        },
+        {
+          "en": "An emotional reaction",
+          "sl": "Čustveni odziv"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 23,
+      "page": "practices/outside-view",
+      "q": {
+        "en": "Kahneman's team estimated 2 years; similar teams took 3.75 times longer at the median. What is the outside-view baseline?",
+        "sl": "Kahnemanova skupina je ocenila 2 leti; podobne skupine so v mediani potrebovale 3,75-krat dlje. Kakšno je izhodišče pogleda od zunaj?"
+      },
+      "o": [
+        {
+          "en": "2 years",
+          "sl": "2 leti"
+        },
+        {
+          "en": "3.75 years",
+          "sl": "3,75 leta"
+        },
+        {
+          "en": "5 years",
+          "sl": "5 let"
+        },
+        {
+          "en": "7.5 years",
+          "sl": "7,5 leta"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 23,
+      "page": "chapters/23-outside-view",
+      "q": {
+        "en": "What is the planning fallacy?",
+        "sl": "Kaj je zmota načrtovanja?"
+      },
+      "o": [
+        {
+          "en": "Planning too far ahead",
+          "sl": "Načrtovanje predaleč vnaprej"
+        },
+        {
+          "en": "Plans close to the best case that ignore the outcomes of similar projects",
+          "sl": "Načrti blizu najboljšemu scenariju, ki ne upoštevajo izidov podobnih projektov"
+        },
+        {
+          "en": "Refusing to plan at all",
+          "sl": "Zavračanje načrtovanja"
+        },
+        {
+          "en": "Overestimating the cost of projects",
+          "sl": "Precenjevanje stroškov projektov"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 24,
+      "page": "practices/premortem",
+      "q": {
+        "en": "What does a premortem ask the team to imagine?",
+        "sl": "Kaj predhodna obdukcija prosi ekipo, naj si predstavlja?"
+      },
+      "o": [
+        {
+          "en": "That the plan succeeded beyond expectations",
+          "sl": "Da je načrt uspel bolj od pričakovanj"
+        },
+        {
+          "en": "That a competitor copied the plan",
+          "sl": "Da je konkurent načrt kopiral"
+        },
+        {
+          "en": "That the plan was implemented and turned out a disaster",
+          "sl": "Da je bil načrt izveden in se je končal s katastrofo"
+        },
+        {
+          "en": "That the budget was doubled",
+          "sl": "Da se je proračun podvojil"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 24,
+      "page": "chapters/24-engine-capitalism",
+      "q": {
+        "en": "What is competition neglect?",
+        "sl": "Kaj je zanemarjanje konkurence?"
+      },
+      "o": [
+        {
+          "en": "Focusing on our own plans and skills while ignoring what others will do",
+          "sl": "Osredotočenost na lastne načrte in sposobnosti brez upoštevanja, kaj bodo storili drugi"
+        },
+        {
+          "en": "Refusing to compete",
+          "sl": "Zavračanje tekmovanja"
+        },
+        {
+          "en": "Underestimating our own skills",
+          "sl": "Podcenjevanje lastnih sposobnosti"
+        },
+        {
+          "en": "Copying competitors' strategies",
+          "sl": "Posnemanje strategij konkurentov"
+        }
+      ],
+      "a": 0
     }
   ]
 }

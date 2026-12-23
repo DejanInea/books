@@ -64,7 +64,7 @@ Schwarz in sodelavci (1991) so pokazali, da lahko **izkušnja lahkosti** preteht
 
 ## Povezave
 
-- **V tej knjigi:** [[study/thinking-fast-and-slow/concepts/availability-cascade|kaskade razpoložljivosti]], [[study/thinking-fast-and-slow/concepts/substitution|zamenjava vprašanja]], [[study/thinking-fast-and-slow/concepts/cognitive-ease|kognitivna lahkost]].
+- **V tej knjigi:** [[study/thinking-fast-and-slow/concepts/availability-cascade|kaskade razpoložljivosti]], [[study/thinking-fast-and-slow/concepts/substitution|zamenjava vprašanja]], [[study/thinking-fast-and-slow/concepts/cognitive-ease|kognitivna lahkotnost]].
 - **Vodiči:** [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/availability-heuristic|Hevristika razpoložljivosti]] (Pinker).
 
 ## Zanesljivost

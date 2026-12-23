@@ -91,9 +91,99 @@
    "inline": true
   },
   {
+   "page": "chapters/19-illusion-understanding",
+   "chapter": 19,
+   "text": "⚠️ check how Kahneman states the figure",
+   "inline": true
+  },
+  {
+   "page": "chapters/20-illusion-validity",
+   "chapter": 20,
+   "text": "⚠️ check the difference, about 3.2 percentage points",
+   "inline": true
+  },
+  {
+   "page": "chapters/20-illusion-validity",
+   "chapter": 20,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/21-intuitions-formulas",
+   "chapter": 21,
+   "text": "⚠️ check the shares in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️ check the numbers in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ check the numbers in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ check the numbers",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "The Slovenian chapter titles and terms in this guide are our own translations; the UMco edition may word them differently. The book is on the waiting list, so the guide describes the content from the original and the known literature; check details marked ⚠️ while reading."
+  },
+  {
+   "page": "practices/outside-view",
+   "chapter": 23,
+   "text": "⚠️ check how Kahneman describes its use",
+   "inline": true
+  },
+  {
+   "page": "studies/meehl-formulas",
+   "chapter": 21,
+   "text": "⚠️ check the shares in the book",
+   "inline": true
   }
  ],
  "sl": [
@@ -188,9 +278,99 @@
    "inline": true
   },
   {
+   "page": "chapters/19-illusion-understanding",
+   "chapter": 19,
+   "text": "⚠️ preveri, kako Kahneman navede številko",
+   "inline": true
+  },
+  {
+   "page": "chapters/20-illusion-validity",
+   "chapter": 20,
+   "text": "⚠️ preveri razliko, okoli 3,2 odstotne točke",
+   "inline": true
+  },
+  {
+   "page": "chapters/20-illusion-validity",
+   "chapter": 20,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/21-intuitions-formulas",
+   "chapter": 21,
+   "text": "⚠️ preveri deleže v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️ preveri številke v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/23-outside-view",
+   "chapter": 23,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ preveri številke v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ preveri številke",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/24-engine-capitalism",
+   "chapter": 24,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "Slovenski naslovi poglavij in izrazi v tem vodiču so lastni prevodi; izdaja UMco jih ima lahko drugače. Knjiga je na čakalni listi, zato vodič piše o vsebini po izvirniku in znani literaturi; podrobnosti, označene z ⚠️, preveri ob branju."
+  },
+  {
+   "page": "practices/outside-view",
+   "chapter": 23,
+   "text": "⚠️ preveri, kako Kahneman opiše uporabo",
+   "inline": true
+  },
+  {
+   "page": "studies/meehl-formulas",
+   "chapter": 21,
+   "text": "⚠️ preveri deleže v knjigi",
+   "inline": true
   }
  ]
 }

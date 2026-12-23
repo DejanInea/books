@@ -38,7 +38,7 @@ updated: "2026-12-23"
 
 ## Analiza
 
-**Kriza ponovljivosti.** Opozorilo iz leta 1971 se je izkazalo za preroško: premajhni vzorci v psihologiji so prispevali k neponovljivim rezultatom, vključno z nekaterimi, ki jih navaja ta knjiga (→ [[study/thinking-fast-and-slow/concepts/priming|spodbujanje]]). *(Claudova ocena)*
+**Kriza ponovljivosti.** Opozorilo iz leta 1971 se je izkazalo za preroško: premajhni vzorci v psihologiji so prispevali k neponovljivim rezultatom, vključno z nekaterimi, ki jih navaja ta knjiga (→ [[study/thinking-fast-and-slow/concepts/priming|predhodno spodbujanje]]). *(Claudova ocena)*
 
 > [!contradiction] Vroča roka
 > Kahneman navaja Gilovich, Vallone in Tversky (1985): vroča roka v košarki je iluzija. Miller in Sanjurjo (2018) sta pokazala, da je imela izvirna analiza statistično pristranost; po popravku so v podatkih sledi majhnega učinka vroče roke. *(ozadje)* Načelo, da ljudje vidijo vzorce v naključju, drži; ta primer je spornejši.

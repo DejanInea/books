@@ -43,6 +43,48 @@
    "a": "Because each recalls their own contributions more easily than the other's."
   },
   {
+   "id": "biases/hindsight-narrative#1",
+   "page": "biases/hindsight-narrative",
+   "kind": "recall",
+   "q": "What is outcome bias?",
+   "a": "Judging a decision by its outcome instead of by the quality of the decision making at the time it was made."
+  },
+  {
+   "id": "biases/hindsight-narrative#2",
+   "page": "biases/hindsight-narrative",
+   "kind": "recall",
+   "q": "Why does Kahneman point to the word \"knew\" in \"I knew the crisis was coming\"?",
+   "a": "Because someone may have expected the crisis but couldn't have known it; the language of hindsight knowledge creates the illusion of predictability."
+  },
+  {
+   "id": "biases/hindsight-narrative#3",
+   "page": "biases/hindsight-narrative",
+   "kind": "recall",
+   "q": "Which two errors undermine recipes for success?",
+   "a": "The halo effect (we attribute good traits to success) and regression to the mean (the gaps later shrink)."
+  },
+  {
+   "id": "biases/illusion-of-validity#1",
+   "page": "biases/illusion-of-validity",
+   "kind": "recall",
+   "q": "How do we check whether success comes from skill or luck?",
+   "a": "Look at whether performance is stable over time: with skill the correlation between periods is high, with luck it's near zero."
+  },
+  {
+   "id": "biases/illusion-of-validity#2",
+   "page": "biases/illusion-of-validity",
+   "kind": "recall",
+   "q": "Why did the officer assessors' confidence stay unchanged despite poor data?",
+   "a": "Because the impression of each group was coherent and compelling; statistical knowledge didn't change the experience."
+  },
+  {
+   "id": "biases/illusion-of-validity#3",
+   "page": "biases/illusion-of-validity",
+   "kind": "recall",
+   "q": "Which three facts help the illusion of skill survive?",
+   "a": "The coherence of predictions, partial skill at unimportant parts of the task, and the support of professional culture."
+  },
+  {
    "id": "biases/law-of-small-numbers#1",
    "page": "biases/law-of-small-numbers",
    "kind": "recall",
@@ -554,6 +596,132 @@
    "a": "3.0 + 0.3 × (3.8 − 3.0) = 3.24."
   },
   {
+   "id": "chapters/19-illusion-understanding#1",
+   "page": "chapters/19-illusion-understanding",
+   "kind": "recall",
+   "q": "What is the narrative fallacy?",
+   "a": "Building simple, coherent stories about the past in which talent and intentions, not luck, play the leading role."
+  },
+  {
+   "id": "chapters/19-illusion-understanding#2",
+   "page": "chapters/19-illusion-understanding",
+   "kind": "recall",
+   "q": "What did Fischhoff's study before Nixon's trip show?",
+   "a": "After the outcome, people \"remembered\" having assigned higher probabilities to the events that happened than they actually had."
+  },
+  {
+   "id": "chapters/19-illusion-understanding#3",
+   "page": "chapters/19-illusion-understanding",
+   "kind": "recall",
+   "q": "Why does outcome bias lead to bureaucratic caution?",
+   "a": "Because any decision with a bad outcome will be judged in hindsight as an obvious mistake, so decision makers avoid risk."
+  },
+  {
+   "id": "chapters/20-illusion-validity#1",
+   "page": "chapters/20-illusion-validity",
+   "kind": "recall",
+   "q": "What is the illusion of validity?",
+   "a": "Keeping confidence in one's predictions even when one knows they have poor validity."
+  },
+  {
+   "id": "chapters/20-illusion-validity#2",
+   "page": "chapters/20-illusion-validity",
+   "kind": "recall",
+   "q": "What was the correlation between the rankings of wealth advisers in successive years?",
+   "a": "About 0.01, meaning the ranking was a matter of luck, not skill."
+  },
+  {
+   "id": "chapters/20-illusion-validity#3",
+   "page": "chapters/20-illusion-validity",
+   "kind": "recall",
+   "q": "Who were the better forecasters according to Tetlock: hedgehogs or foxes?",
+   "a": "Foxes, who use many small ideas, did better than hedgehogs with one big theory."
+  },
+  {
+   "id": "chapters/21-intuitions-formulas#1",
+   "page": "chapters/21-intuitions-formulas",
+   "kind": "recall",
+   "q": "What did Meehl show in 1954?",
+   "a": "That simple statistical rules predict as well as or better than the clinical judgments of experts."
+  },
+  {
+   "id": "chapters/21-intuitions-formulas#2",
+   "page": "chapters/21-intuitions-formulas",
+   "kind": "recall",
+   "q": "Why do experts often lose to formulas?",
+   "a": "Because they try to be clever with complex combinations and because they are inconsistent; a formula is always consistent."
+  },
+  {
+   "id": "chapters/21-intuitions-formulas#3",
+   "page": "chapters/21-intuitions-formulas",
+   "kind": "recall",
+   "q": "What did Kahneman's army interview show about intuition?",
+   "a": "That an intuitive rating is useful if it comes after a structured, independent rating of individual traits."
+  },
+  {
+   "id": "chapters/22-expert-intuition#1",
+   "page": "chapters/22-expert-intuition",
+   "kind": "recall",
+   "q": "Which two conditions must be met for valid intuition?",
+   "a": "A sufficiently regular, predictable environment and prolonged practice with fast, clear feedback."
+  },
+  {
+   "id": "chapters/22-expert-intuition#2",
+   "page": "chapters/22-expert-intuition",
+   "kind": "recall",
+   "q": "How does Herbert Simon define intuition?",
+   "a": "As recognition: the situation provides a cue that gives access to information stored in memory."
+  },
+  {
+   "id": "chapters/22-expert-intuition#3",
+   "page": "chapters/22-expert-intuition",
+   "kind": "recall",
+   "q": "Why do anesthesiologists have better conditions for intuition than radiologists?",
+   "a": "Because they get fast feedback on the effects of their decisions; radiologists learn whether a diagnosis was right late or never."
+  },
+  {
+   "id": "chapters/23-outside-view#1",
+   "page": "chapters/23-outside-view",
+   "kind": "recall",
+   "q": "What did Seymour Fox say about similar teams?",
+   "a": "That about 40% never finished, and the rest took 7–10 years."
+  },
+  {
+   "id": "chapters/23-outside-view#2",
+   "page": "chapters/23-outside-view",
+   "kind": "recall",
+   "q": "What is the difference between the inside and the outside view?",
+   "a": "The inside view starts from the specifics of our case; the outside view from the outcomes of a reference class of similar cases."
+  },
+  {
+   "id": "chapters/23-outside-view#3",
+   "page": "chapters/23-outside-view",
+   "kind": "recall",
+   "q": "What are the three steps of reference class forecasting?",
+   "a": "Identify the reference class, obtain its statistics as a baseline, and adjust the forecast for the case's specifics."
+  },
+  {
+   "id": "chapters/24-engine-capitalism#1",
+   "page": "chapters/24-engine-capitalism",
+   "kind": "recall",
+   "q": "What is a premortem?",
+   "a": "A procedure in which, before a decision, a group imagines that the plan has failed and writes the history of that failure."
+  },
+  {
+   "id": "chapters/24-engine-capitalism#2",
+   "page": "chapters/24-engine-capitalism",
+   "kind": "recall",
+   "q": "What is competition neglect?",
+   "a": "Focusing on one's own plans and abilities without considering what others will do."
+  },
+  {
+   "id": "chapters/24-engine-capitalism#3",
+   "page": "chapters/24-engine-capitalism",
+   "kind": "recall",
+   "q": "Why is overconfidence in leaders so persistent?",
+   "a": "Because it is socially rewarded: a realistically wide uncertainty interval looks like incompetence."
+  },
+  {
    "id": "concepts/availability-cascade#1",
    "page": "concepts/availability-cascade",
    "kind": "recall",
@@ -594,6 +762,27 @@
    "kind": "recall",
    "q": "What happened to the study on the hard-to-read font?",
    "a": "A large replication (Meyer et al. 2015) found no effect on the Cognitive Reflection Test."
+  },
+  {
+   "id": "concepts/expert-intuition#1",
+   "page": "concepts/expert-intuition",
+   "kind": "recall",
+   "q": "Why does confidence grow in the model even in a low-validity environment?",
+   "a": "Because confidence grows with experience regardless of the environment; only feedback pulls it toward actual skill, and feedback is weak in such an environment."
+  },
+  {
+   "id": "concepts/expert-intuition#2",
+   "page": "concepts/expert-intuition",
+   "kind": "recall",
+   "q": "What happens to the stock picker in the model after 20 years?",
+   "a": "Skill stays around 8 while confidence rises to 57; the gap of about 49 points is still growing."
+  },
+  {
+   "id": "concepts/expert-intuition#3",
+   "page": "concepts/expert-intuition",
+   "kind": "recall",
+   "q": "Which two conditions do Kahneman and Klein say valid intuition requires?",
+   "a": "A regular, predictable environment and prolonged practice with fast, clear feedback."
   },
   {
    "id": "concepts/lazy-controller#1",
@@ -743,6 +932,48 @@
    "a": "No; it shrinks the gap between them, but the ranking stays."
   },
   {
+   "id": "practices/outside-view#1",
+   "page": "practices/outside-view",
+   "kind": "recall",
+   "q": "What is the planning fallacy?",
+   "a": "Plans and forecasts that are unrealistically close to the best case and ignore the outcomes of similar cases."
+  },
+  {
+   "id": "practices/outside-view#2",
+   "page": "practices/outside-view",
+   "kind": "recall",
+   "q": "What baseline does the reference class give for Kahneman's textbook if the inside estimate is 2 years and the median ratio 3.75?",
+   "a": "2 × 3.75 = 7.5 years."
+  },
+  {
+   "id": "practices/outside-view#3",
+   "page": "practices/outside-view",
+   "kind": "recall",
+   "q": "When may you move away from the reference-class baseline?",
+   "a": "Only with concrete, verifiable reasons your case is different, and moderately."
+  },
+  {
+   "id": "practices/premortem#1",
+   "page": "practices/premortem",
+   "kind": "recall",
+   "q": "What is the premortem instruction?",
+   "a": "Imagine a year has passed, the plan was implemented and the outcome was a disaster; in 5–10 minutes, write the history of that disaster."
+  },
+  {
+   "id": "practices/premortem#2",
+   "page": "practices/premortem",
+   "kind": "recall",
+   "q": "Why does a premortem work better than asking \"what could go wrong?\"",
+   "a": "Because it legitimizes doubt, and because reasons for a failure that has \"already happened\" are easier to find than the probability of failure is to judge."
+  },
+  {
+   "id": "practices/premortem#3",
+   "page": "practices/premortem",
+   "kind": "recall",
+   "q": "Which three forms of optimistic bias does Kahneman describe?",
+   "a": "Optimistic forecasts, competition neglect, and overconfidence (intervals too narrow)."
+  },
+  {
    "id": "studies/cab-problem#1",
    "page": "studies/cab-problem",
    "kind": "recall",
@@ -755,6 +986,27 @@
    "kind": "recall",
    "q": "Why do people take the base rate into account more in the causal version?",
    "a": "Because a causal base rate says something about the individual case (reckless drivers) and fits into the story."
+  },
+  {
+   "id": "studies/meehl-formulas#1",
+   "page": "studies/meehl-formulas",
+   "kind": "recall",
+   "q": "What are the three weather variables in Ashenfelter's wine formula?",
+   "a": "Average summer temperature, rainfall at harvest, and rainfall in the previous winter."
+  },
+  {
+   "id": "studies/meehl-formulas#2",
+   "page": "studies/meehl-formulas",
+   "kind": "recall",
+   "q": "What are improper linear models?",
+   "a": "Formulas with equal weights for all variables, which predict almost as well as optimally weighted ones."
+  },
+  {
+   "id": "studies/meehl-formulas#3",
+   "page": "studies/meehl-formulas",
+   "kind": "recall",
+   "q": "Why do you rate traits one at a time in a structured interview?",
+   "a": "To limit the halo effect: the overall impression doesn't color the ratings of individual traits."
   }
  ],
  "sl": [
@@ -763,7 +1015,7 @@
    "page": "biases/anchoring",
    "kind": "recall",
    "q": "Katera dva mehanizma ustvarjata sidranje?",
-   "a": "Prilagajanje od sidra, ki se prezgodaj ustavi (sistem 2), in spodbujanje, pri katerem sidro prikliče skladne informacije (sistem 1)."
+   "a": "Prilagajanje od sidra, ki se prezgodaj ustavi (sistem 2), in predhodno spodbujanje, pri katerem sidro prikliče skladne informacije (sistem 1)."
   },
   {
    "id": "biases/anchoring#2",
@@ -799,6 +1051,48 @@
    "kind": "recall",
    "q": "Zakaj vsota ocen zakoncev o deležu gospodinjskega dela preseže 100 %?",
    "a": "Ker se vsak laže spomni lastnih prispevkov kot prispevkov drugega."
+  },
+  {
+   "id": "biases/hindsight-narrative#1",
+   "page": "biases/hindsight-narrative",
+   "kind": "recall",
+   "q": "Kaj je pristranost izida?",
+   "a": "Ocenjevanje odločitve po izidu namesto po kakovosti odločanja v času, ko je bila sprejeta."
+  },
+  {
+   "id": "biases/hindsight-narrative#2",
+   "page": "biases/hindsight-narrative",
+   "kind": "recall",
+   "q": "Zakaj Kahneman opozarja na besedo »vedeti« v izjavi »vedel sem, da bo kriza«?",
+   "a": "Ker je kdo krizo morda pričakoval, a je ni mogel vedeti; jezik vedenja za nazaj ustvarja iluzijo predvidljivosti."
+  },
+  {
+   "id": "biases/hindsight-narrative#3",
+   "page": "biases/hindsight-narrative",
+   "kind": "recall",
+   "q": "Kateri dve napaki zmanjšata vrednost receptov za uspeh?",
+   "a": "Učinek haloja (uspehu pripišemo dobre lastnosti) in regresija k povprečju (razlike se pozneje skrčijo)."
+  },
+  {
+   "id": "biases/illusion-of-validity#1",
+   "page": "biases/illusion-of-validity",
+   "kind": "recall",
+   "q": "Kako preverimo, ali uspeh izhaja iz spretnosti ali sreče?",
+   "a": "Pogledamo, ali je uspešnost stabilna skozi čas: pri spretnosti je korelacija med obdobji visoka, pri sreči blizu nič."
+  },
+  {
+   "id": "biases/illusion-of-validity#2",
+   "page": "biases/illusion-of-validity",
+   "kind": "recall",
+   "q": "Zakaj je bila samozavest ocenjevalcev častnikov kljub slabim podatkom nespremenjena?",
+   "a": "Ker je bil občutek pri vsaki skupini koherenten in prepričljiv; statistično znanje ni spremenilo izkušnje."
+  },
+  {
+   "id": "biases/illusion-of-validity#3",
+   "page": "biases/illusion-of-validity",
+   "kind": "recall",
+   "q": "Katera tri dejstva pomagajo iluziji spretnosti preživeti?",
+   "a": "Koherenca napovedi, delna spretnost pri nepomembnih delih naloge in podpora poklicne kulture."
   },
   {
    "id": "biases/law-of-small-numbers#1",
@@ -1312,6 +1606,132 @@
    "a": "3,0 + 0,3 × (3,8 − 3,0) = 3,24."
   },
   {
+   "id": "chapters/19-illusion-understanding#1",
+   "page": "chapters/19-illusion-understanding",
+   "kind": "recall",
+   "q": "Kaj je narativna zmota?",
+   "a": "Gradnja preprostih, koherentnih zgodb o preteklosti, v katerih glavno vlogo igrajo talent in namere, ne sreča."
+  },
+  {
+   "id": "chapters/19-illusion-understanding#2",
+   "page": "chapters/19-illusion-understanding",
+   "kind": "recall",
+   "q": "Kaj je pokazala Fischhoffova raziskava pred Nixonovim obiskom?",
+   "a": "Po izidu so se ljudje »spomnili«, da so dogodkom, ki so se zgodili, prej pripisali višjo verjetnost, kot so jo v resnici."
+  },
+  {
+   "id": "chapters/19-illusion-understanding#3",
+   "page": "chapters/19-illusion-understanding",
+   "kind": "recall",
+   "q": "Zakaj pristranost izida vodi v birokratsko previdnost?",
+   "a": "Ker bo vsaka odločitev s slabim izidom za nazaj ocenjena kot očitna napaka, zato se odločevalci tveganju izogibajo."
+  },
+  {
+   "id": "chapters/20-illusion-validity#1",
+   "page": "chapters/20-illusion-validity",
+   "kind": "recall",
+   "q": "Kaj je iluzija veljavnosti?",
+   "a": "Ohranjanje samozavesti v lastne napovedi, čeprav vemo, da so napovedi slabo veljavne."
+  },
+  {
+   "id": "chapters/20-illusion-validity#2",
+   "page": "chapters/20-illusion-validity",
+   "kind": "recall",
+   "q": "Kakšna je bila korelacija med razvrstitvami finančnih svetovalcev v zaporednih letih?",
+   "a": "Okoli 0,01, kar pomeni, da je bila uvrstitev stvar sreče, ne spretnosti."
+  },
+  {
+   "id": "chapters/20-illusion-validity#3",
+   "page": "chapters/20-illusion-validity",
+   "kind": "recall",
+   "q": "Kdo so bili po Tetlocku boljši napovedovalci: ježi ali lisice?",
+   "a": "Lisice, ki uporabljajo veliko majhnih idej, so bile boljše od ježev z eno veliko teorijo."
+  },
+  {
+   "id": "chapters/21-intuitions-formulas#1",
+   "page": "chapters/21-intuitions-formulas",
+   "kind": "recall",
+   "q": "Kaj je pokazal Meehl leta 1954?",
+   "a": "Da preprosta statistična pravila napovedujejo enako dobro ali bolje od kliničnih presoj strokovnjakov."
+  },
+  {
+   "id": "chapters/21-intuitions-formulas#2",
+   "page": "chapters/21-intuitions-formulas",
+   "kind": "recall",
+   "q": "Zakaj strokovnjaki pogosto izgubijo proti formulam?",
+   "a": "Ker skušajo biti pametni z zapletenimi kombinacijami in ker so nedosledni; formula je vedno dosledna."
+  },
+  {
+   "id": "chapters/21-intuitions-formulas#3",
+   "page": "chapters/21-intuitions-formulas",
+   "kind": "recall",
+   "q": "Kaj je pokazal Kahnemanov razgovor v vojski o intuiciji?",
+   "a": "Da je intuitivna ocena koristna, če pride po strukturirani, neodvisni oceni posameznih lastnosti."
+  },
+  {
+   "id": "chapters/22-expert-intuition#1",
+   "page": "chapters/22-expert-intuition",
+   "kind": "recall",
+   "q": "Katera dva pogoja morata biti izpolnjena za veljavno intuicijo?",
+   "a": "Dovolj pravilno, predvidljivo okolje in dolga praksa s hitro in jasno povratno informacijo."
+  },
+  {
+   "id": "chapters/22-expert-intuition#2",
+   "page": "chapters/22-expert-intuition",
+   "kind": "recall",
+   "q": "Kako Herbert Simon definira intuicijo?",
+   "a": "Kot prepoznavanje: položaj da namig, ki odpre dostop do informacij v spominu."
+  },
+  {
+   "id": "chapters/22-expert-intuition#3",
+   "page": "chapters/22-expert-intuition",
+   "kind": "recall",
+   "q": "Zakaj imajo anesteziologi boljše pogoje za intuicijo kot radiologi?",
+   "a": "Ker dobijo hitro povratno informacijo o učinkih svojih odločitev; radiologi o pravilnosti diagnoze izvejo pozno ali nikoli."
+  },
+  {
+   "id": "chapters/23-outside-view#1",
+   "page": "chapters/23-outside-view",
+   "kind": "recall",
+   "q": "Kaj je Seymour Fox povedal o podobnih skupinah?",
+   "a": "Da jih okoli 40 % nikoli ni končalo, druge pa so potrebovale 7–10 let."
+  },
+  {
+   "id": "chapters/23-outside-view#2",
+   "page": "chapters/23-outside-view",
+   "kind": "recall",
+   "q": "Kaj je razlika med pogledom od znotraj in od zunaj?",
+   "a": "Pogled od znotraj izhaja iz posebnosti našega primera; pogled od zunaj iz izidov referenčnega razreda podobnih primerov."
+  },
+  {
+   "id": "chapters/23-outside-view#3",
+   "page": "chapters/23-outside-view",
+   "kind": "recall",
+   "q": "Kateri so trije koraki napovedi po referenčnem razredu?",
+   "a": "Določi referenčni razred, pridobi njegovo statistiko kot izhodišče in prilagodi napoved s posebnostmi primera."
+  },
+  {
+   "id": "chapters/24-engine-capitalism#1",
+   "page": "chapters/24-engine-capitalism",
+   "kind": "recall",
+   "q": "Kaj je predhodna obdukcija?",
+   "a": "Postopek, pri katerem si skupina pred odločitvijo predstavlja, da je načrt propadel, in napiše zgodovino tega propada."
+  },
+  {
+   "id": "chapters/24-engine-capitalism#2",
+   "page": "chapters/24-engine-capitalism",
+   "kind": "recall",
+   "q": "Kaj je zanemarjanje konkurence?",
+   "a": "Osredotočenost na lastne načrte in sposobnosti brez upoštevanja, kaj bodo storili drugi."
+  },
+  {
+   "id": "chapters/24-engine-capitalism#3",
+   "page": "chapters/24-engine-capitalism",
+   "kind": "recall",
+   "q": "Zakaj je pretirana samozavest pri vodjih vztrajna?",
+   "a": "Ker je družbeno nagrajena: realistično širok interval negotovosti je videti kot nesposobnost."
+  },
+  {
    "id": "concepts/availability-cascade#1",
    "page": "concepts/availability-cascade",
    "kind": "recall",
@@ -1352,6 +1772,27 @@
    "kind": "recall",
    "q": "Kaj se je zgodilo z raziskavo o slabo berljivi pisavi?",
    "a": "Velika ponovitev (Meyer in sod. 2015) učinka na test kognitivne refleksije ni našla."
+  },
+  {
+   "id": "concepts/expert-intuition#1",
+   "page": "concepts/expert-intuition",
+   "kind": "recall",
+   "q": "Zakaj samozavest v modelu raste tudi v okolju z nizko veljavnostjo?",
+   "a": "Ker samozavest raste z izkušnjami ne glede na okolje; le povratna informacija jo vleče proti dejanskemu znanju, ta pa je v takem okolju šibka."
+  },
+  {
+   "id": "concepts/expert-intuition#2",
+   "page": "concepts/expert-intuition",
+   "kind": "recall",
+   "q": "Kaj se v modelu zgodi pri borznem analitiku po 20 letih?",
+   "a": "Znanje ostane okoli 8, samozavest zraste na 57; razlika okoli 49 točk še raste."
+  },
+  {
+   "id": "concepts/expert-intuition#3",
+   "page": "concepts/expert-intuition",
+   "kind": "recall",
+   "q": "Katera dva pogoja sta po Kahnemanu in Kleinu potrebna za veljavno intuicijo?",
+   "a": "Pravilno, predvidljivo okolje in dolga praksa s hitro in jasno povratno informacijo."
   },
   {
    "id": "concepts/lazy-controller#1",
@@ -1501,6 +1942,48 @@
    "a": "Ne; zmanjša razliko med njima, vrstni red pa ostane."
   },
   {
+   "id": "practices/outside-view#1",
+   "page": "practices/outside-view",
+   "kind": "recall",
+   "q": "Kaj je zmota načrtovanja?",
+   "a": "Načrti in napovedi, ki so nerealno blizu najboljšemu scenariju in ne upoštevajo izidov podobnih primerov."
+  },
+  {
+   "id": "practices/outside-view#2",
+   "page": "practices/outside-view",
+   "kind": "recall",
+   "q": "Kakšno izhodišče da referenčni razred za Kahnemanov učbenik, če je notranja ocena 2 leti in mediana razmerij 3,75?",
+   "a": "2 × 3,75 = 7,5 leta."
+  },
+  {
+   "id": "practices/outside-view#3",
+   "page": "practices/outside-view",
+   "kind": "recall",
+   "q": "Kdaj se smeš premakniti od izhodišča referenčnega razreda?",
+   "a": "Le ob konkretnih, preverljivih razlogih, da je tvoj primer drugačen, in zmerno."
+  },
+  {
+   "id": "practices/premortem#1",
+   "page": "practices/premortem",
+   "kind": "recall",
+   "q": "Kakšno je navodilo za predhodno obdukcijo?",
+   "a": "Predstavljajte si, da je minilo leto, načrt je bil izveden in izid je bil katastrofa; v 5–10 minutah napišite zgodovino te katastrofe."
+  },
+  {
+   "id": "practices/premortem#2",
+   "page": "practices/premortem",
+   "kind": "recall",
+   "q": "Zakaj predhodna obdukcija deluje bolje od vprašanja »kaj bi lahko šlo narobe?«?",
+   "a": "Ker legitimira dvom in ker je razloge za že »zgoden« neuspeh lažje najti kot ocenjevati verjetnost neuspeha."
+  },
+  {
+   "id": "practices/premortem#3",
+   "page": "practices/premortem",
+   "kind": "recall",
+   "q": "Katere tri oblike optimistične pristranosti opisuje Kahneman?",
+   "a": "Optimistične napovedi, zanemarjanje konkurence in pretirano samozavest (preozki intervali)."
+  },
+  {
    "id": "studies/cab-problem#1",
    "page": "studies/cab-problem",
    "kind": "recall",
@@ -1513,6 +1996,27 @@
    "kind": "recall",
    "q": "Zakaj ljudje v vzročni različici bolj upoštevajo osnovno verjetnost?",
    "a": "Ker vzročna osnovna verjetnost pove nekaj o posameznem primeru (neprevidni vozniki) in se vključi v zgodbo."
+  },
+  {
+   "id": "studies/meehl-formulas#1",
+   "page": "studies/meehl-formulas",
+   "kind": "recall",
+   "q": "Kateri so trije vremenski podatki v Ashenfelterjevi formuli za vino?",
+   "a": "Povprečna poletna temperatura, padavine ob trgatvi in padavine prejšnjo zimo."
+  },
+  {
+   "id": "studies/meehl-formulas#2",
+   "page": "studies/meehl-formulas",
+   "kind": "recall",
+   "q": "Kaj so nepravilni linearni modeli?",
+   "a": "Formule z enakimi utežmi za vse spremenljivke, ki napovedujejo skoraj tako dobro kot optimalno utežene."
+  },
+  {
+   "id": "studies/meehl-formulas#3",
+   "page": "studies/meehl-formulas",
+   "kind": "recall",
+   "q": "Zakaj pri strukturiranem razgovoru ocenjuješ lastnosti eno za drugo?",
+   "a": "Da omejiš učinek haloja: splošni vtis ne obarva ocen posameznih lastnosti."
   }
  ]
 }
