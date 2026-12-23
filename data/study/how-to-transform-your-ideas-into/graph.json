@@ -73,6 +73,69 @@
    }
   },
   {
+   "id": "chapters/09-team",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "9. Managing Product Development and Attracting Technical Talent",
+    "sl": "9. Vodenje razvoja in pridobivanje tehničnih talentov"
+   }
+  },
+  {
+   "id": "chapters/10-scrappy-marketing",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "10. Scrappy Marketing Strategies",
+    "sl": "10. Iznajdljivo trženje z malo denarja"
+   }
+  },
+  {
+   "id": "chapters/11-first-dollar",
+   "type": "chapter",
+   "chapter": 11,
+   "title": {
+    "en": "11. How to Ask for Your First Dollar",
+    "sl": "11. Kako prositi za prvi dolar"
+   }
+  },
+  {
+   "id": "chapters/12-metrics",
+   "type": "chapter",
+   "chapter": 12,
+   "title": {
+    "en": "12. Metrics That Matter",
+    "sl": "12. Merila, ki štejejo"
+   }
+  },
+  {
+   "id": "chapters/13-launch",
+   "type": "chapter",
+   "chapter": 13,
+   "title": {
+    "en": "13. Successful Launch Strategies",
+    "sl": "13. Strategije uspešnega izida"
+   }
+  },
+  {
+   "id": "chapters/14-working-capital",
+   "type": "chapter",
+   "chapter": 14,
+   "title": {
+    "en": "14. Getting Working Capital",
+    "sl": "14. Pridobivanje obratnega kapitala"
+   }
+  },
+  {
+   "id": "cheat-sheet",
+   "type": "cheat-sheet",
+   "chapter": null,
+   "title": {
+    "en": "Cheat sheet",
+    "sl": "Plonk listek"
+   }
+  },
+  {
    "id": "concepts/assumptions-and-risk",
    "type": "concept",
    "chapter": 3,
@@ -91,12 +154,30 @@
    }
   },
   {
+   "id": "concepts/building-the-team",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Building and running the team",
+    "sl": "Gradnja in vodenje ekipe"
+   }
+  },
+  {
    "id": "concepts/customer-segment",
    "type": "concept",
    "chapter": 5,
    "title": {
     "en": "One segment first",
     "sl": "Najprej en segment"
+   }
+  },
+  {
+   "id": "concepts/funding-options",
+   "type": "concept",
+   "chapter": 14,
+   "title": {
+    "en": "Funding: customers, savings, investors",
+    "sl": "Financiranje: stranke, prihranki, vlagatelji"
    }
   },
   {
@@ -118,6 +199,24 @@
    }
   },
   {
+   "id": "concepts/launch-strategies",
+   "type": "concept",
+   "chapter": 13,
+   "title": {
+    "en": "Launching: soft, staged, big bang",
+    "sl": "Izid: tihi, postopni, veliki pok"
+   }
+  },
+  {
+   "id": "concepts/metrics-that-matter",
+   "type": "concept",
+   "chapter": 12,
+   "title": {
+    "en": "Metrics that matter: funnel, retention, churn",
+    "sl": "Merila, ki štejejo: lijak, zadržanje, osip"
+   }
+  },
+  {
    "id": "concepts/mvp-scope",
    "type": "concept",
    "chapter": 8,
@@ -136,6 +235,24 @@
    }
   },
   {
+   "id": "concepts/presales",
+   "type": "concept",
+   "chapter": 11,
+   "title": {
+    "en": "Pre-sales: the first dollar before launch",
+    "sl": "Prodaja vnaprej: prvi dolar pred izidom"
+   }
+  },
+  {
+   "id": "concepts/scrappy-marketing",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Scrappy marketing: channels and content",
+    "sl": "Iznajdljivo trženje: kanali in vsebine"
+   }
+  },
+  {
    "id": "concepts/side-project",
    "type": "concept",
    "chapter": 2,
@@ -145,12 +262,39 @@
    }
   },
   {
+   "id": "critiques/criticism",
+   "type": "critique",
+   "chapter": 14,
+   "title": {
+    "en": "Critiques and limits",
+    "sl": "Kritike in meje"
+   }
+  },
+  {
+   "id": "glossary",
+   "type": "glossary",
+   "chapter": null,
+   "title": {
+    "en": "Glossary",
+    "sl": "Slovarček"
+   }
+  },
+  {
    "id": "index",
    "type": "overview",
    "chapter": null,
    "title": {
     "en": "How to Transform Your Ideas into Software Products: overview",
     "sl": "Kako zamisli spremeniti v programske izdelke: pregled"
+   }
+  },
+  {
+   "id": "interviews/founder-interviews",
+   "type": "interview",
+   "chapter": 14,
+   "title": {
+    "en": "The seven interviews",
+    "sl": "Sedem intervjujev"
    }
   },
   {
@@ -202,6 +346,10 @@
    "practices/customer-interviews"
   ],
   [
+   "chapters/03-market-risk",
+   "critiques/criticism"
+  ],
+  [
    "chapters/04-audience-first",
    "concepts/audience-first"
   ],
@@ -230,19 +378,167 @@
    "concepts/mvp-scope"
   ],
   [
+   "chapters/09-team",
+   "concepts/mvp-scope"
+  ],
+  [
+   "chapters/09-team",
+   "concepts/building-the-team"
+  ],
+  [
+   "chapters/09-team",
+   "interviews/founder-interviews"
+  ],
+  [
+   "chapters/10-scrappy-marketing",
+   "concepts/scrappy-marketing"
+  ],
+  [
+   "chapters/11-first-dollar",
+   "concepts/presales"
+  ],
+  [
+   "chapters/11-first-dollar",
+   "concepts/assumptions-and-risk"
+  ],
+  [
+   "chapters/12-metrics",
+   "concepts/audience-first"
+  ],
+  [
+   "chapters/12-metrics",
+   "concepts/metrics-that-matter"
+  ],
+  [
+   "chapters/04-audience-first",
+   "chapters/13-launch"
+  ],
+  [
+   "chapters/11-first-dollar",
+   "chapters/13-launch"
+  ],
+  [
+   "chapters/13-launch",
+   "concepts/launch-strategies"
+  ],
+  [
+   "chapters/11-first-dollar",
+   "chapters/14-working-capital"
+  ],
+  [
+   "chapters/14-working-capital",
+   "concepts/funding-options"
+  ],
+  [
+   "chapters/14-working-capital",
+   "interviews/founder-interviews"
+  ],
+  [
+   "chapters/14-working-capital",
+   "critiques/criticism"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/idea-filter"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/side-project"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/assumptions-and-risk"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/audience-first"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/customer-segment"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/ideal-customer"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/positioning-and-design"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/mvp-scope"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/building-the-team"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/scrappy-marketing"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/presales"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/metrics-that-matter"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/launch-strategies"
+  ],
+  [
+   "cheat-sheet",
+   "concepts/funding-options"
+  ],
+  [
    "concepts/assumptions-and-risk",
    "index"
+  ],
+  [
+   "concepts/audience-first",
+   "concepts/metrics-that-matter"
   ],
   [
    "concepts/audience-first",
    "index"
   ],
   [
+   "concepts/building-the-team",
+   "concepts/positioning-and-design"
+  ],
+  [
+   "concepts/building-the-team",
+   "concepts/metrics-that-matter"
+  ],
+  [
    "concepts/customer-segment",
    "practices/customer-interviews"
   ],
   [
+   "concepts/funding-options",
+   "index"
+  ],
+  [
    "concepts/idea-filter",
+   "index"
+  ],
+  [
+   "concepts/ideal-customer",
+   "concepts/scrappy-marketing"
+  ],
+  [
+   "concepts/audience-first",
+   "concepts/launch-strategies"
+  ],
+  [
+   "concepts/launch-strategies",
+   "concepts/metrics-that-matter"
+  ],
+  [
+   "concepts/metrics-that-matter",
    "index"
   ],
   [
@@ -254,8 +550,104 @@
    "practices/customer-interviews"
   ],
   [
+   "concepts/assumptions-and-risk",
+   "concepts/presales"
+  ],
+  [
+   "concepts/metrics-that-matter",
+   "concepts/scrappy-marketing"
+  ],
+  [
    "concepts/audience-first",
    "concepts/side-project"
+  ],
+  [
+   "critiques/criticism",
+   "index"
+  ],
+  [
+   "concepts/ideal-customer",
+   "critiques/criticism"
+  ],
+  [
+   "chapters/03-market-risk",
+   "glossary"
+  ],
+  [
+   "concepts/assumptions-and-risk",
+   "glossary"
+  ],
+  [
+   "glossary",
+   "practices/customer-interviews"
+  ],
+  [
+   "concepts/side-project",
+   "glossary"
+  ],
+  [
+   "concepts/idea-filter",
+   "glossary"
+  ],
+  [
+   "concepts/audience-first",
+   "glossary"
+  ],
+  [
+   "concepts/customer-segment",
+   "glossary"
+  ],
+  [
+   "concepts/ideal-customer",
+   "glossary"
+  ],
+  [
+   "chapters/06-ideal-customer",
+   "glossary"
+  ],
+  [
+   "concepts/positioning-and-design",
+   "glossary"
+  ],
+  [
+   "chapters/07-design",
+   "glossary"
+  ],
+  [
+   "concepts/mvp-scope",
+   "glossary"
+  ],
+  [
+   "concepts/building-the-team",
+   "glossary"
+  ],
+  [
+   "concepts/scrappy-marketing",
+   "glossary"
+  ],
+  [
+   "concepts/presales",
+   "glossary"
+  ],
+  [
+   "chapters/12-metrics",
+   "glossary"
+  ],
+  [
+   "concepts/metrics-that-matter",
+   "glossary"
+  ],
+  [
+   "concepts/launch-strategies",
+   "glossary"
+  ],
+  [
+   "concepts/funding-options",
+   "glossary"
+  ],
+  [
+   "critiques/criticism",
+   "glossary"
   ],
   [
    "chapters/03-market-risk",
@@ -278,6 +670,30 @@
    "index"
   ],
   [
+   "chapters/09-team",
+   "index"
+  ],
+  [
+   "chapters/10-scrappy-marketing",
+   "index"
+  ],
+  [
+   "chapters/11-first-dollar",
+   "index"
+  ],
+  [
+   "chapters/12-metrics",
+   "index"
+  ],
+  [
+   "chapters/13-launch",
+   "index"
+  ],
+  [
+   "chapters/14-working-capital",
+   "index"
+  ],
+  [
    "concepts/side-project",
    "index"
   ],
@@ -294,11 +710,43 @@
    "index"
   ],
   [
+   "concepts/presales",
+   "index"
+  ],
+  [
+   "concepts/idea-filter",
+   "interviews/founder-interviews"
+  ],
+  [
+   "concepts/customer-segment",
+   "interviews/founder-interviews"
+  ],
+  [
+   "concepts/presales",
+   "interviews/founder-interviews"
+  ],
+  [
+   "concepts/funding-options",
+   "interviews/founder-interviews"
+  ],
+  [
+   "critiques/criticism",
+   "interviews/founder-interviews"
+  ],
+  [
    "index",
    "practices/how-this-guide-was-built"
   ],
   [
+   "interviews/founder-interviews",
+   "practices/how-this-guide-was-built"
+  ],
+  [
    "concepts/side-project",
+   "practices/how-this-guide-was-built"
+  ],
+  [
+   "concepts/presales",
    "practices/how-this-guide-was-built"
   ]
  ]

@@ -51,6 +51,58 @@
    "text": "Topic from the table of contents and the publisher's promise to \"build only the features people use\"; the fidelity ladder and the cutting rules are background. Check whether the author uses the term MVP or prefers \"prototype\"."
   },
   {
+   "page": "chapters/09-team",
+   "chapter": 9,
+   "text": "In some listings product development and technical talent appear as two chapters; this guide treats them as one."
+  },
+  {
+   "page": "chapters/09-team",
+   "chapter": 9,
+   "text": "Check whether the interview with Brittany Forsyth (Shopify's head of people) belongs to this chapter, as its topic suggests."
+  },
+  {
+   "page": "chapters/09-team",
+   "chapter": 9,
+   "text": "⚠️ check who the chapter addresses",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-scrappy-marketing",
+   "chapter": 10,
+   "text": "Topic from the table of contents and the publisher's promise of \"scrappy marketing to win paying customers\"; the tactics and the outreach numbers below come from background and from the author's 2015 article on finding backers. Check which tactics the chapter actually recommends."
+  },
+  {
+   "page": "chapters/10-scrappy-marketing",
+   "chapter": 10,
+   "text": "⚠️ the article is about winning sponsors, not software customers; check what the campaign was for",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-first-dollar",
+   "chapter": 11,
+   "text": "The BizeeBee pre-sale comes from the author's 2014 article \"Monetize Before You Launch\"; check whether the chapter tells the same story with the same numbers ($27 a month, three customers)."
+  },
+  {
+   "page": "chapters/12-metrics",
+   "chapter": 12,
+   "text": "Topic from the table of contents; the metrics below are standard *(background)*. Check whether the author uses Dave McClure's \"pirate metrics\" (AARRR), which would fit her time at 500 Startups, and whether the interview with Thomson Nguyen (Framed Data) belongs here."
+  },
+  {
+   "page": "chapters/13-launch",
+   "chapter": 13,
+   "text": "Topic from the table of contents; the launch types are background. Mint's launch at the TechCrunch40 conference in 2007 is well known *(background)*; check whether the author, who was on that team, tells it and what lessons she draws."
+  },
+  {
+   "page": "chapters/14-working-capital",
+   "chapter": 14,
+   "text": "Topic from the table of contents and the publisher's promise to show how to \"find funding\"; the options below are background. Check whether the interview with David Cummings (Pardot, a company that grew with little outside money) belongs to this chapter."
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "This summary follows the chapter topics and the author's articles, not the text of the book."
+  },
+  {
    "page": "concepts/assumptions-and-risk",
    "chapter": 3,
    "text": "The scoring (importance × lack of evidence) and the ladder of evidence are a standard lean-startup device *(background)*, not necessarily the author's."
@@ -61,9 +113,25 @@
    "text": "The model is my illustration of the chapter's advice, not the author's; the rates are invented but plausible for a small software product."
   },
   {
+   "page": "concepts/building-the-team",
+   "chapter": 9,
+   "text": "The whole page is background on early-stage teams; check which of these points the chapter makes."
+  },
+  {
    "page": "concepts/customer-segment",
    "chapter": 5,
    "text": "The three tests and the scoring table are standard *(background)*; the six self-check questions are the author's (2014 article)."
+  },
+  {
+   "page": "concepts/funding-options",
+   "chapter": 14,
+   "text": "The ladder of funding and the runway example are background and my own numbers; check which sources the author recommends and in what order."
+  },
+  {
+   "page": "concepts/funding-options",
+   "chapter": 14,
+   "text": "⚠️ check how the author compares them",
+   "inline": true
   },
   {
    "page": "concepts/idea-filter",
@@ -82,6 +150,16 @@
    "text": "The five-step ladder is Steve Blank's \"earlyvangelist\" *(background)*; the profile template is mine."
   },
   {
+   "page": "concepts/launch-strategies",
+   "chapter": 13,
+   "text": "The three launch types and the checklist are background; check which the author recommends for a first product."
+  },
+  {
+   "page": "concepts/metrics-that-matter",
+   "chapter": 12,
+   "text": "The definitions and rules of thumb are standard SaaS practice *(background)*; the worked numbers are mine, using the $27 BizeeBee price."
+  },
+  {
    "page": "concepts/mvp-scope",
    "chapter": 8,
    "text": "The ladder and the triage table are standard lean-startup tools *(background)*, not necessarily the author's."
@@ -92,9 +170,24 @@
    "text": "The positioning template (Moore) and the three levels of design are background; the worked example is mine."
   },
   {
+   "page": "concepts/presales",
+   "chapter": 11,
+   "text": "The BizeeBee facts come from the author's 2014 article; the comparison table and pricing rules are background."
+  },
+  {
+   "page": "concepts/scrappy-marketing",
+   "chapter": 10,
+   "text": "The channel table is background; the outreach funnel uses the numbers from the author's 2015 article."
+  },
+  {
    "page": "concepts/side-project",
    "chapter": 2,
    "text": "The time budget and the revenue target come from the author's 2014 article; the worked examples are mine."
+  },
+  {
+   "page": "critiques/criticism",
+   "chapter": 14,
+   "text": "Whether the author discusses any of these limits herself, e.g. for enterprise or hardware products."
   },
   {
    "page": "index",
@@ -105,6 +198,16 @@
    "page": "index",
    "chapter": null,
    "text": "The chapter titles are paraphrased from the table of contents; the exact wording and the split of chapters 9 and 10 may differ."
+  },
+  {
+   "page": "interviews/founder-interviews",
+   "chapter": 14,
+   "text": "Which chapter each interview sits in, and the main lesson of each."
+  },
+  {
+   "page": "interviews/founder-interviews",
+   "chapter": 14,
+   "text": "Julia Grace's role at Tindie at the time of the interview."
   },
   {
    "page": "practices/customer-interviews",
@@ -164,6 +267,58 @@
    "text": "Tema je iz kazala in iz založnikove obljube, da knjiga pokaže, kako »zgraditi le funkcije, ki jih ljudje uporabljajo«; lestvica dodelanosti in pravila krčenja so ozadje. Preveri, ali avtorica uporablja izraz MVP ali raje »prototip«."
   },
   {
+   "page": "chapters/09-team",
+   "chapter": 9,
+   "text": "Nekateri seznami razvoj izdelka in tehnične talente navajajo kot dve poglavji; ta vodič ju obravnava kot eno."
+  },
+  {
+   "page": "chapters/09-team",
+   "chapter": 9,
+   "text": "Preveri, ali intervju z Brittany Forsyth (vodjo kadrov pri Shopifyju) sodi k temu poglavju, kot nakazuje tema."
+  },
+  {
+   "page": "chapters/09-team",
+   "chapter": 9,
+   "text": "⚠️ preveri, komu je poglavje namenjeno",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-scrappy-marketing",
+   "chapter": 10,
+   "text": "Tema je iz kazala in iz založnikove obljube o »iznajdljivem trženju za prve plačljive stranke«; spodnji prijemi in številke o nagovarjanju so iz ozadja in iz avtoričinega članka o iskanju podpornikov iz leta 2015. Preveri, katere prijeme poglavje dejansko priporoča."
+  },
+  {
+   "page": "chapters/10-scrappy-marketing",
+   "chapter": 10,
+   "text": "⚠️ članek govori o pridobivanju sponzorjev, ne strank programja; preveri, čemu je bila akcija namenjena",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-first-dollar",
+   "chapter": 11,
+   "text": "Prodaja vnaprej za BizeeBee je iz avtoričinega članka »Monetize Before You Launch« iz leta 2014; preveri, ali poglavje pove isto zgodbo z istimi številkami (27 $ na mesec, tri stranke)."
+  },
+  {
+   "page": "chapters/12-metrics",
+   "chapter": 12,
+   "text": "Tema je iz kazala; spodnja merila so običajna *(ozadje)*. Preveri, ali avtorica uporablja »piratska merila« (AARRR) Dava McClura, kar bi ustrezalo njenemu času pri 500 Startups, in ali intervju s Thomsonom Nguyenom (Framed Data) sodi sem."
+  },
+  {
+   "page": "chapters/13-launch",
+   "chapter": 13,
+   "text": "Tema je iz kazala; vrste izida so ozadje. Mintov izid na konferenci TechCrunch40 leta 2007 je znan *(ozadje)*; preveri, ali ga avtorica, ki je bila v tej ekipi, opiše in kakšne nauke iz njega potegne."
+  },
+  {
+   "page": "chapters/14-working-capital",
+   "chapter": 14,
+   "text": "Tema je iz kazala in iz založnikove obljube, da knjiga pokaže, kako »najti financiranje«; spodnje možnosti so ozadje. Preveri, ali intervju z Davidom Cummingsom (Pardot, podjetje, ki je zraslo z malo zunanjega denarja) sodi k temu poglavju."
+  },
+  {
+   "page": "cheat-sheet",
+   "chapter": null,
+   "text": "Povzetek sledi temam poglavij in avtoričinim člankom, ne besedilu knjige."
+  },
+  {
    "page": "concepts/assumptions-and-risk",
    "chapter": 3,
    "text": "Točkovanje (pomembnost × pomanjkanje dokazov) in lestvica dokazov sta običajen pripomoček vitkega zagona *(ozadje)*, ne nujno avtoričin."
@@ -174,9 +329,25 @@
    "text": "Model je moja ponazoritev nasveta iz poglavja, ne avtoričin; stopnje so izmišljene, a verjetne za manjši programski izdelek."
   },
   {
+   "page": "concepts/building-the-team",
+   "chapter": 9,
+   "text": "Vsa stran je ozadje o ekipah v zgodnji fazi; preveri, katere točke navaja poglavje."
+  },
+  {
    "page": "concepts/customer-segment",
    "chapter": 5,
    "text": "Trije preizkusi in tabela za izbiro so običajni *(ozadje)*; šest vprašanj za samopreverjanje je avtoričinih (članek iz 2014)."
+  },
+  {
+   "page": "concepts/funding-options",
+   "chapter": 14,
+   "text": "Lestvica financiranja in primer finančnega zraka sta ozadje in moje številke; preveri, katere vire avtorica priporoča in v kakšnem vrstnem redu."
+  },
+  {
+   "page": "concepts/funding-options",
+   "chapter": 14,
+   "text": "⚠️ preveri, kako ju avtorica primerja",
+   "inline": true
   },
   {
    "page": "concepts/idea-filter",
@@ -195,6 +366,16 @@
    "text": "Lestvica s petimi stopnicami je »zgodnji zagovornik« (*earlyvangelist*) Steva Blanka *(ozadje)*; predloga profila je moja."
   },
   {
+   "page": "concepts/launch-strategies",
+   "chapter": 13,
+   "text": "Tri vrste izida in seznam za preverjanje so ozadje; preveri, katero avtorica priporoča za prvi izdelek."
+  },
+  {
+   "page": "concepts/metrics-that-matter",
+   "chapter": 12,
+   "text": "Opredelitve in pravila so običajna praksa programja kot storitve (SaaS) *(ozadje)*; računski primeri so moji, s ceno BizeeBee 27 $."
+  },
+  {
    "page": "concepts/mvp-scope",
    "chapter": 8,
    "text": "Lestvica in tabela za razvrščanje sta običajni orodji vitkega zagona *(ozadje)*, ne nujno avtoričini."
@@ -205,9 +386,24 @@
    "text": "Predloga za pozicioniranje (Moore) in tri ravni oblikovanja so ozadje; računski primer je moj."
   },
   {
+   "page": "concepts/presales",
+   "chapter": 11,
+   "text": "Podatki o BizeeBee so iz avtoričinega članka iz leta 2014; primerjalna tabela in pravila za cene so ozadje."
+  },
+  {
+   "page": "concepts/scrappy-marketing",
+   "chapter": 10,
+   "text": "Tabela kanalov je ozadje; lijak nagovarjanja uporablja številke iz avtoričinega članka iz leta 2015."
+  },
+  {
    "page": "concepts/side-project",
    "chapter": 2,
    "text": "Proračun časa in cilj prihodkov sta iz avtoričinega članka iz leta 2014; računski primeri so moji."
+  },
+  {
+   "page": "critiques/criticism",
+   "chapter": 14,
+   "text": "Ali avtorica katero od teh meja obravnava sama, npr. za izdelke za podjetja ali strojno opremo."
   },
   {
    "page": "index",
@@ -218,6 +414,16 @@
    "page": "index",
    "chapter": null,
    "text": "Naslovi poglavij so prosto povzeti po kazalu; natančno besedilo in razdelitev 9. in 10. poglavja sta lahko drugačna."
+  },
+  {
+   "page": "interviews/founder-interviews",
+   "chapter": 14,
+   "text": "V katerem poglavju je posamezni intervju in kaj je njegov glavni nauk."
+  },
+  {
+   "page": "interviews/founder-interviews",
+   "chapter": 14,
+   "text": "Vloga Julie Grace pri Tindie v času intervjuja."
   },
   {
    "page": "practices/customer-interviews",

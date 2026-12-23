@@ -113,6 +113,104 @@
     "confidence": "low"
    }
   },
+  "chapters/09-team": {
+   "en": {
+    "title": "9. Managing Product Development and Attracting Technical Talent",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "9. Vodenje razvoja in pridobivanje tehničnih talentov",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "low"
+   }
+  },
+  "chapters/10-scrappy-marketing": {
+   "en": {
+    "title": "10. Scrappy Marketing Strategies",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "10. Iznajdljivo trženje z malo denarja",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "low"
+   }
+  },
+  "chapters/11-first-dollar": {
+   "en": {
+    "title": "11. How to Ask for Your First Dollar",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "11. Kako prositi za prvi dolar",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "low"
+   }
+  },
+  "chapters/12-metrics": {
+   "en": {
+    "title": "12. Metrics That Matter",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "12. Merila, ki štejejo",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "low"
+   }
+  },
+  "chapters/13-launch": {
+   "en": {
+    "title": "13. Successful Launch Strategies",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "13. Strategije uspešnega izida",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "low"
+   }
+  },
+  "chapters/14-working-capital": {
+   "en": {
+    "title": "14. Getting Working Capital",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "14. Pridobivanje obratnega kapitala",
+    "type": "chapter",
+    "chapter": 14,
+    "confidence": "low"
+   }
+  },
+  "cheat-sheet": {
+   "en": {
+    "title": "Cheat sheet",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Plonk listek",
+    "type": "cheat-sheet",
+    "chapter": null,
+    "confidence": "low"
+   }
+  },
   "concepts/assumptions-and-risk": {
    "en": {
     "title": "Assumptions and risk: what to test first",
@@ -141,6 +239,20 @@
     "confidence": "low"
    }
   },
+  "concepts/building-the-team": {
+   "en": {
+    "title": "Building and running the team",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Gradnja in vodenje ekipe",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "low"
+   }
+  },
   "concepts/customer-segment": {
    "en": {
     "title": "One segment first",
@@ -152,6 +264,20 @@
     "title": "Najprej en segment",
     "type": "concept",
     "chapter": 5,
+    "confidence": "low"
+   }
+  },
+  "concepts/funding-options": {
+   "en": {
+    "title": "Funding: customers, savings, investors",
+    "type": "concept",
+    "chapter": 14,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Financiranje: stranke, prihranki, vlagatelji",
+    "type": "concept",
+    "chapter": 14,
     "confidence": "low"
    }
   },
@@ -183,6 +309,34 @@
     "confidence": "low"
    }
   },
+  "concepts/launch-strategies": {
+   "en": {
+    "title": "Launching: soft, staged, big bang",
+    "type": "concept",
+    "chapter": 13,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Izid: tihi, postopni, veliki pok",
+    "type": "concept",
+    "chapter": 13,
+    "confidence": "low"
+   }
+  },
+  "concepts/metrics-that-matter": {
+   "en": {
+    "title": "Metrics that matter: funnel, retention, churn",
+    "type": "concept",
+    "chapter": 12,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Merila, ki štejejo: lijak, zadržanje, osip",
+    "type": "concept",
+    "chapter": 12,
+    "confidence": "low"
+   }
+  },
   "concepts/mvp-scope": {
    "en": {
     "title": "The smallest useful product",
@@ -211,6 +365,34 @@
     "confidence": "low"
    }
   },
+  "concepts/presales": {
+   "en": {
+    "title": "Pre-sales: the first dollar before launch",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Prodaja vnaprej: prvi dolar pred izidom",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "low"
+   }
+  },
+  "concepts/scrappy-marketing": {
+   "en": {
+    "title": "Scrappy marketing: channels and content",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Iznajdljivo trženje: kanali in vsebine",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "low"
+   }
+  },
   "concepts/side-project": {
    "en": {
     "title": "The side project: time, money, commitment",
@@ -225,6 +407,34 @@
     "confidence": "low"
    }
   },
+  "critiques/criticism": {
+   "en": {
+    "title": "Critiques and limits",
+    "type": "critique",
+    "chapter": 14,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Kritike in meje",
+    "type": "critique",
+    "chapter": 14,
+    "confidence": "medium"
+   }
+  },
+  "glossary": {
+   "en": {
+    "title": "Glossary",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Slovarček",
+    "type": "glossary",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
   "index": {
    "en": {
     "title": "How to Transform Your Ideas into Software Products: overview",
@@ -237,6 +447,20 @@
     "type": "overview",
     "chapter": null,
     "confidence": "low"
+   }
+  },
+  "interviews/founder-interviews": {
+   "en": {
+    "title": "The seven interviews",
+    "type": "interview",
+    "chapter": 14,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Sedem intervjujev",
+    "type": "interview",
+    "chapter": 14,
+    "confidence": "medium"
    }
   },
   "practices/customer-interviews": {

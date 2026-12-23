@@ -397,3 +397,10 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Pogl. 5–8 (SL+EN): segment, idealna stranka, oblikovanje, prototip.
 - Strani: najprej en segment (avtoričinih šest vprašanj iz članka 2014, primer BizeeBee), idealna stranka in zgodnji uporabniki (Blankovih pet stopnic), pozicioniranje in oblikovanje (Moorova predloga, Mint, Airbnb), najmanjši uporaben izdelek (lestvica dodelanosti, razvrščanje funkcij).
 - Preverjeno: build 0 težav, strani, kartice, zemljevid in preverjanja v jsdom.
+
+## [2026-12-23] enrich | How to Transform Your Ideas into Software Products – faza 3 (III. del, pogl. 9–14, intervjuji, kritike, slovarček, plonk listek, kviz)
+- Pogl. 9–14 (SL+EN): ekipa, iznajdljivo trženje, prvi dolar, merila, izid, obratni kapital.
+- Strani: gradnja ekipe, iznajdljivo trženje (lijak nagovarjanja ~100 → 15 → 7 iz avtoričinega članka 2015), prodaja vnaprej (BizeeBee: 27 $/mesec, tri stranke, brez brezplačnega preizkusa), merila (AARRR, LTV, CAC, kohorte), strategije izida, financiranje (finančni zrak, Pardot, Mint), sedem intervjujev (kdo so; vsebina neznana), kritike (Thiel, pristranskost preživelih, meje preverjanja).
+- Slovarček (35 izrazov + tabela EN↔SL), plonk listek, kviz (45 vprašanj).
+- Preverjeno: build 0 težav, 108/108 kartic, vse strani, kartice, kviz, zemljevid, preverjanja, orodje `risks` in simulacija `saas` v jsdom.
+- Predlog za priporočila: The Lean Startup (Ries), The Mom Test (Fitzpatrick), Running Lean (Maurya) — knjige, na katere se vodič opira kot ozadje.

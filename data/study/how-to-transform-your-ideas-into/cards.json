@@ -113,6 +113,104 @@
    "a": "Sketch, clickable mockup, manual service behind a real front end, a single working feature, a product."
   },
   {
+   "id": "chapters/09-team#1",
+   "page": "chapters/09-team",
+   "kind": "recall",
+   "q": "What can a startup offer engineers instead of a big-company salary?",
+   "a": "A clear problem, real ownership (equity and responsibility), fast learning and good colleagues."
+  },
+  {
+   "id": "chapters/09-team#2",
+   "page": "chapters/09-team",
+   "kind": "recall",
+   "q": "How should the next item in the backlog be chosen?",
+   "a": "By what it teaches: the item that tests the riskiest open assumption comes first."
+  },
+  {
+   "id": "chapters/10-scrappy-marketing#1",
+   "page": "chapters/10-scrappy-marketing",
+   "kind": "recall",
+   "q": "In the author's outreach example, how many of about 100 companies replied, and how many became sponsors?",
+   "a": "About 15 replied and 7 became sponsors."
+  },
+  {
+   "id": "chapters/10-scrappy-marketing#2",
+   "page": "chapters/10-scrappy-marketing",
+   "kind": "recall",
+   "q": "What does \"do things that don't scale\" mean for early marketing?",
+   "a": "Win and onboard customers one by one, by hand, before automating anything."
+  },
+  {
+   "id": "chapters/11-first-dollar#1",
+   "page": "chapters/11-first-dollar",
+   "kind": "recall",
+   "q": "What did BizeeBee charge in its pre-sale, and how many customers committed?",
+   "a": "$27 a month; three customers committed a month before launch."
+  },
+  {
+   "id": "chapters/11-first-dollar#2",
+   "page": "chapters/11-first-dollar",
+   "kind": "recall",
+   "q": "Name the three reasons the author gives for why the pre-sale worked.",
+   "a": "She knew what mattered to the customers, described benefits in their terms, and offered no free trial or demo, only a walkthrough of getting started."
+  },
+  {
+   "id": "chapters/11-first-dollar#3",
+   "page": "chapters/11-first-dollar",
+   "kind": "recall",
+   "q": "Why did her popcorn-ball business fail?",
+   "a": "She understood neither the market nor how to make money from it."
+  },
+  {
+   "id": "chapters/12-metrics#1",
+   "page": "chapters/12-metrics",
+   "kind": "recall",
+   "q": "What is the difference between an actionable and a vanity metric?",
+   "a": "An actionable metric can change a decision; a vanity metric (total sign-ups, page views) only looks good."
+  },
+  {
+   "id": "chapters/12-metrics#2",
+   "page": "chapters/12-metrics",
+   "kind": "recall",
+   "q": "What do the letters AARRR stand for?",
+   "a": "Acquisition, Activation, Retention, Referral, Revenue."
+  },
+  {
+   "id": "chapters/13-launch#1",
+   "page": "chapters/13-launch",
+   "kind": "recall",
+   "q": "Why treat a launch as a campaign rather than a day?",
+   "a": "Attention from a single day fades fast; a sequence (beta, early customers, public launch) builds stories and proof step by step."
+  },
+  {
+   "id": "chapters/13-launch#2",
+   "page": "chapters/13-launch",
+   "kind": "recall",
+   "q": "Who should a launch be aimed at first?",
+   "a": "The people already waiting: the audience and the pre-sale customers."
+  },
+  {
+   "id": "chapters/14-working-capital#1",
+   "page": "chapters/14-working-capital",
+   "kind": "recall",
+   "q": "How do you calculate runway?",
+   "a": "Cash in the bank ÷ monthly net burn (spending minus revenue) = months left."
+  },
+  {
+   "id": "chapters/14-working-capital#2",
+   "page": "chapters/14-working-capital",
+   "kind": "recall",
+   "q": "Why are customers called the cheapest capital?",
+   "a": "Their money funds the product without giving up ownership, and it proves demand at the same time."
+  },
+  {
+   "id": "chapters/14-working-capital#3",
+   "page": "chapters/14-working-capital",
+   "kind": "recall",
+   "q": "When does venture capital fit a business?",
+   "a": "When there is a real chance of a very large outcome; a profitable niche is better funded by revenue, savings or loans."
+  },
+  {
    "id": "concepts/assumptions-and-risk#1",
    "page": "concepts/assumptions-and-risk",
    "kind": "recall",
@@ -155,6 +253,20 @@
    "a": "The audience is a stock that fills over time; the early start keeps the extra followers it gathered, and they keep converting."
   },
   {
+   "id": "concepts/building-the-team#1",
+   "page": "concepts/building-the-team",
+   "kind": "recall",
+   "q": "What does vesting with a one-year cliff mean?",
+   "a": "Equity is earned over (usually) four years, and none of it is earned if the person leaves within the first year."
+  },
+  {
+   "id": "concepts/building-the-team#2",
+   "page": "concepts/building-the-team",
+   "kind": "recall",
+   "q": "What should each development cycle have?",
+   "a": "One question about customers and one metric that answers it."
+  },
+  {
    "id": "concepts/customer-segment#1",
    "page": "concepts/customer-segment",
    "kind": "recall",
@@ -174,6 +286,20 @@
    "kind": "recall",
    "q": "Name three of the author's six focus questions.",
    "a": "Any three of: too many segments? features instead of benefits? do I know their common needs? can I build for one segment first? can I write one message for it? has it shown it will pay?"
+  },
+  {
+   "id": "concepts/funding-options#1",
+   "page": "concepts/funding-options",
+   "kind": "recall",
+   "q": "A team burns $12,000 a month net and has $90,000. What is its runway?",
+   "a": "7.5 months."
+  },
+  {
+   "id": "concepts/funding-options#2",
+   "page": "concepts/funding-options",
+   "kind": "recall",
+   "q": "What does a founder give up with venture capital, compared with customer funding?",
+   "a": "A share of ownership and some control, plus pressure to grow fast; customer funding costs nothing in ownership."
   },
   {
    "id": "concepts/idea-filter#1",
@@ -202,6 +328,41 @@
    "kind": "recall",
    "q": "Why are friends and family poor first customers?",
    "a": "They rarely have the problem and are not looking for a fix, so their enthusiasm is politeness, not demand."
+  },
+  {
+   "id": "concepts/launch-strategies#1",
+   "page": "concepts/launch-strategies",
+   "kind": "recall",
+   "q": "When does a big-bang launch make sense?",
+   "a": "When the product has a ready story and the capacity to handle a spike, and retention is already good."
+  },
+  {
+   "id": "concepts/launch-strategies#2",
+   "page": "concepts/launch-strategies",
+   "kind": "recall",
+   "q": "What should be ready for the week after launch?",
+   "a": "A reason for people to come back: activation and retention, not just the launch-day spike."
+  },
+  {
+   "id": "concepts/metrics-that-matter#1",
+   "page": "concepts/metrics-that-matter",
+   "kind": "recall",
+   "q": "At $27 a month and 5 % monthly churn, what is the approximate lifetime value of a customer?",
+   "a": "About $540 (27 ÷ 0.05)."
+  },
+  {
+   "id": "concepts/metrics-that-matter#2",
+   "page": "concepts/metrics-that-matter",
+   "kind": "recall",
+   "q": "What does a cohort retention curve that flattens tell you?",
+   "a": "Some customers stay for good: a sign that product–market fit is near."
+  },
+  {
+   "id": "concepts/metrics-that-matter#3",
+   "page": "concepts/metrics-that-matter",
+   "kind": "recall",
+   "q": "What is the common rule of thumb for LTV and CAC?",
+   "a": "LTV at least three times CAC, with CAC earned back within about a year."
   },
   {
    "id": "concepts/mvp-scope#1",
@@ -239,6 +400,41 @@
    "a": "Value and flow: the job done and the number of steps to it."
   },
   {
+   "id": "concepts/presales#1",
+   "page": "concepts/presales",
+   "kind": "recall",
+   "q": "Why is \"I would pay\" weak evidence?",
+   "a": "It costs the speaker nothing, so it often expresses politeness rather than demand."
+  },
+  {
+   "id": "concepts/presales#2",
+   "page": "concepts/presales",
+   "kind": "recall",
+   "q": "Why price by value rather than by cost?",
+   "a": "The customer compares the price with what the problem costs them now, not with your costs."
+  },
+  {
+   "id": "concepts/presales#3",
+   "page": "concepts/presales",
+   "kind": "recall",
+   "q": "What can early customers get instead of a free trial?",
+   "a": "Early-customer terms: a lasting discount, a say in the roadmap, personal onboarding, a refund promise."
+  },
+  {
+   "id": "concepts/scrappy-marketing#1",
+   "page": "concepts/scrappy-marketing",
+   "kind": "recall",
+   "q": "In the author's outreach funnel, which step had the lowest rate?",
+   "a": "Getting a reply: about 15 of 100; once on a call, about half agreed."
+  },
+  {
+   "id": "concepts/scrappy-marketing#2",
+   "page": "concepts/scrappy-marketing",
+   "kind": "recall",
+   "q": "When should paid ads come into scrappy marketing?",
+   "a": "Later, once you know what a customer is worth (lifetime value) and what one costs to acquire."
+  },
+  {
    "id": "concepts/side-project#1",
    "page": "concepts/side-project",
    "kind": "recall",
@@ -251,6 +447,286 @@
    "kind": "recall",
    "q": "Name two ways the author suggests to stretch limited side-project hours.",
    "a": "Any two of: automate or delegate, outsource back-office work (billing, accounting), find partners for missing skills."
+  },
+  {
+   "id": "critiques/criticism#1",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "For what kind of product is customer validation strongest, and for what kind weakest?",
+   "a": "Strongest for better ways to do a known job; weakest for entirely new categories that customers can't imagine."
+  },
+  {
+   "id": "critiques/criticism#2",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "What is survivorship bias in startup case studies?",
+   "a": "Drawing lessons only from the companies that survived, though many failed ones followed the same advice."
+  },
+  {
+   "id": "critiques/criticism#3",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "What is Thiel's objection to lean-startup thinking?",
+   "a": "That great companies come from a definite vision no interview would confirm, and incremental testing leads to small, crowded markets."
+  },
+  {
+   "id": "term#1",
+   "page": "chapters/03-market-risk",
+   "kind": "term",
+   "q": "Market risk (tržno tveganje)",
+   "a": "the risk that nobody wants the product enough to pay; the usual reason startups fail."
+  },
+  {
+   "id": "term#2",
+   "page": "chapters/03-market-risk",
+   "kind": "term",
+   "q": "Technical risk (tehnično tveganje)",
+   "a": "the risk that the product can't be built; engineers tend to test it first because they enjoy it."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "term",
+   "q": "Assumption (predpostavka)",
+   "a": "a guess an idea rests on: about the problem, the price, the channel, behaviour, feasibility or the segment."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "term",
+   "q": "Ladder of evidence (lestvica dokazov)",
+   "a": "from a guess, anecdotes, interviews and observed behaviour up to money paid, the strongest proof."
+  },
+  {
+   "id": "term#5",
+   "page": "practices/customer-interviews",
+   "kind": "term",
+   "q": "Problem interview (pogovor o težavi)",
+   "a": "a conversation about the prospect's past behaviour and current workaround, without pitching the idea."
+  },
+  {
+   "id": "term#6",
+   "page": "practices/customer-interviews",
+   "kind": "term",
+   "q": "The Mom Test (materin test)",
+   "a": "Fitzpatrick's rule: ask questions that even someone who loves you can't answer with a polite lie."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/side-project",
+   "kind": "term",
+   "q": "Side project (stranski projekt)",
+   "a": "an idea tested next to a day job, with a fixed weekly time budget and a revenue target."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/idea-filter",
+   "kind": "term",
+   "q": "Founder–market fit (ujemanje ustanovitelja in trga)",
+   "a": "you have the problem, can build the solution and can reach the people who have it."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/audience-first",
+   "kind": "term",
+   "q": "Audience (občinstvo)",
+   "a": "followers, a newsletter or a waitlist built before the product; a stock that fills slowly."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/customer-segment",
+   "kind": "term",
+   "q": "Customer segment (segment strank)",
+   "a": "a group with the same need, the same way of buying and the same channel."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/customer-segment",
+   "kind": "term",
+   "q": "Beachhead (mostišče)",
+   "a": "Moore's term: one niche you win completely before moving to the next."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/ideal-customer",
+   "kind": "term",
+   "q": "Early adopter (zgodnji uporabnik)",
+   "a": "a customer who feels the pain sharply, looks for a fix and forgives a rough first version."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/ideal-customer",
+   "kind": "term",
+   "q": "Earlyvangelist (zgodnji zagovornik)",
+   "a": "Blank's five rungs: has the problem, knows it, is looking, has hacked a fix, has a budget."
+  },
+  {
+   "id": "term#14",
+   "page": "chapters/06-ideal-customer",
+   "kind": "term",
+   "q": "Ideal customer (idealna stranka)",
+   "a": "one real person inside the segment for whom you design, write and sell."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/positioning-and-design",
+   "kind": "term",
+   "q": "Positioning statement (stavek o pozicioniranju)",
+   "a": "for [customer] who [need], [product] is a [category] that [benefit]; unlike [alternative], it [difference]."
+  },
+  {
+   "id": "term#16",
+   "page": "chapters/07-design",
+   "kind": "term",
+   "q": "Differentiation (razlikovanje)",
+   "a": "saying clearly how you differ from what exists, which matters more than being original."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Minimum viable product (MVP) (najmanjši uporaben izdelek)",
+   "a": "Ries: the version that gives the most validated learning for the least effort."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Ladder of fidelity (lestvica dodelanosti)",
+   "a": "sketch, clickable mockup, manual service, one working feature, product; climb only when needed."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Wizard of Oz test (preizkus čarovnika iz Oza)",
+   "a": "a real front end with the work done by hand behind it, as at early Zappos."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Concierge test (preizkus vratarja)",
+   "a": "doing the job for a few customers by hand, openly, to see whether they keep using it."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/building-the-team",
+   "kind": "term",
+   "q": "Vesting (postopno pridobivanje deleža)",
+   "a": "equity earned over time, usually four years with a one-year cliff."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/scrappy-marketing",
+   "kind": "term",
+   "q": "Things that don't scale (stvari, ki se ne razširijo)",
+   "a": "Paul Graham's advice: win and onboard early customers one by one, by hand."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/presales",
+   "kind": "term",
+   "q": "Pre-sale (prodaja vnaprej)",
+   "a": "payment before the product exists; BizeeBee won three customers at $27 a month a month before launch."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/presales",
+   "kind": "term",
+   "q": "Value-based pricing (cena po vrednosti)",
+   "a": "setting the price by what the problem costs the customer, not by your costs."
+  },
+  {
+   "id": "term#25",
+   "page": "chapters/12-metrics",
+   "kind": "term",
+   "q": "Vanity metric (merilo nečimrnosti)",
+   "a": "a number that looks good but changes no decision (total sign-ups, page views)."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Pirate metrics (AARRR) (piratska merila (AARRR))",
+   "a": "McClure's funnel: acquisition, activation, retention, referral, revenue."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Churn (osip)",
+   "a": "the share of customers who cancel each month; it caps growth at new customers ÷ churn."
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Lifetime value (LTV) (življenjska vrednost stranke)",
+   "a": "about monthly revenue per customer ÷ monthly churn; $27 at 5 % churn gives $540."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Customer acquisition cost (CAC) (strošek pridobitve stranke)",
+   "a": "sales and marketing spend ÷ new customers; LTV should be at least three times CAC."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Cohort (kohorta)",
+   "a": "customers grouped by the month they joined; a flattening retention curve signals product–market fit."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/launch-strategies",
+   "kind": "term",
+   "q": "Staged launch (postopni izid)",
+   "a": "private beta, then paying early customers, then a public launch with their stories."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/funding-options",
+   "kind": "term",
+   "q": "Runway (finančni zrak)",
+   "a": "months left = cash ÷ monthly net burn; $90,000 at $12,000 a month is 7.5 months."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/funding-options",
+   "kind": "term",
+   "q": "Bootstrapping (samofinanciranje)",
+   "a": "growing on revenue and savings instead of outside investors, as Pardot largely did."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/funding-options",
+   "kind": "term",
+   "q": "Accelerator (pospeševalnik)",
+   "a": "a programme (500 Startups, Techstars, Y Combinator) that trades a small stake for money, mentors and a network."
+  },
+  {
+   "id": "term#35",
+   "page": "critiques/criticism",
+   "kind": "term",
+   "q": "Survivorship bias (pristranskost preživelih)",
+   "a": "learning only from companies that survived, though failed ones may have followed the same advice."
+  },
+  {
+   "id": "interviews/founder-interviews#1",
+   "page": "interviews/founder-interviews",
+   "kind": "recall",
+   "q": "Which interviewee's company predicted customer churn from data, and which chapter does that suggest?",
+   "a": "Thomson Nguyen's Framed Data; chapter 12, metrics that matter."
+  },
+  {
+   "id": "interviews/founder-interviews#2",
+   "page": "interviews/founder-interviews",
+   "kind": "recall",
+   "q": "Which interviewee co-founded a marketing-automation company that grew mostly on revenue?",
+   "a": "David Cummings (Pardot), sold to ExactTarget in 2012."
   },
   {
    "id": "practices/customer-interviews#1",
@@ -395,6 +871,104 @@
    "a": "Skica, maketa za klikanje, ročna storitev za pravim vmesnikom, ena delujoča funkcija, izdelek."
   },
   {
+   "id": "chapters/09-team#1",
+   "page": "chapters/09-team",
+   "kind": "recall",
+   "q": "Kaj lahko zagonsko podjetje inženirjem ponudi namesto plače velikega podjetja?",
+   "a": "Jasno težavo, resnično lastništvo (delež in odgovornost), hitro učenje in dobre sodelavce."
+  },
+  {
+   "id": "chapters/09-team#2",
+   "page": "chapters/09-team",
+   "kind": "recall",
+   "q": "Kako izbrati naslednjo nalogo s seznama?",
+   "a": "Po tem, kar nauči: prva pride naloga, ki preizkusi najbolj tvegano odprto predpostavko."
+  },
+  {
+   "id": "chapters/10-scrappy-marketing#1",
+   "page": "chapters/10-scrappy-marketing",
+   "kind": "recall",
+   "q": "Koliko od približno 100 podjetij je v avtoričinem primeru odgovorilo in koliko jih je postalo sponzorjev?",
+   "a": "Odgovorilo jih je približno 15, sponzorjev je postalo 7."
+  },
+  {
+   "id": "chapters/10-scrappy-marketing#2",
+   "page": "chapters/10-scrappy-marketing",
+   "kind": "recall",
+   "q": "Kaj pomeni »delaj stvari, ki se ne razširijo« pri zgodnjem trženju?",
+   "a": "Stranke pridobivaj in uvajaj eno za drugo, ročno, preden kar koli avtomatiziraš."
+  },
+  {
+   "id": "chapters/11-first-dollar#1",
+   "page": "chapters/11-first-dollar",
+   "kind": "recall",
+   "q": "Koliko je BizeeBee zaračunal pri prodaji vnaprej in koliko strank se je zavezalo?",
+   "a": "27 $ na mesec; mesec pred izidom so se zavezale tri stranke."
+  },
+  {
+   "id": "chapters/11-first-dollar#2",
+   "page": "chapters/11-first-dollar",
+   "kind": "recall",
+   "q": "Naštej tri razloge, ki jih avtorica navaja za uspeh prodaje vnaprej.",
+   "a": "Vedela je, kaj je strankam pomembno, koristi je opisala z njihovimi izrazi in ponudila brez brezplačnega preizkusa ali predstavitve, le s prikazom začetka."
+  },
+  {
+   "id": "chapters/11-first-dollar#3",
+   "page": "chapters/11-first-dollar",
+   "kind": "recall",
+   "q": "Zakaj je propadel njen posel s kroglicami iz kokic?",
+   "a": "Ni razumela ne trga ne tega, kako z njim zaslužiti."
+  },
+  {
+   "id": "chapters/12-metrics#1",
+   "page": "chapters/12-metrics",
+   "kind": "recall",
+   "q": "Kakšna je razlika med uporabnim merilom in merilom nečimrnosti?",
+   "a": "Uporabno merilo lahko spremeni odločitev; merilo nečimrnosti (skupne prijave, ogledi strani) je le videti dobro."
+  },
+  {
+   "id": "chapters/12-metrics#2",
+   "page": "chapters/12-metrics",
+   "kind": "recall",
+   "q": "Kaj pomenijo črke AARRR?",
+   "a": "Pridobitev (*Acquisition*), aktivacija (*Activation*), zadržanje (*Retention*), priporočilo (*Referral*), prihodek (*Revenue*)."
+  },
+  {
+   "id": "chapters/13-launch#1",
+   "page": "chapters/13-launch",
+   "kind": "recall",
+   "q": "Zakaj izid obravnavati kot akcijo in ne kot en dan?",
+   "a": "Pozornost enega dne hitro zbledi; zaporedje (beta, zgodnje stranke, javni izid) korak za korakom gradi zgodbe in dokaze."
+  },
+  {
+   "id": "chapters/13-launch#2",
+   "page": "chapters/13-launch",
+   "kind": "recall",
+   "q": "Komu naj bo izid namenjen najprej?",
+   "a": "Ljudem, ki že čakajo: občinstvu in strankam iz prodaje vnaprej."
+  },
+  {
+   "id": "chapters/14-working-capital#1",
+   "page": "chapters/14-working-capital",
+   "kind": "recall",
+   "q": "Kako izračunaš finančni zrak?",
+   "a": "Denar na banki ÷ mesečna neto poraba (stroški minus prihodki) = preostali meseci."
+  },
+  {
+   "id": "chapters/14-working-capital#2",
+   "page": "chapters/14-working-capital",
+   "kind": "recall",
+   "q": "Zakaj so stranke najcenejši kapital?",
+   "a": "Njihov denar financira izdelek, ne da bi se odpovedal lastništvu, in hkrati dokazuje povpraševanje."
+  },
+  {
+   "id": "chapters/14-working-capital#3",
+   "page": "chapters/14-working-capital",
+   "kind": "recall",
+   "q": "Kdaj je tvegani kapital primeren za posel?",
+   "a": "Ko obstaja resnična možnost zelo velikega izida; dobičkonosno nišo je bolje financirati s prihodki, prihranki ali posojili."
+  },
+  {
    "id": "concepts/assumptions-and-risk#1",
    "page": "concepts/assumptions-and-risk",
    "kind": "recall",
@@ -437,6 +1011,20 @@
    "a": "Občinstvo je zaloga, ki se polni s časom; zgodnji začetek obdrži dodatne sledilce, ti pa še naprej postajajo stranke."
   },
   {
+   "id": "concepts/building-the-team#1",
+   "page": "concepts/building-the-team",
+   "kind": "recall",
+   "q": "Kaj pomeni postopno pridobivanje deleža z enoletnim pragom?",
+   "a": "Delež se pridobiva (običajno) štiri leta; če oseba odide v prvem letu, ne dobi ničesar."
+  },
+  {
+   "id": "concepts/building-the-team#2",
+   "page": "concepts/building-the-team",
+   "kind": "recall",
+   "q": "Kaj naj ima vsak razvojni cikel?",
+   "a": "Eno vprašanje o strankah in eno merilo, ki nanj odgovori."
+  },
+  {
    "id": "concepts/customer-segment#1",
    "page": "concepts/customer-segment",
    "kind": "recall",
@@ -456,6 +1044,20 @@
    "kind": "recall",
    "q": "Naštej tri od avtoričinih šestih vprašanj o osredotočenosti.",
    "a": "Katera koli tri od: preveč segmentov? funkcije namesto koristi? poznam njihove skupne potrebe? lahko najprej gradim za en segment? mu lahko napišem eno sporočilo? je pokazal, da bo plačal?"
+  },
+  {
+   "id": "concepts/funding-options#1",
+   "page": "concepts/funding-options",
+   "kind": "recall",
+   "q": "Ekipa neto porabi 12.000 $ na mesec in ima 90.000 $. Koliko finančnega zraka ima?",
+   "a": "7,5 meseca."
+  },
+  {
+   "id": "concepts/funding-options#2",
+   "page": "concepts/funding-options",
+   "kind": "recall",
+   "q": "Čemu se ustanovitelj odpove pri tveganem kapitalu v primerjavi s financiranjem s strankami?",
+   "a": "Deležu lastništva in delu nadzora, dobi pa še pritisk na hitro rast; financiranje s strankami lastništva ne stane nič."
   },
   {
    "id": "concepts/idea-filter#1",
@@ -484,6 +1086,41 @@
    "kind": "recall",
    "q": "Zakaj so prijatelji in družina slabe prve stranke?",
    "a": "Težave redko imajo in ne iščejo rešitve, zato je njihovo navdušenje vljudnost, ne povpraševanje."
+  },
+  {
+   "id": "concepts/launch-strategies#1",
+   "page": "concepts/launch-strategies",
+   "kind": "recall",
+   "q": "Kdaj je izid »veliki pok« smiseln?",
+   "a": "Ko ima izdelek pripravljeno zgodbo in zmogljivost za naval, zadržanje pa je že dobro."
+  },
+  {
+   "id": "concepts/launch-strategies#2",
+   "page": "concepts/launch-strategies",
+   "kind": "recall",
+   "q": "Kaj mora biti pripravljeno za teden po izidu?",
+   "a": "Razlog, da se ljudje vrnejo: aktivacija in zadržanje, ne le skok na dan izida."
+  },
+  {
+   "id": "concepts/metrics-that-matter#1",
+   "page": "concepts/metrics-that-matter",
+   "kind": "recall",
+   "q": "Kolikšna je približna življenjska vrednost stranke pri 27 $ na mesec in 5 % mesečnega osipa?",
+   "a": "Približno 540 $ (27 ÷ 0,05)."
+  },
+  {
+   "id": "concepts/metrics-that-matter#2",
+   "page": "concepts/metrics-that-matter",
+   "kind": "recall",
+   "q": "Kaj ti pove krivulja zadržanja kohorte, ki se splošči?",
+   "a": "Nekatere stranke ostanejo za vedno: znak, da je ujemanje izdelka s trgom blizu."
+  },
+  {
+   "id": "concepts/metrics-that-matter#3",
+   "page": "concepts/metrics-that-matter",
+   "kind": "recall",
+   "q": "Kakšno je pogosto pravilo za LTV in CAC?",
+   "a": "LTV vsaj trikrat večji od CAC, CAC pa naj se povrne v približno letu dni."
   },
   {
    "id": "concepts/mvp-scope#1",
@@ -521,6 +1158,41 @@
    "a": "Na ravni vrednosti in poteka: pri opravljenem delu in številu korakov do njega."
   },
   {
+   "id": "concepts/presales#1",
+   "page": "concepts/presales",
+   "kind": "recall",
+   "q": "Zakaj je »plačal bi« šibek dokaz?",
+   "a": "Govorca nič ne stane, zato pogosto izraža vljudnost, ne povpraševanja."
+  },
+  {
+   "id": "concepts/presales#2",
+   "page": "concepts/presales",
+   "kind": "recall",
+   "q": "Zakaj ceniti po vrednosti in ne po stroških?",
+   "a": "Stranka ceno primerja s tem, koliko jo težava stane zdaj, ne s tvojimi stroški."
+  },
+  {
+   "id": "concepts/presales#3",
+   "page": "concepts/presales",
+   "kind": "recall",
+   "q": "Kaj lahko zgodnje stranke dobijo namesto brezplačnega preizkusa?",
+   "a": "Pogoje za zgodnje stranke: trajni popust, besedo pri načrtu razvoja, osebno uvajanje, obljubo vračila denarja."
+  },
+  {
+   "id": "concepts/scrappy-marketing#1",
+   "page": "concepts/scrappy-marketing",
+   "kind": "recall",
+   "q": "Kateri korak je imel v avtoričinem lijaku nagovarjanja najnižji delež?",
+   "a": "Dobiti odgovor: približno 15 od 100; ko je prišlo do klica, jih je privolila približno polovica."
+  },
+  {
+   "id": "concepts/scrappy-marketing#2",
+   "page": "concepts/scrappy-marketing",
+   "kind": "recall",
+   "q": "Kdaj naj v iznajdljivo trženje pridejo plačani oglasi?",
+   "a": "Pozneje, ko veš, koliko je stranka vredna (življenjska vrednost) in koliko stane njena pridobitev."
+  },
+  {
    "id": "concepts/side-project#1",
    "page": "concepts/side-project",
    "kind": "recall",
@@ -533,6 +1205,286 @@
    "kind": "recall",
    "q": "Naštej dva načina, kako po avtorici raztegniti omejene ure stranskega projekta.",
    "a": "Katera koli dva od: avtomatiziraj ali prenesi delo, zaledno delo (obračunavanje, knjigovodstvo) daj zunanjim izvajalcem, poišči partnerje za manjkajoča znanja."
+  },
+  {
+   "id": "critiques/criticism#1",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "Pri kakšnih izdelkih je preverjanje pri strankah najmočnejše in pri kakšnih najšibkejše?",
+   "a": "Najmočnejše pri boljših načinih za znano delo; najšibkejše pri povsem novih kategorijah, ki si jih stranke ne morejo predstavljati."
+  },
+  {
+   "id": "critiques/criticism#2",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "Kaj je pristranskost preživelih pri študijah primerov zagonskih podjetij?",
+   "a": "Nauke jemljemo le iz podjetij, ki so preživela, čeprav so mnoga propadla sledila istim nasvetom."
+  },
+  {
+   "id": "critiques/criticism#3",
+   "page": "critiques/criticism",
+   "kind": "recall",
+   "q": "Kaj je Thielov ugovor proti vitkemu zagonu?",
+   "a": "Da velika podjetja nastanejo iz določene vizije, ki je noben pogovor ne bi potrdil, in da postopno preizkušanje vodi na majhne, natrpane trge."
+  },
+  {
+   "id": "term#1",
+   "page": "chapters/03-market-risk",
+   "kind": "term",
+   "q": "Tržno tveganje (Market risk)",
+   "a": "tveganje, da izdelka nihče ne želi dovolj, da bi plačal; najpogostejši razlog za propad zagonskih podjetij."
+  },
+  {
+   "id": "term#2",
+   "page": "chapters/03-market-risk",
+   "kind": "term",
+   "q": "Tehnično tveganje (Technical risk)",
+   "a": "tveganje, da izdelka ni mogoče zgraditi; inženirji ga radi preizkusijo prvega, ker jih veseli."
+  },
+  {
+   "id": "term#3",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "term",
+   "q": "Predpostavka (Assumption)",
+   "a": "ugibanje, na katerem sloni zamisel: o težavi, ceni, kanalu, vedenju, izvedljivosti ali segmentu."
+  },
+  {
+   "id": "term#4",
+   "page": "concepts/assumptions-and-risk",
+   "kind": "term",
+   "q": "Lestvica dokazov (Ladder of evidence)",
+   "a": "od ugibanja, zgodb, pogovorov in opaženega vedenja do plačanega denarja, najmočnejšega dokaza."
+  },
+  {
+   "id": "term#5",
+   "page": "practices/customer-interviews",
+   "kind": "term",
+   "q": "Pogovor o težavi (Problem interview)",
+   "a": "pogovor o preteklem vedenju možne stranke in njeni zasilni rešitvi, brez predstavljanja zamisli."
+  },
+  {
+   "id": "term#6",
+   "page": "practices/customer-interviews",
+   "kind": "term",
+   "q": "Materin test (The Mom Test)",
+   "a": "Fitzpatrickovo pravilo: postavljaj vprašanja, na katera ti niti nekdo, ki te ima rad, ne more odgovoriti z vljudno lažjo."
+  },
+  {
+   "id": "term#7",
+   "page": "concepts/side-project",
+   "kind": "term",
+   "q": "Stranski projekt (Side project)",
+   "a": "zamisel, preizkušena ob službi, s stalnim tedenskim proračunom časa in ciljem prihodkov."
+  },
+  {
+   "id": "term#8",
+   "page": "concepts/idea-filter",
+   "kind": "term",
+   "q": "Ujemanje ustanovitelja in trga (Founder–market fit)",
+   "a": "težavo imaš sam, rešitev znaš zgraditi in do ljudi, ki jo imajo, lahko prideš."
+  },
+  {
+   "id": "term#9",
+   "page": "concepts/audience-first",
+   "kind": "term",
+   "q": "Občinstvo (Audience)",
+   "a": "sledilci, novičnik ali čakalni seznam, zgrajen pred izdelkom; zaloga, ki se polni počasi."
+  },
+  {
+   "id": "term#10",
+   "page": "concepts/customer-segment",
+   "kind": "term",
+   "q": "Segment strank (Customer segment)",
+   "a": "skupina z isto potrebo, istim načinom nakupa in istim kanalom."
+  },
+  {
+   "id": "term#11",
+   "page": "concepts/customer-segment",
+   "kind": "term",
+   "q": "Mostišče (Beachhead)",
+   "a": "Moorov izraz: ena niša, ki jo popolnoma osvojiš, preden se lotiš naslednje."
+  },
+  {
+   "id": "term#12",
+   "page": "concepts/ideal-customer",
+   "kind": "term",
+   "q": "Zgodnji uporabnik (Early adopter)",
+   "a": "stranka, ki bolečino čuti močno, išče rešitev in odpusti grobo prvo različico."
+  },
+  {
+   "id": "term#13",
+   "page": "concepts/ideal-customer",
+   "kind": "term",
+   "q": "Zgodnji zagovornik (Earlyvangelist)",
+   "a": "Blankovih pet stopnic: ima težavo, ve zanjo, išče, si je skrpal rešitev, ima proračun."
+  },
+  {
+   "id": "term#14",
+   "page": "chapters/06-ideal-customer",
+   "kind": "term",
+   "q": "Idealna stranka (Ideal customer)",
+   "a": "ena resnična oseba v segmentu, za katero oblikuješ, pišeš in prodajaš."
+  },
+  {
+   "id": "term#15",
+   "page": "concepts/positioning-and-design",
+   "kind": "term",
+   "q": "Stavek o pozicioniranju (Positioning statement)",
+   "a": "za [stranko], ki [potrebuje], je [izdelek] [kategorija], ki [korist]; za razliko od [alternative] [razlika]."
+  },
+  {
+   "id": "term#16",
+   "page": "chapters/07-design",
+   "kind": "term",
+   "q": "Razlikovanje (Differentiation)",
+   "a": "jasno povedati, v čem se razlikuješ od obstoječega, kar je pomembnejše od izvirnosti."
+  },
+  {
+   "id": "term#17",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Najmanjši uporaben izdelek (Minimum viable product (MVP))",
+   "a": "Ries: različica, ki da največ potrjenega učenja za najmanj truda."
+  },
+  {
+   "id": "term#18",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Lestvica dodelanosti (Ladder of fidelity)",
+   "a": "skica, maketa za klikanje, ročna storitev, ena delujoča funkcija, izdelek; plezaj le, ko je treba."
+  },
+  {
+   "id": "term#19",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Preizkus čarovnika iz Oza (Wizard of Oz test)",
+   "a": "pravi vmesnik, za katerim delo opraviš ročno, kot pri zgodnjem Zapposu."
+  },
+  {
+   "id": "term#20",
+   "page": "concepts/mvp-scope",
+   "kind": "term",
+   "q": "Preizkus vratarja (Concierge test)",
+   "a": "delo za nekaj strank odkrito opraviš ročno, da vidiš, ali ga še naprej uporabljajo."
+  },
+  {
+   "id": "term#21",
+   "page": "concepts/building-the-team",
+   "kind": "term",
+   "q": "Postopno pridobivanje deleža (Vesting)",
+   "a": "delež, pridobljen s časom, običajno v štirih letih z enoletnim pragom."
+  },
+  {
+   "id": "term#22",
+   "page": "concepts/scrappy-marketing",
+   "kind": "term",
+   "q": "Stvari, ki se ne razširijo (Things that don't scale)",
+   "a": "nasvet Paula Grahama: zgodnje stranke pridobivaj in uvajaj eno za drugo, ročno."
+  },
+  {
+   "id": "term#23",
+   "page": "concepts/presales",
+   "kind": "term",
+   "q": "Prodaja vnaprej (Pre-sale)",
+   "a": "plačilo, preden izdelek obstaja; BizeeBee je mesec pred izidom pridobil tri stranke po 27 $ na mesec."
+  },
+  {
+   "id": "term#24",
+   "page": "concepts/presales",
+   "kind": "term",
+   "q": "Cena po vrednosti (Value-based pricing)",
+   "a": "ceno določiš po tem, koliko težava stane stranko, ne po svojih stroških."
+  },
+  {
+   "id": "term#25",
+   "page": "chapters/12-metrics",
+   "kind": "term",
+   "q": "Merilo nečimrnosti (Vanity metric)",
+   "a": "število, ki je videti dobro, a ne spremeni nobene odločitve (skupne prijave, ogledi strani)."
+  },
+  {
+   "id": "term#26",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Piratska merila (AARRR) (Pirate metrics (AARRR))",
+   "a": "McClurov lijak: pridobitev, aktivacija, zadržanje, priporočilo, prihodek."
+  },
+  {
+   "id": "term#27",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Osip (Churn)",
+   "a": "delež strank, ki vsak mesec odpovedo; rast omeji na nove stranke ÷ osip."
+  },
+  {
+   "id": "term#28",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Življenjska vrednost stranke (Lifetime value (LTV))",
+   "a": "približno mesečni prihodek na stranko ÷ mesečni osip; 27 $ pri 5 % osipa da 540 $."
+  },
+  {
+   "id": "term#29",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Strošek pridobitve stranke (Customer acquisition cost (CAC))",
+   "a": "poraba za prodajo in trženje ÷ nove stranke; LTV naj bo vsaj trikrat večji od CAC."
+  },
+  {
+   "id": "term#30",
+   "page": "concepts/metrics-that-matter",
+   "kind": "term",
+   "q": "Kohorta (Cohort)",
+   "a": "stranke, združene po mesecu prihoda; sploščena krivulja zadržanja kaže na ujemanje izdelka s trgom."
+  },
+  {
+   "id": "term#31",
+   "page": "concepts/launch-strategies",
+   "kind": "term",
+   "q": "Postopni izid (Staged launch)",
+   "a": "zaprta beta, nato plačljive zgodnje stranke, nato javni izid z njihovimi zgodbami."
+  },
+  {
+   "id": "term#32",
+   "page": "concepts/funding-options",
+   "kind": "term",
+   "q": "Finančni zrak (Runway)",
+   "a": "preostali meseci = denar ÷ mesečna neto poraba; 90.000 $ pri 12.000 $ na mesec je 7,5 meseca."
+  },
+  {
+   "id": "term#33",
+   "page": "concepts/funding-options",
+   "kind": "term",
+   "q": "Samofinanciranje (Bootstrapping)",
+   "a": "rast s prihodki in prihranki namesto z zunanjimi vlagatelji, kot je večinoma storil Pardot."
+  },
+  {
+   "id": "term#34",
+   "page": "concepts/funding-options",
+   "kind": "term",
+   "q": "Pospeševalnik (Accelerator)",
+   "a": "program (500 Startups, Techstars, Y Combinator), ki za majhen delež da denar, mentorje in mrežo."
+  },
+  {
+   "id": "term#35",
+   "page": "critiques/criticism",
+   "kind": "term",
+   "q": "Pristranskost preživelih (Survivorship bias)",
+   "a": "učenje le iz podjetij, ki so preživela, čeprav so propadla morda sledila istim nasvetom."
+  },
+  {
+   "id": "interviews/founder-interviews#1",
+   "page": "interviews/founder-interviews",
+   "kind": "recall",
+   "q": "Čigavo podjetje je iz podatkov napovedovalo osip strank in na katero poglavje to kaže?",
+   "a": "Framed Data Thomsona Nguyena; 12. poglavje, merila, ki štejejo."
+  },
+  {
+   "id": "interviews/founder-interviews#2",
+   "page": "interviews/founder-interviews",
+   "kind": "recall",
+   "q": "Kateri sogovornik je soustanovil podjetje za avtomatizacijo trženja, ki je zraslo predvsem s prihodki?",
+   "a": "David Cummings (Pardot), leta 2012 prodan ExactTargetu."
   },
   {
    "id": "practices/customer-interviews#1",

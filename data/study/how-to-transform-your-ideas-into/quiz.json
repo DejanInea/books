@@ -1,0 +1,1220 @@
+{
+  "note": "Vprašanja izbirnega tipa, napisana za ta vodič (vsebina rekonstruirana, glej ⚠️). / Multiple-choice questions written for this guide (content reconstructed, see ⚠️).",
+  "items": [
+    {
+      "chapter": 1,
+      "page": "concepts/idea-filter",
+      "q": {
+        "en": "Why is an existing workaround a good sign for an idea?",
+        "sl": "Zakaj je obstoječa zasilna rešitev dober znak za zamisel?"
+      },
+      "o": [
+        {
+          "en": "It means there is no competition",
+          "sl": "Pomeni, da ni tekmecev"
+        },
+        {
+          "en": "It proves people already spend time or money on the problem",
+          "sl": "Dokazuje, da ljudje za težavo že porabljajo čas ali denar"
+        },
+        {
+          "en": "It makes the product easier to build",
+          "sl": "Izdelek je zaradi nje lažje zgraditi"
+        },
+        {
+          "en": "It guarantees a high price",
+          "sl": "Zagotavlja visoko ceno"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-ideas",
+      "q": {
+        "en": "What does the author say matters more than originality?",
+        "sl": "Kaj je po avtorici pomembnejše od izvirnosti?"
+      },
+      "o": [
+        {
+          "en": "Saying clearly how you differ from what exists",
+          "sl": "Jasno povedati, v čem se razlikuješ od obstoječega"
+        },
+        {
+          "en": "Being first to market",
+          "sl": "Biti prvi na trgu"
+        },
+        {
+          "en": "Keeping the idea secret",
+          "sl": "Zamisel ohraniti v tajnosti"
+        },
+        {
+          "en": "A patent",
+          "sl": "Patent"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-ideas",
+      "q": {
+        "en": "How does the author suggest treating each pitch conversation?",
+        "sl": "Kako avtorica predlaga obravnavati vsak pogovor, v katerem predstaviš zamisel?"
+      },
+      "o": [
+        {
+          "en": "As a sale to close",
+          "sl": "Kot prodajo, ki jo moraš skleniti"
+        },
+        {
+          "en": "As a test of the listener's intelligence",
+          "sl": "Kot preizkus sogovornikove inteligence"
+        },
+        {
+          "en": "As a waste of time until the product exists",
+          "sl": "Kot izgubo časa, dokler izdelek ne obstaja"
+        },
+        {
+          "en": "As a feedback loop that refines the pitch",
+          "sl": "Kot povratno zanko, ki izboljša predstavitev"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 2,
+      "page": "chapters/02-side-project",
+      "q": {
+        "en": "What weekly time budget does the author suggest at minimum for a side business?",
+        "sl": "Kakšen najmanjši tedenski proračun časa avtorica predlaga za stranski posel?"
+      },
+      "o": [
+        {
+          "en": "At least 40 hours",
+          "sl": "Vsaj 40 ur"
+        },
+        {
+          "en": "No fixed amount",
+          "sl": "Brez določenega števila"
+        },
+        {
+          "en": "At least 1–2 hours",
+          "sl": "Vsaj 1–2 uri"
+        },
+        {
+          "en": "Exactly 20 hours",
+          "sl": "Natanko 20 ur"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/side-project",
+      "q": {
+        "en": "At $27 a month, about how many customers make $2,000 a month?",
+        "sl": "Približno koliko strank pri 27 $ na mesec prinese 2.000 $ na mesec?"
+      },
+      "o": [
+        {
+          "en": "27",
+          "sl": "27"
+        },
+        {
+          "en": "75",
+          "sl": "75"
+        },
+        {
+          "en": "200",
+          "sl": "200"
+        },
+        {
+          "en": "2,000",
+          "sl": "2.000"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 2,
+      "page": "concepts/side-project",
+      "q": {
+        "en": "Which is NOT one of the author's ways to stretch side-project hours?",
+        "sl": "Kaj NI eden od avtoričinih načinov, kako raztegniti ure stranskega projekta?"
+      },
+      "o": [
+        {
+          "en": "Quit your job immediately",
+          "sl": "Takoj daj odpoved v službi"
+        },
+        {
+          "en": "Automate or delegate",
+          "sl": "Avtomatiziraj ali prenesi delo"
+        },
+        {
+          "en": "Outsource billing and accounting",
+          "sl": "Obračun in knjigovodstvo daj zunanjim izvajalcem"
+        },
+        {
+          "en": "Find partners for missing skills",
+          "sl": "Poišči partnerje za manjkajoča znanja"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "chapters/03-market-risk",
+      "q": {
+        "en": "What is market risk?",
+        "sl": "Kaj je tržno tveganje?"
+      },
+      "o": [
+        {
+          "en": "The risk that the code has bugs",
+          "sl": "Tveganje, da ima koda hrošče"
+        },
+        {
+          "en": "The risk of a stock-market crash",
+          "sl": "Tveganje zloma borze"
+        },
+        {
+          "en": "The risk that a competitor copies you",
+          "sl": "Tveganje, da te tekmec posnema"
+        },
+        {
+          "en": "The risk that nobody wants the product enough to pay",
+          "sl": "Tveganje, da izdelka nihče ne želi dovolj, da bi plačal"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/assumptions-and-risk",
+      "q": {
+        "en": "In the tool, how is an assumption's risk scored?",
+        "sl": "Kako se v orodju točkuje tveganje predpostavke?"
+      },
+      "o": [
+        {
+          "en": "Importance + evidence",
+          "sl": "Pomembnost + dokazi"
+        },
+        {
+          "en": "Evidence × cost",
+          "sl": "Dokazi × strošek"
+        },
+        {
+          "en": "Importance × (6 − evidence)",
+          "sl": "Pomembnost × (6 − dokazi)"
+        },
+        {
+          "en": "The founder's confidence",
+          "sl": "Ustanoviteljeva samozavest"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/assumptions-and-risk",
+      "q": {
+        "en": "What is the top rung of the ladder of evidence?",
+        "sl": "Kaj je na vrhu lestvice dokazov?"
+      },
+      "o": [
+        {
+          "en": "Positive interviews",
+          "sl": "Pozitivni pogovori"
+        },
+        {
+          "en": "Money paid",
+          "sl": "Plačan denar"
+        },
+        {
+          "en": "Many likes",
+          "sl": "Veliko všečkov"
+        },
+        {
+          "en": "An investor's interest",
+          "sl": "Zanimanje vlagatelja"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 3,
+      "page": "concepts/assumptions-and-risk",
+      "q": {
+        "en": "In the tool's default example, which assumption is riskiest?",
+        "sl": "Katera predpostavka je v privzetem primeru orodja najbolj tvegana?"
+      },
+      "o": [
+        {
+          "en": "They will pay $27 a month",
+          "sl": "Plačali bodo 27 $ na mesec"
+        },
+        {
+          "en": "We can build it in three months",
+          "sl": "Zgradimo ga v treh mesecih"
+        },
+        {
+          "en": "Chains want it too",
+          "sl": "Želijo ga tudi verige"
+        },
+        {
+          "en": "We can reach them cheaply",
+          "sl": "Do njih pridemo poceni"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 3,
+      "page": "practices/customer-interviews",
+      "q": {
+        "en": "Which is a good problem-interview question?",
+        "sl": "Katero je dobro vprašanje v pogovoru o težavi?"
+      },
+      "o": [
+        {
+          "en": "\"Would you use an app that…?\"",
+          "sl": "»Bi uporabljali aplikacijo, ki …?«"
+        },
+        {
+          "en": "\"Do you like my idea?\"",
+          "sl": "»Vam je moja zamisel všeč?«"
+        },
+        {
+          "en": "\"How much would you pay?\"",
+          "sl": "»Koliko bi plačali?«"
+        },
+        {
+          "en": "\"When did this last happen, and what did you do?\"",
+          "sl": "»Kdaj se je to zgodilo zadnjič in kaj ste naredili?«"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 3,
+      "page": "practices/customer-interviews",
+      "q": {
+        "en": "What does the author treat as a sign of low interest?",
+        "sl": "Kaj avtorica jemlje kot znak majhnega zanimanja?"
+      },
+      "o": [
+        {
+          "en": "A request for a discount",
+          "sl": "Prošnjo za popust"
+        },
+        {
+          "en": "Asking for a demo",
+          "sl": "Prošnjo za predstavitev"
+        },
+        {
+          "en": "No follow-up and no questions",
+          "sl": "Ni odziva in ni vprašanj"
+        },
+        {
+          "en": "Criticism of the price",
+          "sl": "Kritiko cene"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 3,
+      "page": "chapters/03-market-risk",
+      "q": {
+        "en": "How did Zappos test demand before holding stock?",
+        "sl": "Kako je Zappos preizkusil povpraševanje, preden je imel zalogo?"
+      },
+      "o": [
+        {
+          "en": "It ran a TV campaign",
+          "sl": "Izvedel je televizijsko akcijo"
+        },
+        {
+          "en": "It posted photos of shoes from local shops and bought pairs after orders",
+          "sl": "Objavil je fotografije čevljev iz lokalnih trgovin in pare kupil po naročilu"
+        },
+        {
+          "en": "It surveyed 10,000 people",
+          "sl": "Anketiral je 10.000 ljudi"
+        },
+        {
+          "en": "It raised venture capital first",
+          "sl": "Najprej je zbral tvegani kapital"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/audience-first",
+      "q": {
+        "en": "In the audience-first simulation, which loop is reinforcing?",
+        "sl": "Katera zanka je v simulaciji Najprej občinstvo krepilna?"
+      },
+      "o": [
+        {
+          "en": "Referrals: customers bring followers who become customers",
+          "sl": "Priporočila: stranke pripeljejo sledilce, ki postanejo stranke"
+        },
+        {
+          "en": "Churn",
+          "sl": "Osip"
+        },
+        {
+          "en": "Followers losing interest",
+          "sl": "Sledilci, ki izgubijo zanimanje"
+        },
+        {
+          "en": "Content marketing",
+          "sl": "Trženje z vsebinami"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/audience-first",
+      "q": {
+        "en": "In the simulation, about how many customers are there three months after launch with an audience-first start vs a late start?",
+        "sl": "Približno koliko strank je v simulaciji tri mesece po izidu pri začetku z občinstvom in koliko pri poznem začetku?"
+      },
+      "o": [
+        {
+          "en": "12 vs 54",
+          "sl": "12 proti 54"
+        },
+        {
+          "en": "About the same",
+          "sl": "Približno enako"
+        },
+        {
+          "en": "300 vs 0",
+          "sl": "300 proti 0"
+        },
+        {
+          "en": "54 vs 12",
+          "sl": "54 proti 12"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 4,
+      "page": "concepts/audience-first",
+      "q": {
+        "en": "What happens in the simulation with audience first but 15 % churn?",
+        "sl": "Kaj se v simulaciji zgodi pri začetku z občinstvom, a 15 % osipa?"
+      },
+      "o": [
+        {
+          "en": "It grows exponentially",
+          "sl": "Raste eksponentno"
+        },
+        {
+          "en": "Churn makes no difference",
+          "sl": "Osip ne vpliva"
+        },
+        {
+          "en": "It ends with fewer customers than a late start with normal churn",
+          "sl": "Konča z manj strankami kot pozni začetek z običajnim osipom"
+        },
+        {
+          "en": "All customers leave in a month",
+          "sl": "Vse stranke odidejo v mesecu dni"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 4,
+      "page": "chapters/04-audience-first",
+      "q": {
+        "en": "What is the trap of building an audience with free content?",
+        "sl": "Kaj je past gradnje občinstva z brezplačnimi vsebinami?"
+      },
+      "o": [
+        {
+          "en": "It costs too much",
+          "sl": "Predrago je"
+        },
+        {
+          "en": "An audience that never pays",
+          "sl": "Občinstvo, ki nikoli ne plača"
+        },
+        {
+          "en": "It reveals the idea to competitors",
+          "sl": "Tekmecem razkrije zamisel"
+        },
+        {
+          "en": "It slows down the code",
+          "sl": "Upočasni kodo"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-customer-segment",
+      "q": {
+        "en": "Why did BizeeBee leave out multi-location features at launch?",
+        "sl": "Zakaj je BizeeBee ob izidu izpustil funkcije za več lokacij?"
+      },
+      "o": [
+        {
+          "en": "A team of four could serve only one segment well",
+          "sl": "Štiričlanska ekipa je dobro stregla le enemu segmentu"
+        },
+        {
+          "en": "Chains refused to pay",
+          "sl": "Verige niso hotele plačati"
+        },
+        {
+          "en": "The law forbade it",
+          "sl": "Prepovedoval jo je zakon"
+        },
+        {
+          "en": "It was technically impossible",
+          "sl": "Tehnično ni bilo mogoče"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 5,
+      "page": "concepts/customer-segment",
+      "q": {
+        "en": "Which is NOT one of the three tests of a real segment?",
+        "sl": "Kaj NI eden od treh preizkusov pravega segmenta?"
+      },
+      "o": [
+        {
+          "en": "The same need",
+          "sl": "Ista potreba"
+        },
+        {
+          "en": "The same way of buying",
+          "sl": "Isti način nakupa"
+        },
+        {
+          "en": "The same channel",
+          "sl": "Isti kanal"
+        },
+        {
+          "en": "The same age group",
+          "sl": "Ista starostna skupina"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 5,
+      "page": "chapters/05-customer-segment",
+      "q": {
+        "en": "What does Geoffrey Moore call the first niche you win completely?",
+        "sl": "Kako Geoffrey Moore imenuje prvo nišo, ki jo popolnoma osvojiš?"
+      },
+      "o": [
+        {
+          "en": "A unicorn",
+          "sl": "Samorog"
+        },
+        {
+          "en": "A moat",
+          "sl": "Jarek"
+        },
+        {
+          "en": "A beachhead",
+          "sl": "Mostišče"
+        },
+        {
+          "en": "A pivot",
+          "sl": "Zasuk"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/ideal-customer",
+      "q": {
+        "en": "Which is the highest of Blank's early-adopter rungs?",
+        "sl": "Katera je najvišja od Blankovih stopnic zgodnjega uporabnika?"
+      },
+      "o": [
+        {
+          "en": "Has the problem",
+          "sl": "Ima težavo"
+        },
+        {
+          "en": "Has or can get a budget",
+          "sl": "Ima ali lahko dobi proračun"
+        },
+        {
+          "en": "Knows they have it",
+          "sl": "Ve, da jo ima"
+        },
+        {
+          "en": "Likes the founder",
+          "sl": "Ima rad ustanovitelja"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 6,
+      "page": "concepts/ideal-customer",
+      "q": {
+        "en": "Why are friends and family poor first customers?",
+        "sl": "Zakaj so prijatelji in družina slabe prve stranke?"
+      },
+      "o": [
+        {
+          "en": "They rarely have the problem, so their enthusiasm is politeness",
+          "sl": "Težave redko imajo, zato je njihovo navdušenje vljudnost"
+        },
+        {
+          "en": "They pay too much",
+          "sl": "Plačajo preveč"
+        },
+        {
+          "en": "They are too critical",
+          "sl": "So preveč kritični"
+        },
+        {
+          "en": "They can't use software",
+          "sl": "Ne znajo uporabljati programja"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 7,
+      "page": "chapters/07-design",
+      "q": {
+        "en": "How did Mint differentiate itself from Quicken?",
+        "sl": "Kako se je Mint razlikoval od Quickna?"
+      },
+      "o": [
+        {
+          "en": "More features",
+          "sl": "Z več funkcijami"
+        },
+        {
+          "en": "A lower price for the same product",
+          "sl": "Z nižjo ceno za isti izdelek"
+        },
+        {
+          "en": "A desktop app",
+          "sl": "Z namizno aplikacijo"
+        },
+        {
+          "en": "Simpler experience: connect accounts, automatic categorisation",
+          "sl": "S preprostejšo izkušnjo: povežeš račune, razvrščanje je samodejno"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 7,
+      "page": "concepts/positioning-and-design",
+      "q": {
+        "en": "In a positioning statement, what is usually the real alternative?",
+        "sl": "Kaj je v stavku o pozicioniranju običajno prava alternativa?"
+      },
+      "o": [
+        {
+          "en": "The biggest competitor",
+          "sl": "Največji tekmec"
+        },
+        {
+          "en": "Doing nothing is never an option",
+          "sl": "Nič ne početi nikoli ni možnost"
+        },
+        {
+          "en": "What the customer does today, e.g. a spreadsheet",
+          "sl": "Kar stranka počne danes, npr. preglednica"
+        },
+        {
+          "en": "A future product",
+          "sl": "Prihodnji izdelek"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/mvp-scope",
+      "q": {
+        "en": "How does Eric Ries define an MVP?",
+        "sl": "Kako Eric Ries opredeli MVP?"
+      },
+      "o": [
+        {
+          "en": "The cheapest possible product",
+          "sl": "Najcenejši mogoč izdelek"
+        },
+        {
+          "en": "The version with the most validated learning for the least effort",
+          "sl": "Različica z največ potrjenega učenja za najmanj truda"
+        },
+        {
+          "en": "A product with every feature in a basic form",
+          "sl": "Izdelek z vsemi funkcijami v osnovni obliki"
+        },
+        {
+          "en": "A slide deck for investors",
+          "sl": "Predstavitev za vlagatelje"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 8,
+      "page": "concepts/mvp-scope",
+      "q": {
+        "en": "What is a Wizard of Oz test?",
+        "sl": "Kaj je preizkus čarovnika iz Oza?"
+      },
+      "o": [
+        {
+          "en": "A real front end with the work done by hand behind it",
+          "sl": "Pravi vmesnik, za katerim delo opraviš ročno"
+        },
+        {
+          "en": "A magic trick at a pitch",
+          "sl": "Čarovniški trik pri predstavitvi"
+        },
+        {
+          "en": "An AI that writes the product",
+          "sl": "Umetna inteligenca, ki napiše izdelek"
+        },
+        {
+          "en": "A survey with hidden questions",
+          "sl": "Anketa s skritimi vprašanji"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 8,
+      "page": "chapters/08-prototype",
+      "q": {
+        "en": "What should decide what goes into a prototype?",
+        "sl": "Kaj naj odloča o tem, kaj gre v prototip?"
+      },
+      "o": [
+        {
+          "en": "Every feature customers requested",
+          "sl": "Vse funkcije, ki so jih stranke zahtevale"
+        },
+        {
+          "en": "What competitors have",
+          "sl": "Kar imajo tekmeci"
+        },
+        {
+          "en": "What is most fun to build",
+          "sl": "Kar je najbolj zabavno graditi"
+        },
+        {
+          "en": "The one assumption it is meant to test",
+          "sl": "Ena predpostavka, ki naj bi jo preizkusil"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 9,
+      "page": "concepts/building-the-team",
+      "q": {
+        "en": "What does vesting with a one-year cliff mean?",
+        "sl": "Kaj pomeni postopno pridobivanje deleža z enoletnim pragom?"
+      },
+      "o": [
+        {
+          "en": "Equity is paid once a year",
+          "sl": "Delež se izplača enkrat na leto"
+        },
+        {
+          "en": "Salaries rise after a year",
+          "sl": "Plače se po letu dni zvišajo"
+        },
+        {
+          "en": "No equity is earned if the person leaves within the first year",
+          "sl": "Če oseba odide v prvem letu, ne dobi deleža"
+        },
+        {
+          "en": "The company must be sold within a year",
+          "sl": "Podjetje mora biti prodano v letu dni"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 9,
+      "page": "chapters/09-team",
+      "q": {
+        "en": "What can a startup offer engineers instead of a big salary?",
+        "sl": "Kaj lahko zagonsko podjetje inženirjem ponudi namesto visoke plače?"
+      },
+      "o": [
+        {
+          "en": "A guaranteed job for life",
+          "sl": "Zagotovljeno službo za vse življenje"
+        },
+        {
+          "en": "A clear problem, ownership, learning and good colleagues",
+          "sl": "Jasno težavo, lastništvo, učenje in dobre sodelavce"
+        },
+        {
+          "en": "Fewer working hours",
+          "sl": "Manj delovnih ur"
+        },
+        {
+          "en": "Nothing; it must match the salary",
+          "sl": "Nič; plačo mora izenačiti"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/scrappy-marketing",
+      "q": {
+        "en": "In the author's outreach campaign, about how many of ~100 targets replied?",
+        "sl": "Koliko od ~100 ciljev je v avtoričini akciji nagovarjanja odgovorilo?"
+      },
+      "o": [
+        {
+          "en": "About 15",
+          "sl": "Približno 15"
+        },
+        {
+          "en": "About 50",
+          "sl": "Približno 50"
+        },
+        {
+          "en": "About 2",
+          "sl": "Približno 2"
+        },
+        {
+          "en": "All of them",
+          "sl": "Vsi"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 10,
+      "page": "chapters/10-scrappy-marketing",
+      "q": {
+        "en": "Whose advice is \"do things that don't scale\"?",
+        "sl": "Čigav je nasvet »delaj stvari, ki se ne razširijo«?"
+      },
+      "o": [
+        {
+          "en": "Peter Thiel",
+          "sl": "Petra Thiela"
+        },
+        {
+          "en": "Henry Ford",
+          "sl": "Henryja Forda"
+        },
+        {
+          "en": "Steve Jobs",
+          "sl": "Steva Jobsa"
+        },
+        {
+          "en": "Paul Graham",
+          "sl": "Paula Grahama"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 10,
+      "page": "concepts/scrappy-marketing",
+      "q": {
+        "en": "When should paid ads come into early marketing?",
+        "sl": "Kdaj naj v zgodnje trženje pridejo plačani oglasi?"
+      },
+      "o": [
+        {
+          "en": "Before the first interview",
+          "sl": "Pred prvim pogovorom"
+        },
+        {
+          "en": "Never",
+          "sl": "Nikoli"
+        },
+        {
+          "en": "Once you know what a customer is worth and costs",
+          "sl": "Ko veš, koliko je stranka vredna in koliko stane"
+        },
+        {
+          "en": "Only on launch day",
+          "sl": "Le na dan izida"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-first-dollar",
+      "q": {
+        "en": "What did BizeeBee charge in its pre-sale?",
+        "sl": "Koliko je BizeeBee zaračunal pri prodaji vnaprej?"
+      },
+      "o": [
+        {
+          "en": "$9 a month",
+          "sl": "9 $ na mesec"
+        },
+        {
+          "en": "$27 a month",
+          "sl": "27 $ na mesec"
+        },
+        {
+          "en": "$270 a year",
+          "sl": "270 $ na leto"
+        },
+        {
+          "en": "Nothing: a free trial",
+          "sl": "Nič: brezplačni preizkus"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 11,
+      "page": "chapters/11-first-dollar",
+      "q": {
+        "en": "What did the author deliberately NOT offer in the pre-sale?",
+        "sl": "Česa avtorica pri prodaji vnaprej namenoma NI ponudila?"
+      },
+      "o": [
+        {
+          "en": "A free trial or demo",
+          "sl": "Brezplačnega preizkusa ali predstavitve"
+        },
+        {
+          "en": "A walkthrough of getting started",
+          "sl": "Prikaza, kako začeti"
+        },
+        {
+          "en": "A monthly price",
+          "sl": "Mesečne cene"
+        },
+        {
+          "en": "Benefits in the customers' terms",
+          "sl": "Koristi z izrazi strank"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 11,
+      "page": "concepts/presales",
+      "q": {
+        "en": "Why is \"I would pay\" weak evidence?",
+        "sl": "Zakaj je »plačal bi« šibek dokaz?"
+      },
+      "o": [
+        {
+          "en": "People always lie",
+          "sl": "Ljudje vedno lažejo"
+        },
+        {
+          "en": "Prices change",
+          "sl": "Cene se spreminjajo"
+        },
+        {
+          "en": "It is illegal to ask",
+          "sl": "Vprašati je nezakonito"
+        },
+        {
+          "en": "It costs the speaker nothing",
+          "sl": "Govorca nič ne stane"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 12,
+      "page": "concepts/metrics-that-matter",
+      "q": {
+        "en": "At $27 a month and 5 % monthly churn, the lifetime value is about…",
+        "sl": "Pri 27 $ na mesec in 5 % mesečnega osipa je življenjska vrednost približno …"
+      },
+      "o": [
+        {
+          "en": "$135",
+          "sl": "135 $"
+        },
+        {
+          "en": "$27",
+          "sl": "27 $"
+        },
+        {
+          "en": "$540",
+          "sl": "540 $"
+        },
+        {
+          "en": "$5,400",
+          "sl": "5.400 $"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 12,
+      "page": "chapters/12-metrics",
+      "q": {
+        "en": "What does the R for retention in AARRR ask?",
+        "sl": "Kaj sprašuje R za zadržanje v AARRR?"
+      },
+      "o": [
+        {
+          "en": "Do they find us?",
+          "sl": "Nas najdejo?"
+        },
+        {
+          "en": "Do they come back?",
+          "sl": "Se vračajo?"
+        },
+        {
+          "en": "Do they pay?",
+          "sl": "Plačajo?"
+        },
+        {
+          "en": "Do they read the blog?",
+          "sl": "Berejo blog?"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 12,
+      "page": "concepts/metrics-that-matter",
+      "q": {
+        "en": "What does a cohort retention curve that flattens suggest?",
+        "sl": "Kaj nakazuje krivulja zadržanja kohorte, ki se splošči?"
+      },
+      "o": [
+        {
+          "en": "Product–market fit is near",
+          "sl": "Ujemanje izdelka s trgom je blizu"
+        },
+        {
+          "en": "The product is failing",
+          "sl": "Izdelek propada"
+        },
+        {
+          "en": "Marketing has stopped",
+          "sl": "Trženje se je ustavilo"
+        },
+        {
+          "en": "Prices are too low",
+          "sl": "Cene so prenizke"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 13,
+      "page": "concepts/launch-strategies",
+      "q": {
+        "en": "What is a staged launch?",
+        "sl": "Kaj je postopni izid?"
+      },
+      "o": [
+        {
+          "en": "One big press day",
+          "sl": "En velik dan z mediji"
+        },
+        {
+          "en": "Launching in several countries at once",
+          "sl": "Izid v več državah hkrati"
+        },
+        {
+          "en": "Launching without telling anyone",
+          "sl": "Izid, ne da bi komu povedal"
+        },
+        {
+          "en": "Private beta, then early customers, then public",
+          "sl": "Zaprta beta, nato zgodnje stranke, nato javno"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 13,
+      "page": "chapters/13-launch",
+      "q": {
+        "en": "Which conference did Mint win in 2007?",
+        "sl": "Na kateri konferenci je Mint leta 2007 zmagal?"
+      },
+      "o": [
+        {
+          "en": "CES",
+          "sl": "CES"
+        },
+        {
+          "en": "Web Summit",
+          "sl": "Web Summit"
+        },
+        {
+          "en": "TechCrunch40",
+          "sl": "TechCrunch40"
+        },
+        {
+          "en": "SXSW",
+          "sl": "SXSW"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 14,
+      "page": "concepts/funding-options",
+      "q": {
+        "en": "With $90,000 and a net burn of $12,000 a month, the runway is…",
+        "sl": "Z 90.000 $ in neto porabo 12.000 $ na mesec je finančni zrak …"
+      },
+      "o": [
+        {
+          "en": "12 months",
+          "sl": "12 mesecev"
+        },
+        {
+          "en": "7.5 months",
+          "sl": "7,5 meseca"
+        },
+        {
+          "en": "3 months",
+          "sl": "3 mesece"
+        },
+        {
+          "en": "90 months",
+          "sl": "90 mesecev"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 14,
+      "page": "chapters/14-working-capital",
+      "q": {
+        "en": "Why are customers called the cheapest capital?",
+        "sl": "Zakaj so stranke najcenejši kapital?"
+      },
+      "o": [
+        {
+          "en": "They fund the product without giving up ownership",
+          "sl": "Izdelek financirajo, ne da bi se odpovedal lastništvu"
+        },
+        {
+          "en": "They never ask for refunds",
+          "sl": "Nikoli ne zahtevajo vračila"
+        },
+        {
+          "en": "Banks lend more to them",
+          "sl": "Banke jim posodijo več"
+        },
+        {
+          "en": "They don't pay taxes",
+          "sl": "Ne plačujejo davkov"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 14,
+      "page": "interviews/founder-interviews",
+      "q": {
+        "en": "Which interviewee co-founded Pardot?",
+        "sl": "Kateri sogovornik je soustanovil Pardot?"
+      },
+      "o": [
+        {
+          "en": "Melody McCloskey",
+          "sl": "Melody McCloskey"
+        },
+        {
+          "en": "Ben Congleton",
+          "sl": "Ben Congleton"
+        },
+        {
+          "en": "Alyssa Ravasio",
+          "sl": "Alyssa Ravasio"
+        },
+        {
+          "en": "David Cummings",
+          "sl": "David Cummings"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 14,
+      "page": "critiques/criticism",
+      "q": {
+        "en": "For which products is customer validation weakest?",
+        "sl": "Pri katerih izdelkih je preverjanje pri strankah najšibkejše?"
+      },
+      "o": [
+        {
+          "en": "Better ways to do a known job",
+          "sl": "Pri boljših načinih za znano delo"
+        },
+        {
+          "en": "Cheap consumer apps",
+          "sl": "Pri poceni aplikacijah za potrošnike"
+        },
+        {
+          "en": "Entirely new categories customers can't imagine",
+          "sl": "Pri povsem novih kategorijah, ki si jih stranke ne morejo predstavljati"
+        },
+        {
+          "en": "Products for small businesses",
+          "sl": "Pri izdelkih za mala podjetja"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 14,
+      "page": "critiques/criticism",
+      "q": {
+        "en": "What is survivorship bias in startup case studies?",
+        "sl": "Kaj je pristranskost preživelih pri študijah primerov zagonskih podjetij?"
+      },
+      "o": [
+        {
+          "en": "Founders surviving burnout",
+          "sl": "Ustanovitelji, ki preživijo izgorelost"
+        },
+        {
+          "en": "Learning only from companies that survived",
+          "sl": "Učenje le iz podjetij, ki so preživela"
+        },
+        {
+          "en": "Investors backing only old companies",
+          "sl": "Vlagatelji, ki podpirajo le stara podjetja"
+        },
+        {
+          "en": "Customers staying too long",
+          "sl": "Stranke, ki ostanejo predolgo"
+        }
+      ],
+      "a": 1
+    }
+  ]
+}
