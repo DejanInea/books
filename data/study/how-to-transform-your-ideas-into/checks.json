@@ -31,6 +31,26 @@
    "text": "Topic from the table of contents; the tactics below are standard *(background)*. Check whether the author uses Femgineer itself (a blog and community that preceded her products) as the example."
   },
   {
+   "page": "chapters/05-customer-segment",
+   "chapter": 5,
+   "text": "The BizeeBee example and the six questions come from the author's 2014 article on pre-sales; check whether the chapter uses them and in what form."
+  },
+  {
+   "page": "chapters/06-ideal-customer",
+   "chapter": 6,
+   "text": "Topic from the table of contents; the early-adopter criteria are Steve Blank's *(background)*. Check whether the author uses a persona template and what is in it."
+  },
+  {
+   "page": "chapters/07-design",
+   "chapter": 7,
+   "text": "Topic from the table of contents and the publisher's promise of \"design and positioning to beat competitors\". The Mint and Airbnb examples are well known *(background)*; check whether and how the author, Mint's founding engineer, tells the Mint story."
+  },
+  {
+   "page": "chapters/08-prototype",
+   "chapter": 8,
+   "text": "Topic from the table of contents and the publisher's promise to \"build only the features people use\"; the fidelity ladder and the cutting rules are background. Check whether the author uses the term MVP or prefers \"prototype\"."
+  },
+  {
    "page": "concepts/assumptions-and-risk",
    "chapter": 3,
    "text": "The scoring (importance × lack of evidence) and the ladder of evidence are a standard lean-startup device *(background)*, not necessarily the author's."
@@ -39,6 +59,11 @@
    "page": "concepts/audience-first",
    "chapter": 4,
    "text": "The model is my illustration of the chapter's advice, not the author's; the rates are invented but plausible for a small software product."
+  },
+  {
+   "page": "concepts/customer-segment",
+   "chapter": 5,
+   "text": "The three tests and the scoring table are standard *(background)*; the six self-check questions are the author's (2014 article)."
   },
   {
    "page": "concepts/idea-filter",
@@ -50,6 +75,21 @@
    "chapter": 1,
    "text": "⚠️ check her own account of why she picked BizeeBee",
    "inline": true
+  },
+  {
+   "page": "concepts/ideal-customer",
+   "chapter": 6,
+   "text": "The five-step ladder is Steve Blank's \"earlyvangelist\" *(background)*; the profile template is mine."
+  },
+  {
+   "page": "concepts/mvp-scope",
+   "chapter": 8,
+   "text": "The ladder and the triage table are standard lean-startup tools *(background)*, not necessarily the author's."
+  },
+  {
+   "page": "concepts/positioning-and-design",
+   "chapter": 7,
+   "text": "The positioning template (Moore) and the three levels of design are background; the worked example is mine."
   },
   {
    "page": "concepts/side-project",
@@ -104,6 +144,26 @@
    "text": "Tema je iz kazala; spodnji prijemi so običajni *(ozadje)*. Preveri, ali avtorica za primer uporabi sam Femgineer (blog in skupnost, ki sta bila pred njenimi izdelki)."
   },
   {
+   "page": "chapters/05-customer-segment",
+   "chapter": 5,
+   "text": "Primer BizeeBee in šest vprašanj sta iz avtoričinega članka o prodaji vnaprej iz leta 2014; preveri, ali ju poglavje uporablja in v kakšni obliki."
+  },
+  {
+   "page": "chapters/06-ideal-customer",
+   "chapter": 6,
+   "text": "Tema je iz kazala; merila za zgodnje uporabnike so od Steva Blanka *(ozadje)*. Preveri, ali avtorica uporablja predlogo za persono in kaj je v njej."
+  },
+  {
+   "page": "chapters/07-design",
+   "chapter": 7,
+   "text": "Tema je iz kazala in iz založnikove obljube o »oblikovanju in pozicioniranju, s katerima premagaš tekmece«. Primera Mint in Airbnb sta znana *(ozadje)*; preveri, ali in kako zgodbo Minta pove avtorica, ki je bila tam prva inženirka."
+  },
+  {
+   "page": "chapters/08-prototype",
+   "chapter": 8,
+   "text": "Tema je iz kazala in iz založnikove obljube, da knjiga pokaže, kako »zgraditi le funkcije, ki jih ljudje uporabljajo«; lestvica dodelanosti in pravila krčenja so ozadje. Preveri, ali avtorica uporablja izraz MVP ali raje »prototip«."
+  },
+  {
    "page": "concepts/assumptions-and-risk",
    "chapter": 3,
    "text": "Točkovanje (pomembnost × pomanjkanje dokazov) in lestvica dokazov sta običajen pripomoček vitkega zagona *(ozadje)*, ne nujno avtoričin."
@@ -112,6 +172,11 @@
    "page": "concepts/audience-first",
    "chapter": 4,
    "text": "Model je moja ponazoritev nasveta iz poglavja, ne avtoričin; stopnje so izmišljene, a verjetne za manjši programski izdelek."
+  },
+  {
+   "page": "concepts/customer-segment",
+   "chapter": 5,
+   "text": "Trije preizkusi in tabela za izbiro so običajni *(ozadje)*; šest vprašanj za samopreverjanje je avtoričinih (članek iz 2014)."
   },
   {
    "page": "concepts/idea-filter",
@@ -123,6 +188,21 @@
    "chapter": 1,
    "text": "⚠️ preveri njeno razlago, zakaj je izbrala BizeeBee",
    "inline": true
+  },
+  {
+   "page": "concepts/ideal-customer",
+   "chapter": 6,
+   "text": "Lestvica s petimi stopnicami je »zgodnji zagovornik« (*earlyvangelist*) Steva Blanka *(ozadje)*; predloga profila je moja."
+  },
+  {
+   "page": "concepts/mvp-scope",
+   "chapter": 8,
+   "text": "Lestvica in tabela za razvrščanje sta običajni orodji vitkega zagona *(ozadje)*, ne nujno avtoričini."
+  },
+  {
+   "page": "concepts/positioning-and-design",
+   "chapter": 7,
+   "text": "Predloga za pozicioniranje (Moore) in tri ravni oblikovanja so ozadje; računski primer je moj."
   },
   {
    "page": "concepts/side-project",

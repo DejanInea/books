@@ -57,6 +57,62 @@
    "a": "An audience that likes the free content but never pays; it has to be the right segment."
   },
   {
+   "id": "chapters/05-customer-segment#1",
+   "page": "chapters/05-customer-segment",
+   "kind": "recall",
+   "q": "Why did BizeeBee leave out features for multi-location studios at launch?",
+   "a": "A team of four could serve only one segment well, so it focused on independent studio owners."
+  },
+  {
+   "id": "chapters/05-customer-segment#2",
+   "page": "chapters/05-customer-segment",
+   "kind": "recall",
+   "q": "What makes a group a segment rather than a demographic?",
+   "a": "A shared need, the same way of buying and a shared channel to reach them."
+  },
+  {
+   "id": "chapters/06-ideal-customer#1",
+   "page": "chapters/06-ideal-customer",
+   "kind": "recall",
+   "q": "Why design for the early adopter rather than the average customer?",
+   "a": "Early adopters feel the pain sharply, look for a fix and forgive a rough first version; the average customer waits for a finished, proven product."
+  },
+  {
+   "id": "chapters/06-ideal-customer#2",
+   "page": "chapters/06-ideal-customer",
+   "kind": "recall",
+   "q": "How does an ideal-customer description help with feature requests?",
+   "a": "You ask whether this particular person needs the feature; if not, it waits."
+  },
+  {
+   "id": "chapters/07-design#1",
+   "page": "chapters/07-design",
+   "kind": "recall",
+   "q": "How did Mint differentiate itself from Quicken?",
+   "a": "By experience rather than features: connect your accounts and spending is categorised automatically, with no manual entry."
+  },
+  {
+   "id": "chapters/07-design#2",
+   "page": "chapters/07-design",
+   "kind": "recall",
+   "q": "Give the parts of a positioning statement.",
+   "a": "For [customer] who [need], [product] is a [category] that [benefit]; unlike [alternative], it [difference]."
+  },
+  {
+   "id": "chapters/08-prototype#1",
+   "page": "chapters/08-prototype",
+   "kind": "recall",
+   "q": "What should decide what goes into a prototype?",
+   "a": "The one assumption it is meant to test; build only what that test needs."
+  },
+  {
+   "id": "chapters/08-prototype#2",
+   "page": "chapters/08-prototype",
+   "kind": "recall",
+   "q": "Name the rungs of the fidelity ladder in order.",
+   "a": "Sketch, clickable mockup, manual service behind a real front end, a single working feature, a product."
+  },
+  {
    "id": "concepts/assumptions-and-risk#1",
    "page": "concepts/assumptions-and-risk",
    "kind": "recall",
@@ -99,6 +155,27 @@
    "a": "The audience is a stock that fills over time; the early start keeps the extra followers it gathered, and they keep converting."
   },
   {
+   "id": "concepts/customer-segment#1",
+   "page": "concepts/customer-segment",
+   "kind": "recall",
+   "q": "What are the three tests of a real segment?",
+   "a": "The same need, the same way of buying, and the same channel to reach them."
+  },
+  {
+   "id": "concepts/customer-segment#2",
+   "page": "concepts/customer-segment",
+   "kind": "recall",
+   "q": "Why does a narrow segment often grow faster than a broad market?",
+   "a": "Its members talk to each other, so word of mouth works inside the group."
+  },
+  {
+   "id": "concepts/customer-segment#3",
+   "page": "concepts/customer-segment",
+   "kind": "recall",
+   "q": "Name three of the author's six focus questions.",
+   "a": "Any three of: too many segments? features instead of benefits? do I know their common needs? can I build for one segment first? can I write one message for it? has it shown it will pay?"
+  },
+  {
    "id": "concepts/idea-filter#1",
    "page": "concepts/idea-filter",
    "kind": "recall",
@@ -111,6 +188,55 @@
    "kind": "recall",
    "q": "Which three filter questions together describe founder–market fit?",
    "a": "Do I have the problem, can I build it, and can I reach the people who have it."
+  },
+  {
+   "id": "concepts/ideal-customer#1",
+   "page": "concepts/ideal-customer",
+   "kind": "recall",
+   "q": "What are Blank's five rungs of an early adopter?",
+   "a": "Has the problem, knows it, is actively looking, has hacked together a solution, has a budget."
+  },
+  {
+   "id": "concepts/ideal-customer#2",
+   "page": "concepts/ideal-customer",
+   "kind": "recall",
+   "q": "Why are friends and family poor first customers?",
+   "a": "They rarely have the problem and are not looking for a fix, so their enthusiasm is politeness, not demand."
+  },
+  {
+   "id": "concepts/mvp-scope#1",
+   "page": "concepts/mvp-scope",
+   "kind": "recall",
+   "q": "What is a Wizard of Oz or concierge prototype?",
+   "a": "A real front end with the work done by hand behind it, so you test use and demand before automating anything."
+  },
+  {
+   "id": "concepts/mvp-scope#2",
+   "page": "concepts/mvp-scope",
+   "kind": "recall",
+   "q": "How does Eric Ries define a minimum viable product?",
+   "a": "The version that gives the most validated learning for the least effort."
+  },
+  {
+   "id": "concepts/mvp-scope#3",
+   "page": "concepts/mvp-scope",
+   "kind": "recall",
+   "q": "In feature triage, where does a feature that was only requested go?",
+   "a": "Later: requests are cheap; build it when people show they need it."
+  },
+  {
+   "id": "concepts/positioning-and-design#1",
+   "page": "concepts/positioning-and-design",
+   "kind": "recall",
+   "q": "In a positioning statement, what is usually the real alternative?",
+   "a": "What the customer does today, often a spreadsheet or paper, rather than a named competitor."
+  },
+  {
+   "id": "concepts/positioning-and-design#2",
+   "page": "concepts/positioning-and-design",
+   "kind": "recall",
+   "q": "On which levels of design can a small team beat an incumbent?",
+   "a": "Value and flow: the job done and the number of steps to it."
   },
   {
    "id": "concepts/side-project#1",
@@ -213,6 +339,62 @@
    "a": "Občinstvo, ki ima rado brezplačne vsebine, a nikoli ne plača; biti mora pravi segment."
   },
   {
+   "id": "chapters/05-customer-segment#1",
+   "page": "chapters/05-customer-segment",
+   "kind": "recall",
+   "q": "Zakaj je BizeeBee ob izidu izpustil funkcije za studie z več lokacijami?",
+   "a": "Štiričlanska ekipa je lahko dobro stregla le enemu segmentu, zato se je osredotočila na lastnike samostojnih studiev."
+  },
+  {
+   "id": "chapters/05-customer-segment#2",
+   "page": "chapters/05-customer-segment",
+   "kind": "recall",
+   "q": "Kaj naredi skupino za segment in ne le za demografsko skupino?",
+   "a": "Skupna potreba, isti način nakupa in skupen kanal, po katerem jih dosežeš."
+  },
+  {
+   "id": "chapters/06-ideal-customer#1",
+   "page": "chapters/06-ideal-customer",
+   "kind": "recall",
+   "q": "Zakaj oblikovati za zgodnjega uporabnika in ne za povprečno stranko?",
+   "a": "Zgodnji uporabniki bolečino čutijo močno, iščejo rešitev in odpustijo grobo prvo različico; povprečna stranka čaka na dokončan, preizkušen izdelek."
+  },
+  {
+   "id": "chapters/06-ideal-customer#2",
+   "page": "chapters/06-ideal-customer",
+   "kind": "recall",
+   "q": "Kako opis idealne stranke pomaga pri prošnjah za nove funkcije?",
+   "a": "Vprašaš, ali to funkcijo potrebuje ta oseba; če ne, počaka."
+  },
+  {
+   "id": "chapters/07-design#1",
+   "page": "chapters/07-design",
+   "kind": "recall",
+   "q": "Kako se je Mint razlikoval od Quickna?",
+   "a": "Z izkušnjo, ne s funkcijami: povežeš račune in poraba se razvrsti samodejno, brez ročnega vnosa."
+  },
+  {
+   "id": "chapters/07-design#2",
+   "page": "chapters/07-design",
+   "kind": "recall",
+   "q": "Naštej dele stavka o pozicioniranju.",
+   "a": "Za [stranko], ki [potrebuje], je [izdelek] [kategorija], ki [korist]; za razliko od [alternative] [razlika]."
+  },
+  {
+   "id": "chapters/08-prototype#1",
+   "page": "chapters/08-prototype",
+   "kind": "recall",
+   "q": "Kaj naj odloča o tem, kaj gre v prototip?",
+   "a": "Ena predpostavka, ki naj bi jo preizkusil; zgradi le tisto, kar ta preizkus potrebuje."
+  },
+  {
+   "id": "chapters/08-prototype#2",
+   "page": "chapters/08-prototype",
+   "kind": "recall",
+   "q": "Naštej stopnice lestvice dodelanosti po vrsti.",
+   "a": "Skica, maketa za klikanje, ročna storitev za pravim vmesnikom, ena delujoča funkcija, izdelek."
+  },
+  {
    "id": "concepts/assumptions-and-risk#1",
    "page": "concepts/assumptions-and-risk",
    "kind": "recall",
@@ -255,6 +437,27 @@
    "a": "Občinstvo je zaloga, ki se polni s časom; zgodnji začetek obdrži dodatne sledilce, ti pa še naprej postajajo stranke."
   },
   {
+   "id": "concepts/customer-segment#1",
+   "page": "concepts/customer-segment",
+   "kind": "recall",
+   "q": "Kateri so trije preizkusi pravega segmenta?",
+   "a": "Ista potreba, isti način nakupa in isti kanal, po katerem jih dosežeš."
+  },
+  {
+   "id": "concepts/customer-segment#2",
+   "page": "concepts/customer-segment",
+   "kind": "recall",
+   "q": "Zakaj ozek segment pogosto raste hitreje kot širok trg?",
+   "a": "Njegovi člani se pogovarjajo med seboj, zato znotraj skupine deluje priporočanje od ust do ust."
+  },
+  {
+   "id": "concepts/customer-segment#3",
+   "page": "concepts/customer-segment",
+   "kind": "recall",
+   "q": "Naštej tri od avtoričinih šestih vprašanj o osredotočenosti.",
+   "a": "Katera koli tri od: preveč segmentov? funkcije namesto koristi? poznam njihove skupne potrebe? lahko najprej gradim za en segment? mu lahko napišem eno sporočilo? je pokazal, da bo plačal?"
+  },
+  {
    "id": "concepts/idea-filter#1",
    "page": "concepts/idea-filter",
    "kind": "recall",
@@ -267,6 +470,55 @@
    "kind": "recall",
    "q": "Katera tri vprašanja sita skupaj opisujejo ujemanje ustanovitelja in trga?",
    "a": "Imam težavo, jo znam zgraditi in pridem do ljudi, ki jo imajo."
+  },
+  {
+   "id": "concepts/ideal-customer#1",
+   "page": "concepts/ideal-customer",
+   "kind": "recall",
+   "q": "Katerih je Blankovih pet stopnic zgodnjega uporabnika?",
+   "a": "Ima težavo, ve zanjo, dejavno išče rešitev, si je sam skrpal rešitev, ima proračun."
+  },
+  {
+   "id": "concepts/ideal-customer#2",
+   "page": "concepts/ideal-customer",
+   "kind": "recall",
+   "q": "Zakaj so prijatelji in družina slabe prve stranke?",
+   "a": "Težave redko imajo in ne iščejo rešitve, zato je njihovo navdušenje vljudnost, ne povpraševanje."
+  },
+  {
+   "id": "concepts/mvp-scope#1",
+   "page": "concepts/mvp-scope",
+   "kind": "recall",
+   "q": "Kaj je prototip »čarovnik iz Oza« ali »vratar«?",
+   "a": "Pravi vmesnik, za katerim delo opraviš ročno, tako da uporabo in povpraševanje preizkusiš, preden kar koli avtomatiziraš."
+  },
+  {
+   "id": "concepts/mvp-scope#2",
+   "page": "concepts/mvp-scope",
+   "kind": "recall",
+   "q": "Kako Eric Ries opredeli najmanjši uporaben izdelek?",
+   "a": "Različica, ki da največ potrjenega učenja za najmanj truda."
+  },
+  {
+   "id": "concepts/mvp-scope#3",
+   "page": "concepts/mvp-scope",
+   "kind": "recall",
+   "q": "Kam pri razvrščanju funkcij sodi funkcija, ki je bila le zahtevana?",
+   "a": "Pozneje: zahteve so poceni; zgradi jo, ko ljudje pokažejo, da jo potrebujejo."
+  },
+  {
+   "id": "concepts/positioning-and-design#1",
+   "page": "concepts/positioning-and-design",
+   "kind": "recall",
+   "q": "Kaj je v stavku o pozicioniranju običajno prava alternativa?",
+   "a": "Tisto, kar stranka počne danes, pogosto preglednica ali papir, ne pa imenovan tekmec."
+  },
+  {
+   "id": "concepts/positioning-and-design#2",
+   "page": "concepts/positioning-and-design",
+   "kind": "recall",
+   "q": "Na katerih ravneh oblikovanja lahko majhna ekipa premaga uveljavljenega tekmeca?",
+   "a": "Na ravni vrednosti in poteka: pri opravljenem delu in številu korakov do njega."
   },
   {
    "id": "concepts/side-project#1",

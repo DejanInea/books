@@ -392,3 +392,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Novi študijski vodič (SL+EN) za knjigo Poornime Vijayashanker. Besedilo knjige ni bilo dostopno: vsebina poglavij je rekonstruirana iz kazala, založnikovega opisa, avtoričinih člankov v *Entrepreneur* (2014–2015) in ozadja vitkega zagona; vse strani poglavij imajo nizko zanesljivost in ⚠️ opozorila.
 - Strani: pregled, kako je nastal vodič, pogl. 1–4, sito za zamisli, stranski projekt, predpostavke in tveganje (orodje `risks`), pogovori s strankami, najprej občinstvo (model `saas`, trije grafi: pozni začetek, najprej občinstvo, luknjasto vedro).
 - Novi datoteki: `app/public/study/sw-tools.js`; model `saas` v `models.js`. Preverjeno v jsdom.
+
+## [2026-12-23] enrich | How to Transform Your Ideas into Software Products – faza 2 (II. del, pogl. 5–8)
+- Pogl. 5–8 (SL+EN): segment, idealna stranka, oblikovanje, prototip.
+- Strani: najprej en segment (avtoričinih šest vprašanj iz članka 2014, primer BizeeBee), idealna stranka in zgodnji uporabniki (Blankovih pet stopnic), pozicioniranje in oblikovanje (Moorova predloga, Mint, Airbnb), najmanjši uporaben izdelek (lestvica dodelanosti, razvrščanje funkcij).
+- Preverjeno: build 0 težav, strani, kartice, zemljevid in preverjanja v jsdom.

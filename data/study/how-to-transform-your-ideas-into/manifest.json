@@ -57,6 +57,62 @@
     "confidence": "low"
    }
   },
+  "chapters/05-customer-segment": {
+   "en": {
+    "title": "5. Finding Your Customer Segment",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "5. Iskanje segmenta strank",
+    "type": "chapter",
+    "chapter": 5,
+    "confidence": "low"
+   }
+  },
+  "chapters/06-ideal-customer": {
+   "en": {
+    "title": "6. Identifying Your Ideal Customer",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "6. Prepoznavanje idealne stranke",
+    "type": "chapter",
+    "chapter": 6,
+    "confidence": "low"
+   }
+  },
+  "chapters/07-design": {
+   "en": {
+    "title": "7. Differentiating with Design",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "7. Razlikovanje z oblikovanjem",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "low"
+   }
+  },
+  "chapters/08-prototype": {
+   "en": {
+    "title": "8. What to Put in a Prototype",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "8. Kaj sodi v prototip",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "low"
+   }
+  },
   "concepts/assumptions-and-risk": {
    "en": {
     "title": "Assumptions and risk: what to test first",
@@ -85,6 +141,20 @@
     "confidence": "low"
    }
   },
+  "concepts/customer-segment": {
+   "en": {
+    "title": "One segment first",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Najprej en segment",
+    "type": "concept",
+    "chapter": 5,
+    "confidence": "low"
+   }
+  },
   "concepts/idea-filter": {
    "en": {
     "title": "Paring ideas down: a filter",
@@ -96,6 +166,48 @@
     "title": "Krčenje zamisli: sito",
     "type": "concept",
     "chapter": 1,
+    "confidence": "low"
+   }
+  },
+  "concepts/ideal-customer": {
+   "en": {
+    "title": "The ideal customer and early adopters",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Idealna stranka in zgodnji uporabniki",
+    "type": "concept",
+    "chapter": 6,
+    "confidence": "low"
+   }
+  },
+  "concepts/mvp-scope": {
+   "en": {
+    "title": "The smallest useful product",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Najmanjši uporaben izdelek",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "low"
+   }
+  },
+  "concepts/positioning-and-design": {
+   "en": {
+    "title": "Positioning and design",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "low"
+   },
+   "sl": {
+    "title": "Pozicioniranje in oblikovanje",
+    "type": "concept",
+    "chapter": 7,
     "confidence": "low"
    }
   },

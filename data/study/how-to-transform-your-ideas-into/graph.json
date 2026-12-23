@@ -37,6 +37,42 @@
    }
   },
   {
+   "id": "chapters/05-customer-segment",
+   "type": "chapter",
+   "chapter": 5,
+   "title": {
+    "en": "5. Finding Your Customer Segment",
+    "sl": "5. Iskanje segmenta strank"
+   }
+  },
+  {
+   "id": "chapters/06-ideal-customer",
+   "type": "chapter",
+   "chapter": 6,
+   "title": {
+    "en": "6. Identifying Your Ideal Customer",
+    "sl": "6. Prepoznavanje idealne stranke"
+   }
+  },
+  {
+   "id": "chapters/07-design",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "7. Differentiating with Design",
+    "sl": "7. Razlikovanje z oblikovanjem"
+   }
+  },
+  {
+   "id": "chapters/08-prototype",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "8. What to Put in a Prototype",
+    "sl": "8. Kaj sodi v prototip"
+   }
+  },
+  {
    "id": "concepts/assumptions-and-risk",
    "type": "concept",
    "chapter": 3,
@@ -55,12 +91,48 @@
    }
   },
   {
+   "id": "concepts/customer-segment",
+   "type": "concept",
+   "chapter": 5,
+   "title": {
+    "en": "One segment first",
+    "sl": "Najprej en segment"
+   }
+  },
+  {
    "id": "concepts/idea-filter",
    "type": "concept",
    "chapter": 1,
    "title": {
     "en": "Paring ideas down: a filter",
     "sl": "Krčenje zamisli: sito"
+   }
+  },
+  {
+   "id": "concepts/ideal-customer",
+   "type": "concept",
+   "chapter": 6,
+   "title": {
+    "en": "The ideal customer and early adopters",
+    "sl": "Idealna stranka in zgodnji uporabniki"
+   }
+  },
+  {
+   "id": "concepts/mvp-scope",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "The smallest useful product",
+    "sl": "Najmanjši uporaben izdelek"
+   }
+  },
+  {
+   "id": "concepts/positioning-and-design",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Positioning and design",
+    "sl": "Pozicioniranje in oblikovanje"
    }
   },
   {
@@ -138,6 +210,26 @@
    "index"
   ],
   [
+   "chapters/05-customer-segment",
+   "concepts/customer-segment"
+  ],
+  [
+   "chapters/06-ideal-customer",
+   "concepts/ideal-customer"
+  ],
+  [
+   "chapters/07-design",
+   "concepts/positioning-and-design"
+  ],
+  [
+   "chapters/08-prototype",
+   "concepts/assumptions-and-risk"
+  ],
+  [
+   "chapters/08-prototype",
+   "concepts/mvp-scope"
+  ],
+  [
    "concepts/assumptions-and-risk",
    "index"
   ],
@@ -146,8 +238,20 @@
    "index"
   ],
   [
+   "concepts/customer-segment",
+   "practices/customer-interviews"
+  ],
+  [
    "concepts/idea-filter",
    "index"
+  ],
+  [
+   "concepts/customer-segment",
+   "concepts/positioning-and-design"
+  ],
+  [
+   "concepts/positioning-and-design",
+   "practices/customer-interviews"
   ],
   [
    "concepts/audience-first",
@@ -158,12 +262,36 @@
    "index"
   ],
   [
+   "chapters/05-customer-segment",
+   "index"
+  ],
+  [
+   "chapters/06-ideal-customer",
+   "index"
+  ],
+  [
+   "chapters/07-design",
+   "index"
+  ],
+  [
+   "chapters/08-prototype",
+   "index"
+  ],
+  [
    "concepts/side-project",
    "index"
   ],
   [
    "index",
    "practices/customer-interviews"
+  ],
+  [
+   "concepts/customer-segment",
+   "index"
+  ],
+  [
+   "concepts/mvp-scope",
+   "index"
   ],
   [
    "index",
