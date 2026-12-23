@@ -1,0 +1,307 @@
+{
+  "id": "lifespan-why-we-ageand-why-we",
+  "title": {
+    "en": "Lifespan: Why We Age—and Why We Don't Have To",
+    "sl": "Življenjska doba: zakaj se staramo in zakaj se nam ni treba"
+  },
+  "author": "David A. Sinclair; Matthew D. LaPlante",
+  "year": 2019,
+  "cover": "https://covers.openlibrary.org/b/isbn/9781501191978-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    {
+      "title": {
+        "en": "Introduction",
+        "sl": "Uvod"
+      },
+      "chapters": [
+        "00-introduction"
+      ]
+    },
+    {
+      "title": {
+        "en": "I. What We Know (The Past)",
+        "sl": "I. Kaj vemo (preteklost)"
+      },
+      "chapters": [
+        "01-viva-primordium",
+        "02-demented-pianist",
+        "03-overlooked-epidemic"
+      ]
+    },
+    {
+      "title": {
+        "en": "II. What We're Learning (The Present)",
+        "sl": "II. Česa se učimo (sedanjost)"
+      },
+      "chapters": [
+        "04-longevity-now",
+        "05-better-pill",
+        "06-reprogramming",
+        "07-innovation-engine"
+      ]
+    },
+    {
+      "title": {
+        "en": "III. Where We're Going (The Future)",
+        "sl": "III. Kam gremo (prihodnost)"
+      },
+      "chapters": [
+        "08-shape-of-things",
+        "09-path-forward"
+      ]
+    }
+  ],
+  "chapters": {
+    "00-introduction": {
+      "n": 0,
+      "title": {
+        "en": "Introduction: A Grandmother's Prayer",
+        "sl": "Uvod: babičina molitev"
+      },
+      "pages": [
+        [
+          "concepts/hallmarks-of-aging",
+          "The hallmarks of aging",
+          "Znaki staranja"
+        ]
+      ]
+    },
+    "01-viva-primordium": {
+      "n": 1,
+      "title": {
+        "en": "Viva Primordium",
+        "sl": "Viva Primordium (naj živi prvobitno)"
+      },
+      "pages": [
+        [
+          "concepts/survival-circuit",
+          "The survival circuit",
+          "Krog preživetja"
+        ],
+        [
+          "concepts/information-theory",
+          "The information theory of aging",
+          "Informacijska teorija staranja",
+          "epigenome"
+        ],
+        [
+          "concepts/sirtuins-and-nad",
+          "Sirtuins and NAD⁺",
+          "Sirtuini in NAD⁺"
+        ],
+        [
+          "studies/yeast-and-sir2",
+          "Old yeast, ERCs and Sir2",
+          "Stare kvasovke, ERC in Sir2"
+        ]
+      ]
+    },
+    "02-demented-pianist": {
+      "n": 2,
+      "title": {
+        "en": "The Demented Pianist",
+        "sl": "Dementni pianist"
+      },
+      "pages": [
+        [
+          "concepts/epigenetic-landscape",
+          "The epigenetic landscape",
+          "Epigenetska pokrajina"
+        ],
+        [
+          "concepts/epigenetic-clocks",
+          "Epigenetic clocks",
+          "Epigenetske ure"
+        ],
+        [
+          "studies/ice-mice",
+          "ICE mice",
+          "Miši ICE"
+        ]
+      ]
+    },
+    "03-overlooked-epidemic": {
+      "n": 3,
+      "title": {
+        "en": "The Overlooked Epidemic",
+        "sl": "Spregledana epidemija"
+      },
+      "pages": [
+        [
+          "concepts/aging-as-disease",
+          "Aging as a disease",
+          "Staranje kot bolezen"
+        ],
+        [
+          "concepts/gompertz-law",
+          "The Gompertz law",
+          "Gompertzov zakon",
+          "gompertz"
+        ],
+        [
+          "concepts/healthspan",
+          "Healthspan and lifespan",
+          "Zdrava leta in življenjska doba"
+        ]
+      ]
+    },
+    "04-longevity-now": {
+      "n": 4,
+      "title": {
+        "en": "Longevity Now",
+        "sl": "Dolgoživost zdaj"
+      },
+      "pages": [
+        [
+          "concepts/hormesis",
+          "Hormesis: what doesn't kill you",
+          "Hormeza: kar te ne ubije"
+        ],
+        [
+          "interventions/eating-less",
+          "Eating less and less often",
+          "Jesti manj in manj pogosto"
+        ],
+        [
+          "interventions/protein-and-mtor",
+          "Protein, amino acids and mTOR",
+          "Beljakovine, aminokisline in mTOR"
+        ],
+        [
+          "interventions/exercise-cold-heat",
+          "Exercise, cold and heat",
+          "Gibanje, mraz in vročina"
+        ]
+      ]
+    },
+    "05-better-pill": {
+      "n": 5,
+      "title": {
+        "en": "A Better Pill to Swallow",
+        "sl": "Boljša tableta"
+      },
+      "pages": [
+        [
+          "interventions/rapamycin",
+          "Rapamycin",
+          "Rapamicin"
+        ],
+        [
+          "interventions/metformin",
+          "Metformin",
+          "Metformin"
+        ],
+        [
+          "interventions/nad-boosters",
+          "NAD⁺ boosters (NR, NMN)",
+          "Spodbujevalci NAD⁺ (NR, NMN)"
+        ],
+        [
+          "interventions/resveratrol",
+          "Resveratrol and STACs",
+          "Resveratrol in STAC"
+        ],
+        [
+          "interventions/senolytics",
+          "Senolytics",
+          "Senolitiki"
+        ],
+        [
+          "practices/evidence-ladder",
+          "The evidence ladder",
+          "Lestvica dokazov",
+          "evidence"
+        ]
+      ]
+    },
+    "06-reprogramming": {
+      "n": 6,
+      "title": {
+        "en": "Why You Haven't Seen Anything Yet",
+        "sl": "Še niste videli ničesar"
+      },
+      "pages": [
+        [
+          "concepts/partial-reprogramming",
+          "Partial reprogramming",
+          "Delno reprogramiranje"
+        ],
+        [
+          "studies/optic-nerve",
+          "Restoring sight in old mice",
+          "Povrnjen vid starih miši"
+        ]
+      ]
+    },
+    "07-innovation-engine": {
+      "n": 7,
+      "title": {
+        "en": "The Innovation Engine",
+        "sl": "Motor inovacij"
+      },
+      "pages": [
+        [
+          "concepts/precision-medicine",
+          "Precision medicine and biomarkers",
+          "Natančna medicina in biooznačevalci"
+        ]
+      ]
+    },
+    "08-shape-of-things": {
+      "n": 8,
+      "title": {
+        "en": "The Shape of Things to Come",
+        "sl": "Podoba prihodnosti"
+      },
+      "pages": [
+        [
+          "concepts/population",
+          "Population and resources",
+          "Prebivalstvo in viri"
+        ],
+        [
+          "concepts/longevity-economics",
+          "The economics of longer lives",
+          "Ekonomija daljšega življenja"
+        ]
+      ]
+    },
+    "09-path-forward": {
+      "n": 9,
+      "title": {
+        "en": "A Path Forward",
+        "sl": "Pot naprej"
+      },
+      "pages": [
+        [
+          "concepts/ethics-and-equality",
+          "Ethics, equality and death",
+          "Etika, enakost in smrt"
+        ],
+        [
+          "practices/sinclair-regimen",
+          "What Sinclair does",
+          "Kaj počne Sinclair"
+        ],
+        [
+          "critiques/scientific-criticism",
+          "Scientific criticism of the book",
+          "Znanstvene kritike knjige"
+        ]
+      ]
+    }
+  },
+  "sims": [
+    [
+      "epigenome",
+      "concepts/information-theory"
+    ],
+    [
+      "gompertz",
+      "concepts/gompertz-law"
+    ]
+  ]
+}

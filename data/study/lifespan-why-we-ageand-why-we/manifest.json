@@ -1,0 +1,229 @@
+{
+ "book": "lifespan-why-we-ageand-why-we",
+ "pages": {
+  "chapters/00-introduction": {
+   "en": {
+    "title": "Introduction: A Grandmother's Prayer",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Uvod: babičina molitev",
+    "type": "chapter",
+    "chapter": 0,
+    "confidence": "medium"
+   }
+  },
+  "chapters/01-viva-primordium": {
+   "en": {
+    "title": "Ch. 1 Viva Primordium",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "1. pogl. Viva Primordium",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "chapters/02-demented-pianist": {
+   "en": {
+    "title": "Ch. 2 The Demented Pianist",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "2. pogl. Dementni pianist",
+    "type": "chapter",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "chapters/03-overlooked-epidemic": {
+   "en": {
+    "title": "Ch. 3 The Overlooked Epidemic",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "3. pogl. Spregledana epidemija",
+    "type": "chapter",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/aging-as-disease": {
+   "en": {
+    "title": "Aging as a disease",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Staranje kot bolezen",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "medium"
+   }
+  },
+  "concepts/epigenetic-clocks": {
+   "en": {
+    "title": "Epigenetic clocks",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Epigenetske ure",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/epigenetic-landscape": {
+   "en": {
+    "title": "The epigenetic landscape",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Epigenetska pokrajina",
+    "type": "concept",
+    "chapter": 2,
+    "confidence": "high"
+   }
+  },
+  "concepts/gompertz-law": {
+   "en": {
+    "title": "The Gompertz law",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Gompertzov zakon",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "concepts/hallmarks-of-aging": {
+   "en": {
+    "title": "The hallmarks of aging",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Znaki staranja",
+    "type": "concept",
+    "chapter": 0,
+    "confidence": "high"
+   }
+  },
+  "concepts/healthspan": {
+   "en": {
+    "title": "Healthspan and lifespan",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Zdrava leta in življenjska doba",
+    "type": "concept",
+    "chapter": 3,
+    "confidence": "high"
+   }
+  },
+  "concepts/information-theory": {
+   "en": {
+    "title": "The information theory of aging",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Informacijska teorija staranja",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/sirtuins-and-nad": {
+   "en": {
+    "title": "Sirtuins and NAD⁺",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Sirtuini in NAD⁺",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/survival-circuit": {
+   "en": {
+    "title": "The survival circuit",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Krog preživetja",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "Lifespan: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Lifespan: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
+  "studies/ice-mice": {
+   "en": {
+    "title": "ICE mice",
+    "type": "study",
+    "chapter": 2,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Miši ICE",
+    "type": "study",
+    "chapter": 2,
+    "confidence": "medium"
+   }
+  },
+  "studies/yeast-and-sir2": {
+   "en": {
+    "title": "Old yeast, ERCs and Sir2",
+    "type": "study",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Stare kvasovke, ERC in Sir2",
+    "type": "study",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  }
+ }
+}

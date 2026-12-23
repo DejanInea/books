@@ -1,0 +1,692 @@
+{
+ "en": [
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Why does Sinclair open the book with his grandmother's story?",
+   "a": "To show how aging robs a person of everything that makes them themselves, and to raise the question of why we accept aging as natural."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "What are the hallmarks of aging?",
+   "a": "An established list of biological changes with age (DNA damage, telomeres, epigenome, proteostasis, mitochondria, senescent cells, stem cells, inflammation …), published by López-Otín and colleagues in 2013."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "How does Sinclair change the status of the hallmarks of aging?",
+   "a": "He treats them not as independent causes but as symptoms of one cause: the loss of epigenetic information."
+  },
+  {
+   "id": "chapters/01-viva-primordium#1",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "What does the survival circuit do when DNA is damaged?",
+   "a": "The silencer leaves its post to help repair the DNA and reproduction stops; after the repair the silencer returns and reproduction resumes."
+  },
+  {
+   "id": "chapters/01-viva-primordium#2",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "Why does the survival circuit cause aging?",
+   "a": "Because silencers don't always return to the right place after repairs; with repeated damage the cell loses the information about which genes should be on."
+  },
+  {
+   "id": "chapters/01-viva-primordium#3",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "What did Sinclair and Guarente discover in old yeast in 1997?",
+   "a": "That extrachromosomal rDNA circles (ERCs) accumulate and are one cause of yeast aging, and that Sir2 moves to the nucleolus, so old yeast become sterile."
+  },
+  {
+   "id": "chapters/01-viva-primordium#4",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "Which two kinds of information does the information theory of aging distinguish?",
+   "a": "Digital (the DNA sequence) and analog (the epigenome, which determines which genes are read); aging loses the analog kind."
+  },
+  {
+   "id": "chapters/02-demented-pianist#1",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "What do the piano and the pianist stand for in Sinclair's metaphor?",
+   "a": "The piano is the genome (the same in every cell), the pianist the epigenome, which knows which genes to read; aging is the pianist forgetting the tune."
+  },
+  {
+   "id": "chapters/02-demented-pianist#2",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "In Waddington's landscape, what do the valleys stand for, and what is aging?",
+   "a": "The valleys are cell fates (cell types); aging is when damage pushes marbles over the ridges into the wrong valleys."
+  },
+  {
+   "id": "chapters/02-demented-pianist#3",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "What's the point of the ICE mouse experiment?",
+   "a": "To trigger DNA breaks without mutations; if the mice still age faster, the cause is a loss of epigenetic information, not mutations."
+  },
+  {
+   "id": "chapters/02-demented-pianist#4",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "Why doesn't an epigenetic clock prove the cause of aging?",
+   "a": "Because it measures a correlation between methylation and age; it doesn't tell us whether those sites cause aging."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#1",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "What does Sinclair mean by the \"whack-a-mole\" metaphor?",
+   "a": "That medicine treats the diseases of aging one at a time; when we cure one, another kills us, so each cure adds few years."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#2",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "According to Olshansky and colleagues (1990), how many years would eliminating cancer add?",
+   "a": "About three years of life expectancy."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#3",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "Why does Sinclair argue for officially classifying aging as a disease?",
+   "a": "Because it would allow clinical trials, insurance and the development of drugs against aging itself."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#4",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "What goal does Sinclair set alongside a longer life?",
+   "a": "A longer healthy life: a shorter period of illness at the end of life."
+  },
+  {
+   "id": "concepts/aging-as-disease#1",
+   "page": "concepts/aging-as-disease",
+   "kind": "recall",
+   "q": "What are the three parts of Sinclair's argument that aging is a disease?",
+   "a": "Aging causes decline, suffering and death; it has a definable mechanism; it can be influenced."
+  },
+  {
+   "id": "concepts/aging-as-disease#2",
+   "page": "concepts/aging-as-disease",
+   "kind": "recall",
+   "q": "Why isn't aging a disease under Boorse's definition?",
+   "a": "Because disease is a departure from the species' normal functioning, and aging is normal."
+  },
+  {
+   "id": "concepts/aging-as-disease#3",
+   "page": "concepts/aging-as-disease",
+   "kind": "recall",
+   "q": "How does the TAME trial sidestep the question of whether aging is a disease?",
+   "a": "Its proposed endpoint is delaying several diseases of aging at once, not treating aging as a disease."
+  },
+  {
+   "id": "concepts/epigenetic-clocks#1",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "recall",
+   "q": "What does an epigenetic clock measure, and how is it built?",
+   "a": "A sample's age from the proportion of DNA methylation at selected CpG sites; the model is trained on samples from people of known age using penalised regression."
+  },
+  {
+   "id": "concepts/epigenetic-clocks#2",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "recall",
+   "q": "What's special about Horvath's 2013 clock?",
+   "a": "It works in almost all tissues (trained on 51 tissues, 353 sites) with a median error of about 3.6 years."
+  },
+  {
+   "id": "concepts/epigenetic-clocks#3",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "recall",
+   "q": "Why is it risky to judge interventions only by how much they rejuvenate an epigenetic clock?",
+   "a": "Goodhart's law: when a measure becomes a target, it can be changed without improving health."
+  },
+  {
+   "id": "concepts/epigenetic-landscape#1",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "recall",
+   "q": "Who devised the epigenetic landscape metaphor, and what does the marble stand for?",
+   "a": "Conrad Waddington (1957); the marble is a cell that rolls into one of the valleys (cell types) during development."
+  },
+  {
+   "id": "concepts/epigenetic-landscape#2",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "recall",
+   "q": "What's the difference between full and partial reprogramming in the landscape metaphor?",
+   "a": "Full reprogramming returns the marble to the top (a pluripotent cell); partial returns it to the bottom of its own valley (rejuvenated, but keeps its identity)."
+  },
+  {
+   "id": "concepts/epigenetic-landscape#3",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "recall",
+   "q": "Which layers make up the epigenome?",
+   "a": "DNA methylation, chemical modifications of histones and the three-dimensional structure of chromatin."
+  },
+  {
+   "id": "concepts/gompertz-law#1",
+   "page": "concepts/gompertz-law",
+   "kind": "recall",
+   "q": "What does the Gompertz law say?",
+   "a": "That adult mortality rises exponentially: the probability of dying within a year doubles roughly every eight years."
+  },
+  {
+   "id": "concepts/gompertz-law#2",
+   "page": "concepts/gompertz-law",
+   "kind": "recall",
+   "q": "How many years does curing a disease that causes a quarter of age-related deaths add, and why so few?",
+   "a": "About 3 years (3.1 in the simulation); because exponential growth catches up with a quarter reduction in mortality within ln(4/3)/ln 2 · 8 ≈ 3.3 years."
+  },
+  {
+   "id": "concepts/gompertz-law#3",
+   "page": "concepts/gompertz-law",
+   "kind": "recall",
+   "q": "Why does slowing aging by 20 % from age 60 add less than from birth?",
+   "a": "Because by 60 most biological aging is already behind us; the effect has fewer years to act on."
+  },
+  {
+   "id": "concepts/hallmarks-of-aging#1",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "recall",
+   "q": "Which three criteria must a hallmark of aging meet?",
+   "a": "It appears with age, experimentally aggravating it speeds up aging, and experimentally reducing it slows aging."
+  },
+  {
+   "id": "concepts/hallmarks-of-aging#2",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "recall",
+   "q": "Into which three groups does López-Otín sort the hallmarks of aging?",
+   "a": "Primary (damage), antagonistic (responses to damage) and integrative (consequences)."
+  },
+  {
+   "id": "concepts/hallmarks-of-aging#3",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "recall",
+   "q": "Which hallmark does Sinclair put at the top, and why is that contested?",
+   "a": "Epigenetic alterations; it's contested because the evidence shows their influence, not that the other hallmarks are merely consequences."
+  },
+  {
+   "id": "concepts/healthspan#1",
+   "page": "concepts/healthspan",
+   "kind": "recall",
+   "q": "What's the difference between lifespan and healthspan?",
+   "a": "Lifespan is the number of years lived; healthspan is the years without serious chronic disease or limitations."
+  },
+  {
+   "id": "concepts/healthspan#2",
+   "page": "concepts/healthspan",
+   "kind": "recall",
+   "q": "What is compression of morbidity, and who proposed it?",
+   "a": "A scenario in which illness is delayed more than death, so there are fewer years of illness; James Fries in 1980."
+  },
+  {
+   "id": "concepts/healthspan#3",
+   "page": "concepts/healthspan",
+   "kind": "recall",
+   "q": "Why do data from developed countries support Sinclair's critique of medicine?",
+   "a": "Because life expectancy has grown more than healthy years, meaning medicine mainly extends years of illness."
+  },
+  {
+   "id": "concepts/information-theory#1",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "What is the main source of epigenetic noise according to the information theory of aging?",
+   "a": "The repair of DNA breaks: chromatin factors (sirtuins) leave their posts and don't always return (relocalization of chromatin modifiers, RCM)."
+  },
+  {
+   "id": "concepts/information-theory#2",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "What does the ICE-mice scenario in the simulation show?",
+   "a": "That more DNA breaks with the same genes speed up epigenetic aging: at 50 the epigenetic age is already 66.5."
+  },
+  {
+   "id": "concepts/information-theory#3",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "Why does slowing the loss not turn the clock back in the simulation, while reprogramming does?",
+   "a": "Because slowing only reduces the rate of loss and information still falls; reprogramming pulls the signal back toward the youthful pattern (the backup copy)."
+  },
+  {
+   "id": "concepts/information-theory#4",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "What does Shannon's theory add to Sinclair's hypothesis?",
+   "a": "The idea that a noisy message can be restored if there's redundancy (a backup copy) and an observer who corrects errors."
+  },
+  {
+   "id": "concepts/sirtuins-and-nad#1",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "recall",
+   "q": "What do sirtuins need to work, and why does it matter?",
+   "a": "NAD⁺; because NAD⁺ levels reflect the cell's energy state and decline with age, sirtuins act as sensors and are less active in old age."
+  },
+  {
+   "id": "concepts/sirtuins-and-nad#2",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "recall",
+   "q": "Where in the cell do SIRT3 and SIRT6 work?",
+   "a": "SIRT3 in mitochondria (metabolism), SIRT6 in the nucleus (DNA repair, telomeres)."
+  },
+  {
+   "id": "concepts/sirtuins-and-nad#3",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "recall",
+   "q": "What happened to the evidence that Sir2 extends lifespan in worms and flies?",
+   "a": "In 2011 the effect disappeared once researchers controlled the animals' genetic background; the field shifted toward SIRT6 and NAD⁺."
+  },
+  {
+   "id": "concepts/survival-circuit#1",
+   "page": "concepts/survival-circuit",
+   "kind": "recall",
+   "q": "What does the survival circuit do under stress?",
+   "a": "It stops reproduction and redirects the cell to repair; once the stress passes, reproduction resumes."
+  },
+  {
+   "id": "concepts/survival-circuit#2",
+   "page": "concepts/survival-circuit",
+   "kind": "recall",
+   "q": "What kind of feedback loop is the survival circuit, and where does the damage accumulate?",
+   "a": "A balancing loop that returns the state to equilibrium; each cycle leaves a small error that accumulates as a stock of epigenetic noise."
+  },
+  {
+   "id": "concepts/survival-circuit#3",
+   "page": "concepts/survival-circuit",
+   "kind": "recall",
+   "q": "Why is the survival circuit both a cause and a lever?",
+   "a": "Because the same circuit that loses information through repeated repairs can be switched on with mild stress or molecules to strengthen the defences."
+  },
+  {
+   "id": "studies/ice-mice#1",
+   "page": "studies/ice-mice",
+   "kind": "recall",
+   "q": "What does ICE stand for, and how do ICE mice work?",
+   "a": "*Inducible changes to the epigenome*: the mice carry the enzyme I-PpoI, switched on for a few weeks, which cuts DNA at about twenty sites without mutations."
+  },
+  {
+   "id": "studies/ice-mice#2",
+   "page": "studies/ice-mice",
+   "kind": "recall",
+   "q": "What was found in ICE mice?",
+   "a": "After recovery they showed signs of aging (greying, frailty, poorer cognition, higher epigenetic age) without more mutations; OSK therapy reversed some of the changes."
+  },
+  {
+   "id": "studies/ice-mice#3",
+   "page": "studies/ice-mice",
+   "kind": "recall",
+   "q": "Name two objections to the interpretation of the ICE mouse experiment.",
+   "a": "The breaks are mostly in ribosomal DNA, which may have direct effects; breaks trigger senescence and inflammation, which can cause signs of aging by another route."
+  },
+  {
+   "id": "studies/yeast-and-sir2#1",
+   "page": "studies/yeast-and-sir2",
+   "kind": "recall",
+   "q": "What is yeast replicative lifespan, and how is it measured?",
+   "a": "The number of daughters a mother cell produces before dying (about 25); it's measured by removing and counting daughters by hand under a microscope."
+  },
+  {
+   "id": "studies/yeast-and-sir2#2",
+   "page": "studies/yeast-and-sir2",
+   "kind": "recall",
+   "q": "Why do old yeast become sterile?",
+   "a": "Because the Sir complex moves from the silenced mating-type genes to the nucleolus; genes for both mating types switch on and the cell loses its identity."
+  },
+  {
+   "id": "studies/yeast-and-sir2#3",
+   "page": "studies/yeast-and-sir2",
+   "kind": "recall",
+   "q": "Which part of the yeast findings doesn't carry over to mammals?",
+   "a": "Extrachromosomal rDNA circles (ERCs) don't cause aging in mammals; only the general principle of relocating silencers carries over."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/00-introduction#1",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Zakaj Sinclair začne knjigo z zgodbo o babici?",
+   "a": "Da pokaže, kako staranje človeka oropa vsega, kar ga dela njega, in odpre vprašanje, zakaj staranje sprejemamo kot naravno."
+  },
+  {
+   "id": "chapters/00-introduction#2",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kaj so znaki staranja?",
+   "a": "Uveljavljeni seznam bioloških sprememb ob staranju (poškodbe DNK, telomere, epigenom, proteostaza, mitohondriji, senescentne celice, matične celice, vnetje …), ki so jih López-Otín in sodelavci objavili leta 2013."
+  },
+  {
+   "id": "chapters/00-introduction#3",
+   "page": "chapters/00-introduction",
+   "kind": "recall",
+   "q": "Kako Sinclair spremeni status znakov staranja?",
+   "a": "Ne obravnava jih kot neodvisne vzroke, ampak kot simptome enega vzroka: izgube epigenetske informacije."
+  },
+  {
+   "id": "chapters/01-viva-primordium#1",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "Kaj naredi krog preživetja ob poškodbi DNK?",
+   "a": "Utiševalec zapusti svoje mesto in pomaga popraviti DNK, razmnoževanje se ustavi; po popravilu se utiševalec vrne in razmnoževanje se nadaljuje."
+  },
+  {
+   "id": "chapters/01-viva-primordium#2",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "Zakaj krog preživetja povzroča staranje?",
+   "a": "Ker se utiševalci po popravilih ne vrnejo vedno na pravo mesto; ob ponavljajočih se poškodbah celica izgublja informacijo, kateri geni naj bodo vključeni."
+  },
+  {
+   "id": "chapters/01-viva-primordium#3",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "Kaj sta Sinclair in Guarente leta 1997 odkrila pri starih kvasovkah?",
+   "a": "Da se kopičijo zunajkromosomski obroči rDNK (ERC), ki so eden od vzrokov staranja kvasovk, in da se Sir2 premakne v jedrce, zato stare kvasovke postanejo neplodne."
+  },
+  {
+   "id": "chapters/01-viva-primordium#4",
+   "page": "chapters/01-viva-primordium",
+   "kind": "recall",
+   "q": "Katera dva tipa informacije loči informacijska teorija staranja?",
+   "a": "Digitalno (zaporedje DNK) in analogno (epigenom, ki določa, kateri geni se berejo); s staranjem se izgublja analogna."
+  },
+  {
+   "id": "chapters/02-demented-pianist#1",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "Kaj v Sinclairjevi prispodobi predstavljata klavir in pianist?",
+   "a": "Klavir je genom (enak v vseh celicah), pianist je epigenom, ki ve, katere gene brati; staranje je pianist, ki pozablja melodijo."
+  },
+  {
+   "id": "chapters/02-demented-pianist#2",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "Kaj v Waddingtonovi pokrajini predstavljajo doline in kaj staranje?",
+   "a": "Doline so usode celic (tipi celic); staranje je, ko poškodbe frnikole potisnejo čez grebene v napačne doline."
+  },
+  {
+   "id": "chapters/02-demented-pianist#3",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "Kaj je bistvo poskusa z mišmi ICE?",
+   "a": "Sprožiti prelome DNK brez mutacij; če miši vseeno ostarijo hitreje, je vzrok v izgubi epigenetske informacije, ne v mutacijah."
+  },
+  {
+   "id": "chapters/02-demented-pianist#4",
+   "page": "chapters/02-demented-pianist",
+   "kind": "recall",
+   "q": "Zakaj epigenetska ura ne dokazuje vzroka staranja?",
+   "a": "Ker meri korelacijo med metilacijo in starostjo; ne pove, ali ta mesta staranje povzročajo."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#1",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "Kaj Sinclair pove s prispodobo »udari krta«?",
+   "a": "Da medicina zdravi bolezni staranja eno po eno; ko ozdravimo eno, nas ubije druga, zato vsaka ozdravitev doda malo let."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#2",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "Koliko let bi po Olshanskem in sodelavcih (1990) dodala odprava raka?",
+   "a": "Približno tri leta pričakovane življenjske dobe."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#3",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "Zakaj Sinclair zagovarja uradno opredelitev staranja kot bolezni?",
+   "a": "Ker bi to omogočilo klinične poskuse, zavarovanje in razvoj zdravil proti staranju samemu."
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic#4",
+   "page": "chapters/03-overlooked-epidemic",
+   "kind": "recall",
+   "q": "Kakšen je cilj, ki ga Sinclair postavi poleg daljšega življenja?",
+   "a": "Daljše zdravo življenje: krajše obdobje bolezni ob koncu življenja."
+  },
+  {
+   "id": "concepts/aging-as-disease#1",
+   "page": "concepts/aging-as-disease",
+   "kind": "recall",
+   "q": "Kateri so trije deli Sinclairjevega argumenta, da je staranje bolezen?",
+   "a": "Staranje povzroča upad, trpljenje in smrt; ima opredeljiv mehanizem; nanj je mogoče vplivati."
+  },
+  {
+   "id": "concepts/aging-as-disease#2",
+   "page": "concepts/aging-as-disease",
+   "kind": "recall",
+   "q": "Zakaj po Boorsovi opredelitvi staranje ni bolezen?",
+   "a": "Ker je bolezen odstop od normalnega delovanja vrste, staranje pa je normalno."
+  },
+  {
+   "id": "concepts/aging-as-disease#3",
+   "page": "concepts/aging-as-disease",
+   "kind": "recall",
+   "q": "Kako poskus TAME obide vprašanje, ali je staranje bolezen?",
+   "a": "Kot cilj predlaga odlog več bolezni staranja hkrati, ne zdravljenje staranja kot bolezni."
+  },
+  {
+   "id": "concepts/epigenetic-clocks#1",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "recall",
+   "q": "Kaj meri epigenetska ura in kako jo naredijo?",
+   "a": "Starost vzorca iz deleža metilacije DNK na izbranih mestih CpG; model se nauči na vzorcih ljudi znane starosti s penalizirano regresijo."
+  },
+  {
+   "id": "concepts/epigenetic-clocks#2",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "recall",
+   "q": "Kaj je posebnega pri Horvathovi uri iz leta 2013?",
+   "a": "Deluje v skoraj vseh tkivih (naučena na 51 tkivih, 353 mest) z mediano napako okoli 3,6 leta."
+  },
+  {
+   "id": "concepts/epigenetic-clocks#3",
+   "page": "concepts/epigenetic-clocks",
+   "kind": "recall",
+   "q": "Zakaj je nevarno ukrepe presojati le po tem, koliko pomladijo epigenetsko uro?",
+   "a": "Goodhartov zakon: ko merilo postane cilj, ga lahko spremenimo brez izboljšanja zdravja."
+  },
+  {
+   "id": "concepts/epigenetic-landscape#1",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "recall",
+   "q": "Kdo je avtor prispodobe epigenetske pokrajine in kaj v njej predstavlja frnikola?",
+   "a": "Conrad Waddington (1957); frnikola je celica, ki se med razvojem kotali v eno od dolin (tipov celic)."
+  },
+  {
+   "id": "concepts/epigenetic-landscape#2",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "recall",
+   "q": "Kakšna je razlika med polnim in delnim reprogramiranjem v prispodobi pokrajine?",
+   "a": "Polno reprogramiranje frnikolo vrne na vrh (pluripotentna celica); delno jo vrne na dno njene doline (pomlajena, a ohrani identiteto)."
+  },
+  {
+   "id": "concepts/epigenetic-landscape#3",
+   "page": "concepts/epigenetic-landscape",
+   "kind": "recall",
+   "q": "Iz katerih plasti je sestavljen epigenom?",
+   "a": "Metilacija DNK, kemične spremembe histonov in tridimenzionalna zgradba kromatina."
+  },
+  {
+   "id": "concepts/gompertz-law#1",
+   "page": "concepts/gompertz-law",
+   "kind": "recall",
+   "q": "Kaj pravi Gompertzov zakon?",
+   "a": "Da umrljivost odraslih raste eksponentno: verjetnost smrti v letu se podvoji približno vsakih osem let."
+  },
+  {
+   "id": "concepts/gompertz-law#2",
+   "page": "concepts/gompertz-law",
+   "kind": "recall",
+   "q": "Koliko let doda ozdravitev bolezni, ki povzroča četrtino smrti, povezanih s starostjo, in zakaj tako malo?",
+   "a": "Približno 3 leta (simulacija 3,1); ker zmanjšanje umrljivosti za četrtino eksponentna rast dohiti v ln(4/3)/ln 2 · 8 ≈ 3,3 leta."
+  },
+  {
+   "id": "concepts/gompertz-law#3",
+   "page": "concepts/gompertz-law",
+   "kind": "recall",
+   "q": "Zakaj upočasnitev staranja za 20 % od 60. leta doda manj kot od rojstva?",
+   "a": "Ker je ob 60 večina biološkega staranja že za nami; učinek dobi manj let, na katera deluje."
+  },
+  {
+   "id": "concepts/hallmarks-of-aging#1",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "recall",
+   "q": "Katera tri merila mora izpolniti znak staranja?",
+   "a": "Pojavi se s starostjo, poskusna okrepitev staranje pospeši in poskusno zmanjšanje ga upočasni."
+  },
+  {
+   "id": "concepts/hallmarks-of-aging#2",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "recall",
+   "q": "V katere tri skupine López-Otín razvrsti znake staranja?",
+   "a": "Primarni (poškodbe), antagonistični (odzivi na poškodbe) in integrativni (posledice)."
+  },
+  {
+   "id": "concepts/hallmarks-of-aging#3",
+   "page": "concepts/hallmarks-of-aging",
+   "kind": "recall",
+   "q": "Kateri znak Sinclair postavi na vrh in zakaj je to sporno?",
+   "a": "Epigenetske spremembe; sporno je, ker dokazi kažejo njihov vpliv, ne pa tega, da so drugi znaki le posledica."
+  },
+  {
+   "id": "concepts/healthspan#1",
+   "page": "concepts/healthspan",
+   "kind": "recall",
+   "q": "Kakšna je razlika med življenjsko dobo in zdravimi leti?",
+   "a": "Življenjska doba je število let življenja, zdrava leta so leta brez hujših kroničnih bolezni in omejitev."
+  },
+  {
+   "id": "concepts/healthspan#2",
+   "page": "concepts/healthspan",
+   "kind": "recall",
+   "q": "Kaj je stiskanje obolevnosti in kdo ga je predlagal?",
+   "a": "Scenarij, v katerem se bolezni odložijo bolj kot smrt, zato je let bolezni manj; James Fries leta 1980."
+  },
+  {
+   "id": "concepts/healthspan#3",
+   "page": "concepts/healthspan",
+   "kind": "recall",
+   "q": "Zakaj podatki iz razvitih držav podpirajo Sinclairjevo kritiko medicine?",
+   "a": "Ker se je življenjska doba podaljšala bolj kot zdrava leta, kar pomeni, da medicina podaljšuje predvsem leta bolezni."
+  },
+  {
+   "id": "concepts/information-theory#1",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "Kaj je glavni vir epigenetskega šuma po informacijski teoriji staranja?",
+   "a": "Popravila prelomov DNK: kromatinski dejavniki (sirtuini) zapustijo svoja mesta in se ne vrnejo vedno (premeščanje kromatinskih modifikatorjev, RCM)."
+  },
+  {
+   "id": "concepts/information-theory#2",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "Kaj pokaže scenarij z mišmi ICE v simulaciji?",
+   "a": "Da več prelomov DNK pri enakih genih pospeši epigenetsko staranje: pri 50 letih je epigenetska starost že 66,5."
+  },
+  {
+   "id": "concepts/information-theory#3",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "Zakaj upočasnitev izgube v simulaciji ne zavrti ure nazaj, reprogramiranje pa jo?",
+   "a": "Ker upočasnitev le zmanjša hitrost izgube, informacija pa še vedno pada; reprogramiranje signal vleče nazaj proti mladostnemu vzorcu (varnostni kopiji)."
+  },
+  {
+   "id": "concepts/information-theory#4",
+   "page": "concepts/information-theory",
+   "kind": "recall",
+   "q": "Kaj Shannonova teorija doda Sinclairjevi hipotezi?",
+   "a": "Idejo, da je šumno sporočilo mogoče obnoviti, če obstaja redundanca (varnostna kopija) in opazovalec, ki popravlja napake."
+  },
+  {
+   "id": "concepts/sirtuins-and-nad#1",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "recall",
+   "q": "Kaj sirtuini potrebujejo za delovanje in zakaj je to pomembno?",
+   "a": "NAD⁺; ker raven NAD⁺ odraža energijsko stanje celice in s starostjo upada, sirtuini delujejo kot senzor in so v starosti manj dejavni."
+  },
+  {
+   "id": "concepts/sirtuins-and-nad#2",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "recall",
+   "q": "Kje v celici delujeta SIRT3 in SIRT6?",
+   "a": "SIRT3 v mitohondrijih (presnova), SIRT6 v jedru (popravilo DNK, telomere)."
+  },
+  {
+   "id": "concepts/sirtuins-and-nad#3",
+   "page": "concepts/sirtuins-and-nad",
+   "kind": "recall",
+   "q": "Kaj se je zgodilo z dokazi, da Sir2 podaljša življenje črvov in muh?",
+   "a": "Leta 2011 je učinek izginil, ko so raziskovalci nadzorovali genetsko ozadje živali; polje se je preusmerilo na SIRT6 in NAD⁺."
+  },
+  {
+   "id": "concepts/survival-circuit#1",
+   "page": "concepts/survival-circuit",
+   "kind": "recall",
+   "q": "Kaj krog preživetja naredi ob stresu?",
+   "a": "Ustavi razmnoževanje in celico preusmeri v popravilo; ko stres mine, se razmnoževanje nadaljuje."
+  },
+  {
+   "id": "concepts/survival-circuit#2",
+   "page": "concepts/survival-circuit",
+   "kind": "recall",
+   "q": "Kakšna povratna zanka je krog preživetja in kje se kopiči škoda?",
+   "a": "Uravnoteževalna zanka, ki vrača stanje v ravnovesje; vsak cikel pusti majhno napako, ki se kopiči kot zaloga epigenetskega šuma."
+  },
+  {
+   "id": "concepts/survival-circuit#3",
+   "page": "concepts/survival-circuit",
+   "kind": "recall",
+   "q": "Zakaj je krog preživetja hkrati vzrok in vzvod?",
+   "a": "Ker isti krog, ki ob ponavljajočih se popravilih izgublja informacijo, lahko z blagim stresom ali molekulami vključimo in okrepimo obrambo."
+  },
+  {
+   "id": "studies/ice-mice#1",
+   "page": "studies/ice-mice",
+   "kind": "recall",
+   "q": "Kaj pomeni kratica ICE in kako miši ICE delujejo?",
+   "a": "*Inducible changes to the epigenome*: miši nosijo encim I-PpoI, ki ga vključijo za nekaj tednov in ki reže DNK na približno dvajsetih mestih brez mutacij."
+  },
+  {
+   "id": "studies/ice-mice#2",
+   "page": "studies/ice-mice",
+   "kind": "recall",
+   "q": "Kaj so ugotovili pri miših ICE?",
+   "a": "Po okrevanju so kazale znake staranja (osivelost, krhkost, slabša kognicija, višja epigenetska starost) brez več mutacij; del sprememb je obrnila terapija OSK."
+  },
+  {
+   "id": "studies/ice-mice#3",
+   "page": "studies/ice-mice",
+   "kind": "recall",
+   "q": "Navedi dva ugovora proti razlagi poskusa z mišmi ICE.",
+   "a": "Prelomi so večinoma v ribosomski DNK, kar lahko vpliva neposredno; prelomi sprožijo senescenco in vnetje, ki lahko povzročita znake staranja po drugi poti."
+  },
+  {
+   "id": "studies/yeast-and-sir2#1",
+   "page": "studies/yeast-and-sir2",
+   "kind": "recall",
+   "q": "Kaj je replikativna življenjska doba kvasovk in kako jo merijo?",
+   "a": "Število hčera, ki jih materinska celica naredi pred smrtjo (okoli 25); merijo jo z ročnim odstranjevanjem in štetjem hčera pod mikroskopom."
+  },
+  {
+   "id": "studies/yeast-and-sir2#2",
+   "page": "studies/yeast-and-sir2",
+   "kind": "recall",
+   "q": "Zakaj stare kvasovke postanejo neplodne?",
+   "a": "Ker se kompleks Sir premakne iz utišanih genov za parjenje v jedrce; vključijo se geni za oba tipa parjenja in celica izgubi identiteto."
+  },
+  {
+   "id": "studies/yeast-and-sir2#3",
+   "page": "studies/yeast-and-sir2",
+   "kind": "recall",
+   "q": "Kateri del odkritij pri kvasovkah se ne prenese na sesalce?",
+   "a": "Zunajkromosomski obroči rDNK (ERC) pri sesalcih ne povzročajo staranja; prenese se le splošno načelo premeščanja utiševalcev."
+  }
+ ]
+}

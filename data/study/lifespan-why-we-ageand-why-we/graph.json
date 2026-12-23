@@ -1,0 +1,306 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/00-introduction",
+   "type": "chapter",
+   "chapter": 0,
+   "title": {
+    "en": "Introduction: A Grandmother's Prayer",
+    "sl": "Uvod: babičina molitev"
+   }
+  },
+  {
+   "id": "chapters/01-viva-primordium",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 Viva Primordium",
+    "sl": "1. pogl. Viva Primordium"
+   }
+  },
+  {
+   "id": "chapters/02-demented-pianist",
+   "type": "chapter",
+   "chapter": 2,
+   "title": {
+    "en": "Ch. 2 The Demented Pianist",
+    "sl": "2. pogl. Dementni pianist"
+   }
+  },
+  {
+   "id": "chapters/03-overlooked-epidemic",
+   "type": "chapter",
+   "chapter": 3,
+   "title": {
+    "en": "Ch. 3 The Overlooked Epidemic",
+    "sl": "3. pogl. Spregledana epidemija"
+   }
+  },
+  {
+   "id": "concepts/aging-as-disease",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Aging as a disease",
+    "sl": "Staranje kot bolezen"
+   }
+  },
+  {
+   "id": "concepts/epigenetic-clocks",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "Epigenetic clocks",
+    "sl": "Epigenetske ure"
+   }
+  },
+  {
+   "id": "concepts/epigenetic-landscape",
+   "type": "concept",
+   "chapter": 2,
+   "title": {
+    "en": "The epigenetic landscape",
+    "sl": "Epigenetska pokrajina"
+   }
+  },
+  {
+   "id": "concepts/gompertz-law",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "The Gompertz law",
+    "sl": "Gompertzov zakon"
+   }
+  },
+  {
+   "id": "concepts/hallmarks-of-aging",
+   "type": "concept",
+   "chapter": 0,
+   "title": {
+    "en": "The hallmarks of aging",
+    "sl": "Znaki staranja"
+   }
+  },
+  {
+   "id": "concepts/healthspan",
+   "type": "concept",
+   "chapter": 3,
+   "title": {
+    "en": "Healthspan and lifespan",
+    "sl": "Zdrava leta in življenjska doba"
+   }
+  },
+  {
+   "id": "concepts/information-theory",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "The information theory of aging",
+    "sl": "Informacijska teorija staranja"
+   }
+  },
+  {
+   "id": "concepts/sirtuins-and-nad",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Sirtuins and NAD⁺",
+    "sl": "Sirtuini in NAD⁺"
+   }
+  },
+  {
+   "id": "concepts/survival-circuit",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "The survival circuit",
+    "sl": "Krog preživetja"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Lifespan: overview",
+    "sl": "Lifespan: pregled"
+   }
+  },
+  {
+   "id": "studies/ice-mice",
+   "type": "study",
+   "chapter": 2,
+   "title": {
+    "en": "ICE mice",
+    "sl": "Miši ICE"
+   }
+  },
+  {
+   "id": "studies/yeast-and-sir2",
+   "type": "study",
+   "chapter": 1,
+   "title": {
+    "en": "Old yeast, ERCs and Sir2",
+    "sl": "Stare kvasovke, ERC in Sir2"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/00-introduction",
+   "chapters/01-viva-primordium"
+  ],
+  [
+   "chapters/00-introduction",
+   "concepts/hallmarks-of-aging"
+  ],
+  [
+   "chapters/00-introduction",
+   "chapters/03-overlooked-epidemic"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "concepts/survival-circuit"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "studies/yeast-and-sir2"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "concepts/sirtuins-and-nad"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "concepts/information-theory"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "chapters/02-demented-pianist"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "concepts/hallmarks-of-aging"
+  ],
+  [
+   "chapters/02-demented-pianist",
+   "concepts/epigenetic-landscape"
+  ],
+  [
+   "chapters/02-demented-pianist",
+   "studies/ice-mice"
+  ],
+  [
+   "chapters/02-demented-pianist",
+   "concepts/epigenetic-clocks"
+  ],
+  [
+   "chapters/02-demented-pianist",
+   "concepts/information-theory"
+  ],
+  [
+   "chapters/03-overlooked-epidemic",
+   "concepts/gompertz-law"
+  ],
+  [
+   "chapters/03-overlooked-epidemic",
+   "concepts/aging-as-disease"
+  ],
+  [
+   "chapters/03-overlooked-epidemic",
+   "concepts/healthspan"
+  ],
+  [
+   "concepts/aging-as-disease",
+   "concepts/gompertz-law"
+  ],
+  [
+   "concepts/aging-as-disease",
+   "concepts/healthspan"
+  ],
+  [
+   "concepts/epigenetic-clocks",
+   "concepts/epigenetic-landscape"
+  ],
+  [
+   "concepts/epigenetic-clocks",
+   "studies/ice-mice"
+  ],
+  [
+   "concepts/epigenetic-landscape",
+   "concepts/information-theory"
+  ],
+  [
+   "concepts/gompertz-law",
+   "concepts/healthspan"
+  ],
+  [
+   "concepts/hallmarks-of-aging",
+   "concepts/information-theory"
+  ],
+  [
+   "concepts/hallmarks-of-aging",
+   "concepts/sirtuins-and-nad"
+  ],
+  [
+   "concepts/information-theory",
+   "studies/ice-mice"
+  ],
+  [
+   "concepts/sirtuins-and-nad",
+   "concepts/survival-circuit"
+  ],
+  [
+   "concepts/sirtuins-and-nad",
+   "studies/yeast-and-sir2"
+  ],
+  [
+   "concepts/information-theory",
+   "concepts/survival-circuit"
+  ],
+  [
+   "chapters/00-introduction",
+   "index"
+  ],
+  [
+   "chapters/01-viva-primordium",
+   "index"
+  ],
+  [
+   "chapters/02-demented-pianist",
+   "index"
+  ],
+  [
+   "chapters/03-overlooked-epidemic",
+   "index"
+  ],
+  [
+   "concepts/hallmarks-of-aging",
+   "index"
+  ],
+  [
+   "concepts/survival-circuit",
+   "index"
+  ],
+  [
+   "concepts/information-theory",
+   "index"
+  ],
+  [
+   "concepts/aging-as-disease",
+   "index"
+  ],
+  [
+   "concepts/gompertz-law",
+   "index"
+  ],
+  [
+   "concepts/information-theory",
+   "studies/yeast-and-sir2"
+  ],
+  [
+   "concepts/survival-circuit",
+   "studies/yeast-and-sir2"
+  ]
+ ]
+}

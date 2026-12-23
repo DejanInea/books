@@ -884,6 +884,84 @@ export const MODELS = {
     },
   },
 
+
+  epigenome: {
+    title: L("The information theory of aging: losing the epigenetic signal", "Informacijska teorija staranja: izguba epigenetskega signala"),
+    time: L("age (years)", "starost (leta)"), duration: 100, dt: 0.05,
+    params: [
+      { id: "breaks", label: L("DNA breaks (× normal rate; ICE mice ≈ 1.5)", "Prelomi DNK (× običajna pogostost; miši ICE ≈ 1,5)"), min: 0.5, max: 2.5, step: 0.1, value: 1 },
+      { id: "repair", label: L("Better restoration after repair (%)", "Boljša obnova po popravilu (%)"), min: 0, max: 50, step: 5, value: 0 },
+      { id: "rpAge", label: L("Start of reprogramming at age (0 = never)", "Začetek reprogramiranja pri starosti (0 = nikoli)"), min: 0, max: 90, step: 5, value: 0 },
+      { id: "rp", label: L("Reprogramming strength (per year)", "Moč reprogramiranja (na leto)"), min: 0.01, max: 0.2, step: 0.01, value: 0.05 },
+    ],
+    // Epigenetic information I (% of youthful signal). Each DNA break pulls chromatin factors (sirtuins) away to help repair;
+    // not all return to their posts, so the signal decays: dI/dt = −c·breaks·(1 − repair)·(1 + age/40)·I. The (1 + age/40) term stands
+    // for falling NAD⁺ with age. Reprogramming (OSK) pulls I back toward the youthful "backup copy": + rp·(100 − I).
+    // c = ln2/160 so that at normal settings I halves by age 80. "Epigenetic age" maps I onto the age at which an untreated
+    // person has the same I. Illustrative only (Claude's model of Sinclair's ch. 1–2 and 6), not fitted to data.
+    init: () => ({ inf: 100, age: 0 }),
+    step(s, p, t, dt) {
+      const c = Math.LN2 / 160;
+      const loss = c * p.breaks * (1 - p.repair / 100) * (1 + t / 40) * s.inf;
+      const reset = p.rpAge > 0 && t >= p.rpAge ? p.rp * (100 - s.inf) : 0;
+      s.inf += (reset - loss) * dt; s.age += dt;
+      return { loss, reset };
+    },
+    series: [
+      { id: "info", label: L("Epigenetic information (% of youth)", "Epigenetska informacija (% mladosti)"), get: (s) => s.inf, wiki: true },
+      { id: "epiage", label: L("Epigenetic age (years)", "Epigenetska starost (leta)"), get: (s) => { const X = -Math.log(s.inf / 100) / (Math.LN2 / 160); return 40 * (Math.sqrt(1 + X / 20) - 1); }, axis: 2, wiki: true },
+      { id: "age", label: L("Calendar age (years)", "Koledarska starost (leta)"), get: (s) => s.age, axis: 2 },
+    ],
+    tryThis: [
+      L("Default: the epigenetic signal falls to 70 % at 50 and halves by 80; epigenetic age equals calendar age by construction.", "Privzeto: epigenetski signal pade na 70 % pri 50 letih in se do 80. leta razpolovi; epigenetska starost je po definiciji enaka koledarski."),
+      L("ICE mice (breaks 1.5): more DNA breaks, the same genes. At 50 the epigenetic age is already 66.5 and at 80 it is 104: aging speeds up without any mutation.", "Miši ICE (prelomi 1,5): več prelomov DNK, isti geni. Pri 50 letih je epigenetska starost že 66,5, pri 80 pa 104: staranje se pospeši brez ene same mutacije."),
+      L("Reprogramming from 50 (strength 0.05): the epigenetic age drops from 50 to 41.6 by 60 and settles near 37–38. Double the strength (0.1) and it settles near 22–24.", "Reprogramiranje od 50. leta (moč 0,05): epigenetska starost pade s 50 na 41,6 do 60. leta in se ustali pri okoli 37–38. Podvoji moč (0,1) in se ustali pri okoli 22–24."),
+      L("Better restoration after repair (30 %) instead of reprogramming: at 80 the epigenetic age is 62.8. Slowing the loss helps, but only resetting turns the clock back.", "Boljša obnova po popravilu (30 %) namesto reprogramiranja: pri 80 letih je epigenetska starost 62,8. Upočasnjena izguba pomaga, nazaj pa uro zavrti le ponastavitev."),
+    ],
+    scenarios: { baseline: {}, ice: { breaks: 1.5 }, reprogram: { rpAge: 50 } },
+    dominance(s, f) {
+      if (f.reset > f.loss) return L("Reprogramming dominates: the signal is being restored faster than it is lost.", "Prevladuje reprogramiranje: signal se obnavlja hitreje, kot se izgublja.");
+      if (f.reset > 0) return L("Balance: reprogramming nearly offsets the loss.", "Ravnovesje: reprogramiranje skoraj nadomesti izgubo.");
+      return L("Noise dominates: every repair leaves a little less of the original signal.", "Prevladuje šum: vsako popravilo pusti malo manj izvirnega signala.");
+    },
+  },
+
+  gompertz: {
+    title: L("Why curing one disease adds little: the Gompertz law", "Zakaj ozdravitev ene bolezni doda malo: Gompertzov zakon"),
+    time: L("age (years)", "starost (leta)"), duration: 120, dt: 0.05,
+    params: [
+      { id: "cure", label: L("Age-related deaths removed (%; cancer ≈ 25)", "Odpravljene smrti, povezane s starostjo (%; rak ≈ 25)"), min: 0, max: 90, step: 5, value: 0 },
+      { id: "slow", label: L("Aging slowed by (%)", "Staranje upočasnjeno za (%)"), min: 0, max: 50, step: 5, value: 0 },
+      { id: "from", label: L("Slowing starts at age", "Upočasnitev začne pri starosti"), min: 0, max: 80, step: 5, value: 0 },
+      { id: "D", label: L("Mortality doubling time (years)", "Čas podvojitve umrljivosti (leta)"), min: 6, max: 12, step: 0.5, value: 8 },
+    ],
+    // Gompertz–Makeham hazard h = A + B·(1 − cure)·e^(g·b), g = ln2/D, with A = 0.0005/year (background deaths) and B = 0.00004.
+    // b = biological age, which advances at (1 − slow) per year from age `from`. Survivors S (%): dS/dt = −h·S.
+    // Expected years lived = ∫S/100 dt (to 120). Defaults give a life expectancy of about 80. Illustrative only (Claude's model).
+    init: () => ({ sv: 100, bio: 0, yrs: 0 }),
+    step(s, p, t, dt) {
+      const g = Math.LN2 / p.D, h = 0.0005 + 0.00004 * (1 - p.cure / 100) * Math.exp(g * s.bio);
+      const deaths = h * s.sv;
+      s.yrs += (s.sv / 100) * dt; s.sv -= deaths * dt; s.bio += (t >= p.from ? 1 - p.slow / 100 : 1) * dt;
+      return { deaths, hazard: h };
+    },
+    series: [
+      { id: "survivors", label: L("Still alive (%)", "Še živih (%)"), get: (s) => s.sv, wiki: true },
+      { id: "years", label: L("Expected years lived so far", "Pričakovana doživeta leta doslej"), get: (s) => s.yrs, axis: 2, wiki: true },
+      { id: "hazard", label: L("Chance of dying this year (%)", "Verjetnost smrti v tem letu (%)"), get: (s, f) => 100 * f.hazard, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (doubling every 8 years): life expectancy about 80.4 years, median age at death 83.8; 31 % reach 90.", "Privzeto (podvojitev vsakih 8 let): pričakovana življenjska doba okoli 80,4 leta, mediana starosti ob smrti 83,8; 90 let doživi 31 %."),
+      L("Remove a quarter of age-related deaths (cure 25, roughly cancer): only +3.1 years (83.5). Remove half (cancer and heart disease): 88.0. The other diseases of aging are waiting.", "Odpravi četrtino smrti, povezanih s starostjo (25, približno rak): le +3,1 leta (83,5). Odpravi polovico (rak in srčne bolezni): 88,0. Druge bolezni staranja čakajo."),
+      L("Slow aging by 20 % from birth instead: 96.5 years, 71 % reach 90. Slowing aging beats curing even half of all diseases of aging.", "Raje upočasni staranje za 20 % od rojstva: 96,5 leta, 90 let doživi 71 %. Upočasnitev staranja premaga celo odpravo polovice bolezni staranja."),
+      L("Start late: slowing by 20 % from 40 gives 87.5, from 60 only 83.5. The same gain is worth less the later it starts.", "Začni pozno: upočasnitev za 20 % od 40. leta da 87,5, od 60. leta le 83,5. Enak učinek je vreden manj, čim pozneje začne."),
+    ],
+    scenarios: { baseline: {}, cure: { cure: 25 }, slow: { slow: 20 } },
+    dominance(s, f) {
+      if (f.hazard < 0.002) return L("Background deaths dominate: accidents and infections, not aging.", "Prevladujejo smrti iz ozadja: nesreče in okužbe, ne staranje.");
+      return L("Aging dominates: the death rate doubles every few years.", "Prevladuje staranje: umrljivost se podvoji vsakih nekaj let.");
+    },
+  },
 };
 
 export function defaults(model) {

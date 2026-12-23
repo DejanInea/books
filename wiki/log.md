@@ -353,3 +353,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 14–21 (SL+EN) in strani: iluzija konca zgodovine, nihajnost je pristojbina (ne kazen), različne igre, zapeljivost pesimizma, zgodbe in iluzija nadzora, načela na enem mestu, moja pravila o denarju (orodje `rules`); pripis o ameriškem potrošniku.
 - Slovarček (36 izrazov + tabela EN↔SL), plonk listek, `quiz.json` (52 vprašanj izbirnega tipa, oba jezika). Vodič skupaj: 49 strani na jezik, 188 kartic, 88 točk za preverjanje.
 - Preverjeno v esejih: Monster Beverage (+211.000 %, petkrat −50 %), Cisco in Malkiel, »pazi na namige ljudi, ki igrajo drugo igro«, zapeljivost pesimizma (2017), Hajaji in Defoe, »visoki vložki, omejene možnosti« (2019); ostalo (GE, Netflix, Mill, Hawking, Gottesman, 20 % gotovine, seznam načel) označeno s ⚠️.
+
+## [2026-12-23] enrich | Lifespan – faza 1 (ogrodje, uvod, I. del, modela)
+- Knjiga `lifespan-why-we-ageand-why-we` je že v knjižnici (status `read`); v opombo dodan študijski vodič in podatek, da slovenskega prevoda ni (češko *Konec stárnutí*, slovaško *Koniec starnutia*).
+- Nov študijski vodič `wiki/study/lifespan-why-we-ageand-why-we/` (SL + EN): načrt `book.json` (uvod, 9 poglavij v treh delih knjige), pregled, uvod in poglavja 1–3; pojmi (znaki staranja, krog preživetja, informacijska teorija staranja, sirtuini in NAD⁺, epigenetska pokrajina, epigenetske ure, staranje kot bolezen, Gompertzov zakon, zdrava leta), raziskavi (stare kvasovke in Sir2, miši ICE).
+- Modela `epigenome` in `gompertz` v `models.js` (6 grafov vedenja skozi čas); novi vrsti strani `intervention` in `critique` v `study.js`.
+- Kazalo delno preverjeno v Google Books (1. pogl. »Viva Primordium«, 8. »The Shape of Things to Come«, »A Path Forward«); ostali naslovi in podrobnosti označeni s ⚠️.

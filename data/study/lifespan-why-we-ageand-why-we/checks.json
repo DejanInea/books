@@ -1,0 +1,192 @@
+{
+ "en": [
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "source: summaries; ⚠️ check the details in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-viva-primordium",
+   "chapter": 1,
+   "text": "⚠️ check the spelling in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-viva-primordium",
+   "chapter": 1,
+   "text": "⚠️ check which gene Sinclair calls A and which B",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-viva-primordium",
+   "chapter": 1,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "The chapter title is mentioned in a *Nature* review; the chapter order and the details of the metaphor are from memory and summaries."
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "⚠️ check the exact metaphor",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "⚠️ check whether this example is in this chapter",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-overlooked-epidemic",
+   "chapter": 3,
+   "text": "The chapter title is from memory; the content follows summaries."
+  },
+  {
+   "page": "chapters/03-overlooked-epidemic",
+   "chapter": 3,
+   "text": "⚠️ check the figures Sinclair gives",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-overlooked-epidemic",
+   "chapter": 3,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "I could only partly verify the table of contents (Google Books): the introduction \"A Grandmother's Prayer\", three parts, chapter 1 \"Viva Primordium\", chapter 8 \"The Shape of Things to Come\" and \"A Path Forward\" at the end. The titles of chapters 2–7 are from memory and summaries (\"The Demented Pianist\" and \"A Better Pill to Swallow\" are also mentioned in a *Nature* review). The Slovenian titles are my own translations. Figures and stories I couldn't verify are marked ⚠️."
+  },
+  {
+   "page": "studies/ice-mice",
+   "chapter": 2,
+   "text": "⚠️ check the figure in the paper",
+   "inline": true
+  }
+ ],
+ "sl": [
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "vir: povzetki; ⚠️ preveri podrobnosti v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/00-introduction",
+   "chapter": 0,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-viva-primordium",
+   "chapter": 1,
+   "text": "⚠️ preveri zapis imena v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-viva-primordium",
+   "chapter": 1,
+   "text": "⚠️ preveri, katerega gena Sinclair imenuje A in katerega B",
+   "inline": true
+  },
+  {
+   "page": "chapters/01-viva-primordium",
+   "chapter": 1,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "Naslov poglavja omenja recenzija v *Nature*; zaporedje poglavij in podrobnosti prispodobe so po spominu in povzetkih."
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "⚠️ preveri natančno prispodobo",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "⚠️ preveri, ali je primer v tem poglavju",
+   "inline": true
+  },
+  {
+   "page": "chapters/02-demented-pianist",
+   "chapter": 2,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-overlooked-epidemic",
+   "chapter": 3,
+   "text": "Naslov poglavja je po spominu; vsebina sledi povzetkom."
+  },
+  {
+   "page": "chapters/03-overlooked-epidemic",
+   "chapter": 3,
+   "text": "⚠️ preveri številke, ki jih navaja Sinclair",
+   "inline": true
+  },
+  {
+   "page": "chapters/03-overlooked-epidemic",
+   "chapter": 3,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "index",
+   "chapter": null,
+   "text": "Kazalo sem lahko preveril le delno (Google Books): uvod »A Grandmother's Prayer«, trije deli, 1. poglavje »Viva Primordium«, 8. poglavje »The Shape of Things to Come« in »A Path Forward« na koncu. Naslovi poglavij 2–7 so po spominu in povzetkih (»The Demented Pianist« in »A Better Pill to Swallow« omenja tudi recenzija v *Nature*). Slovenski naslovi so lastni prevodi. Številke in zgodbe, ki jih nisem mogel preveriti, so označene s ⚠️."
+  },
+  {
+   "page": "studies/ice-mice",
+   "chapter": 2,
+   "text": "⚠️ preveri številko v članku",
+   "inline": true
+  }
+ ]
+}
