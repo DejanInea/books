@@ -645,6 +645,84 @@ export const MODELS = {
     },
   },
 
+  // ---------- Give and Take (Adam Grant): illustrative models ----------
+  reciprocity: {
+    title: L("Who ends up on top: takers, matchers, selfless and otherish givers", "Kdo pristane na vrhu: jemalci, izravnalci, nesebični in preudarni dajalci"),
+    time: L("months", "meseci"), duration: 36, dt: 0.05,
+    params: [
+      { id: "transparency", label: L("Network transparency (how fast reputations spread)", "Preglednost mreže (kako hitro se širi sloves)"), min: 0, max: 1, step: 0.05, value: 0.3 },
+      { id: "takers", label: L("Share of takers among the people you help", "Delež jemalcev med ljudmi, ki jim pomagaš"), min: 0, max: 0.5, step: 0.05, value: 0.25 },
+      { id: "screening", label: L("Otherish giver's screening of takers", "Preudarni dajalec: prepoznavanje jemalcev"), min: 0, max: 1, step: 0.05, value: 0.7 },
+    ],
+    // Monthly results as an index (matcher = 100). Taker: 60 + 90·trust, where others' trust decays toward 0.2
+    // at 0.25·transparency per month. Givers pay 35 for the time they give, plus 80·h for helping takers
+    // (h = share of takers they help: all of them for the selfless giver, (1 − screening) of them for the otherish
+    // one), and earn 90·goodwill·(1 − 2h). Goodwill grows toward 1 at 0.1·(0.3 + transparency). Illustrative only.
+    init: () => ({ trust: 1, goodwill: 0 }),
+    step(s, p, t, dt) {
+      s.trust += -0.25 * p.transparency * (s.trust - 0.2) * dt;
+      s.goodwill += 0.1 * (0.3 + p.transparency) * (1 - s.goodwill) * dt;
+      const hS = p.takers, hO = p.takers * (1 - p.screening);
+      const giver = (h) => Math.max(0, 65 - 80 * h + 90 * s.goodwill * Math.max(0, 1 - 2 * h));
+      return { taker: 60 + 90 * s.trust, selfless: giver(hS), otherish: giver(hO) };
+    },
+    series: [
+      { id: "taker", label: L("Taker", "Jemalec"), get: (s, f) => f.taker, wiki: true },
+      { id: "matcher", label: L("Matcher", "Izravnalec"), get: () => 100, wiki: true },
+      { id: "selfless", label: L("Selfless giver", "Nesebični dajalec"), get: (s, f) => f.selfless, wiki: true },
+      { id: "otherish", label: L("Otherish giver", "Preudarni dajalec"), get: (s, f) => f.otherish, wiki: true },
+    ],
+    tryThis: [
+      L("Default: the taker starts on top (150) but slides below the matcher in month 16 (83 after three years). The otherish giver starts near the bottom (59), passes the matcher in month 13 and the taker in month 14, and ends at 127. The selfless giver stays at the bottom (85 after three years): givers at both ends of the ladder.", "Privzeto: jemalec začne na vrhu (150), a v 16. mesecu zdrsne pod izravnalca (83 po treh letih). Preudarni dajalec začne blizu dna (59), v 13. mesecu prehiti izravnalca, v 14. jemalca in konča pri 127. Nesebični dajalec ostane na dnu (85 po treh letih): dajalci na obeh koncih lestvice."),
+      L("Set transparency to 0.9: everything happens faster. The taker falls below the matcher in about five months, and the otherish giver overtakes everyone in about six.", "Preglednost nastavi na 0,9: vse se zgodi hitreje. Jemalec pade pod izravnalca v približno petih mesecih, preudarni dajalec prehiti vse v približno šestih."),
+      L("Set transparency to 0: reputations never travel. The taker stays at 150, and the otherish giver needs more than two years (month 26) just to reach the matcher. Takers thrive in anonymous, one-off exchanges.", "Preglednost nastavi na 0: sloves ne potuje. Jemalec ostane pri 150, preudarni dajalec pa potrebuje več kot dve leti (26. mesec), da sploh doseže izravnalca. Jemalci uspevajo v anonimnih, enkratnih izmenjavah."),
+      L("Set screening to 0: the otherish giver turns into a selfless one and never reaches the matcher. With half the people being takers (0.5), the selfless giver is stuck at 25; with no takers at all, even selfless giving passes the matcher in month 8.", "Prepoznavanje nastavi na 0: preudarni dajalec postane nesebičen in nikoli ne doseže izravnalca. Če je polovica ljudi jemalcev (0,5), nesebični dajalec obtiči pri 25; brez jemalcev pa celo nesebično dajanje prehiti izravnalca v 8. mesecu."),
+    ],
+    scenarios: { baseline: {}, transparent: { transparency: 0.9 } },
+    dominance(s, f) {
+      const top = Math.max(f.taker, 100, f.otherish);
+      if (top === f.taker) return L("Takers lead: others still trust them, and the givers' goodwill hasn't paid off yet.", "Vodijo jemalci: drugi jim še zaupajo, dobra volja dajalcev se še ni obrestovala.");
+      if (top === 100) return L("Matchers lead: the takers' reputation has caught up with them, but givers are still investing.", "Vodijo izravnalci: jemalce je dohitel sloves, dajalci pa še vlagajo.");
+      return L("Otherish givers lead: their accumulated goodwill now returns more than their giving costs.", "Vodijo preudarni dajalci: nabrana dobra volja zdaj vrne več, kot jih stane dajanje.");
+    },
+  },
+
+  burnout: {
+    title: L("Selfless or otherish giving: energy and the help you actually give", "Nesebično ali preudarno dajanje: energija in pomoč, ki jo res daš"),
+    time: L("weeks", "tedni"), duration: 52, dt: 0.1,
+    params: [
+      { id: "hours", label: L("Hours of giving per week", "Ure dajanja na teden"), min: 0, max: 20, step: 1, value: 10 },
+      { id: "impact", label: L("Seeing the impact of your help", "Vidiš učinek svoje pomoči"), min: 0, max: 1, step: 0.05, value: 0.1 },
+      { id: "self", label: L("Self-interest kept alongside (0 = selfless, 1 = otherish)", "Skrb zase ob dajanju (0 = nesebično, 1 = preudarno)"), min: 0, max: 1, step: 0.05, value: 0.2 },
+    ],
+    // Energy E (0–100). Recharge 0.1·(0.3 + 0.7·self)·(100 − E); "helper's high" 0.6·impact·min(hours, 6);
+    // drain 0.8·hours·(1 − 0.5·impact)·E/100. Help actually given = hours × E/100. Illustrative only.
+    init: () => ({ energy: 80 }),
+    step(s, p, t, dt) {
+      const recharge = 0.1 * (0.3 + 0.7 * p.self) * (100 - s.energy);
+      const high = 0.6 * p.impact * Math.min(p.hours, 6);
+      const drain = 0.8 * p.hours * (1 - 0.5 * p.impact) * s.energy / 100;
+      s.energy = Math.max(0, Math.min(100, s.energy + (recharge + high - drain) * dt));
+      return { help: p.hours * s.energy / 100 };
+    },
+    series: [
+      { id: "energy", label: L("Energy", "Energija"), get: (s) => s.energy, wiki: true },
+      { id: "help", label: L("Help actually given (h/week)", "Pomoč, ki jo res daš (h/teden)"), get: (s, f, p) => p.hours * s.energy / 100, axis: 2 },
+    ],
+    tryThis: [
+      L("Default (10 hours a week, little visible impact, mostly selfless): energy falls below 50 by week 11 and settles near 40. Of your 10 hours, only about 4 count.", "Privzeto (10 ur na teden, malo vidnega učinka, pretežno nesebično): energija pade pod 50 do 11. tedna in se ustali okoli 40. Od 10 ur jih šteje le okoli 4."),
+      L("Set impact to 0.8 and keep the 10 hours: energy stays at 79, and you effectively give 8 hours. Seeing the impact protects you more than cutting hours does: burnout comes from giving without impact, not from giving too much.", "Učinek nastavi na 0,8 in ohrani 10 ur: energija ostane pri 79, dejansko daš 8 ur. Viden učinek te varuje bolj kot manj ur: izgorelost pride iz dajanja brez učinka, ne iz preveč dajanja."),
+      L("Double the hours to 20 with the default settings: energy collapses to 24, and the help you actually give (4.9 hours) is barely more than with 10. Cut to 4 hours: energy 63, help 2.5.", "Podvoji ure na 20 pri privzetih nastavitvah: energija se sesede na 24, pomoč, ki jo res daš (4,9 ure), pa je komaj večja kot pri 10. Skrajšaj na 4 ure: energija 63, pomoč 2,5."),
+      L("Otherish giving (self 0.6, impact 0.8): energy rises to 84 and help to 8.4 hours: giving energizes. Self-care alone (self 0.8, impact 0.1) helps less: energy 55, help 5.5.", "Preudarno dajanje (skrb zase 0,6, učinek 0,8): energija zraste na 84, pomoč na 8,4 ure: dajanje daje energijo. Le skrb zase (0,8, učinek 0,1) pomaga manj: energija 55, pomoč 5,5."),
+    ],
+    scenarios: { baseline: {}, otherish: { impact: 0.8, self: 0.6 } },
+    dominance(s, f, p) {
+      if (s.energy < 45) return L("Burning out: giving drains energy faster than it comes back.", "Izgorevanje: dajanje črpa energijo hitreje, kot se vrača.");
+      if (s.energy < 70) return L("Strained: you still give, but each hour counts for less.", "Napeto: še daješ, a vsaka ura šteje manj.");
+      return L("Sustainable: seeing your impact and caring for yourself keep your energy up.", "Vzdržno: viden učinek in skrb zase ohranjata energijo.");
+    },
+  },
+
 };
 
 export function defaults(model) {

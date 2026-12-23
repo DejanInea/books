@@ -1,0 +1,58 @@
+{
+  "id": "das-in-dobis-kako-z-dajanjem",
+  "title": { "en": "Give and Take: Why Helping Others Drives Our Success", "sl": "Daš in dobiš: kako z dajanjem povečati možnosti za uspeh" },
+  "author": "Adam Grant",
+  "year": 2013,
+  "cover": "https://covers.openlibrary.org/b/id/7391212-M.jpg",
+  "overview": "index",
+  "glossary": "glossary",
+  "cheatSheet": "cheat-sheet",
+  "parts": [
+    { "title": { "en": "I. Givers, takers and matchers", "sl": "I. Dajalci, jemalci in izravnalci" }, "chapters": ["01-good-returns"] },
+    { "title": { "en": "II. How givers succeed: networks, teams, talent, influence", "sl": "II. Kako uspejo dajalci: mreže, ekipe, talenti, vpliv" }, "chapters": ["02-peacock-panda", "03-ripple-effect", "04-diamond", "05-powerless"] },
+    { "title": { "en": "III. Staying at the top: burnout and doormats", "sl": "III. Kako ostati na vrhu: izgorelost in predpražniki" }, "chapters": ["06-motivation", "07-chump-change"] },
+    { "title": { "en": "IV. Spreading giving", "sl": "IV. Širjenje dajanja" }, "chapters": ["08-scrooge-shift", "09-out-of-shadows"] }
+  ],
+  "chapters": {
+    "01-good-returns": { "n": 1, "title": { "en": "Good Returns: The Dangers and Rewards of Giving More Than You Get", "sl": "Dober izkupiček: nevarnosti in nagrade, ko daš več, kot dobiš" }, "pages": [
+      ["concepts/reciprocity-styles", "Givers, takers and matchers", "Dajalci, jemalci in izravnalci", "style"],
+      ["concepts/success-ladder", "Givers at both ends of the success ladder", "Dajalci na obeh koncih lestvice uspeha"],
+      ["studies/givers-at-both-ends", "Engineers, medical students, salespeople", "Inženirji, študenti medicine, prodajalci"]
+    ]},
+    "02-peacock-panda": { "n": 2, "title": { "en": "The Peacock and the Panda: How Givers, Takers, and Matchers Build Networks", "sl": "Pav in panda: kako dajalci, jemalci in izravnalci gradijo mreže" }, "pages": [
+      ["practices/five-minute-favor", "The five-minute favor", "Petminutna usluga", "favor"],
+      ["concepts/dormant-ties", "Dormant ties", "Speče vezi"],
+      ["concepts/taker-signals", "Spotting takers: the peacock's signals", "Kako prepoznati jemalca: pavovi znaki"]
+    ]},
+    "03-ripple-effect": { "n": 3, "title": { "en": "The Ripple Effect: Collaboration and the Dynamics of Giving and Taking Credit", "sl": "Učinek valov: sodelovanje ter dajanje in jemanje zaslug" }, "pages": [
+      ["concepts/responsibility-bias", "Responsibility bias", "Pristranost odgovornosti", "credit"],
+      ["studies/stars-and-teams", "Stars need teams: surgeons, analysts, Salk", "Zvezde potrebujejo ekipe: kirurgi, analitiki, Salk"]
+    ]},
+    "04-diamond": { "n": 4, "title": { "en": "Finding the Diamond in the Rough: The Fact and Fiction of Recognizing Potential", "sl": "Diamant v surovem: resnica in mit o prepoznavanju potenciala" }, "pages": [
+      ["concepts/pygmalion-effect", "The Pygmalion effect", "Pigmalionov učinek"],
+      ["concepts/escalation-of-commitment", "Escalation of commitment", "Stopnjevanje zaveze"]
+    ]},
+    "05-powerless": { "n": 5, "title": { "en": "The Power of Powerless Communication: How to Be Modest and Influence People", "sl": "Moč nemočne komunikacije: kako biti skromen in vplivati na ljudi" }, "pages": [
+      ["concepts/powerless-communication", "Powerless communication", "Nemočna komunikacija"],
+      ["practices/advice-seeking", "Asking for advice", "Prositi za nasvet"]
+    ]},
+    "06-motivation": { "n": 6, "title": { "en": "The Art of Motivation Maintenance: Why Some Givers Burn Out but Others Are On Fire", "sl": "Umetnost ohranjanja motivacije: zakaj nekateri dajalci izgorijo, drugi pa gorijo" }, "pages": [
+      ["concepts/otherish-giving", "Otherish and selfless giving", "Preudarno in nesebično dajanje"],
+      ["studies/impact-contact", "Meeting the people you help (call center)", "Srečanje z ljudmi, ki jim pomagaš (klicni center)"],
+      ["practices/hundred-hour-rule", "The 100-hour rule and chunking", "Pravilo 100 ur in združevanje v bloke", "giving"]
+    ]},
+    "07-chump-change": { "n": 7, "title": { "en": "Chump Change: Overcoming the Doormat Effect", "sl": "Drobiž za naivneže: kako ne postati predpražnik" }, "pages": [
+      ["concepts/generous-tit-for-tat", "Generous tit for tat", "Velikodušno milo za drago", "tft"],
+      ["concepts/sincerity-screening", "Sincerity screening and empathy traps", "Preverjanje iskrenosti in pasti empatije"],
+      ["concepts/advocacy", "Negotiating as an advocate", "Pogajanje kot zagovornik"]
+    ]},
+    "08-scrooge-shift": { "n": 8, "title": { "en": "The Scrooge Shift: Why a Soccer Team, a Fingerprint, and a Name Can Tilt Us in the Other Direction", "sl": "Skrudžev preobrat: zakaj nas nogometni klub, prstni odtis in ime lahko nagnejo v drugo smer" }, "pages": [
+      ["concepts/common-identity", "Common identity and optimal distinctiveness", "Skupna identiteta in optimalna razločnost"],
+      ["practices/reciprocity-ring", "The Reciprocity Ring", "Krog vzajemnosti"]
+    ]},
+    "09-out-of-shadows": { "n": 9, "title": { "en": "Out of the Shadows", "sl": "Iz senc" }, "pages": [
+      ["practices/actions-for-impact", "Actions for impact", "Koraki za učinek"]
+    ]}
+  },
+  "sims": [["reciprocity", "concepts/success-ladder"], ["burnout", "concepts/otherish-giving"]]
+}

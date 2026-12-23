@@ -1,0 +1,75 @@
+{
+ "book": "das-in-dobis-kako-z-dajanjem",
+ "pages": {
+  "chapters/01-good-returns": {
+   "en": {
+    "title": "Ch. 1 Good Returns",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "1. pogl. Dober izkupiček",
+    "type": "chapter",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/reciprocity-styles": {
+   "en": {
+    "title": "Givers, takers and matchers",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Dajalci, jemalci in izravnalci",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "high"
+   }
+  },
+  "concepts/success-ladder": {
+   "en": {
+    "title": "Givers at both ends of the success ladder",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Dajalci na obeh koncih lestvice uspeha",
+    "type": "concept",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "index": {
+   "en": {
+    "title": "Give and Take: overview",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Daš in dobiš: pregled",
+    "type": "overview",
+    "chapter": null,
+    "confidence": "medium"
+   }
+  },
+  "studies/givers-at-both-ends": {
+   "en": {
+    "title": "Engineers, medical students, salespeople",
+    "type": "study",
+    "chapter": 1,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Inženirji, študenti medicine, prodajalci",
+    "type": "study",
+    "chapter": 1,
+    "confidence": "medium"
+   }
+  }
+ }
+}

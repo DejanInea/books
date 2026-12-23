@@ -278,3 +278,9 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - 11. pogl. Pobeg iz tunelskega vida in epilog (SL + EN); pojem prezgodnja zapora identitete (Marciev model); praksa karierni in življenjski pregledi z orodjem `checkup` (7 razsežnosti, primerjava s prejšnjim pregledom, naslednji rok čez 6 mesecev).
 - Koraki za učinek (32 korakov po ravneh, rekonstruirani, ⚠️), slovarček (40 izrazov + tabela EN↔SL), plonk listek.
 - Kviz: 60 vprašanj; 184 kartic; 47 točk za preverjanje (⚠️). Vodič je dokončan: 44 strani v obeh jezikih, 2 simulaciji, 5 orodij.
+
+## [2026-12-23] enrich | Daš in dobiš: faza 1, ogrodje in 1. pogl.
+- Nov študijski vodič `wiki/study/das-in-dobis-kako-z-dajanjem/` (SL + EN): načrt `book.json` (9 poglavij v štirih delih vodiča, 22 strani), pregled, 1. pogl. Dober izkupiček, pojma trije slogi vzajemnosti in dajalci na obeh koncih lestvice uspeha, raziskava inženirji/študenti medicine/prodajalci.
+- Modela `reciprocity` (jemalec, izravnalec, nesebični in preudarni dajalec skozi tri leta; preglednost, delež jemalcev, prepoznavanje) in `burnout` (energija in dejanska pomoč dajalca) v `models.js`; številke preverjene s skripto.
+- Orodja v `give-tools.js`: ogledalo sloga vzajemnosti, petminutne usluge in speče vezi, preverba pristranosti odgovornosti, turnir velikodušnega mila za drago (evolucijska dinamika), dnevnik dajanja.
+- Viri: javni povzetki (ethicalsystems.org, ursummary.com, successsummaries.net, knowt.com), odlomek knjige na BookBrowse, izvirne raziskave; spletne strani s celotnim besedilom knjige namenoma niso uporabljene.

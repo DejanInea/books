@@ -1,0 +1,167 @@
+{
+  "note": "Multiple-choice quiz. a = index of the right option. page = where the answer is explained.",
+  "items": [
+    {
+      "chapter": 1,
+      "page": "concepts/reciprocity-styles",
+      "q": {
+        "en": "Which reciprocity style aims for an even exchange: a favor for a favor?",
+        "sl": "Kateri slog vzajemnosti si prizadeva za enakovredno menjavo, uslugo za uslugo?"
+      },
+      "o": [
+        {
+          "en": "Giver",
+          "sl": "Dajalec"
+        },
+        {
+          "en": "Taker",
+          "sl": "Jemalec"
+        },
+        {
+          "en": "Matcher",
+          "sl": "Izravnalec"
+        },
+        {
+          "en": "Selfless giver",
+          "sl": "Nesebični dajalec"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "chapters/01-good-returns",
+      "q": {
+        "en": "According to Grant, which style do most people use at work?",
+        "sl": "Kateri slog po Grantu večina ljudi uporablja na delu?"
+      },
+      "o": [
+        {
+          "en": "Giving",
+          "sl": "Dajanje"
+        },
+        {
+          "en": "Matching",
+          "sl": "Izravnavanje"
+        },
+        {
+          "en": "Taking",
+          "sl": "Jemanje"
+        },
+        {
+          "en": "It's evenly split",
+          "sl": "Enakomerno razdeljeno"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/success-ladder",
+      "q": {
+        "en": "Where do givers end up on the success ladder?",
+        "sl": "Kje na lestvici uspeha pristanejo dajalci?"
+      },
+      "o": [
+        {
+          "en": "Only at the top",
+          "sl": "Le na vrhu"
+        },
+        {
+          "en": "Only at the bottom",
+          "sl": "Le na dnu"
+        },
+        {
+          "en": "At both the bottom and the top",
+          "sl": "Na dnu in na vrhu"
+        },
+        {
+          "en": "In the middle",
+          "sl": "V sredini"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/success-ladder",
+      "q": {
+        "en": "What mainly separates givers at the top from givers at the bottom?",
+        "sl": "Kaj predvsem loči dajalce na vrhu od dajalcev na dnu?"
+      },
+      "o": [
+        {
+          "en": "They give less",
+          "sl": "Dajejo manj"
+        },
+        {
+          "en": "They are otherish and can spot takers",
+          "sl": "So preudarni in znajo prepoznati jemalce"
+        },
+        {
+          "en": "They are smarter",
+          "sl": "So pametnejši"
+        },
+        {
+          "en": "They only help friends",
+          "sl": "Pomagajo le prijateljem"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "studies/givers-at-both-ends",
+      "q": {
+        "en": "How did givers among Belgian medical students do over time?",
+        "sl": "Kako so se dajalci med belgijskimi študenti medicine odrezali skozi čas?"
+      },
+      "o": [
+        {
+          "en": "Best grades throughout",
+          "sl": "Najboljše ocene ves čas"
+        },
+        {
+          "en": "Lower grades early, best grades by the end",
+          "sl": "Sprva nižje ocene, do konca najboljše"
+        },
+        {
+          "en": "Worst grades throughout",
+          "sl": "Najslabše ocene ves čas"
+        },
+        {
+          "en": "No difference",
+          "sl": "Brez razlike"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 1,
+      "page": "concepts/success-ladder",
+      "q": {
+        "en": "In the 'reciprocity' simulation, what happens to the taker when network transparency is 0?",
+        "sl": "Kaj se v simulaciji »reciprocity« zgodi z jemalcem, ko je preglednost mreže 0?"
+      },
+      "o": [
+        {
+          "en": "He falls below the matcher within months",
+          "sl": "V nekaj mesecih pade pod izravnalca"
+        },
+        {
+          "en": "He stays on top, because his reputation never spreads",
+          "sl": "Ostane na vrhu, ker se njegov sloves ne širi"
+        },
+        {
+          "en": "He becomes a giver",
+          "sl": "Postane dajalec"
+        },
+        {
+          "en": "He drops to zero",
+          "sl": "Pade na nič"
+        }
+      ],
+      "a": 1
+    }
+  ]
+}

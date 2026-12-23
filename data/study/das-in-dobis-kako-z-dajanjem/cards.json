@@ -1,0 +1,202 @@
+{
+ "en": [
+  {
+   "id": "chapters/01-good-returns#1",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "What are the three reciprocity styles?",
+   "a": "Taker (wants to get more than they give), matcher (wants balance, a favor for a favor) and giver (gives more than they get, without keeping score)."
+  },
+  {
+   "id": "chapters/01-good-returns#2",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Which style is most common at work, according to Grant?",
+   "a": "Matching: most people at work expect a roughly even exchange."
+  },
+  {
+   "id": "chapters/01-good-returns#3",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Where on the success ladder do givers end up?",
+   "a": "At both ends: among the least and the most successful; takers and matchers are mostly in the middle."
+  },
+  {
+   "id": "chapters/01-good-returns#4",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Why is a taker's success fragile?",
+   "a": "Because the people they exploit warn others or protect themselves; reputations spread and the early advantage disappears."
+  },
+  {
+   "id": "chapters/01-good-returns#5",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "How did Hornik work as an investor?",
+   "a": "He gave entrepreneurs advice and contacts generously, even when that risked a deal; in the long run his reputation as a giver brought him trust and success."
+  },
+  {
+   "id": "concepts/reciprocity-styles#1",
+   "page": "concepts/reciprocity-styles",
+   "kind": "recall",
+   "q": "What's the difference between a giver and a nice person?",
+   "a": "Agreeableness is an outward style (warm, accommodating); giving is a motive (benefiting others). There are disagreeable givers (gruff but caring) and agreeable takers (warm but calculating)."
+  },
+  {
+   "id": "concepts/reciprocity-styles#2",
+   "page": "concepts/reciprocity-styles",
+   "kind": "recall",
+   "q": "Why do matchers matter for givers' success?",
+   "a": "Because they're guardians of fairness: they punish takers by spreading their reputation and reward givers with support and recommendations."
+  },
+  {
+   "id": "concepts/reciprocity-styles#3",
+   "page": "concepts/reciprocity-styles",
+   "kind": "recall",
+   "q": "Is a reciprocity style a fixed trait?",
+   "a": "No; it shifts with role and setting. Most people are givers at home and matchers at work."
+  },
+  {
+   "id": "concepts/success-ladder#1",
+   "page": "concepts/success-ladder",
+   "kind": "recall",
+   "q": "What separates givers at the top from givers at the bottom?",
+   "a": "Givers at the top are otherish (they give a lot but protect their goals and see their impact) and know how to spot takers; givers at the bottom are selfless and give to everyone."
+  },
+  {
+   "id": "concepts/success-ladder#2",
+   "page": "concepts/success-ladder",
+   "kind": "recall",
+   "q": "Why does network transparency matter in the simulation?",
+   "a": "Because it speeds up the spread of reputation: takers lose trust faster and givers build goodwill faster. Without transparency, takers stay on top."
+  },
+  {
+   "id": "concepts/success-ladder#3",
+   "page": "concepts/success-ladder",
+   "kind": "recall",
+   "q": "Why do early results reward taking?",
+   "a": "Because a giver's success is a stock of goodwill that builds slowly, while the taker's gain is immediate; the taker's fall comes with a delay, once their reputation spreads."
+  },
+  {
+   "id": "studies/givers-at-both-ends#1",
+   "page": "studies/givers-at-both-ends",
+   "kind": "recall",
+   "q": "How did givers among Belgian medical students do over the course of their studies?",
+   "a": "In the first year they had lower grades, but by the end the best; a giver style accounted for about 11 % higher grades once studies moved to clinical and team work."
+  },
+  {
+   "id": "studies/givers-at-both-ends#2",
+   "page": "studies/givers-at-both-ends",
+   "kind": "recall",
+   "q": "What makes the medical students case special?",
+   "a": "It's longitudinal and shows a reversal over time: the same people start at the bottom and later reach the top, as the nature of the work changes."
+  },
+  {
+   "id": "studies/givers-at-both-ends#3",
+   "page": "studies/givers-at-both-ends",
+   "kind": "recall",
+   "q": "What's the main methodological limitation of these studies?",
+   "a": "They're correlational: they don't show that giving causes success; success might also enable giving."
+  }
+ ],
+ "sl": [
+  {
+   "id": "chapters/01-good-returns#1",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Kateri so trije slogi vzajemnosti?",
+   "a": "Jemalec (želi dobiti več, kot da), izravnalec (želi ravnotežje, usluga za uslugo) in dajalec (da več, kot dobi, brez štetja)."
+  },
+  {
+   "id": "chapters/01-good-returns#2",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Kateri slog je po Grantu najpogostejši na delovnem mestu?",
+   "a": "Izravnavanje: večina ljudi na delu pričakuje približno enakovredno menjavo."
+  },
+  {
+   "id": "chapters/01-good-returns#3",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Kje na lestvici uspeha pristanejo dajalci?",
+   "a": "Na obeh koncih: med najmanj in med najbolj uspešnimi; jemalci in izravnalci so večinoma v sredini."
+  },
+  {
+   "id": "chapters/01-good-returns#4",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Zakaj je uspeh jemalca krhek?",
+   "a": "Ker ljudje, ki jih izkoristi, opozorijo druge ali se zaščitijo; sloves se širi in zgodnja prednost izgine."
+  },
+  {
+   "id": "chapters/01-good-returns#5",
+   "page": "chapters/01-good-returns",
+   "kind": "recall",
+   "q": "Kakšen je bil Hornikov način dela kot vlagatelja?",
+   "a": "Podjetnikom je velikodušno dajal nasvete in stike, tudi ko je s tem tvegal posel; dolgoročno mu je sloves dajalca prinesel zaupanje in uspeh."
+  },
+  {
+   "id": "concepts/reciprocity-styles#1",
+   "page": "concepts/reciprocity-styles",
+   "kind": "recall",
+   "q": "Kakšna je razlika med dajalcem in prijaznim človekom?",
+   "a": "Prijaznost je zunanji slog (topel, ustrežljiv), dajanje je motiv (koristiti drugim). Obstajajo neprijazni dajalci (osorni, a jim je mar) in prijazni jemalci (topli, a preračunljivi)."
+  },
+  {
+   "id": "concepts/reciprocity-styles#2",
+   "page": "concepts/reciprocity-styles",
+   "kind": "recall",
+   "q": "Zakaj so izravnalci pomembni za uspeh dajalcev?",
+   "a": "Ker so varuhi pravičnosti: jemalce kaznujejo s širjenjem slovesa, dajalce nagrajujejo s podporo in priporočili."
+  },
+  {
+   "id": "concepts/reciprocity-styles#3",
+   "page": "concepts/reciprocity-styles",
+   "kind": "recall",
+   "q": "Ali je slog vzajemnosti stalna lastnost?",
+   "a": "Ne; spreminja se z vlogo in okoljem. Večina je doma dajalcev, na delu izravnalcev."
+  },
+  {
+   "id": "concepts/success-ladder#1",
+   "page": "concepts/success-ladder",
+   "kind": "recall",
+   "q": "Kaj razlikuje dajalce na vrhu od dajalcev na dnu?",
+   "a": "Dajalci na vrhu so preudarni (dajejo veliko, a varujejo svoje cilje in vidijo učinek) in znajo prepoznati jemalce; dajalci na dnu so nesebični in dajejo vsem."
+  },
+  {
+   "id": "concepts/success-ladder#2",
+   "page": "concepts/success-ladder",
+   "kind": "recall",
+   "q": "Zakaj je v simulaciji preglednost mreže pomembna?",
+   "a": "Ker pospeši širjenje slovesa: jemalci hitreje izgubijo zaupanje, dajalci hitreje nabirajo dobro voljo. Brez preglednosti jemalci ostanejo na vrhu."
+  },
+  {
+   "id": "concepts/success-ladder#3",
+   "page": "concepts/success-ladder",
+   "kind": "recall",
+   "q": "Zakaj zgodnji rezultati nagradijo jemanje?",
+   "a": "Ker je uspeh dajalca zaloga dobre volje, ki se nabira počasi, jemalčeva korist pa je takojšnja; padec jemalca pride z zamikom, ko se sloves razširi."
+  },
+  {
+   "id": "studies/givers-at-both-ends#1",
+   "page": "studies/givers-at-both-ends",
+   "kind": "recall",
+   "q": "Kako so se dajalci med belgijskimi študenti medicine odrezali skozi študij?",
+   "a": "V prvem letniku so imeli nižje ocene, do konca študija pa najboljše; dajalski slog je razložil okoli 11 % višje ocene, ko je študij prešel v klinično in timsko delo."
+  },
+  {
+   "id": "studies/givers-at-both-ends#2",
+   "page": "studies/givers-at-both-ends",
+   "kind": "recall",
+   "q": "Zakaj je primer študentov medicine poseben?",
+   "a": "Ker je vzdolžen in kaže obrat v času: isti ljudje so sprva na dnu, kasneje na vrhu, ko se spremeni narava dela."
+  },
+  {
+   "id": "studies/givers-at-both-ends#3",
+   "page": "studies/givers-at-both-ends",
+   "kind": "recall",
+   "q": "Kaj je glavna metodološka omejitev teh raziskav?",
+   "a": "So korelacijske: ne pokažejo, da dajanje povzroči uspeh; možno je tudi, da uspeh omogoči dajanje."
+  }
+ ]
+}

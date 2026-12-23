@@ -299,3 +299,12 @@ svg.dag .dag-a.cut { stroke: var(--muted); stroke-dasharray: 3 3; }
 .ta-chk .ta-dims td { padding: .2em .8em .2em 0; vertical-align: middle; }
 .ta-chk .ta-dims label { margin-right: .35em; white-space: nowrap; }
 .ta-chk label.small { display: block; margin: .4em 0; }
+
+/* Give and Take tools */
+.gt-row { display: flex; gap: .4em; flex-wrap: wrap; align-items: center; margin: .3em 0; }
+.gt-row input:not([type]) { flex: 1 1 10em; min-width: 8em; }
+.gt-oth > div { display: flex; justify-content: space-between; gap: .6em; flex-wrap: wrap; padding: .25em 0; border-bottom: 1px solid var(--line, #ddd); }
+.gt-oth label { margin-left: .3em; white-space: nowrap; }
+.gt-chart { width: 100%; max-width: 560px; height: auto; display: block; margin: .5em 0; }
+.gt-dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; margin-right: .4em; vertical-align: middle; }
+.gt-tft label input[type=range] { vertical-align: middle; }

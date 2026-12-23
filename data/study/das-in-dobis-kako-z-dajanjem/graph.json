@@ -1,0 +1,91 @@
+{
+ "nodes": [
+  {
+   "id": "chapters/01-good-returns",
+   "type": "chapter",
+   "chapter": 1,
+   "title": {
+    "en": "Ch. 1 Good Returns",
+    "sl": "1. pogl. Dober izkupiček"
+   }
+  },
+  {
+   "id": "concepts/reciprocity-styles",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Givers, takers and matchers",
+    "sl": "Dajalci, jemalci in izravnalci"
+   }
+  },
+  {
+   "id": "concepts/success-ladder",
+   "type": "concept",
+   "chapter": 1,
+   "title": {
+    "en": "Givers at both ends of the success ladder",
+    "sl": "Dajalci na obeh koncih lestvice uspeha"
+   }
+  },
+  {
+   "id": "index",
+   "type": "overview",
+   "chapter": null,
+   "title": {
+    "en": "Give and Take: overview",
+    "sl": "Daš in dobiš: pregled"
+   }
+  },
+  {
+   "id": "studies/givers-at-both-ends",
+   "type": "study",
+   "chapter": 1,
+   "title": {
+    "en": "Engineers, medical students, salespeople",
+    "sl": "Inženirji, študenti medicine, prodajalci"
+   }
+  }
+ ],
+ "links": [
+  [
+   "chapters/01-good-returns",
+   "concepts/reciprocity-styles"
+  ],
+  [
+   "chapters/01-good-returns",
+   "studies/givers-at-both-ends"
+  ],
+  [
+   "chapters/01-good-returns",
+   "concepts/success-ladder"
+  ],
+  [
+   "concepts/reciprocity-styles",
+   "concepts/success-ladder"
+  ],
+  [
+   "concepts/success-ladder",
+   "studies/givers-at-both-ends"
+  ],
+  [
+   "chapters/01-good-returns",
+   "index"
+  ],
+  [
+   "concepts/reciprocity-styles",
+   "index"
+  ],
+  [
+   "concepts/success-ladder",
+   "index"
+  ],
+  [
+   "index",
+   "studies/givers-at-both-ends"
+  ],
+  [
+   "concepts/reciprocity-styles",
+   "studies/givers-at-both-ends"
+  ]
+ ]
+}
