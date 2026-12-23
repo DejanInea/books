@@ -1350,6 +1350,384 @@
         }
       ],
       "a": 0
+    },
+    {
+      "chapter": 25,
+      "page": "chapters/25-bernoulli",
+      "q": {
+        "en": "What was Bernoulli's main error according to Kahneman?",
+        "sl": "Katera je bila po Kahnemanu Bernoullijeva glavna napaka?"
+      },
+      "o": [
+        {
+          "en": "He assumed utility increases linearly",
+          "sl": "Predpostavil je, da korist raste linearno"
+        },
+        {
+          "en": "He ignored probabilities",
+          "sl": "Prezrl je verjetnosti"
+        },
+        {
+          "en": "He assumed people seek risk",
+          "sl": "Predpostavil je, da ljudje iščejo tveganje"
+        },
+        {
+          "en": "He valued states of wealth instead of changes from a reference point",
+          "sl": "Vrednotil je stanja bogastva namesto sprememb glede na referenčno točko"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 26,
+      "page": "concepts/prospect-theory",
+      "q": {
+        "en": "Which is NOT one of the three principles of prospect theory?",
+        "sl": "Kaj NI eno od treh načel teorije obetov?"
+      },
+      "o": [
+        {
+          "en": "A reference point",
+          "sl": "Referenčna točka"
+        },
+        {
+          "en": "Expected utility maximization",
+          "sl": "Maksimiranje pričakovane koristi"
+        },
+        {
+          "en": "Diminishing sensitivity",
+          "sl": "Padajoča občutljivost"
+        },
+        {
+          "en": "Loss aversion",
+          "sl": "Odpor do izgube"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 26,
+      "page": "chapters/26-prospect-theory",
+      "q": {
+        "en": "Most people offered a sure loss of $900 or a 90% chance to lose $1,000 choose …",
+        "sl": "Večina ljudi, ki izbira med gotovo izgubo 900 $ in 90 % možnostjo izgube 1000 $, izbere …"
+      },
+      "o": [
+        {
+          "en": "the sure loss",
+          "sl": "gotovo izgubo"
+        },
+        {
+          "en": "whichever has the higher expected value",
+          "sl": "možnost z višjo pričakovano vrednostjo"
+        },
+        {
+          "en": "the gamble",
+          "sl": "stavo"
+        },
+        {
+          "en": "neither, they refuse",
+          "sl": "nobene, zavrnejo"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 27,
+      "page": "concepts/endowment-effect",
+      "q": {
+        "en": "For which goods is there little or no endowment effect?",
+        "sl": "Pri katerih dobrinah je učinek lastništva majhen ali ga ni?"
+      },
+      "o": [
+        {
+          "en": "Goods held for exchange, like money or a merchant's stock",
+          "sl": "Pri dobrinah za menjavo, kot sta denar ali trgovčeva zaloga"
+        },
+        {
+          "en": "Goods we use, like a mug",
+          "sl": "Pri dobrinah za uporabo, kot je skodelica"
+        },
+        {
+          "en": "Expensive goods",
+          "sl": "Pri dragih dobrinah"
+        },
+        {
+          "en": "Gifts",
+          "sl": "Pri darilih"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 28,
+      "page": "concepts/loss-aversion",
+      "q": {
+        "en": "Why do pro golfers sink putts for par more often than equally long putts for birdie?",
+        "sl": "Zakaj profesionalni golfisti pogosteje zadenejo za par kot enako dolge udarce za birdie?"
+      },
+      "o": [
+        {
+          "en": "Par putts are easier",
+          "sl": "Udarci za par so lažji"
+        },
+        {
+          "en": "They are tired on birdie holes",
+          "sl": "Pri birdiju so utrujeni"
+        },
+        {
+          "en": "Birdie putts are always longer",
+          "sl": "Udarci za birdie so vedno daljši"
+        },
+        {
+          "en": "Missing par is a loss relative to the reference point",
+          "sl": "Zgrešen par je izguba glede na referenčno točko"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 28,
+      "page": "chapters/28-bad-events",
+      "q": {
+        "en": "When is a price increase seen as fair according to Kahneman, Knetsch and Thaler?",
+        "sl": "Kdaj je dvig cene po Kahnemanu, Knetschu in Thalerju videti pravičen?"
+      },
+      "o": [
+        {
+          "en": "When demand rises after a storm",
+          "sl": "Ko po viharju naraste povpraševanje"
+        },
+        {
+          "en": "When it passes on higher costs so the firm avoids a loss",
+          "sl": "Ko z njim podjetje prenese višje stroške, da se izogne izgubi"
+        },
+        {
+          "en": "Whenever the market allows it",
+          "sl": "Kadar koli trg to dopušča"
+        },
+        {
+          "en": "Never",
+          "sl": "Nikoli"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 29,
+      "page": "concepts/fourfold-pattern",
+      "q": {
+        "en": "In the fourfold pattern, buying insurance corresponds to …",
+        "sl": "V štiridelnem vzorcu nakup zavarovanja ustreza …"
+      },
+      "o": [
+        {
+          "en": "risk seeking for a low probability of a gain",
+          "sl": "iskanju tveganja pri majhni verjetnosti dobička"
+        },
+        {
+          "en": "risk seeking for a high probability of a loss",
+          "sl": "iskanju tveganja pri veliki verjetnosti izgube"
+        },
+        {
+          "en": "risk aversion for a low probability of a large loss",
+          "sl": "izogibanju tveganju pri majhni verjetnosti velike izgube"
+        },
+        {
+          "en": "risk aversion for a high probability of a gain",
+          "sl": "izogibanju tveganju pri veliki verjetnosti dobička"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 29,
+      "page": "chapters/29-fourfold",
+      "q": {
+        "en": "What does the certainty effect describe?",
+        "sl": "Kaj opisuje učinek gotovosti?"
+      },
+      "o": [
+        {
+          "en": "A move from 95% to 100% feels much bigger than from 60% to 65%",
+          "sl": "Premik s 95 na 100 % se zdi veliko večji kot s 60 na 65 %"
+        },
+        {
+          "en": "People ignore certain outcomes",
+          "sl": "Ljudje prezrejo gotove izide"
+        },
+        {
+          "en": "Certainty reduces regret to zero",
+          "sl": "Gotovost zmanjša obžalovanje na nič"
+        },
+        {
+          "en": "Rare events seem certain",
+          "sl": "Redki dogodki se zdijo gotovi"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 30,
+      "page": "biases/rare-events",
+      "q": {
+        "en": "Choosing an urn with 8 red marbles in 100 over one with 1 in 10 is an example of …",
+        "sl": "Izbira posode z 8 rdečimi kroglicami od 100 namesto 1 od 10 je primer …"
+      },
+      "o": [
+        {
+          "en": "loss aversion",
+          "sl": "odpora do izgube"
+        },
+        {
+          "en": "anchoring",
+          "sl": "sidranja"
+        },
+        {
+          "en": "the endowment effect",
+          "sl": "učinka lastništva"
+        },
+        {
+          "en": "denominator neglect",
+          "sl": "zanemarjanja imenovalca"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 31,
+      "page": "practices/risk-policies",
+      "q": {
+        "en": "Samuelson's colleague refused one bet (lose $100 / win $200) but accepted 100. Roughly how likely is any loss over 100 bets?",
+        "sl": "Samuelsonov kolega je zavrnil eno stavo (izguba 100 $ / dobitek 200 $), sprejel pa bi jih 100. Kolikšna je približno verjetnost kakršne koli izgube pri 100 stavah?"
+      },
+      "o": [
+        {
+          "en": "About 1 in 2",
+          "sl": "Okoli 1 : 2"
+        },
+        {
+          "en": "About 1 in 2,300",
+          "sl": "Okoli 1 : 2300"
+        },
+        {
+          "en": "About 1 in 10",
+          "sl": "Okoli 1 : 10"
+        },
+        {
+          "en": "About 1 in 100",
+          "sl": "Okoli 1 : 100"
+        }
+      ],
+      "a": 1
+    },
+    {
+      "chapter": 32,
+      "page": "concepts/mental-accounting",
+      "q": {
+        "en": "Who feels more regret: Paul, who switched stocks and lost $1,200, or George, who didn't switch and lost $1,200?",
+        "sl": "Kdo bolj obžaluje: Paul, ki je zamenjal delnice in izgubil 1200 $, ali George, ki jih ni zamenjal in izgubil 1200 $?"
+      },
+      "o": [
+        {
+          "en": "George, because he missed a chance",
+          "sl": "George, ker je zamudil priložnost"
+        },
+        {
+          "en": "Both equally",
+          "sl": "Oba enako"
+        },
+        {
+          "en": "Paul, because his loss came from action",
+          "sl": "Paul, ker je izguba posledica dejanja"
+        },
+        {
+          "en": "Neither",
+          "sl": "Nobeden"
+        }
+      ],
+      "a": 2
+    },
+    {
+      "chapter": 33,
+      "page": "concepts/preference-reversals",
+      "q": {
+        "en": "In Hsee's dictionaries, why is the new 10,000-entry dictionary preferred when judged alone?",
+        "sl": "Zakaj je v Hseejevem primeru nov slovar z 10.000 gesli ločeno ocenjen višje?"
+      },
+      "o": [
+        {
+          "en": "Its condition is easy to evaluate without comparison",
+          "sl": "Ker je stanje lahko oceniti brez primerjave"
+        },
+        {
+          "en": "Fewer entries are easier to use",
+          "sl": "Ker je z manj gesli laže delati"
+        },
+        {
+          "en": "It is cheaper",
+          "sl": "Ker je cenejši"
+        },
+        {
+          "en": "People dislike thick books",
+          "sl": "Ker ljudje ne marajo debelih knjig"
+        }
+      ],
+      "a": 0
+    },
+    {
+      "chapter": 34,
+      "page": "biases/framing",
+      "q": {
+        "en": "In the Asian disease problem, most people choose the risky program when outcomes are described as …",
+        "sl": "Pri problemu azijske bolezni večina izbere tvegani program, ko so izidi opisani kot …"
+      },
+      "o": [
+        {
+          "en": "lives saved (a gain frame)",
+          "sl": "rešena življenja (okvir dobička)"
+        },
+        {
+          "en": "percentages",
+          "sl": "odstotki"
+        },
+        {
+          "en": "natural frequencies",
+          "sl": "naravne frekvence"
+        },
+        {
+          "en": "deaths (a loss frame)",
+          "sl": "smrti (okvir izgube)"
+        }
+      ],
+      "a": 3
+    },
+    {
+      "chapter": 34,
+      "page": "chapters/34-frames",
+      "q": {
+        "en": "Why do organ donation rates differ hugely between neighboring countries?",
+        "sl": "Zakaj se deleži darovalcev organov med sosednjimi državami tako zelo razlikujejo?"
+      },
+      "o": [
+        {
+          "en": "Different religious values",
+          "sl": "Zaradi različnih verskih vrednot"
+        },
+        {
+          "en": "The default option (opt-out vs. opt-in)",
+          "sl": "Zaradi privzete možnosti (opt-out proti opt-in)"
+        },
+        {
+          "en": "Different health systems",
+          "sl": "Zaradi različnih zdravstvenih sistemov"
+        },
+        {
+          "en": "Different levels of education",
+          "sl": "Zaradi različne izobrazbe"
+        }
+      ],
+      "a": 1
     }
   ]
 }

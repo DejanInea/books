@@ -169,6 +169,102 @@
    "inline": true
   },
   {
+   "page": "chapters/25-bernoulli",
+   "chapter": 25,
+   "text": "⚠️ check the exact amounts in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/27-endowment",
+   "chapter": 27,
+   "text": "about $7 vs. $3; ⚠️ check the amounts in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/28-bad-events",
+   "chapter": 28,
+   "text": "⚠️ check the study by Camerer and colleagues",
+   "inline": true
+  },
+  {
+   "page": "chapters/28-bad-events",
+   "chapter": 28,
+   "text": "⚠️ check the difference in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/28-bad-events",
+   "chapter": 28,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/29-fourfold",
+   "chapter": 29,
+   "text": "⚠️ the book gives 60.1 for 80%",
+   "inline": true
+  },
+  {
+   "page": "chapters/30-rare-events",
+   "chapter": 30,
+   "text": "⚠️ check the numbers",
+   "inline": true
+  },
+  {
+   "page": "chapters/30-rare-events",
+   "chapter": 30,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/32-keeping-score",
+   "chapter": 32,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/32-keeping-score",
+   "chapter": 32,
+   "text": "⚠️ check how Kahneman tells it",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️ check the percentages",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️ check the numbers",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "concepts/endowment-effect",
+   "chapter": 27,
+   "text": "⚠️ check the amounts",
+   "inline": true
+  },
+  {
    "page": "index",
    "chapter": null,
    "text": "The Slovenian chapter titles and terms in this guide are our own translations; the UMco edition may word them differently. The book is on the waiting list, so the guide describes the content from the original and the known literature; check details marked ⚠️ while reading."
@@ -353,6 +449,102 @@
    "page": "chapters/24-engine-capitalism",
    "chapter": 24,
    "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/25-bernoulli",
+   "chapter": 25,
+   "text": "⚠️ preveri natančne zneske v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/27-endowment",
+   "chapter": 27,
+   "text": "okoli 7 $ proti 3 $; ⚠️ preveri zneske v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/28-bad-events",
+   "chapter": 28,
+   "text": "⚠️ preveri raziskavo Camererja in sodelavcev",
+   "inline": true
+  },
+  {
+   "page": "chapters/28-bad-events",
+   "chapter": 28,
+   "text": "⚠️ preveri razliko v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/28-bad-events",
+   "chapter": 28,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/29-fourfold",
+   "chapter": 29,
+   "text": "⚠️ knjiga pri 80 % navaja 60,1",
+   "inline": true
+  },
+  {
+   "page": "chapters/30-rare-events",
+   "chapter": 30,
+   "text": "⚠️ preveri številke",
+   "inline": true
+  },
+  {
+   "page": "chapters/30-rare-events",
+   "chapter": 30,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/32-keeping-score",
+   "chapter": 32,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/32-keeping-score",
+   "chapter": 32,
+   "text": "⚠️ preveri, kako to navede Kahneman",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️ preveri deleže",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️ preveri številke",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "chapters/34-frames",
+   "chapter": 34,
+   "text": "⚠️",
+   "inline": true
+  },
+  {
+   "page": "concepts/endowment-effect",
+   "chapter": 27,
+   "text": "⚠️ preveri zneske",
    "inline": true
   },
   {

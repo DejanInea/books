@@ -29,6 +29,20 @@
     "confidence": "high"
    }
   },
+  "biases/framing": {
+   "en": {
+    "title": "Framing effects",
+    "type": "bias",
+    "chapter": 34,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Učinki okvirjanja",
+    "type": "bias",
+    "chapter": 34,
+    "confidence": "high"
+   }
+  },
   "biases/hindsight-narrative": {
    "en": {
     "title": "Narrative fallacy, hindsight and outcome bias",
@@ -83,6 +97,20 @@
     "type": "bias",
     "chapter": 15,
     "confidence": "high"
+   }
+  },
+  "biases/rare-events": {
+   "en": {
+    "title": "Overweighting rare events",
+    "type": "bias",
+    "chapter": 30,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Precenjevanje redkih dogodkov",
+    "type": "bias",
+    "chapter": 30,
+    "confidence": "medium"
    }
   },
   "biases/representativeness": {
@@ -463,6 +491,146 @@
     "confidence": "medium"
    }
   },
+  "chapters/25-bernoulli": {
+   "en": {
+    "title": "Ch. 25 Bernoulli's Errors",
+    "type": "chapter",
+    "chapter": 25,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "25. pogl. Bernoullijeve napake",
+    "type": "chapter",
+    "chapter": 25,
+    "confidence": "high"
+   }
+  },
+  "chapters/26-prospect-theory": {
+   "en": {
+    "title": "Ch. 26 Prospect Theory",
+    "type": "chapter",
+    "chapter": 26,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "26. pogl. Teorija obetov",
+    "type": "chapter",
+    "chapter": 26,
+    "confidence": "high"
+   }
+  },
+  "chapters/27-endowment": {
+   "en": {
+    "title": "Ch. 27 The Endowment Effect",
+    "type": "chapter",
+    "chapter": 27,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "27. pogl. Učinek lastništva",
+    "type": "chapter",
+    "chapter": 27,
+    "confidence": "high"
+   }
+  },
+  "chapters/28-bad-events": {
+   "en": {
+    "title": "Ch. 28 Bad Events",
+    "type": "chapter",
+    "chapter": 28,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "28. pogl. Slabi dogodki",
+    "type": "chapter",
+    "chapter": 28,
+    "confidence": "medium"
+   }
+  },
+  "chapters/29-fourfold": {
+   "en": {
+    "title": "Ch. 29 The Fourfold Pattern",
+    "type": "chapter",
+    "chapter": 29,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "29. pogl. Štiridelni vzorec",
+    "type": "chapter",
+    "chapter": 29,
+    "confidence": "high"
+   }
+  },
+  "chapters/30-rare-events": {
+   "en": {
+    "title": "Ch. 30 Rare Events",
+    "type": "chapter",
+    "chapter": 30,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "30. pogl. Redki dogodki",
+    "type": "chapter",
+    "chapter": 30,
+    "confidence": "medium"
+   }
+  },
+  "chapters/31-risk-policies": {
+   "en": {
+    "title": "Ch. 31 Risk Policies",
+    "type": "chapter",
+    "chapter": 31,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "31. pogl. Politike tveganja",
+    "type": "chapter",
+    "chapter": 31,
+    "confidence": "high"
+   }
+  },
+  "chapters/32-keeping-score": {
+   "en": {
+    "title": "Ch. 32 Keeping Score",
+    "type": "chapter",
+    "chapter": 32,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "32. pogl. Vodenje računov",
+    "type": "chapter",
+    "chapter": 32,
+    "confidence": "medium"
+   }
+  },
+  "chapters/33-reversals": {
+   "en": {
+    "title": "Ch. 33 Reversals",
+    "type": "chapter",
+    "chapter": 33,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "33. pogl. Obrati preferenc",
+    "type": "chapter",
+    "chapter": 33,
+    "confidence": "high"
+   }
+  },
+  "chapters/34-frames": {
+   "en": {
+    "title": "Ch. 34 Frames and Reality",
+    "type": "chapter",
+    "chapter": 34,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "34. pogl. Okviri in resničnost",
+    "type": "chapter",
+    "chapter": 34,
+    "confidence": "medium"
+   }
+  },
   "concepts/availability-cascade": {
    "en": {
     "title": "Availability cascades",
@@ -491,6 +659,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/endowment-effect": {
+   "en": {
+    "title": "The endowment effect",
+    "type": "concept",
+    "chapter": 27,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Učinek lastništva",
+    "type": "concept",
+    "chapter": 27,
+    "confidence": "medium"
+   }
+  },
   "concepts/expert-intuition": {
    "en": {
     "title": "When expert intuition can be trusted",
@@ -502,6 +684,20 @@
     "title": "Kdaj lahko zaupamo intuiciji strokovnjakov",
     "type": "concept",
     "chapter": 22,
+    "confidence": "high"
+   }
+  },
+  "concepts/fourfold-pattern": {
+   "en": {
+    "title": "The fourfold pattern",
+    "type": "concept",
+    "chapter": 29,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Štiridelni vzorec",
+    "type": "concept",
+    "chapter": 29,
     "confidence": "high"
    }
   },
@@ -519,6 +715,48 @@
     "confidence": "medium"
    }
   },
+  "concepts/loss-aversion": {
+   "en": {
+    "title": "Loss aversion and negativity",
+    "type": "concept",
+    "chapter": 28,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Odpor do izgube in negativnost",
+    "type": "concept",
+    "chapter": 28,
+    "confidence": "medium"
+   }
+  },
+  "concepts/mental-accounting": {
+   "en": {
+    "title": "Mental accounting, sunk costs and regret",
+    "type": "concept",
+    "chapter": 32,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Mentalno računovodstvo, utopljeni stroški in obžalovanje",
+    "type": "concept",
+    "chapter": 32,
+    "confidence": "medium"
+   }
+  },
+  "concepts/preference-reversals": {
+   "en": {
+    "title": "Preference reversals: joint and separate evaluation",
+    "type": "concept",
+    "chapter": 33,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Obrati preferenc: skupna in ločena presoja",
+    "type": "concept",
+    "chapter": 33,
+    "confidence": "high"
+   }
+  },
   "concepts/priming": {
    "en": {
     "title": "Priming and the replication crisis",
@@ -531,6 +769,20 @@
     "type": "concept",
     "chapter": 4,
     "confidence": "medium"
+   }
+  },
+  "concepts/prospect-theory": {
+   "en": {
+    "title": "Prospect theory",
+    "type": "concept",
+    "chapter": 26,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Teorija obetov",
+    "type": "concept",
+    "chapter": 26,
+    "confidence": "high"
    }
   },
   "concepts/regression-to-the-mean": {
@@ -628,6 +880,20 @@
     "title": "Optimizem in predhodna obdukcija",
     "type": "practice",
     "chapter": 24,
+    "confidence": "high"
+   }
+  },
+  "practices/risk-policies": {
+   "en": {
+    "title": "Broad framing and risk policies",
+    "type": "practice",
+    "chapter": 31,
+    "confidence": "high"
+   },
+   "sl": {
+    "title": "Široko okvirjanje in politike tveganja",
+    "type": "practice",
+    "chapter": 31,
     "confidence": "high"
    }
   },

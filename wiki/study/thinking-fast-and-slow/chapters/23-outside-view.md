@@ -23,7 +23,7 @@ updated: "2026-12-23"
 
 **Napoved po referenčnem razredu.** Bent Flyvbjerg: (1) določi referenčni razred, (2) pridobi statistiko razreda (npr. prekoračitve stroškov) kot izhodišče, (3) s posebnostmi primera prilagodi napoved, če imaš razlog.
 
-**Nerazumna vztrajnost.** Skupina je nadaljevala, ker je opuščanje pomenilo priznati izgubo; to je zmota potopljenih stroškov.
+**Nerazumna vztrajnost.** Skupina je nadaljevala, ker je opuščanje pomenilo priznati izgubo; to je zmota utopljenih stroškov.
 
 ## Ključne ideje
 
@@ -40,7 +40,7 @@ updated: "2026-12-23"
 
 **Poslovne posledice.** Flyvbjergovi podatki o velikih projektih (*How Big Things Get Done*, 2023) pozneje potrdijo, da več kot 90 % projektov preseže proračun ali rok. *(ozadje)*
 
-**Zmota potopljenih stroškov.** Pinker obravnava isto napako s stališča ekonomske racionalnosti. → [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/sunk-cost-fallacy|zmota potopljenih stroškov]] *(Claudova povezava)*
+**Zmota utopljenih stroškov.** Pinker obravnava isto napako s stališča ekonomske racionalnosti. → [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/sunk-cost-fallacy|zmota utopljenih stroškov]] *(Claudova povezava)*
 
 ## Na kaj biti pozoren pri ponovnem branju
 
@@ -62,7 +62,7 @@ updated: "2026-12-23"
 ## Povezave
 
 - **V tej knjigi:** [[study/thinking-fast-and-slow/practices/corrected-prediction|popravljanje napovedi]], [[study/thinking-fast-and-slow/practices/premortem|predhodna obdukcija]].
-- **Vodiči:** [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/sunk-cost-fallacy|Zmota potopljenih stroškov]] (Pinker).
+- **Vodiči:** [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/sunk-cost-fallacy|Zmota utopljenih stroškov]] (Pinker).
 
 ## Zanesljivost
 

@@ -43,6 +43,27 @@
    "a": "Because each recalls their own contributions more easily than the other's."
   },
   {
+   "id": "biases/framing#1",
+   "page": "biases/framing",
+   "kind": "recall",
+   "q": "What does it mean that people are frame-bound?",
+   "a": "That they decide according to the description of a choice, not its substance; equivalent descriptions lead to different choices."
+  },
+  {
+   "id": "biases/framing#2",
+   "page": "biases/framing",
+   "kind": "recall",
+   "q": "How do you protect yourself from the framing effect?",
+   "a": "Reframe the choice in the opposite frame and check whether the decision changes."
+  },
+  {
+   "id": "biases/framing#3",
+   "page": "biases/framing",
+   "kind": "recall",
+   "q": "How does the frame set the attitude to risk?",
+   "a": "The frame sets the reference point; in a gain frame we avoid risk, in a loss frame we seek it."
+  },
+  {
    "id": "biases/hindsight-narrative#1",
    "page": "biases/hindsight-narrative",
    "kind": "recall",
@@ -125,6 +146,20 @@
    "kind": "recall",
    "q": "Why did people pay more for the smaller dinnerware set?",
    "a": "Because System 1 judges by the average quality of the pieces, not by the sum; the broken pieces lowered the average."
+  },
+  {
+   "id": "biases/rare-events#1",
+   "page": "biases/rare-events",
+   "kind": "recall",
+   "q": "Why did some participants choose the urn with 8 red marbles in 100 over 1 in 10?",
+   "a": "Because of denominator neglect: attention goes to the number of winning marbles, not the proportion."
+  },
+  {
+   "id": "biases/rare-events#2",
+   "page": "biases/rare-events",
+   "kind": "recall",
+   "q": "How does knowing a rare event from description or from experience affect its weight?",
+   "a": "From description we overweight it; from experience we often underweight it, because we haven't experienced it yet."
   },
   {
    "id": "biases/representativeness#1",
@@ -722,6 +757,216 @@
    "a": "Because it is socially rewarded: a realistically wide uncertainty interval looks like incompetence."
   },
   {
+   "id": "chapters/25-bernoulli#1",
+   "page": "chapters/25-bernoulli",
+   "kind": "recall",
+   "q": "What error did Bernoulli make?",
+   "a": "He tied utility to states of wealth instead of to changes relative to a reference point."
+  },
+  {
+   "id": "chapters/25-bernoulli#2",
+   "page": "chapters/25-bernoulli",
+   "kind": "recall",
+   "q": "What is theory-induced blindness?",
+   "a": "Once you accept and use a theory, it's hard to notice its flaws, even when the counterexamples are simple."
+  },
+  {
+   "id": "chapters/25-bernoulli#3",
+   "page": "chapters/25-bernoulli",
+   "kind": "recall",
+   "q": "How does Bernoulli's theory explain insurance?",
+   "a": "Through diminishing marginal utility: a sure small loss (the premium) hurts less than a gamble with the chance of a large loss."
+  },
+  {
+   "id": "chapters/26-prospect-theory#1",
+   "page": "chapters/26-prospect-theory",
+   "kind": "recall",
+   "q": "Which three principles make up prospect theory?",
+   "a": "The reference point, diminishing sensitivity and loss aversion."
+  },
+  {
+   "id": "chapters/26-prospect-theory#2",
+   "page": "chapters/26-prospect-theory",
+   "kind": "recall",
+   "q": "Why do problems 3 and 4 refute Bernoulli's theory?",
+   "a": "Because they lead to identical final states of wealth, yet people choose the sure thing in one and the gamble in the other."
+  },
+  {
+   "id": "chapters/26-prospect-theory#3",
+   "page": "chapters/26-prospect-theory",
+   "kind": "recall",
+   "q": "What is a typical loss aversion ratio?",
+   "a": "Between 1.5 and 2.5; a loss hurts about twice as much as an equal gain pleases."
+  },
+  {
+   "id": "chapters/27-endowment#1",
+   "page": "chapters/27-endowment",
+   "kind": "recall",
+   "q": "What is the endowment effect?",
+   "a": "We value things we own more highly than we would pay for them, because giving them up would be a loss."
+  },
+  {
+   "id": "chapters/27-endowment#2",
+   "page": "chapters/27-endowment",
+   "kind": "recall",
+   "q": "For which goods does the endowment effect not occur?",
+   "a": "For goods held for exchange, such as money or goods in a store."
+  },
+  {
+   "id": "chapters/27-endowment#3",
+   "page": "chapters/27-endowment",
+   "kind": "recall",
+   "q": "Why are all choices losses for the poor?",
+   "a": "Because they're below the reference point; every expense means giving up something else they need."
+  },
+  {
+   "id": "chapters/28-bad-events#1",
+   "page": "chapters/28-bad-events",
+   "kind": "recall",
+   "q": "Why do professional golfers sink putts for par more often than for birdie?",
+   "a": "Because a missed par is a loss relative to the reference point, while a missed birdie is only a forgone gain; avoiding a loss motivates them more."
+  },
+  {
+   "id": "chapters/28-bad-events#2",
+   "page": "chapters/28-bad-events",
+   "kind": "recall",
+   "q": "What is a reference transaction?",
+   "a": "The usual price or wage that people take as a baseline when judging whether a firm's behavior is fair."
+  },
+  {
+   "id": "chapters/28-bad-events#3",
+   "page": "chapters/28-bad-events",
+   "kind": "recall",
+   "q": "According to Gottman, how many good interactions per bad one does a stable marriage need?",
+   "a": "At least five."
+  },
+  {
+   "id": "chapters/29-fourfold#1",
+   "page": "chapters/29-fourfold",
+   "kind": "recall",
+   "q": "What are the possibility effect and the certainty effect?",
+   "a": "Possibility effect: moving from 0 to a small probability feels large; certainty effect: moving from nearly certain to certain feels large."
+  },
+  {
+   "id": "chapters/29-fourfold#2",
+   "page": "chapters/29-fourfold",
+   "kind": "recall",
+   "q": "Why do people buy lottery tickets and insurance at the same time?",
+   "a": "For a small probability of a gain they seek risk (lottery); for a small probability of a loss they avoid it (insurance)."
+  },
+  {
+   "id": "chapters/29-fourfold#3",
+   "page": "chapters/29-fourfold",
+   "kind": "recall",
+   "q": "Why do frivolous plaintiffs have an advantage in settlements?",
+   "a": "Because the plaintiff with a small chance seeks risk, while the defendant avoids a small chance of a large loss and prefers to pay."
+  },
+  {
+   "id": "chapters/30-rare-events#1",
+   "page": "chapters/30-rare-events",
+   "kind": "recall",
+   "q": "What is denominator neglect?",
+   "a": "Judging probability by the number of favorable cases (the numerator), not their proportion; e.g. choosing 8 in 100 over 1 in 10."
+  },
+  {
+   "id": "chapters/30-rare-events#2",
+   "page": "chapters/30-rare-events",
+   "kind": "recall",
+   "q": "When do we underweight rare events instead of overweighting them?",
+   "a": "When we learn about them from our own experience and haven't experienced them yet."
+  },
+  {
+   "id": "chapters/30-rare-events#3",
+   "page": "chapters/30-rare-events",
+   "kind": "recall",
+   "q": "Which three factors cause rare events to be overweighted?",
+   "a": "Vividness, concreteness and attention."
+  },
+  {
+   "id": "chapters/31-risk-policies#1",
+   "page": "chapters/31-risk-policies",
+   "kind": "recall",
+   "q": "Why is the combination B and C better than A and D?",
+   "a": "Because it gives $10 more in both outcomes: 25% for +250 instead of +240, and 75% for −750 instead of −760."
+  },
+  {
+   "id": "chapters/31-risk-policies#2",
+   "page": "chapters/31-risk-policies",
+   "kind": "recall",
+   "q": "What is myopic loss aversion?",
+   "a": "Checking investments often reveals more losses, which leads to overly cautious investing."
+  },
+  {
+   "id": "chapters/31-risk-policies#3",
+   "page": "chapters/31-risk-policies",
+   "kind": "recall",
+   "q": "What is a risk policy?",
+   "a": "A rule set in advance for a whole class of similar decisions, e.g. always the highest deductible."
+  },
+  {
+   "id": "chapters/32-keeping-score#1",
+   "page": "chapters/32-keeping-score",
+   "kind": "recall",
+   "q": "What is the disposition effect?",
+   "a": "The tendency to sell stocks that have gained rather than those that have lost."
+  },
+  {
+   "id": "chapters/32-keeping-score#2",
+   "page": "chapters/32-keeping-score",
+   "kind": "recall",
+   "q": "Why does Paul feel more regret than George?",
+   "a": "Because Paul's loss resulted from action (switching), George's from inaction."
+  },
+  {
+   "id": "chapters/32-keeping-score#3",
+   "page": "chapters/32-keeping-score",
+   "kind": "recall",
+   "q": "What are sunk costs?",
+   "a": "Already-spent, unrecoverable costs that shouldn't affect future decisions but do, because we don't want to admit a loss."
+  },
+  {
+   "id": "chapters/33-reversals#1",
+   "page": "chapters/33-reversals",
+   "kind": "recall",
+   "q": "Why is dictionary A valued higher than B in separate evaluation?",
+   "a": "Because condition (like new or torn) is easy to judge on its own, while the number of entries means nothing without comparison."
+  },
+  {
+   "id": "chapters/33-reversals#2",
+   "page": "chapters/33-reversals",
+   "kind": "recall",
+   "q": "What is evaluability?",
+   "a": "How easy an attribute is to judge without comparison; in separate evaluation, easily evaluated attributes dominate."
+  },
+  {
+   "id": "chapters/33-reversals#3",
+   "page": "chapters/33-reversals",
+   "kind": "recall",
+   "q": "What is a preference reversal?",
+   "a": "When people favor different options in joint and separate evaluation (or in choosing versus pricing)."
+  },
+  {
+   "id": "chapters/34-frames#1",
+   "page": "chapters/34-frames",
+   "kind": "recall",
+   "q": "What does the Asian disease problem show?",
+   "a": "That the same programs, described as lives saved or lost, lead to opposite choices: certainty in the gain frame, the gamble in the loss frame."
+  },
+  {
+   "id": "chapters/34-frames#2",
+   "page": "chapters/34-frames",
+   "kind": "recall",
+   "q": "Why is the share of organ donors close to 100% in some countries?",
+   "a": "Because donation is the default (opt-out), which most people leave as it is."
+  },
+  {
+   "id": "chapters/34-frames#3",
+   "page": "chapters/34-frames",
+   "kind": "recall",
+   "q": "Why is \"miles per gallon\" a misleading measure?",
+   "a": "Because fuel savings aren't proportional to mpg; a small improvement in a gas guzzler saves more than a larger one in an efficient car."
+  },
+  {
    "id": "concepts/availability-cascade#1",
    "page": "concepts/availability-cascade",
    "kind": "recall",
@@ -764,6 +1009,27 @@
    "a": "A large replication (Meyer et al. 2015) found no effect on the Cognitive Reflection Test."
   },
   {
+   "id": "concepts/endowment-effect#1",
+   "page": "concepts/endowment-effect",
+   "kind": "recall",
+   "q": "How does prospect theory explain the endowment effect?",
+   "a": "Selling is a loss, buying a gain; since losses hurt more, the selling price is higher than the buying price."
+  },
+  {
+   "id": "concepts/endowment-effect#2",
+   "page": "concepts/endowment-effect",
+   "kind": "recall",
+   "q": "Why did choosers value the mug like buyers rather than sellers?",
+   "a": "Because for them the mug wasn't a loss; the effect lies in giving up ownership, not in the object's value itself."
+  },
+  {
+   "id": "concepts/endowment-effect#3",
+   "page": "concepts/endowment-effect",
+   "kind": "recall",
+   "q": "For which goods is there no endowment effect?",
+   "a": "For goods held for exchange, such as money or goods a merchant sells."
+  },
+  {
    "id": "concepts/expert-intuition#1",
    "page": "concepts/expert-intuition",
    "kind": "recall",
@@ -783,6 +1049,27 @@
    "kind": "recall",
    "q": "Which two conditions do Kahneman and Klein say valid intuition requires?",
    "a": "A regular, predictable environment and prolonged practice with fast, clear feedback."
+  },
+  {
+   "id": "concepts/fourfold-pattern#1",
+   "page": "concepts/fourfold-pattern",
+   "kind": "recall",
+   "q": "Which cell of the fourfold pattern contains lotteries, and why?",
+   "a": "Low probability of a gain: because small probabilities are overweighted, people seek risk."
+  },
+  {
+   "id": "concepts/fourfold-pattern#2",
+   "page": "concepts/fourfold-pattern",
+   "kind": "recall",
+   "q": "What happens to the fourfold pattern when probabilities aren't distorted (γ = 1)?",
+   "a": "The pattern disappears: risk aversion everywhere for gains, risk seeking everywhere for losses."
+  },
+  {
+   "id": "concepts/fourfold-pattern#3",
+   "page": "concepts/fourfold-pattern",
+   "kind": "recall",
+   "q": "What sure amount is worth as much as a 95% chance of 10,000 with the default parameters?",
+   "a": "About 7,685, well below the expected value of 9,500."
   },
   {
    "id": "concepts/lazy-controller#1",
@@ -813,6 +1100,69 @@
    "a": "As a cost-benefit judgment about continuing, not as the depletion of a limited stock."
   },
   {
+   "id": "concepts/loss-aversion#1",
+   "page": "concepts/loss-aversion",
+   "kind": "recall",
+   "q": "What is negativity dominance?",
+   "a": "The general principle that bad events, emotions and feedback have stronger effects than equally sized good ones."
+  },
+  {
+   "id": "concepts/loss-aversion#2",
+   "page": "concepts/loss-aversion",
+   "kind": "recall",
+   "q": "According to the rules of fairness, when is a price increase acceptable?",
+   "a": "When the firm uses it to pass on an increase in its own costs to avoid a loss, not to exploit demand."
+  },
+  {
+   "id": "concepts/loss-aversion#3",
+   "page": "concepts/loss-aversion",
+   "kind": "recall",
+   "q": "Why, according to Camerer and colleagues, do cab drivers work less on rainy days?",
+   "a": "Because they reach their daily earnings target faster; the target acts as a reference point."
+  },
+  {
+   "id": "concepts/mental-accounting#1",
+   "page": "concepts/mental-accounting",
+   "kind": "recall",
+   "q": "Why did Mr. Brown regret the robbery more than Mr. Smith?",
+   "a": "Because picking up a hitchhiker was an unusual action for him; regret is greater for departures from the usual."
+  },
+  {
+   "id": "concepts/mental-accounting#2",
+   "page": "concepts/mental-accounting",
+   "kind": "recall",
+   "q": "How do you resist the sunk-cost fallacy?",
+   "a": "Ask whether you'd start the project today, regardless of how much has already been invested."
+  },
+  {
+   "id": "concepts/mental-accounting#3",
+   "page": "concepts/mental-accounting",
+   "kind": "recall",
+   "q": "Why do investors sell stocks that have gained?",
+   "a": "Because it closes the mental account with a gain; selling a loser would mean admitting a loss."
+  },
+  {
+   "id": "concepts/preference-reversals#1",
+   "page": "concepts/preference-reversals",
+   "kind": "recall",
+   "q": "What is an attribute's evaluability?",
+   "a": "How easily it can be judged without comparison with other options."
+  },
+  {
+   "id": "concepts/preference-reversals#2",
+   "page": "concepts/preference-reversals",
+   "kind": "recall",
+   "q": "Why do preferences reverse for dolphins and farmworkers?",
+   "a": "Separately, each case is compared with its own category; together, we see that people matter more."
+  },
+  {
+   "id": "concepts/preference-reversals#3",
+   "page": "concepts/preference-reversals",
+   "kind": "recall",
+   "q": "When does Kahneman recommend joint evaluation?",
+   "a": "For important decisions such as legal damages and public policy, where consistency is key."
+  },
+  {
    "id": "concepts/priming#1",
    "page": "concepts/priming",
    "kind": "recall",
@@ -832,6 +1182,27 @@
    "kind": "recall",
    "q": "Which three methodological problems explain the failed replications?",
    "a": "Small samples, analytic flexibility (p-hacking) and experimenter expectations."
+  },
+  {
+   "id": "concepts/prospect-theory#1",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Which two functions make up prospect theory?",
+   "a": "The value function (valuing outcomes relative to a reference point) and the decision-weight function (weighing probabilities)."
+  },
+  {
+   "id": "concepts/prospect-theory#2",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "What do the parameters α and λ mean?",
+   "a": "α measures diminishing sensitivity (curvature), λ loss aversion (how much steeper the function is for losses)."
+  },
+  {
+   "id": "concepts/prospect-theory#3",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "How large must the win be to accept a coin flip that loses 100, with λ = 2.25 and α = 0.88?",
+   "a": "About 251 (100 · λ^(1/α))."
   },
   {
    "id": "concepts/regression-to-the-mean#1",
@@ -974,6 +1345,27 @@
    "a": "Optimistic forecasts, competition neglect, and overconfidence (intervals too narrow)."
   },
   {
+   "id": "practices/risk-policies#1",
+   "page": "practices/risk-policies",
+   "kind": "recall",
+   "q": "What is the probability of any loss over 100 of Samuelson's bets?",
+   "a": "About 1 in 2,300."
+  },
+  {
+   "id": "practices/risk-policies#2",
+   "page": "practices/risk-policies",
+   "kind": "recall",
+   "q": "Which three conditions must bets meet for broad framing?",
+   "a": "Independent, each small relative to wealth, and numerous."
+  },
+  {
+   "id": "practices/risk-policies#3",
+   "page": "practices/risk-policies",
+   "kind": "recall",
+   "q": "Why does Kahneman advise checking investments rarely?",
+   "a": "Because frequent checking reveals more short-term losses, which, due to loss aversion, leads to overly cautious decisions."
+  },
+  {
    "id": "studies/cab-problem#1",
    "page": "studies/cab-problem",
    "kind": "recall",
@@ -1051,6 +1443,27 @@
    "kind": "recall",
    "q": "Zakaj vsota ocen zakoncev o deležu gospodinjskega dela preseže 100 %?",
    "a": "Ker se vsak laže spomni lastnih prispevkov kot prispevkov drugega."
+  },
+  {
+   "id": "biases/framing#1",
+   "page": "biases/framing",
+   "kind": "recall",
+   "q": "Kaj pomeni, da so ljudje vezani na okvir?",
+   "a": "Da se odločajo glede na opis izbire, ne glede na njeno vsebino; enakovredni opisi vodijo do različnih izbir."
+  },
+  {
+   "id": "biases/framing#2",
+   "page": "biases/framing",
+   "kind": "recall",
+   "q": "Kako se zaščitiš pred učinkom okvirjanja?",
+   "a": "Izbiro preoblikuješ v nasprotni okvir in preveriš, ali se odločitev spremeni."
+  },
+  {
+   "id": "biases/framing#3",
+   "page": "biases/framing",
+   "kind": "recall",
+   "q": "Kako okvir določi odnos do tveganja?",
+   "a": "Okvir določi referenčno točko; v okviru dobička se tveganju izogibamo, v okviru izgube ga iščemo."
   },
   {
    "id": "biases/hindsight-narrative#1",
@@ -1135,6 +1548,20 @@
    "kind": "recall",
    "q": "Zakaj so ljudje za manjši komplet posode plačali več?",
    "a": "Ker sistem 1 presoja po povprečni kakovosti kosov, ne po vsoti; razbiti kosi so znižali povprečje."
+  },
+  {
+   "id": "biases/rare-events#1",
+   "page": "biases/rare-events",
+   "kind": "recall",
+   "q": "Zakaj so nekateri udeleženci izbrali posodo z 8 rdečimi od 100 namesto 1 od 10?",
+   "a": "Zaradi zanemarjanja imenovalca: pozornost se usmeri v število zmagovalnih kroglic, ne v delež."
+  },
+  {
+   "id": "biases/rare-events#2",
+   "page": "biases/rare-events",
+   "kind": "recall",
+   "q": "Kako na težo redkega dogodka vpliva to, ali ga poznamo iz opisa ali izkušnje?",
+   "a": "Iz opisa ga precenimo, iz izkušnje pogosto podcenimo, ker ga še nismo doživeli."
   },
   {
    "id": "biases/representativeness#1",
@@ -1732,6 +2159,216 @@
    "a": "Ker je družbeno nagrajena: realistično širok interval negotovosti je videti kot nesposobnost."
   },
   {
+   "id": "chapters/25-bernoulli#1",
+   "page": "chapters/25-bernoulli",
+   "kind": "recall",
+   "q": "Katero napako je naredil Bernoulli?",
+   "a": "Korist je vezal na stanje bogastva namesto na spremembo glede na referenčno točko."
+  },
+  {
+   "id": "chapters/25-bernoulli#2",
+   "page": "chapters/25-bernoulli",
+   "kind": "recall",
+   "q": "Kaj je slepota, ki jo povzroči teorija?",
+   "a": "Ko teorijo sprejmeš in uporabljaš, težko opaziš njene napake, tudi če so protiprimeri preprosti."
+  },
+  {
+   "id": "chapters/25-bernoulli#3",
+   "page": "chapters/25-bernoulli",
+   "kind": "recall",
+   "q": "Kako Bernoullijeva teorija razloži zavarovanje?",
+   "a": "S padajočo mejno koristjo: gotova manjša izguba (premija) je manj boleča od stave z možnostjo velike izgube."
+  },
+  {
+   "id": "chapters/26-prospect-theory#1",
+   "page": "chapters/26-prospect-theory",
+   "kind": "recall",
+   "q": "Katera tri načela sestavljajo teorijo obetov?",
+   "a": "Referenčna točka, padajoča občutljivost in odpor do izgube."
+  },
+  {
+   "id": "chapters/26-prospect-theory#2",
+   "page": "chapters/26-prospect-theory",
+   "kind": "recall",
+   "q": "Zakaj problema 3 in 4 izpodbijata Bernoullijevo teorijo?",
+   "a": "Ker vodita do enakih končnih stanj bogastva, a ljudje v enem izberejo gotovost, v drugem stavo."
+  },
+  {
+   "id": "chapters/26-prospect-theory#3",
+   "page": "chapters/26-prospect-theory",
+   "kind": "recall",
+   "q": "Kolikšno je tipično razmerje odpora do izgube?",
+   "a": "Med 1,5 in 2,5; izguba boli okoli dvakrat bolj, kot enak dobiček veseli."
+  },
+  {
+   "id": "chapters/27-endowment#1",
+   "page": "chapters/27-endowment",
+   "kind": "recall",
+   "q": "Kaj je učinek lastništva?",
+   "a": "Stvari, ki jih imamo, cenimo višje, kot bi jih plačali, ker bi odpoved pomenila izgubo."
+  },
+  {
+   "id": "chapters/27-endowment#2",
+   "page": "chapters/27-endowment",
+   "kind": "recall",
+   "q": "Pri katerih dobrinah se učinek lastništva ne pojavi?",
+   "a": "Pri dobrinah, ki jih imamo za menjavo, npr. denar ali blago v trgovini."
+  },
+  {
+   "id": "chapters/27-endowment#3",
+   "page": "chapters/27-endowment",
+   "kind": "recall",
+   "q": "Zakaj so za revne vse izbire izgube?",
+   "a": "Ker so pod referenčno točko; vsak izdatek pomeni odpoved nečemu drugemu potrebnemu."
+  },
+  {
+   "id": "chapters/28-bad-events#1",
+   "page": "chapters/28-bad-events",
+   "kind": "recall",
+   "q": "Zakaj profesionalni golfisti zadenejo pogosteje za par kot za birdie?",
+   "a": "Ker je zgrešen par izguba glede na referenčno točko, zgrešen birdie pa le izgubljen dobiček; izogibanje izgubi jih motivira bolj."
+  },
+  {
+   "id": "chapters/28-bad-events#2",
+   "page": "chapters/28-bad-events",
+   "kind": "recall",
+   "q": "Kaj je referenčna transakcija?",
+   "a": "Običajna cena ali plača, ki jo ljudje vzamejo za izhodišče pri presoji, ali je ravnanje podjetja pravično."
+  },
+  {
+   "id": "chapters/28-bad-events#3",
+   "page": "chapters/28-bad-events",
+   "kind": "recall",
+   "q": "Koliko dobrih interakcij na eno slabo po Gottmanu potrebuje stabilen zakon?",
+   "a": "Vsaj pet."
+  },
+  {
+   "id": "chapters/29-fourfold#1",
+   "page": "chapters/29-fourfold",
+   "kind": "recall",
+   "q": "Kaj sta učinek možnosti in učinek gotovosti?",
+   "a": "Učinek možnosti: premik z 0 na majhno verjetnost se zdi velik; učinek gotovosti: premik s skoraj gotovo na gotovo se zdi velik."
+  },
+  {
+   "id": "chapters/29-fourfold#2",
+   "page": "chapters/29-fourfold",
+   "kind": "recall",
+   "q": "Zakaj ljudje kupujejo loterijo in zavarovanje hkrati?",
+   "a": "Pri majhni verjetnosti dobička iščejo tveganje (loterija), pri majhni verjetnosti izgube se ga izogibajo (zavarovanje)."
+  },
+  {
+   "id": "chapters/29-fourfold#3",
+   "page": "chapters/29-fourfold",
+   "kind": "recall",
+   "q": "Zakaj imajo neutemeljeni tožniki prednost pri poravnavah?",
+   "a": "Ker tožnik z majhno možnostjo išče tveganje, toženec pa se izogiba majhni možnosti velike izgube in raje plača."
+  },
+  {
+   "id": "chapters/30-rare-events#1",
+   "page": "chapters/30-rare-events",
+   "kind": "recall",
+   "q": "Kaj je zanemarjanje imenovalca?",
+   "a": "Presoja verjetnosti po številu ugodnih primerov (števec), ne po njihovem deležu; npr. izbira 8 od 100 pred 1 od 10."
+  },
+  {
+   "id": "chapters/30-rare-events#2",
+   "page": "chapters/30-rare-events",
+   "kind": "recall",
+   "q": "Kdaj redke dogodke podcenimo namesto precenimo?",
+   "a": "Ko jih spoznavamo iz lastne izkušnje in jih še nismo doživeli."
+  },
+  {
+   "id": "chapters/30-rare-events#3",
+   "page": "chapters/30-rare-events",
+   "kind": "recall",
+   "q": "Kateri trije dejavniki povzročijo pretehtanje redkih dogodkov?",
+   "a": "Živost, konkretnost in pozornost."
+  },
+  {
+   "id": "chapters/31-risk-policies#1",
+   "page": "chapters/31-risk-policies",
+   "kind": "recall",
+   "q": "Zakaj je kombinacija B in C boljša od A in D?",
+   "a": "Ker v obeh izidih da 10 $ več: 25 % za +250 namesto +240 in 75 % za −750 namesto −760."
+  },
+  {
+   "id": "chapters/31-risk-policies#2",
+   "page": "chapters/31-risk-policies",
+   "kind": "recall",
+   "q": "Kaj je kratkovidni odpor do izgube?",
+   "a": "Pogosto preverjanje naložb pokaže več izgub, kar vodi v pretirano previdne naložbe."
+  },
+  {
+   "id": "chapters/31-risk-policies#3",
+   "page": "chapters/31-risk-policies",
+   "kind": "recall",
+   "q": "Kaj je politika tveganja?",
+   "a": "Vnaprejšnje pravilo za celo vrsto podobnih odločitev, npr. vedno najvišja odbitna franšiza."
+  },
+  {
+   "id": "chapters/32-keeping-score#1",
+   "page": "chapters/32-keeping-score",
+   "kind": "recall",
+   "q": "Kaj je učinek dispozicije?",
+   "a": "Nagnjenost k prodaji delnic, ki so pridobile, namesto tistih, ki so izgubile."
+  },
+  {
+   "id": "chapters/32-keeping-score#2",
+   "page": "chapters/32-keeping-score",
+   "kind": "recall",
+   "q": "Zakaj Paul občuti več obžalovanja kot George?",
+   "a": "Ker je izguba pri Paulu posledica dejanja (zamenjave), pri Georgeu pa opustitve."
+  },
+  {
+   "id": "chapters/32-keeping-score#3",
+   "page": "chapters/32-keeping-score",
+   "kind": "recall",
+   "q": "Kaj so utopljeni stroški?",
+   "a": "Že porabljeni, nepovratni stroški, ki ne bi smeli vplivati na prihodnje odločitve, a vplivajo, ker nočemo priznati izgube."
+  },
+  {
+   "id": "chapters/33-reversals#1",
+   "page": "chapters/33-reversals",
+   "kind": "recall",
+   "q": "Zakaj je v ločeni presoji slovar A ocenjen višje kot B?",
+   "a": "Ker je stanje (kot nov ali raztrgan) lahko oceniti samo, število gesel pa brez primerjave ne pove nič."
+  },
+  {
+   "id": "chapters/33-reversals#2",
+   "page": "chapters/33-reversals",
+   "kind": "recall",
+   "q": "Kaj je ocenljivost?",
+   "a": "Kako lahko je atribut oceniti brez primerjave; v ločeni presoji prevladajo lahko ocenljivi atributi."
+  },
+  {
+   "id": "chapters/33-reversals#3",
+   "page": "chapters/33-reversals",
+   "kind": "recall",
+   "q": "Kaj je obrat preferenc?",
+   "a": "Ko ljudje v skupni in ločeni presoji (ali pri izbiri in določanju cene) dajo prednost različnim možnostim."
+  },
+  {
+   "id": "chapters/34-frames#1",
+   "page": "chapters/34-frames",
+   "kind": "recall",
+   "q": "Kaj pokaže problem azijske bolezni?",
+   "a": "Da isti programi, opisani kot rešena ali izgubljena življenja, vodijo do nasprotnih izbir: v okviru dobička gotovost, v okviru izgube stavo."
+  },
+  {
+   "id": "chapters/34-frames#2",
+   "page": "chapters/34-frames",
+   "kind": "recall",
+   "q": "Zakaj je delež darovalcev organov v nekaterih državah blizu 100 %?",
+   "a": "Ker je darovanje privzeta možnost (opt-out), ki jo večina ljudi pusti, kot je."
+  },
+  {
+   "id": "chapters/34-frames#3",
+   "page": "chapters/34-frames",
+   "kind": "recall",
+   "q": "Zakaj je »milje na galono« zavajajoča mera?",
+   "a": "Ker prihranek goriva ni sorazmeren z mpg; manjše izboljšanje pri požrešnem avtomobilu prihrani več kot večje pri varčnem."
+  },
+  {
    "id": "concepts/availability-cascade#1",
    "page": "concepts/availability-cascade",
    "kind": "recall",
@@ -1774,6 +2411,27 @@
    "a": "Velika ponovitev (Meyer in sod. 2015) učinka na test kognitivne refleksije ni našla."
   },
   {
+   "id": "concepts/endowment-effect#1",
+   "page": "concepts/endowment-effect",
+   "kind": "recall",
+   "q": "Kako teorija obetov razloži učinek lastništva?",
+   "a": "Prodaja je izguba, nakup dobiček; ker izgube bolijo bolj, je prodajna cena višja od nakupne."
+  },
+  {
+   "id": "concepts/endowment-effect#2",
+   "page": "concepts/endowment-effect",
+   "kind": "recall",
+   "q": "Zakaj so izbiratelji skodelico vrednotili kot kupci in ne kot prodajalci?",
+   "a": "Ker za njih skodelica ni bila izguba; učinek je v odpovedi lastništvu, ne v sami vrednosti predmeta."
+  },
+  {
+   "id": "concepts/endowment-effect#3",
+   "page": "concepts/endowment-effect",
+   "kind": "recall",
+   "q": "Pri katerih dobrinah ni učinka lastništva?",
+   "a": "Pri dobrinah za menjavo, npr. denarju ali blagu, ki ga trgovec prodaja."
+  },
+  {
    "id": "concepts/expert-intuition#1",
    "page": "concepts/expert-intuition",
    "kind": "recall",
@@ -1793,6 +2451,27 @@
    "kind": "recall",
    "q": "Katera dva pogoja sta po Kahnemanu in Kleinu potrebna za veljavno intuicijo?",
    "a": "Pravilno, predvidljivo okolje in dolga praksa s hitro in jasno povratno informacijo."
+  },
+  {
+   "id": "concepts/fourfold-pattern#1",
+   "page": "concepts/fourfold-pattern",
+   "kind": "recall",
+   "q": "V kateri celici štiridelnega vzorca so loterije in zakaj?",
+   "a": "Majhna verjetnost dobička: zaradi pretehtanja majhnih verjetnosti ljudje iščejo tveganje."
+  },
+  {
+   "id": "concepts/fourfold-pattern#2",
+   "page": "concepts/fourfold-pattern",
+   "kind": "recall",
+   "q": "Kaj se zgodi s štiridelnim vzorcem, ko verjetnosti niso popačene (γ = 1)?",
+   "a": "Vzorec izgine: pri dobičkih je povsod izogibanje tveganju, pri izgubah povsod iskanje."
+  },
+  {
+   "id": "concepts/fourfold-pattern#3",
+   "page": "concepts/fourfold-pattern",
+   "kind": "recall",
+   "q": "Kakšen je gotov znesek, vreden enako kot 95 % možnosti za 10.000, po privzetih parametrih?",
+   "a": "Okoli 7685, kar je precej manj od pričakovane vrednosti 9500."
   },
   {
    "id": "concepts/lazy-controller#1",
@@ -1823,6 +2502,69 @@
    "a": "Kot oceno stroškov in koristi nadaljevanja, ne kot porabo omejene zaloge."
   },
   {
+   "id": "concepts/loss-aversion#1",
+   "page": "concepts/loss-aversion",
+   "kind": "recall",
+   "q": "Kaj je prednost slabega?",
+   "a": "Splošno načelo, da slabi dogodki, čustva in povratne informacije vplivajo močneje od enako velikih dobrih."
+  },
+  {
+   "id": "concepts/loss-aversion#2",
+   "page": "concepts/loss-aversion",
+   "kind": "recall",
+   "q": "Kdaj je po pravilih pravičnosti dvig cene sprejemljiv?",
+   "a": "Ko podjetje z njim prenese povečanje lastnih stroškov, da bi se izognilo izgubi, ne pa, da bi izkoristilo povpraševanje."
+  },
+  {
+   "id": "concepts/loss-aversion#3",
+   "page": "concepts/loss-aversion",
+   "kind": "recall",
+   "q": "Zakaj taksisti po Camererju in sodelavcih v deževnih dneh delajo manj?",
+   "a": "Ker dnevni cilj zaslužka dosežejo hitreje; cilj deluje kot referenčna točka."
+  },
+  {
+   "id": "concepts/mental-accounting#1",
+   "page": "concepts/mental-accounting",
+   "kind": "recall",
+   "q": "Zakaj je g. Brown bolj obžaloval rop kot g. Smith?",
+   "a": "Ker je bilo pobiranje štoparja zanj neobičajno dejanje; obžalovanje je večje pri odstopu od običajnega."
+  },
+  {
+   "id": "concepts/mental-accounting#2",
+   "page": "concepts/mental-accounting",
+   "kind": "recall",
+   "q": "Kako se upreti zmoti utopljenih stroškov?",
+   "a": "Vprašati, ali bi projekt začel danes, ne glede na to, koliko je že vloženega."
+  },
+  {
+   "id": "concepts/mental-accounting#3",
+   "page": "concepts/mental-accounting",
+   "kind": "recall",
+   "q": "Zakaj vlagatelji prodajajo delnice, ki so pridobile?",
+   "a": "Ker s tem zaprejo mentalni račun z dobičkom; prodaja poraženca bi pomenila priznati izgubo."
+  },
+  {
+   "id": "concepts/preference-reversals#1",
+   "page": "concepts/preference-reversals",
+   "kind": "recall",
+   "q": "Kaj je ocenljivost atributa?",
+   "a": "Kako lahko ga presodimo brez primerjave z drugimi možnostmi."
+  },
+  {
+   "id": "concepts/preference-reversals#2",
+   "page": "concepts/preference-reversals",
+   "kind": "recall",
+   "q": "Zakaj se pri delfinih in kmetijskih delavcih preference obrnejo?",
+   "a": "Ločeno vsak primer primerjamo s svojo kategorijo; skupaj vidimo, da so ljudje pomembnejši."
+  },
+  {
+   "id": "concepts/preference-reversals#3",
+   "page": "concepts/preference-reversals",
+   "kind": "recall",
+   "q": "Kdaj Kahneman priporoča skupno presojo?",
+   "a": "Pri pomembnih odločitvah, kot so sodne odškodnine in javne politike, kjer je doslednost ključna."
+  },
+  {
    "id": "concepts/priming#1",
    "page": "concepts/priming",
    "kind": "recall",
@@ -1842,6 +2584,27 @@
    "kind": "recall",
    "q": "Katere tri metodološke težave pojasnijo neuspehe ponovitev?",
    "a": "Majhni vzorci, prožnost analize (p-hacking) in pričakovanja eksperimentatorjev."
+  },
+  {
+   "id": "concepts/prospect-theory#1",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Kateri dve funkciji sestavljata teorijo obetov?",
+   "a": "Funkcija vrednosti (vrednotenje izidov glede na referenčno točko) in funkcija uteži odločanja (tehtanje verjetnosti)."
+  },
+  {
+   "id": "concepts/prospect-theory#2",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Kaj pomenita parametra α in λ?",
+   "a": "α meri padajočo občutljivost (ukrivljenost), λ odpor do izgube (koliko bolj strma je funkcija pri izgubah)."
+  },
+  {
+   "id": "concepts/prospect-theory#3",
+   "page": "concepts/prospect-theory",
+   "kind": "recall",
+   "q": "Koliko mora znašati dobitek, da pri λ = 2,25 in α = 0,88 sprejmeš met kovanca z izgubo 100?",
+   "a": "Okoli 251 (100 · λ^(1/α))."
   },
   {
    "id": "concepts/regression-to-the-mean#1",
@@ -1982,6 +2745,27 @@
    "kind": "recall",
    "q": "Katere tri oblike optimistične pristranosti opisuje Kahneman?",
    "a": "Optimistične napovedi, zanemarjanje konkurence in pretirano samozavest (preozki intervali)."
+  },
+  {
+   "id": "practices/risk-policies#1",
+   "page": "practices/risk-policies",
+   "kind": "recall",
+   "q": "Kakšna je verjetnost kakršne koli izgube pri 100 Samuelsonovih stavah?",
+   "a": "Okoli 1 : 2300."
+  },
+  {
+   "id": "practices/risk-policies#2",
+   "page": "practices/risk-policies",
+   "kind": "recall",
+   "q": "Katere tri pogoje morajo izpolnjevati stave za široko okvirjanje?",
+   "a": "Neodvisne, vsaka majhna glede na premoženje in številne."
+  },
+  {
+   "id": "practices/risk-policies#3",
+   "page": "practices/risk-policies",
+   "kind": "recall",
+   "q": "Zakaj Kahneman svetuje redko preverjanje naložb?",
+   "a": "Ker pogosto preverjanje pokaže več kratkoročnih izgub, kar zaradi odpora do izgube vodi v preveč previdne odločitve."
   },
   {
    "id": "studies/cab-problem#1",

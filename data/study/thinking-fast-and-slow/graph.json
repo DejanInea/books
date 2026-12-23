@@ -19,6 +19,15 @@
    }
   },
   {
+   "id": "biases/framing",
+   "type": "bias",
+   "chapter": 34,
+   "title": {
+    "en": "Framing effects",
+    "sl": "Učinki okvirjanja"
+   }
+  },
+  {
    "id": "biases/hindsight-narrative",
    "type": "bias",
    "chapter": 19,
@@ -52,6 +61,15 @@
    "title": {
     "en": "The Linda problem and the conjunction fallacy",
     "sl": "Problem Linde in konjunkcijska zmota"
+   }
+  },
+  {
+   "id": "biases/rare-events",
+   "type": "bias",
+   "chapter": 30,
+   "title": {
+    "en": "Overweighting rare events",
+    "sl": "Precenjevanje redkih dogodkov"
    }
   },
   {
@@ -298,6 +316,96 @@
    }
   },
   {
+   "id": "chapters/25-bernoulli",
+   "type": "chapter",
+   "chapter": 25,
+   "title": {
+    "en": "Ch. 25 Bernoulli's Errors",
+    "sl": "25. pogl. Bernoullijeve napake"
+   }
+  },
+  {
+   "id": "chapters/26-prospect-theory",
+   "type": "chapter",
+   "chapter": 26,
+   "title": {
+    "en": "Ch. 26 Prospect Theory",
+    "sl": "26. pogl. Teorija obetov"
+   }
+  },
+  {
+   "id": "chapters/27-endowment",
+   "type": "chapter",
+   "chapter": 27,
+   "title": {
+    "en": "Ch. 27 The Endowment Effect",
+    "sl": "27. pogl. Učinek lastništva"
+   }
+  },
+  {
+   "id": "chapters/28-bad-events",
+   "type": "chapter",
+   "chapter": 28,
+   "title": {
+    "en": "Ch. 28 Bad Events",
+    "sl": "28. pogl. Slabi dogodki"
+   }
+  },
+  {
+   "id": "chapters/29-fourfold",
+   "type": "chapter",
+   "chapter": 29,
+   "title": {
+    "en": "Ch. 29 The Fourfold Pattern",
+    "sl": "29. pogl. Štiridelni vzorec"
+   }
+  },
+  {
+   "id": "chapters/30-rare-events",
+   "type": "chapter",
+   "chapter": 30,
+   "title": {
+    "en": "Ch. 30 Rare Events",
+    "sl": "30. pogl. Redki dogodki"
+   }
+  },
+  {
+   "id": "chapters/31-risk-policies",
+   "type": "chapter",
+   "chapter": 31,
+   "title": {
+    "en": "Ch. 31 Risk Policies",
+    "sl": "31. pogl. Politike tveganja"
+   }
+  },
+  {
+   "id": "chapters/32-keeping-score",
+   "type": "chapter",
+   "chapter": 32,
+   "title": {
+    "en": "Ch. 32 Keeping Score",
+    "sl": "32. pogl. Vodenje računov"
+   }
+  },
+  {
+   "id": "chapters/33-reversals",
+   "type": "chapter",
+   "chapter": 33,
+   "title": {
+    "en": "Ch. 33 Reversals",
+    "sl": "33. pogl. Obrati preferenc"
+   }
+  },
+  {
+   "id": "chapters/34-frames",
+   "type": "chapter",
+   "chapter": 34,
+   "title": {
+    "en": "Ch. 34 Frames and Reality",
+    "sl": "34. pogl. Okviri in resničnost"
+   }
+  },
+  {
    "id": "concepts/availability-cascade",
    "type": "concept",
    "chapter": 13,
@@ -316,12 +424,30 @@
    }
   },
   {
+   "id": "concepts/endowment-effect",
+   "type": "concept",
+   "chapter": 27,
+   "title": {
+    "en": "The endowment effect",
+    "sl": "Učinek lastništva"
+   }
+  },
+  {
    "id": "concepts/expert-intuition",
    "type": "concept",
    "chapter": 22,
    "title": {
     "en": "When expert intuition can be trusted",
     "sl": "Kdaj lahko zaupamo intuiciji strokovnjakov"
+   }
+  },
+  {
+   "id": "concepts/fourfold-pattern",
+   "type": "concept",
+   "chapter": 29,
+   "title": {
+    "en": "The fourfold pattern",
+    "sl": "Štiridelni vzorec"
    }
   },
   {
@@ -334,12 +460,48 @@
    }
   },
   {
+   "id": "concepts/loss-aversion",
+   "type": "concept",
+   "chapter": 28,
+   "title": {
+    "en": "Loss aversion and negativity",
+    "sl": "Odpor do izgube in negativnost"
+   }
+  },
+  {
+   "id": "concepts/mental-accounting",
+   "type": "concept",
+   "chapter": 32,
+   "title": {
+    "en": "Mental accounting, sunk costs and regret",
+    "sl": "Mentalno računovodstvo, utopljeni stroški in obžalovanje"
+   }
+  },
+  {
+   "id": "concepts/preference-reversals",
+   "type": "concept",
+   "chapter": 33,
+   "title": {
+    "en": "Preference reversals: joint and separate evaluation",
+    "sl": "Obrati preferenc: skupna in ločena presoja"
+   }
+  },
+  {
    "id": "concepts/priming",
    "type": "concept",
    "chapter": 4,
    "title": {
     "en": "Priming and the replication crisis",
     "sl": "Predhodno spodbujanje in kriza ponovljivosti"
+   }
+  },
+  {
+   "id": "concepts/prospect-theory",
+   "type": "concept",
+   "chapter": 26,
+   "title": {
+    "en": "Prospect theory",
+    "sl": "Teorija obetov"
    }
   },
   {
@@ -406,6 +568,15 @@
    }
   },
   {
+   "id": "practices/risk-policies",
+   "type": "practice",
+   "chapter": 31,
+   "title": {
+    "en": "Broad framing and risk policies",
+    "sl": "Široko okvirjanje in politike tveganja"
+   }
+  },
+  {
    "id": "studies/cab-problem",
    "type": "study",
    "chapter": 16,
@@ -458,6 +629,22 @@
    "concepts/cognitive-ease"
   ],
   [
+   "biases/framing",
+   "chapters/34-frames"
+  ],
+  [
+   "biases/framing",
+   "concepts/prospect-theory"
+  ],
+  [
+   "biases/framing",
+   "biases/wysiati"
+  ],
+  [
+   "biases/framing",
+   "concepts/preference-reversals"
+  ],
+  [
    "biases/hindsight-narrative",
    "biases/wysiati"
   ],
@@ -508,6 +695,22 @@
   [
    "biases/linda",
    "practices/premortem"
+  ],
+  [
+   "biases/rare-events",
+   "chapters/30-rare-events"
+  ],
+  [
+   "biases/rare-events",
+   "concepts/fourfold-pattern"
+  ],
+  [
+   "biases/rare-events",
+   "concepts/availability-cascade"
+  ],
+  [
+   "biases/availability",
+   "biases/rare-events"
   ],
   [
    "biases/representativeness",
@@ -626,6 +829,10 @@
    "concepts/availability-cascade"
   ],
   [
+   "biases/rare-events",
+   "chapters/13-availability-risk"
+  ],
+  [
    "biases/availability",
    "chapters/13-availability-risk"
   ],
@@ -714,8 +921,136 @@
    "chapters/24-engine-capitalism"
   ],
   [
+   "chapters/25-bernoulli",
+   "concepts/prospect-theory"
+  ],
+  [
+   "chapters/26-prospect-theory",
+   "concepts/prospect-theory"
+  ],
+  [
+   "chapters/25-bernoulli",
+   "chapters/26-prospect-theory"
+  ],
+  [
+   "chapters/26-prospect-theory",
+   "concepts/loss-aversion"
+  ],
+  [
+   "chapters/26-prospect-theory",
+   "concepts/fourfold-pattern"
+  ],
+  [
+   "chapters/27-endowment",
+   "concepts/endowment-effect"
+  ],
+  [
+   "chapters/27-endowment",
+   "concepts/loss-aversion"
+  ],
+  [
+   "chapters/27-endowment",
+   "concepts/prospect-theory"
+  ],
+  [
+   "chapters/28-bad-events",
+   "concepts/loss-aversion"
+  ],
+  [
+   "chapters/28-bad-events",
+   "concepts/endowment-effect"
+  ],
+  [
+   "chapters/28-bad-events",
+   "concepts/prospect-theory"
+  ],
+  [
+   "chapters/28-bad-events",
+   "index"
+  ],
+  [
+   "chapters/29-fourfold",
+   "concepts/fourfold-pattern"
+  ],
+  [
+   "chapters/29-fourfold",
+   "concepts/prospect-theory"
+  ],
+  [
+   "biases/rare-events",
+   "chapters/29-fourfold"
+  ],
+  [
+   "chapters/30-rare-events",
+   "concepts/fourfold-pattern"
+  ],
+  [
+   "chapters/30-rare-events",
+   "concepts/availability-cascade"
+  ],
+  [
+   "chapters/31-risk-policies",
+   "practices/risk-policies"
+  ],
+  [
+   "chapters/31-risk-policies",
+   "concepts/loss-aversion"
+  ],
+  [
+   "biases/framing",
+   "chapters/31-risk-policies"
+  ],
+  [
+   "chapters/32-keeping-score",
+   "concepts/mental-accounting"
+  ],
+  [
+   "chapters/32-keeping-score",
+   "practices/outside-view"
+  ],
+  [
+   "chapters/32-keeping-score",
+   "concepts/loss-aversion"
+  ],
+  [
+   "chapters/33-reversals",
+   "concepts/preference-reversals"
+  ],
+  [
+   "biases/framing",
+   "chapters/33-reversals"
+  ],
+  [
+   "biases/linda",
+   "chapters/33-reversals"
+  ],
+  [
+   "chapters/34-frames",
+   "concepts/prospect-theory"
+  ],
+  [
+   "chapters/34-frames",
+   "concepts/preference-reversals"
+  ],
+  [
+   "biases/wysiati",
+   "chapters/34-frames"
+  ],
+  [
    "concepts/cognitive-ease",
    "concepts/substitution"
+  ],
+  [
+   "concepts/endowment-effect",
+   "index"
+  ],
+  [
+   "concepts/endowment-effect",
+   "concepts/loss-aversion"
+  ],
+  [
+   "concepts/endowment-effect",
+   "concepts/prospect-theory"
   ],
   [
    "concepts/expert-intuition",
@@ -730,12 +1065,44 @@
    "concepts/two-systems"
   ],
   [
+   "concepts/fourfold-pattern",
+   "practices/risk-policies"
+  ],
+  [
+   "concepts/fourfold-pattern",
+   "concepts/prospect-theory"
+  ],
+  [
    "concepts/lazy-controller",
    "concepts/two-systems"
   ],
   [
    "concepts/lazy-controller",
    "concepts/priming"
+  ],
+  [
+   "concepts/loss-aversion",
+   "practices/risk-policies"
+  ],
+  [
+   "concepts/loss-aversion",
+   "concepts/prospect-theory"
+  ],
+  [
+   "concepts/loss-aversion",
+   "concepts/mental-accounting"
+  ],
+  [
+   "concepts/mental-accounting",
+   "practices/outside-view"
+  ],
+  [
+   "biases/linda",
+   "concepts/preference-reversals"
+  ],
+  [
+   "biases/anchoring",
+   "concepts/preference-reversals"
   ],
   [
    "concepts/regression-to-the-mean",
@@ -786,6 +1153,10 @@
    "practices/outside-view"
   ],
   [
+   "concepts/prospect-theory",
+   "index"
+  ],
+  [
    "concepts/priming",
    "index"
   ],
@@ -796,6 +1167,14 @@
   [
    "practices/outside-view",
    "practices/premortem"
+  ],
+  [
+   "index",
+   "practices/risk-policies"
+  ],
+  [
+   "biases/framing",
+   "practices/risk-policies"
   ]
  ]
 }

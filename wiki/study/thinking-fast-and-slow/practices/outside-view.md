@@ -60,7 +60,7 @@ Učbenik: notranja ocena **2** leti; podobne skupine so potrebovale 7–10 let, 
 ## Povezave
 
 - **V tej knjigi:** [[study/thinking-fast-and-slow/practices/premortem|predhodna obdukcija]], [[study/thinking-fast-and-slow/practices/corrected-prediction|popravljanje napovedi]], [[study/thinking-fast-and-slow/practices/decision-checklist|kontrolni seznam za odločitve]].
-- **Vodiči:** [[study/premisli-se-enkrat-zakaj-je-dobro/studies/superforecasters|Supernapovedovalci]] (Premisli še enkrat), [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/sunk-cost-fallacy|Zmota potopljenih stroškov]] (Pinker).
+- **Vodiči:** [[study/premisli-se-enkrat-zakaj-je-dobro/studies/superforecasters|Supernapovedovalci]] (Premisli še enkrat), [[study/vec-razumnosti-vodnik-za-boljso-uporabo/biases/sunk-cost-fallacy|Zmota utopljenih stroškov]] (Pinker).
 
 ## Zanesljivost
 

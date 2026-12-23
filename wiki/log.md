@@ -323,3 +323,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Poglavja 19–24 (SL+EN) in strani: narativna zmota in pristranost za nazaj/izida, iluzija veljavnosti, Meehlove formule (strukturiran razgovor), intuicija strokovnjakov (simulacija `intuition`, grafa za privzeti scenarij in borznega analitika), pogled od zunaj (orodje `outside`, Kahnemanov učbenik 7,5/8,8 leta), optimizem in predhodna obdukcija.
 - Kviz: 50 vprašanj; 144 kartic; 31 točk ⚠️ (večinoma številke v pogl. 20, 23, 24).
 - Protislovja: Tetlockovi supernapovedovalci proti iluziji veljavnosti; Meehlov »primer zlomljene noge«.
+
+## [2026-12-23] enrich | Razmišljanje, hitro in počasi – faza 4 (IV. del)
+- Poglavja 25–34 (SL+EN) in strani: teorija obetov (orodje `prospect`, formule TK 1992), učinek lastništva, odpor do izgube in negativnost, štiridelni vzorec (izračun 7685/998), precenjevanje redkih dogodkov, široko okvirjanje in politike tveganja (Samuelsonova stava preverjena binomsko: 1 : 2300, 1 : 62.000), mentalno računovodstvo in obžalovanje, obrati preferenc, učinki okvirjanja.
+- Kviz: 64 vprašanj; 200 kartic; 47 točk ⚠️.
+- Protislovja: moč odpora do izgube (Gal in Rucker 2018 proti metaanalizi Brown in sod. 2024), mehanizem učinka lastništva (Plott in Zeiler), taksisti (Farber), informativnost okvirjev (McKenzie in Nelson).
