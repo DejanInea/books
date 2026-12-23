@@ -64,6 +64,69 @@
    }
   },
   {
+   "id": "chapters/07-freedom",
+   "type": "chapter",
+   "chapter": 7,
+   "title": {
+    "en": "Ch. 7 Freedom",
+    "sl": "7. pogl. Svoboda"
+   }
+  },
+  {
+   "id": "chapters/08-man-in-the-car",
+   "type": "chapter",
+   "chapter": 8,
+   "title": {
+    "en": "Ch. 8 Man in the Car Paradox",
+    "sl": "8. pogl. Paradoks moškega v avtomobilu"
+   }
+  },
+  {
+   "id": "chapters/09-wealth-unseen",
+   "type": "chapter",
+   "chapter": 9,
+   "title": {
+    "en": "Ch. 9 Wealth Is What You Don't See",
+    "sl": "9. pogl. Bogastvo je tisto, česar ne vidiš"
+   }
+  },
+  {
+   "id": "chapters/10-save-money",
+   "type": "chapter",
+   "chapter": 10,
+   "title": {
+    "en": "Ch. 10 Save Money",
+    "sl": "10. pogl. Varčuj"
+   }
+  },
+  {
+   "id": "chapters/11-reasonable",
+   "type": "chapter",
+   "chapter": 11,
+   "title": {
+    "en": "Ch. 11 Reasonable > Rational",
+    "sl": "11. pogl. Razumno > racionalno"
+   }
+  },
+  {
+   "id": "chapters/12-surprise",
+   "type": "chapter",
+   "chapter": 12,
+   "title": {
+    "en": "Ch. 12 Surprise!",
+    "sl": "12. pogl. Presenečenje!"
+   }
+  },
+  {
+   "id": "chapters/13-room-for-error",
+   "type": "chapter",
+   "chapter": 13,
+   "title": {
+    "en": "Ch. 13 Room for Error",
+    "sl": "13. pogl. Prostor za napako"
+   }
+  },
+  {
    "id": "concepts/behavior-over-knowledge",
    "type": "concept",
    "chapter": 0,
@@ -91,6 +154,24 @@
    }
   },
   {
+   "id": "concepts/freedom",
+   "type": "concept",
+   "chapter": 7,
+   "title": {
+    "en": "Control over your time",
+    "sl": "Nadzor nad lastnim časom"
+   }
+  },
+  {
+   "id": "concepts/history-is-not-a-map",
+   "type": "concept",
+   "chapter": 12,
+   "title": {
+    "en": "History is not a map",
+    "sl": "Zgodovina ni zemljevid"
+   }
+  },
+  {
    "id": "concepts/luck-and-risk",
    "type": "concept",
    "chapter": 2,
@@ -100,12 +181,57 @@
    }
   },
   {
+   "id": "concepts/man-in-the-car",
+   "type": "concept",
+   "chapter": 8,
+   "title": {
+    "en": "The man in the car paradox",
+    "sl": "Paradoks moškega v avtomobilu"
+   }
+  },
+  {
    "id": "concepts/personal-history",
    "type": "concept",
    "chapter": 1,
    "title": {
     "en": "Your own history with money",
     "sl": "Lastna zgodovina z denarjem"
+   }
+  },
+  {
+   "id": "concepts/reasonable-over-rational",
+   "type": "concept",
+   "chapter": 11,
+   "title": {
+    "en": "Reasonable over rational",
+    "sl": "Razumno pred racionalnim"
+   }
+  },
+  {
+   "id": "concepts/rich-vs-wealthy",
+   "type": "concept",
+   "chapter": 9,
+   "title": {
+    "en": "Rich vs. wealthy",
+    "sl": "Bogat in premožen"
+   }
+  },
+  {
+   "id": "concepts/room-for-error",
+   "type": "concept",
+   "chapter": 13,
+   "title": {
+    "en": "Room for error and the margin of safety",
+    "sl": "Prostor za napako in varnostna rezerva"
+   }
+  },
+  {
+   "id": "concepts/saving-without-a-goal",
+   "type": "concept",
+   "chapter": 10,
+   "title": {
+    "en": "Saving without a goal",
+    "sl": "Varčevanje brez cilja"
    }
   },
   {
@@ -174,6 +300,10 @@
   ],
   [
    "chapters/00-greatest-show",
+   "chapters/09-wealth-unseen"
+  ],
+  [
+   "chapters/00-greatest-show",
    "chapters/02-luck-risk"
   ],
   [
@@ -197,6 +327,10 @@
    "concepts/enough"
   ],
   [
+   "chapters/03-never-enough",
+   "chapters/08-man-in-the-car"
+  ],
+  [
    "chapters/04-compounding",
    "concepts/compounding"
   ],
@@ -213,8 +347,80 @@
    "studies/livermore-and-germansky"
   ],
   [
+   "chapters/05-staying-wealthy",
+   "chapters/13-room-for-error"
+  ],
+  [
    "chapters/06-tails",
    "concepts/tails"
+  ],
+  [
+   "chapters/07-freedom",
+   "concepts/freedom"
+  ],
+  [
+   "chapters/07-freedom",
+   "chapters/10-save-money"
+  ],
+  [
+   "chapters/08-man-in-the-car",
+   "concepts/man-in-the-car"
+  ],
+  [
+   "chapters/08-man-in-the-car",
+   "chapters/09-wealth-unseen"
+  ],
+  [
+   "chapters/09-wealth-unseen",
+   "concepts/rich-vs-wealthy"
+  ],
+  [
+   "chapters/09-wealth-unseen",
+   "chapters/10-save-money"
+  ],
+  [
+   "chapters/09-wealth-unseen",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "chapters/10-save-money",
+   "concepts/saving-without-a-goal"
+  ],
+  [
+   "chapters/10-save-money",
+   "concepts/enough"
+  ],
+  [
+   "chapters/10-save-money",
+   "chapters/13-room-for-error"
+  ],
+  [
+   "chapters/11-reasonable",
+   "concepts/reasonable-over-rational"
+  ],
+  [
+   "chapters/11-reasonable",
+   "chapters/13-room-for-error"
+  ],
+  [
+   "chapters/12-surprise",
+   "concepts/history-is-not-a-map"
+  ],
+  [
+   "chapters/12-surprise",
+   "chapters/13-room-for-error"
+  ],
+  [
+   "chapters/01-no-ones-crazy",
+   "chapters/12-surprise"
+  ],
+  [
+   "chapters/13-room-for-error",
+   "concepts/room-for-error"
+  ],
+  [
+   "chapters/13-room-for-error",
+   "concepts/survival"
   ],
   [
    "concepts/behavior-over-knowledge",
@@ -222,7 +428,15 @@
   ],
   [
    "concepts/behavior-over-knowledge",
+   "concepts/rich-vs-wealthy"
+  ],
+  [
+   "concepts/behavior-over-knowledge",
    "studies/read-and-fuscone"
+  ],
+  [
+   "concepts/behavior-over-knowledge",
+   "concepts/reasonable-over-rational"
   ],
   [
    "concepts/compounding",
@@ -231,6 +445,38 @@
   [
    "concepts/compounding",
    "concepts/tails"
+  ],
+  [
+   "concepts/enough",
+   "concepts/rich-vs-wealthy"
+  ],
+  [
+   "concepts/enough",
+   "concepts/man-in-the-car"
+  ],
+  [
+   "concepts/enough",
+   "concepts/saving-without-a-goal"
+  ],
+  [
+   "concepts/freedom",
+   "concepts/saving-without-a-goal"
+  ],
+  [
+   "concepts/freedom",
+   "concepts/room-for-error"
+  ],
+  [
+   "chapters/13-room-for-error",
+   "concepts/history-is-not-a-map"
+  ],
+  [
+   "concepts/history-is-not-a-map",
+   "concepts/room-for-error"
+  ],
+  [
+   "concepts/history-is-not-a-map",
+   "concepts/personal-history"
   ],
   [
    "concepts/luck-and-risk",
@@ -243,6 +489,38 @@
   [
    "concepts/luck-and-risk",
    "concepts/tails"
+  ],
+  [
+   "concepts/man-in-the-car",
+   "concepts/rich-vs-wealthy"
+  ],
+  [
+   "concepts/reasonable-over-rational",
+   "index"
+  ],
+  [
+   "concepts/reasonable-over-rational",
+   "concepts/room-for-error"
+  ],
+  [
+   "concepts/freedom",
+   "concepts/rich-vs-wealthy"
+  ],
+  [
+   "concepts/rich-vs-wealthy",
+   "studies/read-and-fuscone"
+  ],
+  [
+   "concepts/room-for-error",
+   "concepts/survival"
+  ],
+  [
+   "concepts/room-for-error",
+   "concepts/saving-without-a-goal"
+  ],
+  [
+   "concepts/history-is-not-a-map",
+   "concepts/saving-without-a-goal"
   ],
   [
    "concepts/survival",
@@ -277,6 +555,34 @@
    "index"
   ],
   [
+   "chapters/07-freedom",
+   "index"
+  ],
+  [
+   "chapters/08-man-in-the-car",
+   "index"
+  ],
+  [
+   "chapters/09-wealth-unseen",
+   "index"
+  ],
+  [
+   "chapters/10-save-money",
+   "index"
+  ],
+  [
+   "chapters/11-reasonable",
+   "index"
+  ],
+  [
+   "chapters/12-surprise",
+   "index"
+  ],
+  [
+   "chapters/13-room-for-error",
+   "index"
+  ],
+  [
    "concepts/behavior-over-knowledge",
    "index"
   ],
@@ -303,6 +609,22 @@
   [
    "concepts/tails",
    "index"
+  ],
+  [
+   "concepts/freedom",
+   "index"
+  ],
+  [
+   "concepts/rich-vs-wealthy",
+   "index"
+  ],
+  [
+   "concepts/room-for-error",
+   "index"
+  ],
+  [
+   "concepts/room-for-error",
+   "studies/livermore-and-germansky"
   ],
   [
    "concepts/compounding",

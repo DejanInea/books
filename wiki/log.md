@@ -343,4 +343,8 @@ Kronološki zapis sprememb (ingest, enrich, app, query, lint). Format: `## [YYYY
 - Nova knjiga `psihologija-denarja-brezcasni-nauki-o-premozenju` (UMco 2021, prev. Niki Neubauer, ISBN 978-961-7136-12-8, COBISS 76509955), status `want`; obogatena z Open Library.
 - Nov študijski vodič `wiki/study/psihologija-denarja-brezcasni-nauki-o-premozenju/` (SL + EN): načrt `book.json` (uvod, 20 poglavij, pripis v sedmih skupinah vodiča), pregled, uvod in poglavja 1–6, pojmi (vedenje pred znanjem, lastna zgodovina, sreča in tveganje, dovolj, obrestovanje, preživetje, repni dogodki), zgodbe (Read in Fuscone, Gates in Evans, Livermore in Germansky).
 - Modela `compound` in `goalposts` v `models.js` (4 grafi vedenja skozi čas); orodja `luck`, `tails`, `ruin`, `runway`, `rules` v novem `pom-tools.js`.
-- Viri: Houslovi eseji na Collaborative Fund (2018 »The Psychology of Money«, »Tails, You Win«, »Getting Wealthy vs. Staying Wealthy«), povzetki; neprevreno označeno s ⚠️.
+- Viri: Houslovi eseji na Collaborative Fund (2018 »The Psychology of Money«, »Tails, You Win«, »Getting Wealthy vs. Staying Wealthy«), povzetki; nepreverjeno označeno s ⚠️.
+
+## [2026-12-23] enrich | Psihologija denarja – faza 2 (pogl. 7–13)
+- Poglavja 7–13 (SL+EN) in pojmi: nadzor nad lastnim časom (orodje `runway`), paradoks moškega v avtomobilu, bogat in premožen (tok proti zalogi), varčevanje brez cilja, razumno pred racionalnim, zgodovina ni zemljevid, prostor za napako.
+- Preverjeno v eseju 2018: Markowitz 50 : 50, dvakratni vzvod za mlade, Grahamova varnostna rezerva, ruska ruleta, Rihanna, sestava S&P 500; ostalo (Campbell, Pillemer, Wagner-Jauregg, štetje kart, tretjina nižji donosi) označeno s ⚠️.

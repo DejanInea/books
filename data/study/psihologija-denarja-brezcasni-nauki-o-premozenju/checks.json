@@ -121,6 +121,138 @@
    "inline": true
   },
   {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "source: summaries; ⚠️ check the exact wording",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "source: summaries; ⚠️ check in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "⚠️ check the argument in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "source: summaries; ⚠️ check in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-man-in-the-car",
+   "chapter": 8,
+   "text": "source: summaries; ⚠️ check the details in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-man-in-the-car",
+   "chapter": 8,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "source: summaries; ⚠️ check the exact wording",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "source: summaries; ⚠️ check the quote in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "⚠️ check the comparison in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-save-money",
+   "chapter": 10,
+   "text": "⚠️ check the comparison and figures in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-save-money",
+   "chapter": 10,
+   "text": "source: summaries; ⚠️ check the exact quote",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-save-money",
+   "chapter": 10,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-reasonable",
+   "chapter": 11,
+   "text": "source: summaries; ⚠️ check exactly how Housel uses the example",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-reasonable",
+   "chapter": 11,
+   "text": "⚠️ check in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-reasonable",
+   "chapter": 11,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/12-surprise",
+   "chapter": 12,
+   "text": "source: summaries; ⚠️ check in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/12-surprise",
+   "chapter": 12,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-room-for-error",
+   "chapter": 13,
+   "text": "source: summaries; ⚠️ check the example in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-room-for-error",
+   "chapter": 13,
+   "text": "⚠️ check in the book",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-room-for-error",
+   "chapter": 13,
+   "text": "⚠️ check",
+   "inline": true
+  },
+  {
    "page": "concepts/behavior-over-knowledge",
    "chapter": 0,
    "text": "⚠️ check the figure in the original study",
@@ -256,6 +388,138 @@
   {
    "page": "chapters/06-tails",
    "chapter": 6,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "vir: povzetki; ⚠️ preveri natančen citat",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "vir: povzetki; ⚠️ preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "⚠️ preveri argumentacijo v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "vir: povzetki; ⚠️ preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/07-freedom",
+   "chapter": 7,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-man-in-the-car",
+   "chapter": 8,
+   "text": "vir: povzetki; ⚠️ preveri podrobnosti v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/08-man-in-the-car",
+   "chapter": 8,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "vir: povzetki; ⚠️ preveri natančno besedilo",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "vir: povzetki; ⚠️ preveri citat v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "⚠️ preveri primerjavo v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/09-wealth-unseen",
+   "chapter": 9,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-save-money",
+   "chapter": 10,
+   "text": "⚠️ preveri primerjavo in podatke v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-save-money",
+   "chapter": 10,
+   "text": "vir: povzetki; ⚠️ preveri natančen citat",
+   "inline": true
+  },
+  {
+   "page": "chapters/10-save-money",
+   "chapter": 10,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-reasonable",
+   "chapter": 11,
+   "text": "vir: povzetki; ⚠️ preveri, kako natančno Housel uporabi primer",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-reasonable",
+   "chapter": 11,
+   "text": "⚠️ preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/11-reasonable",
+   "chapter": 11,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/12-surprise",
+   "chapter": 12,
+   "text": "vir: povzetki; ⚠️ preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/12-surprise",
+   "chapter": 12,
+   "text": "⚠️ preveri",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-room-for-error",
+   "chapter": 13,
+   "text": "vir: povzetki; ⚠️ preveri primer v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-room-for-error",
+   "chapter": 13,
+   "text": "⚠️ preveri v knjigi",
+   "inline": true
+  },
+  {
+   "page": "chapters/13-room-for-error",
+   "chapter": 13,
    "text": "⚠️ preveri",
    "inline": true
   },

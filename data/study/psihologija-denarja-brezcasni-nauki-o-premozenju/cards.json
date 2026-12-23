@@ -197,6 +197,188 @@
    "a": "400 to 500 stocks, with most of his money made on about ten."
   },
   {
+   "id": "chapters/07-freedom#1",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "What does Housel say is money's greatest intrinsic value?",
+   "a": "Control over your time: the ability to do what you want, when you want, with whom you want."
+  },
+  {
+   "id": "chapters/07-freedom#2",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "What did Angus Campbell find about happiness?",
+   "a": "That the strongest common denominator of happiness is a strong sense of control over one's own life, not income or status."
+  },
+  {
+   "id": "chapters/07-freedom#3",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "Why, according to Housel, haven't higher incomes brought more happiness?",
+   "a": "Because we've lost control over our time; knowledge work doesn't stop at the end of a shift and follows us everywhere."
+  },
+  {
+   "id": "chapters/07-freedom#4",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "What did the older people in Pillemer's interviews value most?",
+   "a": "Friendships, being part of something bigger, and time with their children; no one advised working as much as possible for money."
+  },
+  {
+   "id": "chapters/08-man-in-the-car#1",
+   "page": "chapters/08-man-in-the-car",
+   "kind": "recall",
+   "q": "What is the man in the car paradox?",
+   "a": "People buy expensive things to be admired, but when others see an expensive car they don't admire the driver; they imagine how they themselves would be admired in it."
+  },
+  {
+   "id": "chapters/08-man-in-the-car#2",
+   "page": "chapters/08-man-in-the-car",
+   "kind": "recall",
+   "q": "What did Housel notice as a valet?",
+   "a": "That when he saw a Ferrari he thought about himself (\"if I had that car …\"), not about the driver."
+  },
+  {
+   "id": "chapters/08-man-in-the-car#3",
+   "page": "chapters/08-man-in-the-car",
+   "kind": "recall",
+   "q": "What does Housel say earns respect sooner than luxury?",
+   "a": "Humility, kindness and empathy."
+  },
+  {
+   "id": "chapters/09-wealth-unseen#1",
+   "page": "chapters/09-wealth-unseen",
+   "kind": "recall",
+   "q": "What is Housel's difference between \"rich\" and \"wealthy\"?",
+   "a": "Rich means a high current income; wealthy means income that wasn't spent. Being rich is visible, wealth isn't."
+  },
+  {
+   "id": "chapters/09-wealth-unseen#2",
+   "page": "chapters/09-wealth-unseen",
+   "kind": "recall",
+   "q": "Why is wealth hard to imitate?",
+   "a": "Because it's invisible: it's purchases that didn't happen. We only see other people's spending, so we imitate spending, not saving."
+  },
+  {
+   "id": "chapters/09-wealth-unseen#3",
+   "page": "chapters/09-wealth-unseen",
+   "kind": "recall",
+   "q": "What do we know for sure about someone driving a $100,000 car?",
+   "a": "Only that they now have $100,000 less (or that much debt); we know nothing about their wealth."
+  },
+  {
+   "id": "chapters/10-save-money#1",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "What matters more for wealth, according to Housel: income, returns or savings rate?",
+   "a": "The savings rate, because you can control it, while you can't control returns and often not income."
+  },
+  {
+   "id": "chapters/10-save-money#2",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "Why does Housel say you don't need to save for a specific purpose?",
+   "a": "Because savings buy flexibility, time and protection against surprises we can't name in advance."
+  },
+  {
+   "id": "chapters/10-save-money#3",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "What does it mean that past a certain income, what you need is just what sits below your ego?",
+   "a": "That most spending above basic needs goes to status and keeping up with others; the less you need validation, the easier it is to save."
+  },
+  {
+   "id": "chapters/10-save-money#4",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "Why does Housel call flexibility a competitive advantage?",
+   "a": "Because intelligence is increasingly interchangeable, while the ability to wait, change course and seize an opportunity is rare; savings buy it."
+  },
+  {
+   "id": "chapters/11-reasonable#1",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "What does \"reasonable > rational\" mean?",
+   "a": "That it's better to have a pretty reasonable plan you can stick with through emotions and downturns than a mathematically optimal one you'll abandon at the first crisis."
+  },
+  {
+   "id": "chapters/11-reasonable#2",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "How did Harry Markowitz split his retirement money, and why?",
+   "a": "50/50 between bonds and stocks, to minimize future regret, not according to his optimization model."
+  },
+  {
+   "id": "chapters/11-reasonable#3",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "Why does no one follow the advice that young people should invest with 2× leverage?",
+   "a": "Because a 50 % fall would wipe out everything; the model uses average returns and ignores emotions and the danger of ruin."
+  },
+  {
+   "id": "chapters/11-reasonable#4",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "What does the fever example illustrate?",
+   "a": "That people often choose what's reasonable for how they feel now, even when it isn't narrowly rational (fever is a useful defensive response)."
+  },
+  {
+   "id": "chapters/12-surprise#1",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "What is the historians are prophets fallacy?",
+   "a": "The belief that past data let us forecast the future precisely, even though history is the study of change and the most important events are outliers."
+  },
+  {
+   "id": "chapters/12-surprise#2",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "Why are the most important economic events hard to predict from history?",
+   "a": "Because they happen for the first time (the Depression, wars, 9/11, the pandemic); past data contain no information about them."
+  },
+  {
+   "id": "chapters/12-surprise#3",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "What's the right lesson from surprises, according to Housel?",
+   "a": "That the world is surprising; not that we'll foresee the next surprise."
+  },
+  {
+   "id": "chapters/12-surprise#4",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "What is history most useful for, according to Housel?",
+   "a": "General patterns of human behavior (greed, fear, responses to incentives), not specific forecasts."
+  },
+  {
+   "id": "chapters/13-room-for-error#1",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "What did Benjamin Graham say about the margin of safety?",
+   "a": "That its purpose is to render the forecast unnecessary."
+  },
+  {
+   "id": "chapters/13-room-for-error#2",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "What does the flaw \"Russian roulette should statistically work\" mean?",
+   "a": "That with risks where ruin is possible, it isn't enough for most outcomes to be good; one irreversible outcome cancels all the others."
+  },
+  {
+   "id": "chapters/13-room-for-error#3",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "What does Housel call the biggest single point of failure in personal finance?",
+   "a": "Relying on a paycheck with no savings."
+  },
+  {
+   "id": "chapters/13-room-for-error#4",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "How does Housel build room for error into his own retirement plan?",
+   "a": "He assumes future returns will be a third lower than the historical average."
+  },
+  {
    "id": "concepts/behavior-over-knowledge#1",
    "page": "concepts/behavior-over-knowledge",
    "kind": "recall",
@@ -260,6 +442,48 @@
    "a": "On the rate of income growth relative to the speed at which expectations adapt (about g / (a + g)), not on the level of income; when growth stops, satisfaction disappears."
   },
   {
+   "id": "concepts/freedom#1",
+   "page": "concepts/freedom",
+   "kind": "recall",
+   "q": "How can financial freedom be measured simply?",
+   "a": "By the number of months you could live on your savings if you lost your income today."
+  },
+  {
+   "id": "concepts/freedom#2",
+   "page": "concepts/freedom",
+   "kind": "recall",
+   "q": "Why does 10 % less spending buy more months of freedom than a 10 % raise?",
+   "a": "Because it works twice: it increases savings and at the same time lowers what a month of living costs."
+  },
+  {
+   "id": "concepts/freedom#3",
+   "page": "concepts/freedom",
+   "kind": "recall",
+   "q": "How many months of freedom does one month of work buy at a 50 % savings rate?",
+   "a": "One month (s / (1 − s) = 0.5 / 0.5)."
+  },
+  {
+   "id": "concepts/history-is-not-a-map#1",
+   "page": "concepts/history-is-not-a-map",
+   "kind": "recall",
+   "q": "What is market history useful for, and what not?",
+   "a": "It's useful for understanding the range of outcomes and human behavior (fear, greed), not for precise forecasts or for setting a limit on the worst."
+  },
+  {
+   "id": "concepts/history-is-not-a-map#2",
+   "page": "concepts/history-is-not-a-map",
+   "kind": "recall",
+   "q": "What does it mean that financial data are non-stationary?",
+   "a": "That the distribution they come from changes (institutions, industries, laws), so the past isn't a reliable sample of the future."
+  },
+  {
+   "id": "concepts/history-is-not-a-map#3",
+   "page": "concepts/history-is-not-a-map",
+   "kind": "recall",
+   "q": "Why is \"the worst event so far\" a poor limit for planning?",
+   "a": "Because every worst event was unprecedented when it happened; a future one can exceed all past ones."
+  },
+  {
    "id": "concepts/luck-and-risk#1",
    "page": "concepts/luck-and-risk",
    "kind": "recall",
@@ -281,6 +505,27 @@
    "a": "When noise (volatility) is low or the period (number of decisions) is very long."
   },
   {
+   "id": "concepts/man-in-the-car#1",
+   "page": "concepts/man-in-the-car",
+   "kind": "recall",
+   "q": "Why do expensive things rarely bring the admiration the buyer expects?",
+   "a": "Because the observer admires the thing, not the owner, and imagines themselves with it; to the observer the owner is nearly invisible."
+  },
+  {
+   "id": "concepts/man-in-the-car#2",
+   "page": "concepts/man-in-the-car",
+   "kind": "recall",
+   "q": "Which psychological phenomenon is close to the man in the car paradox?",
+   "a": "The spotlight effect: people overestimate how much others notice and judge them."
+  },
+  {
+   "id": "concepts/man-in-the-car#3",
+   "page": "concepts/man-in-the-car",
+   "kind": "recall",
+   "q": "What separates a \"good\" luxury purchase from a \"bad\" one, according to Housel?",
+   "a": "Motive: buying something because you like it is fine; buying it so others will respect you misses its purpose."
+  },
+  {
    "id": "concepts/personal-history#1",
    "page": "concepts/personal-history",
    "kind": "recall",
@@ -300,6 +545,90 @@
    "kind": "recall",
    "q": "Which Kahneman concept is closest to this bias?",
    "a": "The availability heuristic (what we've lived through vividly seems more common and important) and the law of small numbers (inferring from a short period)."
+  },
+  {
+   "id": "concepts/reasonable-over-rational#1",
+   "page": "concepts/reasonable-over-rational",
+   "kind": "recall",
+   "q": "What's the difference between a rational and a reasonable financial decision?",
+   "a": "A rational one is optimal according to a model; a reasonable one is good enough and one you'll stick with through emotions and downturns."
+  },
+  {
+   "id": "concepts/reasonable-over-rational#2",
+   "page": "concepts/reasonable-over-rational",
+   "kind": "recall",
+   "q": "When does a reasonable choice make more sense than a rational one?",
+   "a": "When the cost of deviating from the optimum is small and the chance of abandoning the optimal plan is large."
+  },
+  {
+   "id": "concepts/reasonable-over-rational#3",
+   "page": "concepts/reasonable-over-rational",
+   "kind": "recall",
+   "q": "Where's the line that keeps \"reasonable\" from becoming an excuse?",
+   "a": "A reasonable choice must protect perseverance with a good plan, not just confirm comfort (e.g. expensive funds or too much cash out of fear)."
+  },
+  {
+   "id": "concepts/rich-vs-wealthy#1",
+   "page": "concepts/rich-vs-wealthy",
+   "kind": "recall",
+   "q": "How does the rich/wealthy distinction map onto the systems language of stocks and flows?",
+   "a": "Being rich is a flow (income that comes in and gets spent); wealth is a stock (what accumulates when inflow exceeds outflow)."
+  },
+  {
+   "id": "concepts/rich-vs-wealthy#2",
+   "page": "concepts/rich-vs-wealthy",
+   "kind": "recall",
+   "q": "Why doesn't a high income guarantee wealth?",
+   "a": "Because wealth only builds when the inflow (income) exceeds the outflow (spending); a high income with equally high spending builds no stock."
+  },
+  {
+   "id": "concepts/rich-vs-wealthy#3",
+   "page": "concepts/rich-vs-wealthy",
+   "kind": "recall",
+   "q": "By Housel's logic, how should you measure your own financial progress?",
+   "a": "By the stock (net worth, months you could live without income), not by income or spending."
+  },
+  {
+   "id": "concepts/room-for-error#1",
+   "page": "concepts/room-for-error",
+   "kind": "recall",
+   "q": "What is room for error?",
+   "a": "The gap between what a plan needs to succeed and what you can withstand if things go wrong; it protects against wrong forecasts."
+  },
+  {
+   "id": "concepts/room-for-error#2",
+   "page": "concepts/room-for-error",
+   "kind": "recall",
+   "q": "What's the difference between optimization and robustness in decision making?",
+   "a": "Optimization seeks the best outcome if the assumptions are right; robustness seeks an acceptable outcome across a wide range of assumptions."
+  },
+  {
+   "id": "concepts/room-for-error#3",
+   "page": "concepts/room-for-error",
+   "kind": "recall",
+   "q": "Name three areas where you can build room for error.",
+   "a": "E.g. savings (cash), expectations (lower planned returns), debt (no leverage), spending (below your means), time (a longer horizon)."
+  },
+  {
+   "id": "concepts/saving-without-a-goal#1",
+   "page": "concepts/saving-without-a-goal",
+   "kind": "recall",
+   "q": "Why does Housel think goal-free savings are valuable?",
+   "a": "Because they're an option: they let you wait, change course, seize an opportunity and survive a shock you couldn't foresee."
+  },
+  {
+   "id": "concepts/saving-without-a-goal#2",
+   "page": "concepts/saving-without-a-goal",
+   "kind": "recall",
+   "q": "How is an option's value related to uncertainty?",
+   "a": "The more uncertain the future, the more valuable the right to decide later; so unallocated money is worth more than it seems."
+  },
+  {
+   "id": "concepts/saving-without-a-goal#3",
+   "page": "concepts/saving-without-a-goal",
+   "kind": "recall",
+   "q": "What is the Save More Tomorrow program?",
+   "a": "A program by Thaler and Benartzi in which people commit in advance to raising their savings rate with each pay rise; it sharply increases saving without a felt loss."
   },
   {
    "id": "concepts/survival#1",
@@ -584,6 +913,188 @@
    "a": "400 do 500 delnic, večino denarja pa z okoli desetimi."
   },
   {
+   "id": "chapters/07-freedom#1",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "Kaj je po Houslu največja notranja vrednost denarja?",
+   "a": "Nadzor nad lastnim časom: sposobnost, da delaš, kar hočeš, kadar hočeš, s komer hočeš."
+  },
+  {
+   "id": "chapters/07-freedom#2",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "Kaj je Angus Campbell ugotovil o sreči?",
+   "a": "Da je najmočnejši skupni imenovalec sreče močan občutek nadzora nad lastnim življenjem, ne dohodek ali ugled."
+  },
+  {
+   "id": "chapters/07-freedom#3",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "Zakaj po Houslu višji dohodki niso prinesli več sreče?",
+   "a": "Ker smo izgubili nadzor nad časom; delo znanja ne preneha ob koncu izmene in nas spremlja povsod."
+  },
+  {
+   "id": "chapters/07-freedom#4",
+   "page": "chapters/07-freedom",
+   "kind": "recall",
+   "q": "Kaj so starejši ljudje v Pillemerjevih intervjujih cenili najbolj?",
+   "a": "Prijateljstva, pripadnost nečemu večjemu in čas z otroki; nihče ni svetoval delati čim več za denar."
+  },
+  {
+   "id": "chapters/08-man-in-the-car#1",
+   "page": "chapters/08-man-in-the-car",
+   "kind": "recall",
+   "q": "Kaj je paradoks moškega v avtomobilu?",
+   "a": "Ljudje kupujejo drage stvari, da bi bili občudovani, a drugi ob pogledu na drag avto ne občudujejo voznika, ampak si predstavljajo, kako bi oni sami bili občudovani v njem."
+  },
+  {
+   "id": "chapters/08-man-in-the-car#2",
+   "page": "chapters/08-man-in-the-car",
+   "kind": "recall",
+   "q": "Kaj je Housel opazil kot parkirni uslužbenec?",
+   "a": "Da je ob pogledu na ferrari pomislil nase (»če bi jaz imel ta avto ...«), ne na voznika."
+  },
+  {
+   "id": "chapters/08-man-in-the-car#3",
+   "page": "chapters/08-man-in-the-car",
+   "kind": "recall",
+   "q": "S čim po Houslu prej dobimo spoštovanje kot z razkošjem?",
+   "a": "S ponižnostjo, prijaznostjo in empatijo."
+  },
+  {
+   "id": "chapters/09-wealth-unseen#1",
+   "page": "chapters/09-wealth-unseen",
+   "kind": "recall",
+   "q": "Kakšna je po Houslu razlika med »bogat« in »premožen«?",
+   "a": "Bogat je, kdor ima visok tekoči dohodek; premožen je, kdor ima dohodek, ki ga ni porabil. Bogastvo se vidi, premoženje ne."
+  },
+  {
+   "id": "chapters/09-wealth-unseen#2",
+   "page": "chapters/09-wealth-unseen",
+   "kind": "recall",
+   "q": "Zakaj je premoženje težko posnemati?",
+   "a": "Ker je nevidno: so nakupi, ki se niso zgodili. Vidimo le porabo drugih, zato posnemamo porabo, ne varčevanja."
+  },
+  {
+   "id": "chapters/09-wealth-unseen#3",
+   "page": "chapters/09-wealth-unseen",
+   "kind": "recall",
+   "q": "Kaj zagotovo vemo o nekom, ki vozi avto za 100.000 dolarjev?",
+   "a": "Le to, da ima zdaj 100.000 dolarjev manj (ali dolg); o njegovem premoženju ne vemo nič."
+  },
+  {
+   "id": "chapters/10-save-money#1",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "Kaj je po Houslu pomembnejše za premoženje: dohodek, donos ali stopnja varčevanja?",
+   "a": "Stopnja varčevanja, ker jo lahko nadziraš, donosov in pogosto dohodka pa ne."
+  },
+  {
+   "id": "chapters/10-save-money#2",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "Zakaj Housel pravi, da ni treba varčevati za določen namen?",
+   "a": "Ker prihranki kupijo prožnost, čas in zaščito pred presenečenji, ki jih vnaprej ne moremo poimenovati."
+  },
+  {
+   "id": "chapters/10-save-money#3",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "Kaj pomeni, da je nad določeno ravnjo dohodka potrebno le to, kar je pod egom?",
+   "a": "Da je večina porabe nad osnovnimi potrebami namenjena ugledu in primerjanju z drugimi; kdor manj potrebuje potrditev, lažje varčuje."
+  },
+  {
+   "id": "chapters/10-save-money#4",
+   "page": "chapters/10-save-money",
+   "kind": "recall",
+   "q": "Zakaj je prožnost po Houslu konkurenčna prednost?",
+   "a": "Ker je inteligenca vse bolj zamenljiva, sposobnost počakati, zamenjati smer in sprejeti priložnost pa je redka; kupijo jo prihranki."
+  },
+  {
+   "id": "chapters/11-reasonable#1",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "Kaj pomeni »razumno > racionalno«?",
+   "a": "Da je bolje imeti precej razumen načrt, ki se ga lahko držiš tudi ob čustvih in padcih, kot matematično optimalen načrt, ki ga boš ob prvi krizi opustil."
+  },
+  {
+   "id": "chapters/11-reasonable#2",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "Kako je Harry Markowitz razdelil svoj pokojninski denar in zakaj?",
+   "a": "50 : 50 med obveznice in delnice, da bi čim bolj zmanjšal prihodnje obžalovanje, ne po svojem optimizacijskem modelu."
+  },
+  {
+   "id": "chapters/11-reasonable#3",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "Zakaj nihče ne sledi priporočilu, naj mladi vlagajo z dvakratnim vzvodom?",
+   "a": "Ker bi padec za 50 % izbrisal vse; model upošteva povprečne donose, ne pa čustev in nevarnosti propada."
+  },
+  {
+   "id": "chapters/11-reasonable#4",
+   "page": "chapters/11-reasonable",
+   "kind": "recall",
+   "q": "Kaj ponazarja primer vročine?",
+   "a": "Da ljudje pogosto izberejo tisto, kar je razumno za njihovo počutje zdaj, čeprav ni ozko racionalno (vročina je koristen obrambni odziv)."
+  },
+  {
+   "id": "chapters/12-surprise#1",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "Kaj je zmota zgodovinarjev kot prerokov?",
+   "a": "Prepričanje, da lahko iz preteklih podatkov natančno napovemo prihodnost, čeprav je zgodovina študij sprememb in so najpomembnejši dogodki osamelci."
+  },
+  {
+   "id": "chapters/12-surprise#2",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "Zakaj so najpomembnejši gospodarski dogodki slabo napovedljivi iz zgodovine?",
+   "a": "Ker se zgodijo prvič (depresija, vojne, 11. september, pandemija); pretekli podatki o takih dogodkih ne vsebujejo informacij."
+  },
+  {
+   "id": "chapters/12-surprise#3",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "Kaj je pravilna lekcija iz presenečenj po Houslu?",
+   "a": "Da je svet presenetljiv; ne da bomo naslednje presenečenje predvideli."
+  },
+  {
+   "id": "chapters/12-surprise#4",
+   "page": "chapters/12-surprise",
+   "kind": "recall",
+   "q": "Za kaj je zgodovina po Houslu najbolj uporabna?",
+   "a": "Za splošne vzorce človeškega vedenja (pohlep, strah, odziv na spodbude), ne za konkretne napovedi."
+  },
+  {
+   "id": "chapters/13-room-for-error#1",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "Kaj je Benjamin Graham rekel o varnostni rezervi?",
+   "a": "Da je njen namen, da napoved postane nepotrebna."
+  },
+  {
+   "id": "chapters/13-room-for-error#2",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "Kaj pomeni napaka »ruska ruleta bi statistično morala delovati«?",
+   "a": "Da pri tveganjih z možnostjo propada ni dovolj, da je večina izidov dobra; en nepovraten izid izniči vse ostale."
+  },
+  {
+   "id": "chapters/13-room-for-error#3",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "Katera je po Houslu največja točka odpovedi v osebnih financah?",
+   "a": "Zanašanje na plačo brez prihrankov."
+  },
+  {
+   "id": "chapters/13-room-for-error#4",
+   "page": "chapters/13-room-for-error",
+   "kind": "recall",
+   "q": "Kako Housel sam vgradi prostor za napako v načrt za upokojitev?",
+   "a": "Predvideva, da bodo prihodnji donosi za tretjino nižji od zgodovinskega povprečja."
+  },
+  {
    "id": "concepts/behavior-over-knowledge#1",
    "page": "concepts/behavior-over-knowledge",
    "kind": "recall",
@@ -647,6 +1158,48 @@
    "a": "Od hitrosti rasti dohodka glede na hitrost prilagajanja pričakovanj (približno g / (a + g)), ne od ravni dohodka; ko rast neha, zadovoljstvo izgine."
   },
   {
+   "id": "concepts/freedom#1",
+   "page": "concepts/freedom",
+   "kind": "recall",
+   "q": "Kako lahko preprosto izmerimo finančno svobodo?",
+   "a": "S številom mesecev, ki bi jih lahko živeli s prihranki, če bi danes izgubili dohodek."
+  },
+  {
+   "id": "concepts/freedom#2",
+   "page": "concepts/freedom",
+   "kind": "recall",
+   "q": "Zakaj je 10 % manjša poraba učinkovitejša od 10 % povišice za mesece svobode?",
+   "a": "Ker deluje dvakrat: poveča prihranke in hkrati zmanjša, koliko stane en mesec življenja."
+  },
+  {
+   "id": "concepts/freedom#3",
+   "page": "concepts/freedom",
+   "kind": "recall",
+   "q": "Koliko mesecev svobode kupi en mesec dela pri stopnji varčevanja 50 %?",
+   "a": "En mesec (s / (1 − s) = 0,5 / 0,5)."
+  },
+  {
+   "id": "concepts/history-is-not-a-map#1",
+   "page": "concepts/history-is-not-a-map",
+   "kind": "recall",
+   "q": "Za kaj je zgodovina trgov uporabna in za kaj ne?",
+   "a": "Uporabna je za razumevanje razpona izidov in človeškega vedenja (strah, pohlep), ne pa za natančne napovedi ali za določanje meje najhujšega."
+  },
+  {
+   "id": "concepts/history-is-not-a-map#2",
+   "page": "concepts/history-is-not-a-map",
+   "kind": "recall",
+   "q": "Kaj pomeni, da so finančni podatki nestacionarni?",
+   "a": "Da se porazdelitev, iz katere izhajajo, spreminja (ustanove, panoge, zakoni), zato preteklost ni zanesljiv vzorec za prihodnost."
+  },
+  {
+   "id": "concepts/history-is-not-a-map#3",
+   "page": "concepts/history-is-not-a-map",
+   "kind": "recall",
+   "q": "Zakaj »najhujši dogodek doslej« ni dobra meja za načrtovanje?",
+   "a": "Ker je bil vsak najhujši dogodek ob nastanku brez primere; prihodnji lahko preseže vse pretekle."
+  },
+  {
    "id": "concepts/luck-and-risk#1",
    "page": "concepts/luck-and-risk",
    "kind": "recall",
@@ -668,6 +1221,27 @@
    "a": "Ko je šum (nihajnost) majhen ali ko je obdobje (število odločitev) zelo dolgo."
   },
   {
+   "id": "concepts/man-in-the-car#1",
+   "page": "concepts/man-in-the-car",
+   "kind": "recall",
+   "q": "Zakaj drage stvari redko prinesejo občudovanje, ki ga kupec pričakuje?",
+   "a": "Ker opazovalec ne občuduje lastnika, ampak stvar in si predstavlja sebe z njo; lastnik je za opazovalca skoraj neviden."
+  },
+  {
+   "id": "concepts/man-in-the-car#2",
+   "page": "concepts/man-in-the-car",
+   "kind": "recall",
+   "q": "Kateri psihološki pojav je blizu paradoksu moškega v avtomobilu?",
+   "a": "Učinek žarometa: ljudje precenjujejo, koliko jih drugi opazujejo in ocenjujejo."
+  },
+  {
+   "id": "concepts/man-in-the-car#3",
+   "page": "concepts/man-in-the-car",
+   "kind": "recall",
+   "q": "Kaj loči »dober« nakup razkošne stvari od »slabega« po Houslu?",
+   "a": "Motiv: kupiti nekaj, ker ti je všeč, je v redu; kupiti, da bi te drugi spoštovali, ne doseže namena."
+  },
+  {
    "id": "concepts/personal-history#1",
    "page": "concepts/personal-history",
    "kind": "recall",
@@ -687,6 +1261,90 @@
    "kind": "recall",
    "q": "Kateri Kahnemanov pojem je najbližje tej pristranosti?",
    "a": "Hevristika razpoložljivosti (živo doživeto se zdi pogostejše in pomembnejše) in zakon malih števil (sklepanje iz kratkega obdobja)."
+  },
+  {
+   "id": "concepts/reasonable-over-rational#1",
+   "page": "concepts/reasonable-over-rational",
+   "kind": "recall",
+   "q": "Kakšna je razlika med racionalno in razumno finančno odločitvijo?",
+   "a": "Racionalna je optimalna po modelu; razumna je dovolj dobra in se je boš držal tudi ob čustvih in padcih."
+  },
+  {
+   "id": "concepts/reasonable-over-rational#2",
+   "page": "concepts/reasonable-over-rational",
+   "kind": "recall",
+   "q": "Kdaj je razumna izbira bolj smiselna od racionalne?",
+   "a": "Ko je cena odstopanja od optimuma majhna, verjetnost, da optimalni načrt opustiš, pa velika."
+  },
+  {
+   "id": "concepts/reasonable-over-rational#3",
+   "page": "concepts/reasonable-over-rational",
+   "kind": "recall",
+   "q": "Kje je meja, da »razumno« ne postane izgovor?",
+   "a": "Razumna izbira mora varovati vztrajnost pri dobrem načrtu, ne le potrjevati udobja (npr. dragi skladi ali preveč gotovine iz strahu)."
+  },
+  {
+   "id": "concepts/rich-vs-wealthy#1",
+   "page": "concepts/rich-vs-wealthy",
+   "kind": "recall",
+   "q": "Kako se razlika bogat/premožen preslika v sistemski jezik zalog in tokov?",
+   "a": "Bogastvo je tok (dohodek, ki teče in se porablja), premoženje je zaloga (kar se nabere, ko pritok presega odtok)."
+  },
+  {
+   "id": "concepts/rich-vs-wealthy#2",
+   "page": "concepts/rich-vs-wealthy",
+   "kind": "recall",
+   "q": "Zakaj visok dohodek ne zagotavlja premoženja?",
+   "a": "Ker premoženje nastane le, če je pritok (dohodek) večji od odtoka (porabe); visok dohodek z enako visoko porabo ne ustvari zaloge."
+  },
+  {
+   "id": "concepts/rich-vs-wealthy#3",
+   "page": "concepts/rich-vs-wealthy",
+   "kind": "recall",
+   "q": "S čim naj meriš lastni finančni napredek po Houslovi logiki?",
+   "a": "Z zalogo (neto premoženje, meseci, ki bi jih preživel brez dohodka), ne z dohodkom ali porabo."
+  },
+  {
+   "id": "concepts/room-for-error#1",
+   "page": "concepts/room-for-error",
+   "kind": "recall",
+   "q": "Kaj je prostor za napako?",
+   "a": "Razlika med tem, kar načrt potrebuje za uspeh, in tem, kar lahko preneseš, če gre narobe; varuje pred napačnimi napovedmi."
+  },
+  {
+   "id": "concepts/room-for-error#2",
+   "page": "concepts/room-for-error",
+   "kind": "recall",
+   "q": "Kakšna je razlika med optimizacijo in robustnostjo pri odločanju?",
+   "a": "Optimizacija išče najboljši izid ob pravih predpostavkah; robustnost išče zadovoljiv izid ob širokem razponu predpostavk."
+  },
+  {
+   "id": "concepts/room-for-error#3",
+   "page": "concepts/room-for-error",
+   "kind": "recall",
+   "q": "Naštej tri področja, kjer lahko zgradiš prostor za napako.",
+   "a": "Npr. prihranki (gotovina), pričakovanja (nižji donosi v načrtu), dolg (brez vzvoda), poraba (pod zmožnostmi), čas (daljše obzorje)."
+  },
+  {
+   "id": "concepts/saving-without-a-goal#1",
+   "page": "concepts/saving-without-a-goal",
+   "kind": "recall",
+   "q": "Zakaj je prihranek brez cilja po Houslu vreden?",
+   "a": "Ker je možnost: omogoča čakanje, menjavo smeri, sprejem priložnosti in preživetje šoka, ki ga vnaprej ne moremo predvideti."
+  },
+  {
+   "id": "concepts/saving-without-a-goal#2",
+   "page": "concepts/saving-without-a-goal",
+   "kind": "recall",
+   "q": "Kako je vrednost možnosti povezana z negotovostjo?",
+   "a": "Bolj ko je prihodnost negotova, več je vredna pravica, da se odločiš pozneje; zato je nenamenjen denar vreden več, kot se zdi."
+  },
+  {
+   "id": "concepts/saving-without-a-goal#3",
+   "page": "concepts/saving-without-a-goal",
+   "kind": "recall",
+   "q": "Kaj je program Save More Tomorrow?",
+   "a": "Program Thalerja in Benartzija, v katerem se ljudje vnaprej zavežejo, da bodo stopnjo varčevanja zvišali ob vsaki povišici; močno poveča varčevanje brez občutka izgube."
   },
   {
    "id": "concepts/survival#1",

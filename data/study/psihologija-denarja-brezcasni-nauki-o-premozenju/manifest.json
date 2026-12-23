@@ -99,6 +99,104 @@
     "confidence": "high"
    }
   },
+  "chapters/07-freedom": {
+   "en": {
+    "title": "Ch. 7 Freedom",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "7. pogl. Svoboda",
+    "type": "chapter",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
+  "chapters/08-man-in-the-car": {
+   "en": {
+    "title": "Ch. 8 Man in the Car Paradox",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "8. pogl. Paradoks moškega v avtomobilu",
+    "type": "chapter",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
+  "chapters/09-wealth-unseen": {
+   "en": {
+    "title": "Ch. 9 Wealth Is What You Don't See",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "9. pogl. Bogastvo je tisto, česar ne vidiš",
+    "type": "chapter",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
+  "chapters/10-save-money": {
+   "en": {
+    "title": "Ch. 10 Save Money",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "10. pogl. Varčuj",
+    "type": "chapter",
+    "chapter": 10,
+    "confidence": "medium"
+   }
+  },
+  "chapters/11-reasonable": {
+   "en": {
+    "title": "Ch. 11 Reasonable > Rational",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "11. pogl. Razumno > racionalno",
+    "type": "chapter",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "chapters/12-surprise": {
+   "en": {
+    "title": "Ch. 12 Surprise!",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "12. pogl. Presenečenje!",
+    "type": "chapter",
+    "chapter": 12,
+    "confidence": "medium"
+   }
+  },
+  "chapters/13-room-for-error": {
+   "en": {
+    "title": "Ch. 13 Room for Error",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "13. pogl. Prostor za napako",
+    "type": "chapter",
+    "chapter": 13,
+    "confidence": "medium"
+   }
+  },
   "concepts/behavior-over-knowledge": {
    "en": {
     "title": "Behavior beats knowledge",
@@ -141,6 +239,34 @@
     "confidence": "medium"
    }
   },
+  "concepts/freedom": {
+   "en": {
+    "title": "Control over your time",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Nadzor nad lastnim časom",
+    "type": "concept",
+    "chapter": 7,
+    "confidence": "medium"
+   }
+  },
+  "concepts/history-is-not-a-map": {
+   "en": {
+    "title": "History is not a map",
+    "type": "concept",
+    "chapter": 12,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Zgodovina ni zemljevid",
+    "type": "concept",
+    "chapter": 12,
+    "confidence": "medium"
+   }
+  },
   "concepts/luck-and-risk": {
    "en": {
     "title": "Luck and risk",
@@ -155,6 +281,20 @@
     "confidence": "medium"
    }
   },
+  "concepts/man-in-the-car": {
+   "en": {
+    "title": "The man in the car paradox",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Paradoks moškega v avtomobilu",
+    "type": "concept",
+    "chapter": 8,
+    "confidence": "medium"
+   }
+  },
   "concepts/personal-history": {
    "en": {
     "title": "Your own history with money",
@@ -166,6 +306,62 @@
     "title": "Lastna zgodovina z denarjem",
     "type": "concept",
     "chapter": 1,
+    "confidence": "medium"
+   }
+  },
+  "concepts/reasonable-over-rational": {
+   "en": {
+    "title": "Reasonable over rational",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Razumno pred racionalnim",
+    "type": "concept",
+    "chapter": 11,
+    "confidence": "medium"
+   }
+  },
+  "concepts/rich-vs-wealthy": {
+   "en": {
+    "title": "Rich vs. wealthy",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Bogat in premožen",
+    "type": "concept",
+    "chapter": 9,
+    "confidence": "medium"
+   }
+  },
+  "concepts/room-for-error": {
+   "en": {
+    "title": "Room for error and the margin of safety",
+    "type": "concept",
+    "chapter": 13,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Prostor za napako in varnostna rezerva",
+    "type": "concept",
+    "chapter": 13,
+    "confidence": "medium"
+   }
+  },
+  "concepts/saving-without-a-goal": {
+   "en": {
+    "title": "Saving without a goal",
+    "type": "concept",
+    "chapter": 10,
+    "confidence": "medium"
+   },
+   "sl": {
+    "title": "Varčevanje brez cilja",
+    "type": "concept",
+    "chapter": 10,
     "confidence": "medium"
    }
   },
